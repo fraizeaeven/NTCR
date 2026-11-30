@@ -42,7 +42,7 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 
 | ID | Open question | Why it matters | Dependency |
 |---|---|---|---|
-| OQ-017 | What are FL and ML's exact ages, names, education and timeline? | Character credibility and chronology | M3, M6 |
+| OQ-017 | What are FL and ML's exact ages, education and timeline? Proposed names exist but await author approval. | Character credibility and chronology | M3, M6 |
 | OQ-018 | What is FL's course / qualification, when was it postponed, and what did she lose? | Makes sacrifice concrete rather than generic | M3, M6 |
 | OQ-019 | What savings did FL use, for what family needs, and how did that affect her business opportunity? | Financial and emotional causality | M2, M3 |
 | OQ-020 | What exactly is the family's financial strain and mother's health need? | Avoids generic hardship and invented diagnosis | M3, M4 |
@@ -87,7 +87,7 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 
 ## P3 — Deferred details
 
-- Final names and visual descriptions for all characters.
+- Final approval of proposed FL / ML / niece names and forms of address; names for remaining characters and visual descriptions.
 - Exact dates, addresses, business names and non-essential props.
 - Cat's name, breed, colour and other details unless plot-relevant.
 - Secondary characters and minor subplots.
