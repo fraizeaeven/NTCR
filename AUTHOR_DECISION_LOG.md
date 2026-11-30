@@ -2,7 +2,7 @@
 
 **Version:** 0.4.0  
 **Status:** INITIAL RECONCILIATION  
-**Last reconciled:** 30 November 2026
+**Last reconciled:** 1 December 2026
 
 > This log preserves author choices and their scope. It does not imply blanket approval of the entire premise. Where the original exact wording is not reproduced, the entry is a concise record of the selected direction, not a verbatim quotation.
 
@@ -125,3 +125,17 @@ Copy this block for each new decision:
 - **Still open:** Exact age, date of birth, school, teacher, classmates, school calendar and any specific academic strengths or difficulties.
 - **Affected files:** CANON_REGISTER.md; CHARACTER_REGISTER.md; STORY_BIBLE.md; STORY_MEMORY.md; OPEN_QUESTIONS.md; Romance Emotional Execution Engine; current working manuscript D0.9.
 - **Canon boundary:** This decision does not approve any new backstory, legal status, personality detail or future plot action for Maya.
+
+
+### DEC-029 — Approve D1.0 opening manuscript as canon and continue drafting
+
+- **Date:** 2026-12-01
+- **Author's exact instruction:** “done review, approve to canon, start write”
+- **Decision:** The author explicitly approves the complete D1.0 Prologue + Chapters 1–6 manuscript as canon.
+- **Approved scope:** All on-page events, dialogue, character actions, emotional beats, scene endings and continuity in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D1_0.md`.
+- **Financial detail approved on-page:** Irfan's proposal states RM3,000; he verbally offers RM4,000 and RM6,000 as alternatives when Alya asks why the initial figure is RM3,000. These are canon proposal/dialogue events. Alya has not accepted any amount; final allowance terms remain OPEN.
+- **Current relationship state:** Alya has not accepted the marriage arrangement at the end of Chapter 6.
+- **Izzati boundary:** Her on-page introduction and name are approved as part of D1.0. Her complete biography, exact work terms and future plot actions remain OPEN.
+- **Not approved by this decision:** The entire story premise, any unshown future event, final allowance agreement, business investment, legal/religious marriage mechanism, custody/guardianship, or any unresolved field not established in D1.0.
+- **Next authorised scope:** Begin drafting Chapters 7–9 in Rolling Research-and-Drafting Mode. New prose remains provisional until separately reviewed and approved.
+- **Affected files:** D1.0 manuscript; CANON_REGISTER.md; STORY_MEMORY.md; STORY_BIBLE.md; OPEN_QUESTIONS.md (only if a status is directly affected); RRD workflow record.
