@@ -1,0 +1,124 @@
+# M2 — Premise & Story Foundation
+
+**Version:** 0.1.0  
+**Status:** DRAFT — ready for author review; no premise approved  
+**Depends on:** M0 approved; M1 partial/provisional  
+**Purpose:** Convert a broad romance direction or author-supplied idea into a small set of research-aware, testable premise candidates.
+
+## 1. M2 contract
+
+M2 answers one question: **Which story premise has enough emotional, relational, cultural, and structural strength to support a complete 40,000–55,000-word Malay romance novel?**
+
+M2 does not write chapters, lock character canon, or decide the final story on the author's behalf.
+
+Every output is labelled PROPOSED until the author explicitly approves it. Approval of a premise does not automatically approve every suggested character detail, scene, ending, or cultural interpretation.
+
+## 2. Inputs
+
+Required:
+- Author's initial idea, if one exists. The author may also ask the engine to generate ideas from a broad direction.
+- Intended reader range: 18–29 (project baseline; author may revise).
+- Manuscript target: 40,000–55,000 words.
+- Primary language: Bahasa Melayu.
+
+Optional:
+- The taboo, forbidden, controversial, or socially sensitive action.
+- Preferred romance trope or subgenre.
+- Setting, class context, family structure, religious-practice context.
+- Desired emotional intensity and ending direction.
+- Topics to include, avoid, or handle off-page.
+
+If the author has not supplied a taboo premise, the engine must not force one. Generate alternatives that fit the author's direction.
+
+## 3. Workflow
+
+### M2.1 — Capture the idea
+Use `PREMISE_INTAKE.md`. Preserve the author's wording and separate it from assistant interpretation.
+
+### M2.2 — Clarify the boundary being crossed
+If the idea involves something described as forbidden, taboo, or wrong, classify the boundary before judging the act. Use `BOUNDARY_ANALYSIS.md`.
+
+### M2.3 — Research claims that need evidence
+Research before asserting factual claims about:
+- Islamic principles or rulings;
+- Malaysian law, marriage, divorce, custody, inheritance, or criminal matters;
+- adat, regional practice, or community norms;
+- occupations, institutions, health, finance, or other real-world mechanisms;
+- contemporary platform or reader-market claims.
+
+Record source, date, evidence type, limits, and confidence. Do not use fictional blogs or viral posts as authority for religious or legal conclusions. Where a plot turns on a ruling or legal status, flag qualified human review. If no external factual claim is needed, state that research was not required rather than inventing a research task.
+
+### M2.4 — Generate distinct candidates
+Generate 3–5 premise candidates unless the author requests a different number. Candidates must differ in the actual dramatic engine, not merely names or occupations.
+
+Each candidate must include:
+- one-sentence hook;
+- heroine's independent goal;
+- action/choice and her reason;
+- boundary category and factual uncertainty;
+- immediate and long-term consequences;
+- male lead's independent goal, flaw, and accountability;
+- relationship engine and why the leads need to confront each other;
+- external conflict and escalation source;
+- central dramatic question;
+- likely midpoint reversal and disaster pressure;
+- possible resolution direction (not a locked ending);
+- major risks and research gaps.
+
+### M2.5 — Stress-test candidates
+Use `CANDIDATE_SCORECARD.md`. Apply hard gates before ranking. A high numerical score cannot override a critical ethical, factual, or structural failure.
+
+### M2.6 — Author selection
+Present the shortlist with trade-offs. Ask the author to select, combine, revise, or reject. Do not silently choose the highest score.
+
+### M2.7 — Foundation handoff
+After author selection, produce a premise brief and unresolved-decision register for M3. Keep unapproved character specifics as PROPOSED. The selected premise becomes APPROVED CANON only after explicit author approval.
+
+## 4. Premise quality requirements
+
+A viable premise should:
+1. Be understandable in one or two sentences.
+2. Give the heroine a goal beyond winning the male lead.
+3. Make her consequential choice causally alter the story.
+4. Give both leads agency and responsibility.
+5. Create external pressure that interacts with the relationship.
+6. Produce escalating consequences rather than one misunderstanding stretched across the book.
+7. Support credible trust, attraction, conflict, boundaries, and change.
+8. Sustain the eight-stage structure without padding.
+9. Fit the word budget and intended chapter length.
+10. Offer emotional specificity without relying on stereotypes or humiliation.
+
+## 5. Non-negotiable safeguards
+
+- Do not equate Malay adat, family expectations, community stigma, Malaysian law, and Islamic principles.
+- Do not invent fatwa, legal outcomes, or universal cultural practices.
+- Do not frame coercion, stalking, threats, or control as proof of love.
+- Do not make the heroine's suffering the only source of emotional intensity.
+- Do not require forgiveness, reconciliation, marriage, or romantic acceptance as a moral duty.
+- Do not use trauma or sexual violence as disposable plot fuel.
+- Explain motives without automatically excusing harmful choices.
+- Give the male lead flaws and consequences; do not make him a prize awarded for endurance.
+- Preserve the possibility that the heroine chooses independence, separation, or a non-romantic resolution if that is what the story earns.
+
+## 6. Word-budget compatibility
+
+The 40,000–55,000-word target and 1,400–1,700-word chapter target remain M0 constraints. Do not lock a chapter count in M2. M7 will calculate chapter allocation after the premise and macro-structure are approved.
+
+As a rough feasibility check only, 40,000 words at 1,500 words per chapter is about 27 chapters; 55,000 words is about 37 chapters. This is arithmetic, not a mandatory chapter range.
+
+## 7. Deliverables
+
+- Completed premise intake.
+- Boundary analysis where relevant.
+- Research notes and source-quality assessment for factual claims.
+- 3–5 distinct premise candidates (or author-requested count).
+- Candidate scorecard with hard-gate results.
+- Author decision record.
+- Approved premise brief, only after explicit approval.
+- Open questions and handoff notes for M3.
+
+## 8. M2 exit gate
+
+M2 can be marked COMPLETE only when all mandatory acceptance items in `ACCEPTANCE.md` pass and the author has explicitly approved one premise or explicitly approved a defined hybrid. If the author is still exploring, M2 remains IN PROGRESS.
+
+**M2 does not authorize chapter drafting.** Chapter drafting remains blocked until later milestones and author approval of the story foundation and chapter plan.
