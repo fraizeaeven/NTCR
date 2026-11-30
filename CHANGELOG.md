@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.0] — M1 research expansion and author decision gate
+
+- Refreshed NovelPlus public website, Help Centre, FAQ, and Terms of Use research.
+- Separated public nCoin gift economics from locked-chapter revenue and private author contracts.
+- Added Claudia Tan's detailed digital-romance interview case and Amanda Rose's self-reported NovelPlus creator snapshot.
+- Added an 11-review exploratory reader-response pilot across 8 titles, with privacy and sampling limitations.
+- Revised M1 acceptance from inaccessible 300-comment target to a transparent exploratory pilot and explicit future validation opportunities.
+- Updated M1 decision memo; author approval remains required before M1 is marked COMPLETE.
+
+
+
 All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 
 ## [0.3.0] — M0 approval and M2 foundation
