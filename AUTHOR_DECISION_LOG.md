@@ -74,3 +74,5 @@ Copy this block for each new decision:
 - Notes:
 
 | DEC-024 | 2026-11-30 | FL's pet hotel and grooming business will focus on cats only; it is a cat hotel with cat grooming, not a multi-species pet hotel | AUTHOR-CONFIRMED / PRE-CANON | Narrows DEC-008 without changing the existing ownership, borrowed start-up capital, underperformance, loan pressure, ML evaluation, or separate allowance directions. Exact premises, capacity, services, staffing, customer base and operating issues remain OPEN. Do not imply veterinary services or care for other animal species. |
+
+| DEC-024 | 2026-11-30 | FL's pet hotel and grooming business will focus on cats only; it is a cat hotel with cat grooming, not a multi-species pet hotel | AUTHOR-CONFIRMED / PRE-CANON | Narrows DEC-008 without changing the existing ownership, borrowed start-up capital, underperformance, loan pressure, ML evaluation, or separate allowance directions. Exact premises, capacity, services, staffing, customer base and operating issues remain OPEN. Do not imply veterinary services or care for other animal species. |
