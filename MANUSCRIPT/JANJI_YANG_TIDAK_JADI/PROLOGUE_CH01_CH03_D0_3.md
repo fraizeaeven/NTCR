@@ -125,7 +125,7 @@ Mari kita tengok apa sebenarnya yang lelaki ni tawarkan.
 **Stage:** Hook  
 **POV:** First person — FL for the full chapter  
 **Timeline:** Beberapa jam sebelum pertemuan dan proposal; hari yang sama  
-**Location:** cat hotel FL; exact address OPEN  
+**Location:** hotel kucing FL; exact address OPEN  
 **Status:** D0.3 — PROPOSED PROSE
 
 Pukul sebelas pagi, aku dah check jadual tempahan tiga kali.
@@ -146,9 +146,9 @@ Send.
 
 Okay. Satu selesai.
 
-Dari belakang, bunyi dryer memenuhi ruang. Staff aku tengah keringkan bulu anjing yang baru dimandikan. Aku sempat jenguk sekejap, check suhu dan keadaan anjing tu sebelum kembali ke kaunter.
+Dari belakang, bunyi dryer memenuhi ruang. Staff aku tengah keringkan bulu seekor kucing yang baru selesai grooming. Aku sempat jenguk sekejap untuk pastikan keadaan kucing tu okay sebelum kembali ke kaunter.
 
-Cat hotel aku bukan besar mana. Ruang depan untuk customer dan grooming kucing, bahagian belakang untuk boarding kucing. Ada banyak benda aku nak upgrade. Banyak sangat, sebenarnya. Tapi buat masa sekarang, aku perlu pastikan operasi berjalan dulu.
+Hotel kucing aku bukan besar mana. Ruang depan untuk customer dan grooming kucing, bahagian belakang untuk boarding kucing. Ada banyak benda aku nak upgrade. Banyak sangat, sebenarnya. Tapi buat masa sekarang, aku perlu pastikan operasi berjalan dulu.
 
 Itu pun dah cukup mencabar.
 
@@ -176,7 +176,7 @@ Kalau fikir semua benda serentak, memang boleh pening. Jadi aku buat apa yang bo
 
 ***
 
-Aku memang tak suka datang meeting tanpa tahu apa yang aku nak tengok. Tapi hari ni, aku ada satu lawatan yang lebih kepada pemerhatian awal. Sebuah cat hotel kecil. Potential turnaround target, kata team.
+Aku memang tak suka datang meeting tanpa tahu apa yang aku nak tengok. Tapi hari ni, aku ada satu lawatan yang lebih kepada pemerhatian awal. Sebuah hotel kucing kecil. Potential turnaround target, kata team.
 
 Aku tak buat keputusan berdasarkan spreadsheet semata-mata. Spreadsheet boleh nampak cantik walaupun operasi di belakangnya berterabur. Aku nak tengok sendiri bagaimana mereka urus customer, staff, tempahan dan kapasiti.
 
