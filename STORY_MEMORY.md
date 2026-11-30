@@ -25,7 +25,7 @@
 - When documents conflict, follow M0's source-of-truth hierarchy and record the conflict.
 - Any change to already approved canon must follow M12: intake, research where needed, impact analysis, proposal, author approval, scoped edit, regression and downstream revalidation.
 - “Proceed” authorises the current agreed workflow step only; it is not blanket approval of a canon proposal or unrelated chapter drafting.
-- Rolling Research-and-Drafting Mode is approved under CRR-2026-11-30-001. The author has specifically authorised Prologue and Chapters 1–3. D0.3 uses the author-approved first-person conversational voice and personality matrix; the prose itself remains provisional and NOT CANON pending chapter-level approval.
+- Rolling Research-and-Drafting Mode is approved under CRR-2026-11-30-001. The author has specifically authorised Prologue and Chapters 1–3. D0.4 uses the author-approved first-person conversational voice and personality matrix, plus the author-requested scene-ending hook rule: FL POV endings use 3–5 natural scene-based questions; ML POV endings use a meaningful question or a short next-action monologue. The prose itself remains provisional and NOT CANON pending chapter-level approval.
 
 ## Rolling Research-and-Drafting Mode
 
@@ -34,7 +34,7 @@
 - Block only the scene / claim that materially depends on missing legal, religious, cultural, factual, consent, child-welfare or canon information.
 - Do not invent names, ages, figures, legal mechanisms, cultural practices or hidden motives. Use neutral placeholders or leave the scene open.
 - D0.x drafts are not canon or AUTHOR-APPROVED until the author explicitly approves them.
-- Current authorised scope: Prologue + Chapters 1–3; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Draft file is in MANUSCRIPT/JANJI_YANG_TIDAK_JADI/.
+- Current authorised scope: Prologue + Chapters 1–3; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH03_D0_4.md`.
 
 ## Current project facts
 
