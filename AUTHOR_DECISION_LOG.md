@@ -76,3 +76,15 @@ Copy this block for each new decision:
 | DEC-024 | 2026-11-30 | FL's pet hotel and grooming business will focus on cats only; it is a cat hotel with cat grooming, not a multi-species pet hotel | AUTHOR-CONFIRMED / PRE-CANON | Narrows DEC-008 without changing the existing ownership, borrowed start-up capital, underperformance, loan pressure, ML evaluation, or separate allowance directions. Exact premises, capacity, services, staffing, customer base and operating issues remain OPEN. Do not imply veterinary services or care for other animal species. |
 
 
+
+
+### DEC-025 — Proposed central-character names and dialogue voices
+- Date: 2026-11-30
+- Author's exact wording: “next i found that, the character tone of speaking, we need to clarify this, first do for 3 character, FL, ML and ML anak buah, lets decide the name, full name, calling name, and others named that can reflex the character, and i see workers call FL as boss not appropiate as lady bos, lets do this and push into repo”
+- Normalised decision: Develop a naming, forms-of-address and dialogue voice profile for FL, ML and ML's niece; replace “Boss” as the default staff address for FL.
+- Status: AUTHOR-CONFIRMED REQUEST; assistant name / voice selections remain PROPOSED / NON-CANON pending author approval.
+- Proposed names: Alya Nadhirah binti Azlan (Alya); Irfan Hakimi bin Zulkifli (Irfan); Maya Qistina binti Faris (Maya).
+- Proposed workplace address: staff call FL “Kak Alya” in the familiar small-business setting; “Boss” is not the default.
+- Proposed voice direction: Alya — warm, direct, dry humour; Irfan — measured, concise, restrained; Maya — concrete, observant, age-appropriate, with age still OPEN.
+- What remains open: author approval / revisions to names, patronymic elements, address matrix and voice details; Maya's age; full dossiers and other family members' names.
+- Affected files: CHARACTER_REGISTER.md; STORY_MEMORY.md; STORY_BIBLE.md; CANON_REGISTER.md; OPEN_QUESTIONS.md; M3 Character Naming & Dialogue Voice Profile; D0.5 manuscript.
