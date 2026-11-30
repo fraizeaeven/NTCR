@@ -34,7 +34,7 @@
 - Block only the scene / claim that materially depends on missing legal, religious, cultural, factual, consent, child-welfare or canon information.
 - Do not invent names, ages, figures, legal mechanisms, cultural practices or hidden motives. Use neutral placeholders or leave the scene open.
 - D0.x drafts are not canon or AUTHOR-APPROVED until the author explicitly approves them.
-- Current authorised scope: Prologue + Chapters 1–3; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH03_D0_4.md`.
+- Current authorised scope: Prologue + Chapters 1–3; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH03_D0_5.md`. Proposed character names / address forms are recorded in the M3 Character Naming & Dialogue Voice Profile; they are NOT CANON pending author approval.
 
 ## Current project facts
 
