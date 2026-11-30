@@ -1,11 +1,11 @@
 # Janji Yang Tidak Jadi — Character Naming & Dialogue Voice Profile
 
-**Version:** 0.1.0  
-**Status:** PROPOSED — AUTHOR REVIEW REQUIRED — NOT CANON  
+**Version:** 1.0.0  
+**Status:** AUTHOR-APPROVED CHARACTER NAMING & DIALOGUE PROFILE — APPROVED CANON WITHIN STATED SCOPE  
 **Scope:** FL, ML and ML's niece only  
 **Purpose:** Give the three central characters distinct names, forms of address and dialogue behaviour before further chapter drafting.
 
-> All names and voice details below are assistant recommendations awaiting the author's explicit approval. They must not be treated as established story canon yet. The child's age, biography and legal status remain OPEN.
+> Author approval recorded on 30 November 2026. The three full names, calling names, the “Kak Alya” staff address and all proposed dialogue-voice directions in this document are APPROVED CANON within this naming-and-voice scope. This does not approve the full premise, complete character dossiers, ages, legal status or any unrelated story details. Maya's age, biography and legal status remain OPEN.
 
 ## 1. Recommended names
 
@@ -15,7 +15,7 @@
 | ML | **Irfan Hakimi bin Zulkifli** | Irfan | Familiar, mature and composed; easy to use in professional and family dialogue. |
 | ML's niece / CHILD | **Maya Qistina binti Faris** | Maya | Gentle, memorable and natural for a child; does not make her sound like a symbolic plot device. |
 
-The patronymic elements Azlan, Zulkifli and Faris are included as part of these proposed full names only. They do not establish biographies, occupations, personalities or family histories for the fathers. The late father of Maya is provisionally named Faris for the purpose of the proposed full name; all other details remain OPEN.
+The patronymic elements Azlan, Zulkifli and Faris are approved as part of the selected full names. They do not establish additional biographies, occupations, personalities or family histories for the fathers. Maya's late father is identified by the patronymic Faris only; all other details remain OPEN.
 
 Do not invent shortened nicknames such as “Yaya”, “Fan”, “Mimi” or “Qis” unless the author later selects them and a specific relationship earns their use. Do not confuse the existing placeholder “Nadia” (ML's mother's preferred match) with Alya.
 
@@ -101,13 +101,13 @@ These are tendencies, not dialogue templates. Never make all three characters us
 4. Keep Maya's age, school stage, legal status, trauma response and understanding of her parents OPEN.
 5. Do not add a nickname, pet name, honorific, family title or hidden relationship merely because it sounds affectionate.
 6. Run a dialogue-only pass: remove narration and check whether each speaker can still be identified by rhythm, vocabulary, directness and what they avoid saying.
-7. Names and dialogue profile remain PROPOSED / NON-CANON until the author explicitly approves them.
+7. The approved names, address matrix and dialogue-voice directions are fixed within this scope. Any later change requires an explicit author decision and continuity update.
 
 ## 8. Approval checklist
 
-- [ ] Author approves or revises Alya Nadhirah binti Azlan.
-- [ ] Author approves or revises Irfan Hakimi bin Zulkifli.
-- [ ] Author approves or revises Maya Qistina binti Faris.
-- [ ] Author approves or revises the address matrix, especially “Kak Alya”.
-- [ ] Author approves or revises the three dialogue voices.
-- [ ] Child age remains a separate decision; this profile does not set it.
+- [x] Author approved Alya Nadhirah binti Azlan.
+- [x] Author approved Irfan Hakimi bin Zulkifli.
+- [x] Author approved Maya Qistina binti Faris.
+- [x] Author approved the address matrix, including “Kak Alya”.
+- [x] Author approved all three proposed dialogue voices.
+- [x] Child age remains a separate, unresolved decision; this profile does not set it.
