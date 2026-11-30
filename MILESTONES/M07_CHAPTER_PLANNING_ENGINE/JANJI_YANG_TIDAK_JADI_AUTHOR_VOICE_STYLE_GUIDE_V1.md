@@ -1,133 +1,98 @@
 # JANJI YANG TIDAK JADI — AUTHOR VOICE & WRITING STYLE GUIDE
 
-**Document status:** APPROVED — AUTHOR VOICE CANON  
-**Applies to:** All prose, dialogue, narration, and chapter drafting for *Janji Yang Tidak Jadi*  
-**Scope:** Writing style only. This document does not alter plot, character, relationship, setting, or world canon.
+**Document status:** AUTHOR-APPROVED DIRECTION REQUIRED — PROPOSED V2  
+**Supersedes:** V1 third-person-limited default, only after author approval  
+**Applies to:** All prose, dialogue, narration, and chapter drafting for *Janji Yang Tidak Jadi*
 
----
+## 1. Core author voice
 
-## 1. Core Author Voice
+**First-person Malaysian conversational romance — intimate, casual, witty and heartfelt.**
 
-**Modern Malaysian Rojak Romance — Casual, Witty & Heartfelt**
+The narration should feel like the viewpoint character is telling a close friend what happened. Imagine the ease and spontaneity of a WhatsApp conversation between buddies, translated into readable novel prose.
 
-The novel should feel as if it is written by a contemporary Malaysian woman in her mid-to-late twenties: familiar with modern Malaysian urban life, comfortable switching between Bahasa Melayu and English, and able to observe romance, family, work, and everyday awkwardness with warmth and humour.
+The reader should feel close to the narrator: what they notice first, what annoys them, what they choose not to say, what they misunderstand, and what they only realise afterwards.
 
-The voice should feel natural rather than performative. It is not formal literary Malay, not fully English prose translated into Malay, and not slang-heavy social-media writing.
+This is not a literal WhatsApp transcript. Keep narrative flow, scene construction, sensory details and emotional depth. Casual does not mean careless, childish, slang-heavy or grammatically chaotic.
 
-The reading experience should suit a short leisure novel: easy to pick up after work, during a commute, or before bed.
+## 2. Point of view
 
-## 2. Language and Code-Switching
+- Use **first-person POV** as the default for every chapter and epilogue.
+- Each scene belongs to one narrator. Do not jump into another character's thoughts.
+- FL-narrated sections use FL's first-person perspective; ML-narrated sections use ML's.
+- Make POV shifts clear through chapter or scene breaks.
+- The narrator can only report what they personally see, hear, remember, infer or are told.
+- Distinguish fact from assumption. A narrator may guess another person's motive, but the prose must not present that guess as objective truth.
+- Use the narrator's own vocabulary, attention and blind spots. FL and ML must not sound like the same person with different names.
 
-- Use Bahasa Melayu as the main narrative language.
-- Mix English naturally where a Malaysian speaker would realistically use it.
-- A rough 70–80% Bahasa Melayu balance may be used as a drafting reference, never as a quota.
-- Dialogue may use freer BM-English code-switching than narration.
-- Do not force English into every sentence or translate English idioms word-for-word.
-- Use contemporary Malaysian expressions selectively and naturally.
-- Avoid excessive use of “lah”, “lor”, “meh”, and similar particles.
-- Avoid slang that may date quickly or make the prose feel like a social-media comment thread.
+## 3. Conversational narration — WhatsApp-buddy feel
 
-## 3. Narration and Sentence Rhythm
+- Write as if the narrator is telling a trusted friend the story naturally.
+- Use contractions and code-switching where they feel natural: “I mean”, “honestly”, “anyway”, “okay”, “seriously”, and everyday Malaysian BM-English.
+- Let the narrator make quick observations, small side comments, rhetorical questions and occasional dry jokes.
+- Vary sentence rhythm. Short lines are welcome for reactions; longer lines are fine when the thought genuinely needs them.
+- Use natural first-person thoughts. Do not force every thought into italics.
+- Keep paragraphs phone-friendly.
+- Narration may be casual, but dialogue must still reflect each character's relationship, age, background and situation.
+- Do not make every sentence sound like a text message. Keep the scene moving.
 
-- Prefer short and medium-length sentences.
-- Keep paragraphs readable on a phone screen.
-- Use clear, conversational narration without making every sentence sound like spoken dialogue.
-- Avoid ornate metaphors, elaborate descriptions, and literary phrasing unless a particular emotional or visual moment genuinely benefits from them.
-- Keep internal monologue purposeful. Do not explain a feeling repeatedly after the action or dialogue has already made it clear.
-- Let readers infer some things from behaviour, pauses, choices, and context.
+## 4. Language
 
-## 4. Dialogue and Character Voice
+- Bahasa Melayu remains the main language, with natural English/Manglish.
+- No fixed BM-English percentage. Let the narrator's personality and situation decide.
+- Use Malaysian expressions selectively. Avoid repetitive “lah”, “lor”, “weh”, “literally”, “actually” and trendy slang.
+- Avoid formal textbook Malay and direct English-to-Malay translation.
+- Do not use slang as a substitute for personality.
 
-- Dialogue should sound like contemporary Malaysians speaking in the character's actual social and personal context.
-- Allow natural code-switching, incomplete sentences, interruptions, teasing, and conversational shorthand.
-- Give each character a distinct rhythm, vocabulary, confidence level, and way of avoiding or confronting difficult topics.
-- Do not make every character speak with the same Manglish pattern.
-- Avoid dialogue that exists only to explain information the reader already knows.
-- Use subtext: characters do not need to say everything they think or feel.
+## 5. Character personality must appear on the page
 
-## 5. Romance and Chemistry
+For every major POV character, define and demonstrate at least four dimensions:
+1. **Speech:** vocabulary, sentence rhythm, humour, directness, silence and avoidance.
+2. **Reaction:** what they notice first, emotional reflex, response to stress, embarrassment or conflict.
+3. **Action:** habits, practical choices, body language, care, avoidance and how they solve problems.
+4. **Thinking:** assumptions, priorities, blind spots, inner logic and how they interpret events.
 
-Build romantic chemistry through:
-- Small acts of care and attention.
-- Looks, pauses, awkward silences, and restrained reactions.
-- Light teasing and situational banter.
-- Differences in personality, habits, priorities, and ways of seeing the world.
-- Practical moments where one character notices or helps with something meaningful.
+Traits must be visible through scenes. Do not repeatedly tell readers that a character is “strong”, “kind”, “smart” or “cold”. Let their choices prove it.
 
-Do not make every interaction overtly romantic. Let attraction and trust develop through accumulated moments. Avoid excessive declarations, long romantic monologues, and manufactured sweetness.
+## 6. Romance and emotional delivery
 
-## 6. Humour
+- Build chemistry through small gestures, attention, teasing, awkwardness and conflicting habits.
+- Let the narrator notice details that matter to them; do not turn every observation into instant attraction.
+- Keep emotional moments sincere and grounded.
+- Prefer a specific action or thought over explaining the same feeling several times.
+- Preserve subtext. Characters do not need to say everything they think.
+- Do not make every interaction romantic or every serious scene funny.
 
-- Use light sarcasm, dry observations, teasing, and situational humour.
-- Let humour emerge from character differences and circumstances.
-- Keep jokes brief enough not to interrupt an emotional or plot-critical moment.
-- Avoid turning every scene into comedy or making serious characters constantly witty.
+## 7. Plot-first and minimum sufficient motivation
 
-## 7. Emotional Delivery
+- Prioritise story momentum over explaining every instinct.
+- A character's instinctive choice can stand when it is understandable in context and its consequences are clear.
+- Repair genuine gaps in causality, continuity, consent, welfare or factual logic.
+- Do not use first-person narration as an excuse for long, repetitive internal monologues.
+- Give each scene a purpose: move the plot, deepen a relationship, reveal a useful detail or create a meaningful experience.
 
-- Keep emotional moments sincere, specific, and grounded.
-- Prefer a concrete action or reaction over paragraphs explaining what a character feels.
-- Do not force melodrama.
-- Allow important moments to breathe, but do not pad them with repeated thoughts.
-- Trust readers to understand an emotion when the scene has earned it.
+## 8. Avoid
 
-## 8. Pacing and Leisure-Reading Experience
+- Third-person narration in place of the established first-person POV.
+- A narrator who sounds like a formal essay or a literary translation.
+- Overuse of slang, filler words, emojis or chat abbreviations.
+- Constant jokes, forced sarcasm or exaggerated reactions.
+- Identical voices for FL and ML.
+- Explaining every emotion and motive.
+- First-person narrators who know facts they could not reasonably know.
+- Generic cold-CEO / helpless-soft-girl characterisation.
 
-- Make the prose easy to follow and quick to move through.
-- Each chapter should have a clear central development.
-- Move the story through action, decisions, dialogue, and consequences.
-- Keep exposition proportionate to what the reader needs at that moment.
-- End chapters with a reason to continue: a new development, an unresolved exchange, a decision, a discovery, or an emotional shift. Do not force an artificial cliffhanger every time.
-- Prioritise story momentum over explaining every motivation. Use the project's Minimum Sufficient Motivation principle: a character's instinctive choice can stand when it is understandable in context and its consequences are clear. Repair genuine gaps in causality, continuity, consent, welfare, or factual logic.
-
-## 9. Vocabulary and Setting Texture
-
-- Use everyday contemporary Malaysian vocabulary.
-- Let the characters' work, family, social circles, and locations influence how they speak.
-- Use Malaysian cultural and lifestyle details when they naturally belong in the scene.
-- Avoid inserting local references merely to prove that the story is Malaysian.
-- Keep descriptions selective; choose details that establish mood, character, or story relevance.
-
-## 10. Avoid These Style Problems
-
-- Overly formal or textbook Bahasa Melayu.
-- English-heavy prose that feels like direct translation.
-- Excessive slang or forced Manglish.
-- Overly flowery, poetic, or melodramatic narration.
-- Long internal monologues about minor events.
-- Repeated explanations of motives, feelings, or relationship dynamics.
-- Generic “cold CEO” behaviour or stereotypical “soft girl” characterisation.
-- Characters who all sound alike.
-- Romance that relies only on declarations rather than interaction and accumulated trust.
-
-## 11. Point of View
-
-**Default recommendation: third-person limited.**
-
-Stay close to the viewpoint character's immediate observations, thoughts, and feelings. Switching between FL and ML is allowed when the scene or chapter benefits from it, but avoid frequent viewpoint hopping within a scene.
-
-The viewpoint choice must serve clarity and emotional impact. It must not be used to reveal information that the viewpoint character could not reasonably know.
-
-## 12. Drafting Quality Test
+## 9. Drafting quality test
 
 Before accepting a chapter, check:
+1. Is the first-person narrator clear and consistent?
+2. Does the prose feel like a friend telling a story, without becoming a chat transcript?
+3. Can the reader recognise the narrator from speech, reactions, actions and thinking?
+4. Does the narrator know only what they could know?
+5. Is BM-English natural rather than forced?
+6. Does the scene move the plot?
+7. Are emotion and romance shown through specific behaviour?
+8. Have unnecessary explanations and repetitive thoughts been removed?
 
-1. Does the prose sound like natural contemporary Malaysian BM-English rather than translated English?
-2. Is the language easy to read on a phone?
-3. Do the characters sound distinct?
-4. Is the humour light and appropriate to the scene?
-5. Does the romance emerge through believable interaction?
-6. Are emotional moments shown with enough restraint?
-7. Does each scene move the plot, deepen a relationship, reveal something useful, or create a meaningful experience?
-8. Has unnecessary explanation been removed without creating a real logic gap?
-9. Does the chapter end with a natural reason to keep reading?
+## Canon boundary
 
----
-
-## Canon Boundary
-
-This guide is approved as the **author-voice and prose-style canon** for *Janji Yang Tidak Jadi*.
-
-It governs how the story is written, not what happens in the story. It does not independently approve any proposed plot beat, character fact, relationship event, legal assumption, cultural practice, or chapter event. Existing story canon and the project's change-control rules remain in force.
-
-The style should be applied consistently while allowing the prose to adapt to the needs of each scene. The numerical language balance and point-of-view approach are drafting guides, not mechanical restrictions.
+V1 remains the previously approved style until the author explicitly approves this V2 direction. This V2 proposal changes writing style and POV only. It does not alter plot, relationship, setting, legal, cultural or character-fact canon.
