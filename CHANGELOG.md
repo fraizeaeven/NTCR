@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.0] — Nadia direction and FL reader-affinity design
+
+- Recorded the author's decision to proceed with the recommendation that Nadia is a close friend of ML's late sister and is viewed by ML's mother as a possible bridge to restoring fractured family relationships. This remains a working direction, not full story canon.
+- Updated the working direction and relationship map to reflect this selection and retain unresolved knowledge questions.
+- Added an FL Reader Affinity Blueprint covering agency, independent goals, competence, vulnerability, moral centre, boundaries, voice, scene design, anti-patterns, and an affinity audit.
+- Added classic-character craft illustrations (Elizabeth Bennet, Jane Eyre, Anne Shirley) as lessons, not claims of commercial causation.
+- M2 remains active; no premise, character identity, or chapter content is approved.
+
 ## [0.6.0] — Janji Yang Tidak Jadi working direction and relationship map
 
 - Consolidated the author's latest contract-marriage direction, good-ending target, confession/separation promise, and overseas reunion into a dedicated non-canon working document.
