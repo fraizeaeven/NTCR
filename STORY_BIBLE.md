@@ -1,6 +1,6 @@
 # Janji Yang Tidak Jadi — Story Bible
 
-**Version:** 0.2.0  
+**Version:** 0.3.0  
 **Status:** WORKING SOURCE-OF-TRUTH INDEX — NOT AN APPROVED STORY BIBLE  
 **Project state:** M2 ACTIVE; premise not approved  
 **Last reconciled:** 30 November 2026
@@ -18,7 +18,7 @@
 - Required eight-stage labels: Hook; Inciting Incident; First Point; Midpoint; Game Changing Point; Disaster Moment; Aha Moment; Resolution.
 - All characters are to be Muslim.
 - Threads is the sole social / audience-marketing channel. Publishing / reading platform remains undecided.
-- No chapter drafting is authorised.
+- Rolling Research-and-Drafting Mode is authorised for the bounded scope Prologue + Chapters 1–3 under CRR-2026-11-30-001; this does not authorise unrelated chapter drafting.
 
 ## 2. Current story direction — pre-canon
 
@@ -69,8 +69,8 @@ This is a summary of AUTHOR-SELECTED / AUTHOR-CONFIRMED PRE-CANON directions, no
 - M0 Engine Constitution: APPROVED / COMPLETE.
 - M1 Market & Reader Research: APPROVED / COMPLETE.
 - M2 Premise & Story Foundation: ACTIVE; premise not approved.
-- Story canon items in the register: no item has been promoted to APPROVED CANON by this initial reconciliation.
-- Assistant proposals: remain PROPOSED / NON-CANON.
+- The full story premise remains unapproved under M2; the scoped naming-and-dialogue decisions DEC-026 are APPROVED CANON.
+- Unselected assistant proposals: remain PROPOSED / NON-CANON; do not generalise DEC-026 approval.
 - Chapter drafting: NOT AUTHORISED.
 - Publishing destination: NOT SELECTED.
 
@@ -86,6 +86,6 @@ For every new author decision:
 7. Never infer approval from silence, a request to continue, or approval of an adjacent proposal.
 
 
-## 7. Proposed central-character naming and dialogue profile
+## 7. Approved central-character naming and dialogue profile
 
-The current M3 proposal uses Alya Nadhirah binti Azlan (FL; Alya), Irfan Hakimi bin Zulkifli (ML; Irfan), and Maya Qistina binti Faris (niece; Maya). The everyday staff address for FL is “Kak Alya”, not “Boss”. These names, patronymic elements, forms of address and dialogue voices are PROPOSED / NON-CANON pending explicit author approval. See `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_CHARACTER_NAMING_AND_DIALOGUE_VOICE_PROFILE_V1.md`. Maya's age remains OPEN.
+The author approved Alya Nadhirah binti Azlan (Alya), Irfan Hakimi bin Zulkifli (Irfan), and Maya Qistina binti Faris (Maya), the staff address “Kak Alya”, and all three dialogue-voice profiles on 30 November 2026 (DEC-026). These are APPROVED CANON only within the naming-and-voice scope. Maya's age, full dossiers and other unresolved details remain OPEN. See `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_CHARACTER_NAMING_AND_DIALOGUE_VOICE_PROFILE_V1.md`.
