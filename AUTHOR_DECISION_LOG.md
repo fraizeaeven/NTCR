@@ -27,7 +27,7 @@
 | DEC-005 | 2026-11-30 or earlier; exact turn date not separately recorded | ML's mother has selected another woman for ML; the woman genuinely loves ML | AUTHOR-CONFIRMED / AUTHOR-SELECTED PRE-CANON | Name and detailed role OPEN |
 | DEC-006 | 2026-11-30 or earlier; exact turn date not separately recorded | Follow recommendation C: selected woman is close friend of late sister; mother sees her as someone who may restore / preserve family ties | AUTHOR-SELECTED / PRE-CANON | “Nadia” is placeholder; knowledge and actions OPEN |
 | DEC-007 | 2026-11-30 | FL's life goal combines building her own business/life, resuming deferred dream / qualification, and proving she is not a burden | AUTHOR-SELECTED / PRE-CANON | Selected A+B+D combination |
-| DEC-008 | 2026-11-30 | FL's business direction is pet hotel and grooming | AUTHOR-SELECTED / PRE-CANON | Selected A+D direction |
+| DEC-008 | 2026-11-30 | FL's initial business direction was a pet hotel and grooming operation | SUPERSEDED IN SCOPE | Broad animal-service scope narrowed by DEC-024; the cat-hotel and grooming concept remains in place |
 | DEC-009 | 2026-11-30 | FL's interest in animal care began in childhood | AUTHOR-SELECTED / PRE-CANON | Selected A |
 | DEC-010 | 2026-11-30 | Childhood memory: FL befriended a stray cat and eventually kept it as a pet | AUTHOR-SELECTED / PRE-CANON | Selected A; “Oyen” remains placeholder |
 | DEC-011 | 2026-11-30 | FL is youngest of four children | AUTHOR-SELECTED / PRE-CANON | Family structure selected; sibling identities OPEN |
@@ -72,3 +72,5 @@ Copy this block for each new decision:
 - Supersedes / rejected / deferred IDs:
 - M12 change request ID (if applicable):
 - Notes:
+
+| DEC-024 | 2026-11-30 | FL's pet hotel and grooming business will focus on cats only; it is a cat hotel with cat grooming, not a multi-species pet hotel | AUTHOR-CONFIRMED / PRE-CANON | Narrows DEC-008 without changing the existing ownership, borrowed start-up capital, underperformance, loan pressure, ML evaluation, or separate allowance directions. Exact premises, capacity, services, staffing, customer base and operating issues remain OPEN. Do not imply veterinary services or care for other animal species. |
