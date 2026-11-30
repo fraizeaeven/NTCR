@@ -68,7 +68,7 @@ Bukan sebab tak mahu. Aku cuma perlukan beberapa saat untuk menerima hakikat bah
 
 Macam mana kita boleh sampai ke sini?
 
-Aku pandang pintu kaca. Di luar, seorang customer sedang berjalan ke kereta sambil membawa carrier kucing. Staff aku pula sedang kemas kawasan grooming.
+Aku pandang pintu kaca. Di luar, seorang customer sedang berjalan ke kereta sambil membawa carrier kucing. Staff aku pula sedang kemas kawasan grooming kucing.
 
 Semua benda nampak normal.
 
@@ -134,7 +134,7 @@ Bukan sebab aku lupa. Aku cuma berharap ada satu slot yang tiba-tiba kosong. Ent
 
 Tapi tak ada.
 
-Seekor golden retriever perlu dimandikan sebelum tengah hari. Dua ekor kucing ada appointment grooming petang nanti. Satu lagi tempahan boarding masuk malam semalam, dan owner dia dah hantar mesej bertanya sama ada kawasan boarding betul-betul berasingan daripada grooming.
+Dua ekor kucing ada appointment grooming petang nanti. Satu lagi tempahan boarding masuk malam semalam, dan owner dia dah hantar mesej bertanya tentang kawasan boarding serta rutin penjagaan kucing sepanjang penginapan.
 
 Aku baca mesej tu sekali lagi.
 
@@ -148,7 +148,7 @@ Okay. Satu selesai.
 
 Dari belakang, bunyi dryer memenuhi ruang. Staff aku tengah keringkan bulu anjing yang baru dimandikan. Aku sempat jenguk sekejap, check suhu dan keadaan anjing tu sebelum kembali ke kaunter.
 
-Pet hotel aku bukan besar mana. Ruang depan untuk customer dan grooming, bahagian belakang untuk boarding. Ada banyak benda aku nak upgrade. Banyak sangat, sebenarnya. Tapi buat masa sekarang, aku perlu pastikan operasi berjalan dulu.
+Cat hotel aku bukan besar mana. Ruang depan untuk customer dan grooming kucing, bahagian belakang untuk boarding kucing. Ada banyak benda aku nak upgrade. Banyak sangat, sebenarnya. Tapi buat masa sekarang, aku perlu pastikan operasi berjalan dulu.
 
 Itu pun dah cukup mencabar.
 
@@ -192,7 +192,7 @@ Pemiliknya muncul dari bahagian belakang sambil memegang tablet.
 
 “It's fine. I can wait.”
 
-Dia tunjuk tempat duduk di tepi kaunter, tapi aku belum duduk. Aku tengok sekeliling dulu. Seorang staff terima customer. Seorang lagi uruskan haiwan yang baru selesai grooming. Papan jadual dekat dinding penuh dengan tempahan.
+Dia tunjuk tempat duduk di tepi kaunter, tapi aku belum duduk. Aku tengok sekeliling dulu. Seorang staff terima customer. Seorang lagi uruskan seekor kucing yang baru selesai grooming. Papan jadual dekat dinding penuh dengan tempahan.
 
 “Busy day?” aku tanya.
 
@@ -212,7 +212,7 @@ Dia tak cuba buat bisnes dia nampak lebih besar daripada keadaan sebenar.
 
 Aku suka itu.
 
-“Kalau boarding penuh, siapa handle grooming?” aku tanya.
+“Kalau boarding penuh, siapa handle grooming kucing?” aku tanya.
 
 “Staff lain. Tapi saya tetap monitor.”
 
@@ -624,7 +624,7 @@ Dan bukan selepas aku sedar bahawa mungkin, untuk sekali ini, aku perlu minta se
 |---|---|---|
 | FL / ML names and exact ages | Placeholders | Author decision before clean manuscript |
 | Primary setting | General; Seremban / KL direction remains | Specify only when scene needs it |
-| Pet hotel operations | No invented figures | Research when a specific operating issue matters |
+| Cat hotel operations | Cat-only scope; no invented figures | Research when a specific operating issue matters |
 | ML's investment role | Evaluation only | Keep separate from marriage allowance |
 | Niece's age and legal status | Not stated | Research before plot depends on it |
 | ML's mother / Nadia | Family pressure introduced | Develop knowledge map and independent motivations later |
