@@ -35,13 +35,13 @@ Chapter count is a planning tool, not a quota. Combine or split beats if the eve
 
 ### Established story facts to preserve
 
-- FL owns and operates a pet hotel and grooming business.
+- FL owns and operates a cat-only hotel and cat-grooming business. The business serves cats only.
 - She started the business using borrowed start-up capital/business financing and has repayments.
 - The business is financially strained; income is not reliably covering operating needs and repayments. Do not invent precise figures, arrears, bankruptcy, or causes as facts.
 - ML works in corporate strategy/business advisory and turnaround investing. He acquires distressed businesses, improves operations through people, systems, accounting and business development, stabilises them, and sells them.
 - ML is successful relative to his peers and known in a specialist high-income business circle, but is not a mass-media celebrity.
-- ML visits FL's pet hotel to evaluate it as a possible investment/turnaround opportunity.
-- After speaking with FL, ML offers a contract marriage. His offer includes an allowance separate from any possible business investment, intended to help FL keep the pet hotel operating.
+- ML visits FL's cat hotel to evaluate it as a possible investment/turnaround opportunity.
+- After speaking with FL, ML offers a contract marriage. His offer includes an allowance separate from any possible business investment, intended to help FL keep the cat hotel operating.
 - FL retains ownership, agency, decision-making power and the right to refuse.
 - ML is raising his late older sister's daughter. His sister secretly married against family wishes; ML alone knew about the marriage and child. The sister and her husband died in an accident; their daughter survived and has a scar.
 - ML's mother favours Nadia as a possible match. Nadia genuinely loves ML and was close to his late sister.
@@ -78,7 +78,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
 **Stage:** Hook  
 **Beat status:** Opening structure established; exact dialogue and final response proposed.
 
-- Open during ML's visit to the pet hotel, at the moment he offers FL a contract marriage.
+- Open during ML's visit to the cat hotel, at the moment he offers FL a contract marriage.
 - Keep the scene focused on the offer and FL's reaction. Let the contrast between the ordinary business setting and the extraordinary proposal create the hook.
 - FL should not immediately accept. Her first response can be disbelief, suspicion, a practical question, or a sharp remark that sounds like her.
 - ML remains composed, but the reader should sense that he has not made the offer casually.
@@ -91,10 +91,10 @@ The arrangement becomes difficult because the two leads gradually behave less li
 **Beat status:** Rewind structure established; scene details proposed.
 
 - Mark the time shift clearly.
-- Begin with FL at the pet hotel, handling an ordinary but stressful working day. Show the pressure through a practical problem: a scheduling issue, an unhappy customer, an operational gap, or a bill that cannot be ignored. Choose one main problem, not a pile of disasters.
+- Begin with FL at the cat hotel, handling an ordinary but stressful working day. Show the pressure through a practical problem: a scheduling issue, an unhappy customer, an operational gap, or a bill that cannot be ignored. Choose one main problem, not a pile of disasters.
 - Show FL's competence with the animals and customers. The business is financially strained, but it is not failing because FL is careless or incapable.
 - Shift briefly to ML before the visit. Show him finishing or preparing for a work-related evaluation and receiving a reminder of the family pressure surrounding his private life.
-- ML arrives to assess the pet hotel as a possible business opportunity. He notices both its weaknesses and what FL has built.
+- ML arrives to assess the cat hotel as a possible business opportunity. He notices both its weaknesses and what FL has built.
 - Their conversation should begin as a business discussion. FL is direct and protective of her business; ML asks precise questions without acting like he already owns the place.
 - Let one unexpected exchange reveal their personalities. ML sees that FL is not simply asking to be rescued; FL sees that he is not just another wealthy man throwing money around.
 - End immediately before the offer, handing the reader back to the Prologue moment.
@@ -106,7 +106,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
 
 - Resume on the same beat where the Prologue ended.
 - FL asks what ML means by marriage and whether this is some kind of joke or business tactic.
-- ML explains the broad outline only: a defined arrangement, separate personal allowance, and no automatic transfer of ownership or control of the pet hotel.
+- ML explains the broad outline only: a defined arrangement, separate personal allowance, and no automatic transfer of ownership or control of the cat hotel.
 - FL immediately distinguishes the allowance from investment in her business. She will not let him blur the two.
 - ML accepts that distinction. This is the first sign that he understands her boundary.
 - FL does not agree. She ends the conversation with a request for written terms or time to think.
