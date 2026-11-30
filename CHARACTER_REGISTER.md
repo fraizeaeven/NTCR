@@ -1,6 +1,6 @@
 # Character Register — Janji Yang Tidak Jadi
 
-**Version:** 0.3.0  
+**Version:** 0.4.0  
 **Status:** DEVELOPMENT REGISTER — NO CHARACTER DOSSIER APPROVED  
 **Last reconciled:** 30 November 2026
 
@@ -152,3 +152,20 @@ The author approved the three full names, calling names, staff → FL address �
 - Staff address FL as **“Kak Alya”** by default in the cat-hotel workplace; “Boss” is not the default.
 - The author approved all proposed dialogue voices for Alya, Irfan and Maya, including their distinctions, vocabulary, rhythm, humour, behaviour under pressure and relationship-specific address rules as specified in the M3 profile.
 - Maya's age, complete biography, legal status and other unresolved dossier fields remain OPEN. No other family member's name or biography is inferred.
+
+
+## 9. New supporting character — Izzati
+
+**Status:** AUTHOR-DIRECTED ROLE / ASSISTANT-SELECTED NAME — PRE-CANON  
+**Decision reference:** DEC-027  
+**Profile:** `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_IZZATI_BABYSITTER_PROFILE_V1.md`
+
+- **Full name:** Nurul Izzati binti Rahman.
+- **Calling name:** Izzati.
+- **How Maya addresses her:** Kak Izzati (provisional natural usage; Maya's age remains OPEN).
+- **How Irfan addresses her:** Izzati.
+- **How she addresses Irfan:** Encik Irfan (provisional professional usage).
+- **Role:** Irfan hires her on a monthly basis as Maya's regular, non-live-in babysitter / caregiver. She oversees Maya's day-to-day needs and routine while Irfan is working, within their agreed work schedule.
+- **Relationship tension:** Izzati gradually develops feelings for Irfan. Irfan regards her as the paid caregiver he hired to look after Maya; he does not reciprocate, flirt or promise a personal relationship.
+- **Character guardrail:** She is competent and genuinely attentive to Maya. Do not reduce her to a jealous villain, make her neglect Maya, or have her use the child as leverage. Build unease through small shifts in attention, expectations and personal boundaries.
+- **OPEN:** Age, education, family background, financial circumstances, exact working hours, prior relationship history, how long she has worked for Irfan, and how her feelings eventually affect her choices.
