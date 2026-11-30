@@ -39,4 +39,4 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 
 ## Status
 
-M0 and M1 are in initial development. Research findings are provisional until validated against a wider sample of platform titles, reader reviews, and author case studies.
+M0 — APPROVED (30 November 2026). M1 — PARTIAL / IN PROGRESS. M2 — FOUNDATION DRAFT IN DEVELOPMENT. Research findings remain provisional until validated against a wider sample of platform titles, reader reviews, and author case studies.
