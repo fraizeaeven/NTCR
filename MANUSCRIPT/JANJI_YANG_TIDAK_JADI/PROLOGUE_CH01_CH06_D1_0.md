@@ -142,7 +142,7 @@ Apa yang dia sanggup tawarkan, dan apa yang dia harapkan sebagai balasan?
 
 Dan kalau aku baca sampai habis, adakah aku masih boleh anggap ini sekadar satu proposal?
 
-# CHAPTER 1 — Sebelum Dia Datang
+# CHAPTER 1 — Minat Tak Bayar Bil
 
 **Stage:** Hook  
 **POV:** First person — FL for the full chapter  
@@ -284,7 +284,7 @@ Dan kenapa aku rasa lawatan ini mungkin tak akan berhenti setakat penilaian busi
 
 ---
 
-# CHAPTER 2 — Tawaran Yang Tak Masuk Akal
+# CHAPTER 2 — Orang Asing Minta Kahwin
 
 **Stage:** Inciting Incident  
 **POV:** First person — FL  
@@ -460,7 +460,7 @@ Dan bolehkah aku percaya dia akan hormat semua batas yang aku dah letakkan?
 
 ---
 
-# CHAPTER 3 — Benda Yang Dia Tak Ceritakan
+# CHAPTER 3 — Keluarga Bukan Checklist
 
 **Stage:** Inciting Incident  
 **POV:** First person — ML  
@@ -722,7 +722,7 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 - **Approval state:** D0.7 — AUTHOR REVIEW REQUIRED — NOT CANON. Core-character naming and dialogue-voice decisions are approved separately under DEC-026; Izzati's profile remains PRE-CANON under DEC-027.
 
 
-# CHAPTER 4 — Tiga Perkara Dalam Satu Dokumen
+# CHAPTER 4 — Isteri Ada Harga?
 
 **Stage:** First Reaction / Terms of the Arrangement  
 **POV:** First person — FL  
@@ -828,7 +828,7 @@ Dan kalau aku menolak, aku nak tahu sama ada dia betul-betul boleh terima jawapa
 
 ---
 
-# CHAPTER 5 — Perkara Yang Tidak Boleh Dibeli
+# CHAPTER 5 — Duit Tak Beli Percaya
 
 **Stage:** Rising Pressure / ML's Private Conflict  
 **POV:** First person — ML  
@@ -932,7 +932,7 @@ Aku boleh tawarkan sesuatu. Dia masih berhak kata tidak.
 
 ---
 
-# CHAPTER 6 — Tiga Ribu, Empat Ribu, Enam Ribu
+# CHAPTER 6 — Harga Bukan Persetujuan
 
 **Stage:** Rising Pressure / Second Negotiation  
 **POV:** First person — FL  
