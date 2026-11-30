@@ -1,6 +1,6 @@
 # JANJI YANG TIDAK JADI — AUTHOR VOICE & WRITING STYLE GUIDE
 
-**Document status:** AUTHOR-APPROVED — V2  
+**Document status:** AUTHOR-APPROVED — V2.1  
 **Supersedes:** V1 third-person-limited default  
 **Applies to:** All prose, dialogue, narration, and chapter drafting for *Janji Yang Tidak Jadi*
 
@@ -70,7 +70,18 @@ Traits must be visible through scenes. Do not repeatedly tell readers that a cha
 - Do not use first-person narration as an excuse for long, repetitive internal monologues.
 - Give each scene a purpose: move the plot, deepen a relationship, reveal a useful detail or create a meaningful experience.
 
-## 8. Avoid
+## 8. Scene-ending hooks
+
+Scene endings should create a natural reason to continue reading. The hook must grow from the scene that just happened; it must not introduce an unrelated mystery or repeat information the reader already understands.
+
+- **When a scene ends in FL's POV:** close with 3–5 questions that FL genuinely finds herself asking about the scene, another character's behaviour, a risk, an unanswered detail or the decision ahead. These should read like her spontaneous thoughts, not a questionnaire or a numbered list.
+- **When a scene ends in ML's POV:** close with a meaningful question that remains with him, or a short internal monologue about the next action he intends to take. Choose whichever better fits the scene; do not force both.
+- Keep the hook proportionate. A quiet domestic scene may end on a small unresolved thought; a major revelation may justify sharper questions.
+- Do not make every ending melodramatic. Vary the phrasing, rhythm and emotional intensity.
+- A scene that already has a strong, natural hook does not need extra questions or monologue merely to satisfy a count mechanically.
+- The final line should leave the reader with curiosity, intention or emotional tension, not a summary of what they just read.
+
+## 9. Avoid
 
 - Third-person narration in place of the established first-person POV.
 - A narrator who sounds like a formal essay or a literary translation.
@@ -81,7 +92,7 @@ Traits must be visible through scenes. Do not repeatedly tell readers that a cha
 - First-person narrators who know facts they could not reasonably know.
 - Generic cold-CEO / helpless-soft-girl characterisation.
 
-## 9. Drafting quality test
+## 10. Drafting quality test
 
 Before accepting a chapter, check:
 1. Is the first-person narrator clear and consistent?
@@ -92,7 +103,8 @@ Before accepting a chapter, check:
 6. Does the scene move the plot?
 7. Are emotion and romance shown through specific behaviour?
 8. Have unnecessary explanations and repetitive thoughts been removed?
+9. Does the scene ending follow the FL / ML hook rule naturally, without feeling formulaic?
 
 ## Approval and canon boundary
 
-The author has approved V2 as the writing direction for *Janji Yang Tidak Jadi*. First-person POV and the conversational style are now the default production voice. This approval changes writing style and POV only. It does not alter plot, relationship, setting, legal, cultural or character-fact canon.
+The author has approved V2.1 as the writing direction for *Janji Yang Tidak Jadi*. The scene-ending hook rule is an author-requested writing constraint. First-person POV and the conversational style are now the default production voice. This approval changes writing style and POV only. It does not alter plot, relationship, setting, legal, cultural or character-fact canon.
