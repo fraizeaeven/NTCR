@@ -75,3 +75,7 @@ Relationship-state baseline for both leads; reciprocal romance arc map; scene ca
 
 ## 10. Exit gate
 M5 is complete only when framework/tests pass, M3 validates both leads' starting states, the author approves the story-specific arc, M2/M4 issues are resolved, and the ending's legal route is coherent. M5 completion does not authorise chapter drafting.
+
+## Cross-milestone layer — instinctive romance movement
+
+Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`. Attraction, curiosity, unease, protectiveness or trust can emerge before a lead can name the feeling. M5 tracks observable choices, boundaries, reciprocity and consequences; it does not demand every romantic beat be verbally explained or immediately understood. Preserve consent and accountability even when feelings are spontaneous.

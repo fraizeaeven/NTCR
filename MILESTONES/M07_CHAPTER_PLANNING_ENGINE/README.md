@@ -49,3 +49,7 @@ M7 cannot be marked COMPLETE or finalise a story-specific chapter map until M2â€
 
 ## No-prose rule
 No chapter prose, sample chapter, opening scene, or dialogue drafting is part of M7 unless the author separately requests and approves that work.
+
+## Cross-milestone layer â€” plan reader experience, not explanatory speeches
+
+Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`. Chapter and scene cards specify action, immediate pressure, state change, reader-facing information and intended question. They do not need an exposition beat for every motive. Mark a motive as intentionally delayed only when useful; otherwise allow it to remain unstated. Do not make every scene explain itself before the next scene can begin.

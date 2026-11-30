@@ -50,3 +50,7 @@ Do not beautify a sentence at the cost of clarity, character, or truth.
 
 ## Exit gate
 M8 cannot be marked COMPLETE until the author approves the manuscript style constitution, narrator/POV approach, character voice profiles, dialogue register policy, and calibration sample or an explicit decision to defer calibration. M8 completion does not authorise chapter drafting.
+
+## Cross-milestone layer — subtext and restraint
+
+Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`. Use selective interiority, gesture, dialogue, silence, pacing and subtext to make a feeling legible without naming or explaining it repeatedly. Do not add internal reasoning when the action already carries the emotional information. Preserve ambiguity when intentional; preserve clarity about what physically and relationally happens.

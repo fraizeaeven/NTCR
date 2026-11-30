@@ -1,6 +1,6 @@
 # M3 — Character Psychology Engine
 
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Status:** ACTIVE — engine foundation drafted; story-specific character profiles remain PROPOSED  
 **Depends on:** M0 approved; M1 complete; M2 working direction available (M2 remains active)  
 **Purpose:** Build psychologically coherent, differentiated, agentic characters whose goals, beliefs, coping behaviours, choices, relationships, and growth create believable drama.
@@ -159,3 +159,8 @@ Use these as hypotheses to test. Do not fill missing ages, diagnoses, genders, j
 - `M3_TEST_SUITE.md` — quality and ethics tests.
 - `M3_RESEARCH_LOG.md` — evidence and limitations.
 - `ACCEPTANCE.md` — milestone exit criteria.
+
+
+## Cross-milestone layer — instinct without psychological over-explanation
+
+Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`. Character dossiers should identify behavioural patterns, pressure responses and contradictions, but must not prescribe a fully articulated motive for every scene-level choice. Allow a character to act first and understand the feeling later. Record deeper motives as OPEN only when they materially affect the arc, agency, accountability, continuity or payoff. Do not invent a hidden wound or elaborate rationale merely to make a surprising choice look tidy.

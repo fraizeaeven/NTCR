@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.23.0] — Character Instinct & Narrative Momentum Layer
+- Added cross-milestone CINM-01 and the Minimum Sufficient Motivation principle.
+- Formalised instinctive, incomplete and delayed motivation as valid character behaviour without requiring exhaustive on-page explanations.
+- Distinguished productive mystery from reader confusion, continuity defects and ethical / factual issues.
+- Integrated the layer into M0 and M2–M10; M12 governs future changes to the layer.
+- Added 18 manual test definitions; tests are NOT EXECUTED.
+- Added the pet-hotel encounter as illustrative PRE-CANON application only; no new story motive or canon approved.
+- Amended M0 Constitution to v1.1 under the author's explicit instruction. No milestone status changed; no chapters drafted.
+- Changes limited to engine-foundation; main untouched.
+
+
 ## [0.22.0] — Pet Hotel Business & Contract Offer Reconciliation
 - Recorded FL's already-operating pet hotel / grooming business, borrowed start-up capital, underperformance and loan-repayment pressure as AUTHOR-CONFIRMED / PRE-CANON.
 - Recorded ML's visit as evaluation of a potential turnaround / investment target, followed by his contract-marriage proposal after speaking with FL.

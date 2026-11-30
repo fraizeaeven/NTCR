@@ -86,3 +86,9 @@ Each QC run produces:
 - Only the author can approve a chapter version.
 - A style choice is preserved unless it causes a demonstrable conflict with approved constraints or a material reader-comprehension problem.
 - M10 cannot change canon, character identity, relationship status, legal outcomes, or story events.
+
+## Cross-milestone QC — productive ambiguity versus defect
+
+Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md` and its manual test suite. During the first reader-experience pass, distinguish what the reader cannot follow, what the reader understands but is curious about, what the character does not yet understand about themselves, and what the author has deliberately deferred.
+
+Do not issue a finding merely because a motive is not explicitly explained. A question about deeper motivation may be a STRENGTH or STYLE CHOICE. Escalate only when the action is unintelligible, unsupported to the point of implausibility, contradicts established knowledge / canon, damages required causality, or hides a consent, welfare, ethical or factual problem. Prefer the smallest effective correction; do not prescribe an exposition dump.

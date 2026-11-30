@@ -1,7 +1,7 @@
 # M0 — Engine Constitution
 
 **Project:** NTCR — Malay Romance Novel Engine  
-**Status:** APPROVED v1.0 — author-approved engine foundation (30 November 2026)  
+**Status:** APPROVED v1.1 — author-approved engine foundation and creative-flexibility amendment (30 November 2026)  
 **Audience:** Author, research assistant, writing assistant, QC assistant
 
 ## 1. Mission
@@ -157,7 +157,9 @@ Every approved change is recorded in CHANGELOG.md.
 - Romance is the primary genre.
 - Malay-language context is central; specific location, dialect, class, religion practice, and family structure remain project decisions.
 
-## 14. M0 acceptance checklist
+## 15. M0 acceptance checklist
+
+- [x] Character instinct and narrative-momentum principle added by author-approved M0.1 amendment.
 
 - [x] Project scope and manuscript targets recorded.
 - [x] Eight-stage structure recorded.
@@ -166,3 +168,19 @@ Every approved change is recorded in CHANGELOG.md.
 - [x] Cultural and religious representation guardrails defined.
 - [x] Change-control workflow defined.
 - [x] Author reviews and approves M0 — approved explicitly on 30 November 2026.
+
+
+## 14. Character instinct and narrative momentum
+
+The engine must protect creative momentum while maintaining coherence. Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`.
+
+1. **Minimum sufficient motivation:** establish enough context for a choice to feel human and followable; do not require an exhaustive explanation for every action.
+2. **Instinct is valid:** a character may act from intuition, attraction, discomfort, impulse, habit, curiosity or incomplete feeling before they can explain it.
+3. **Coherence is not over-explanation:** preserve continuity, agency, stakes and consequences without forcing a psychological report, backstory dump or explanatory dialogue into the scene.
+4. **Productive uncertainty is allowed:** a reader may wonder why a character acted. That question may create curiosity and become clear later, remain partly unresolved, or be understood through subsequent behaviour.
+5. **Confusion is not automatically mystery:** readers should understand what happened, immediate stakes and what changed. Repair actions that cannot be followed or contradict established facts.
+6. **Consequences remain mandatory:** instinctive choices still affect others. Instinct does not excuse harm, coercion, factual errors or broken consent.
+7. **Do not retrofit certainty:** do not invent a detailed hidden motive solely to defend a spontaneous choice.
+8. **Authorial restraint:** when a scene works, do not add explanation merely to satisfy a checklist.
+
+This is a craft principle, not a formula, quota, or requirement that every major decision be spontaneous.

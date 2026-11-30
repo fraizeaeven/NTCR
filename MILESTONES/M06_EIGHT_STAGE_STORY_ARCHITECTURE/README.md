@@ -92,3 +92,7 @@ Whole-story eight-stage blueprint; causal transition map; character/relationship
 
 ## 12. Exit gate
 M6 is COMPLETE only when framework tests pass, M2–M5 dependencies are sufficiently stable, author approves the story-specific architecture, and plot-critical cultural/legal/religious issues are verified or specialist-routed. Completion does not authorise chapter drafting.
+
+## Cross-milestone layer — causal spine without over-justification
+
+Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`. The eight-stage architecture preserves cause, choice, consequence and state change. It does not require every choice to have a fully explained internal rationale on the page. A turning point may arise from instinct, impulse or incomplete understanding when the scene gives readers enough context to follow it. Let later beats deepen or challenge its meaning rather than inserting an explanatory scene by default.

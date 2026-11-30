@@ -1,6 +1,6 @@
 # M2 — Premise & Story Foundation
 
-**Version:** 0.3.0  
+**Version:** 0.4.0  
 **Status:** ACTIVE — premise exploration in progress; no premise approved  
 **Depends on:** M0 approved; M1 COMPLETE (author-approved 30 November 2026)  
 **Purpose:** Convert a broad romance direction or author-supplied idea into a small set of research-aware, testable premise candidates.
@@ -139,3 +139,8 @@ M2 can be marked COMPLETE only when all mandatory acceptance items in `ACCEPTANC
 - `ML_CAREER_MENTOR_BLUEPRINT_V0.md`: proposed turnaround-investor career, acquisition-to-exit operating cycle, mentor (turnaround operator with investor experience), and career-to-romance conflict.
 
 The current leading working direction is **Janji Yang Tidak Jadi**, a contract-marriage romance with a good-ending target. Its emotional mechanism, character relationships, and legal/religious realism remain under development. The current working choice is that Nadia was close to the late sister and the mother sees her as a bridge to restoring family ties. The latest FL working direction now establishes that she has already opened and operates a pet hotel / grooming business using borrowed start-up capital; the business is underperforming and loan instalments remain due. ML visits it as a potential turnaround / investment target, then proposes contract marriage after speaking with FL and offers a separate allowance to help sustain the business. The business investment evaluation, allowance and marriage agreement must remain distinct. Her childhood stray-cat memory, youngest-of-four family structure, lower-M40 background and 4–5-year age gap remain part of the pre-canon direction. ML's proposed career is corporate strategy / business advisory combined with turnaround investing: acquiring distressed businesses, rebuilding systems and teams, stabilising operations, and exiting; his mentor combines hands-on turnaround experience with investor experience. All story details remain PRE-CANON until the author explicitly approves the premise. The newly confirmed business setup and offer are recorded in DEC-022 and DEC-023; exact financial terms and the reason ML chooses FL remain open. M2 remains active; no premise or character canon is approved.
+
+
+## Cross-milestone layer — character instinct and narrative momentum
+
+Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`. A premise must make the action and stakes followable, but deeper reasons may be instinctive, partial, contradictory or revealed later. The intake field 'action/choice and reason' accepts a brief immediate cue or an explicitly open motive; it is not a demand for complete psychological justification. Do not delay premise development to answer a question that does not yet affect consent, causality, factual accuracy or the story's core promise.

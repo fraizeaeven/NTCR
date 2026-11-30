@@ -87,3 +87,7 @@ Before prose production, assemble:
 
 ## Exit gate
 M9 framework may be accepted as a reusable process while story production remains blocked. A chapter may enter AUTHORISED only after the author explicitly requests its prose and the packet is ready. M9 completion does not authorise all chapters or bypass M10 QC.
+
+## Cross-milestone layer — draft forward, explain selectively
+
+Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md` during character, scene and pacing passes. Draft instinctive decisions as actions first when that best serves the scene. Do not automatically patch a surprising choice with backstory, internal monologue or explanatory dialogue. During revision, add only the minimum cue needed to make the action followable or repair a genuine continuity, agency, consent or factual defect. A question intentionally left open is not an unfinished draft by default.

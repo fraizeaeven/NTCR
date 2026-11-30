@@ -64,3 +64,11 @@ Read in this order:
 M5 designs the reciprocal romance arc; M6 integrates it with the whole-story eight-stage architecture; M7 converts it into chapter-level cause and effect; M8 defines the Malay narrative voice; M9 defines controlled chapter production and author-approved revisions; M10 supplies continuity, craft, cultural, and retention QC; M11 handles platform evaluation, publishing operations, Threads-only marketing, reader feedback, financial measurement, and evidence-led iteration; M12 governs author-requested changes through impact analysis, research, versioning, regression tests, approval gates, and revalidation.
 
 Frameworks may be built before the story is canon. Story applications remain proposed until the author approves them.
+
+
+## Cross-milestone craft layer
+
+- [Character Instinct & Narrative Momentum](ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md) — Minimum Sufficient Motivation; permits instinctive, partially understood and deliberately unexplained character choices while protecting clarity, agency, causality and consequences.
+- [Manual test suite](ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM_TESTS.md) — 18 test definitions; not yet executed.
+
+This layer is applied across M2, M3, M5, M6, M7, M8, M9 and M10. It does not replace factual research, author approval, consent safeguards or canon continuity.

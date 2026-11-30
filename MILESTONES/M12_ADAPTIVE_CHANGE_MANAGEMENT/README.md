@@ -76,3 +76,8 @@ Dependencies are not strictly linear: a character change can affect M3, M5, M6, 
 
 ## Completion rule
 M12 framework may be accepted after template and test review. M12 itself remains ACTIVE until at least one author-approved change request has completed the full lifecycle, with before/after evidence, regression results, and author acceptance. No chapter drafting is authorised by this milestone.
+
+
+## Cross-milestone craft layer — protect instinct and momentum
+
+`ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md` is an engine-wide craft capability. When a change request asks to 'make the reason stronger', 'explain why', or 'make the decision logical', M12 first determines whether the issue is a real continuity / causality / consent defect or merely an unanswered motive. Do not convert every such request into added backstory or explanatory dialogue. Map the affected milestone, propose the minimum sufficient change, preserve intentional ambiguity where the author wants it, and run relevant layer tests. Changes to this layer itself are C7 ENGINE / MILESTONE changes and require versioning and regression review.
