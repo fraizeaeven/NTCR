@@ -127,7 +127,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
 ## CHAPTER 4 — The Numbers
 **Stage:** Inciting Incident
 
-- Return to FL and the pet hotel.
+- Return to FL and the cat hotel.
 - A concrete financial pressure forces FL to look at the business honestly: operating costs, repayments, or a near-term cash-flow gap. Do not invent exact sums.
 - Show the emotional cost without turning the chapter into an accounting lecture.
 - FL considers the offer but does not treat marriage as a magical solution. She asks herself what it would cost in privacy, independence, time, and emotional safety.
@@ -138,7 +138,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
 **Stage:** Inciting Incident
 
 - FL contacts ML and requests a proper explanation.
-- They meet in a neutral setting or continue the discussion at the pet hotel, whichever better fits the existing location plan.
+- They meet in a neutral setting or continue the discussion at the cat hotel, whichever better fits the existing location plan.
 - FL asks direct questions: what does he expect from her, what does he expect her to do around his family, what happens to her business, what privacy does she retain, and how can either person end the arrangement?
 - ML answers what he can, and admits what still needs clarification. He must not promise control over legal or family matters he cannot guarantee.
 - FL makes clear that she is not selling her business, becoming his employee, or agreeing to be treated as a convenient prop.
@@ -162,7 +162,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
   3. Any future business investment, which must have its own independent proposal, valuation, terms and consent.
 - FL asks for the business to be assessed on its own merits if ML remains interested. She does not want the marriage to become a hidden acquisition.
 - ML agrees that business decisions will not be bundled into the marriage.
-- Include a practical scene where FL reviews what she would need to keep the pet hotel operating.
+- Include a practical scene where FL reviews what she would need to keep the cat hotel operating.
 - End with the possibility of an agreement becoming real, while the emotional question remains untouched.
 
 ## CHAPTER 8 — The Other Household
@@ -190,7 +190,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
 - Move into the first days or weeks of the arrangement, with a clear but economical time transition.
 - Establish their shared routine. Let small domestic or scheduling frictions create humour.
 - Both leads discover that written terms cannot anticipate every ordinary interaction.
-- FL continues running the pet hotel; marriage does not replace her work or identity.
+- FL continues running the cat hotel; marriage does not replace her work or identity.
 - ML's work schedule and caregiving responsibilities create practical tension.
 - End with a small moment of unexpected consideration from one lead to the other.
 
@@ -207,7 +207,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
 ## CHAPTER 12 — The Business Is Still Hers
 **Stage:** Midpoint
 
-- FL faces a real operational challenge at the pet hotel.
+- FL faces a real operational challenge at the cat hotel.
 - She chooses a practical response: review services, schedules, customer communication, costs, or staffing. Keep the business solution credible and within her authority.
 - ML may offer a question or perspective, but he does not take over the business or solve everything with money.
 - FL tests an improvement herself and sees an early, modest result or learns from a setback.
@@ -365,7 +365,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
 **Stage:** Resolution
 
 - Pay off FL's business arc with a credible outcome: a sustainable next step, better operations, a new customer base, a revised business model, or another earned improvement.
-- Do not make the pet hotel suddenly rich or successful solely because ML intervened.
+- Do not make the cat hotel suddenly rich or successful solely because ML intervened.
 - FL's relationship with ML's family reaches a more honest and realistic position.
 - Nadia receives a proportionate resolution that respects her feelings and her bond with the late sister.
 - ML's mother may begin to understand her son's choices, but do not solve a long-standing family dynamic with one convenient apology.
@@ -442,7 +442,7 @@ The arrangement becomes difficult because the two leads gradually behave less li
 
 ## 8. Business thread guardrails
 
-- FL remains the owner and decision-maker of the pet hotel unless the author explicitly approves a separate transaction.
+- FL remains the owner and decision-maker of the cat hotel unless the author explicitly approves a separate transaction.
 - ML's personal allowance is not business investment.
 - A possible investment/acquisition/turnaround is a separate business process with its own evaluation, consent, valuation, documentation, and consequences.
 - ML can offer expertise, but FL must make her own operational decisions.
