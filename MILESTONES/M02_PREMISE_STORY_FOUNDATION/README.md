@@ -134,5 +134,6 @@ M2 can be marked COMPLETE only when all mandatory acceptance items in `ACCEPTANC
 - `M2_RESEARCH_LOG.md`: targeted evidence log for selected premise.
 - `JANJI_YANG_TIDAK_JADI_WORKING_DIRECTION.md`: consolidated author direction and assistant proposals, all non-canon until approved.
 - `CHARACTER_RELATIONSHIP_SECRET_MAP_V0.md`: provisional relationship, knowledge, secret, reveal, and research map.
+- `FL_READER_AFFINITY_BLUEPRINT_V0.md`: practical craft system for making readers invest in FL through agency, competence, vulnerability, values, boundaries, voice, and earned growth.
 
-The current leading working direction is **Janji Yang Tidak Jadi**, a contract-marriage romance with a good-ending target. Its emotional mechanism, character relationships, and legal/religious realism remain under development. The next decision is why ML's mother selects Nadia specifically. M2 remains active; no premise or character canon is approved.
+The current leading working direction is **Janji Yang Tidak Jadi**, a contract-marriage romance with a good-ending target. Its emotional mechanism, character relationships, and legal/religious realism remain under development. The current working choice is that Nadia was close to the late sister and the mother sees her as a bridge to restoring family ties. The next major design task is strengthening FL's reader affinity and defining her independent goal. M2 remains active; no premise or character canon is approved.
