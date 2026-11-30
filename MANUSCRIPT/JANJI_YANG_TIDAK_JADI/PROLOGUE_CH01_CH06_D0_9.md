@@ -526,7 +526,7 @@ Maya pandang aku sebaik pintu tertutup.
 
 “Work.”
 
-Dia kembali pandang televisyen. Atas meja ada buku yang belum ditutup dan beberapa pensel warna. Aku kutip satu pensel yang hampir jatuh, kemudian letak semula.
+Dia kembali pandang televisyen. Atas meja ada buku latihan Darjah 2 yang belum ditutup dan beberapa pensel warna. Aku kutip satu pensel yang hampir jatuh, kemudian letak semula.
 
 “Dah makan?”
 
@@ -870,7 +870,7 @@ Dan aku tak boleh susun jawapannya macam laporan kerja.
 
 Petang itu, aku balik lebih awal daripada biasa.
 
-Maya sedang duduk di meja makan. Buku sekolah terbuka, pensel di sebelah tangan. Izzati belum sampai waktu pulangnya, jadi aku cuma letak beg dan terus ke dapur untuk ambil air.
+Maya sedang duduk di meja makan. Buku latihan Darjah 2 terbuka, pensel di sebelah tangan. Izzati belum sampai waktu pulangnya, jadi aku cuma letak beg dan terus ke dapur untuk ambil air.
 
 “Uncle.”
 
