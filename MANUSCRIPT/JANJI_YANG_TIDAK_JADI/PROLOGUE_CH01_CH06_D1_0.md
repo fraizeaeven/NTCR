@@ -214,7 +214,7 @@ Dia perkenalkan diri sebagai Irfan. Aku sambut dia sambil masih pegang tablet.
 
 Aku tunjuk tempat duduk di tepi kaunter. Dia belum duduk. Sebaliknya, dia tengok sekeliling dulu. Seorang staff sedang terima customer. Seorang lagi uruskan seekor kucing yang baru selesai grooming. Papan jadual dekat dinding penuh dengan tempahan.
 
-Sebuah carrier di hujung kaunter bergerak sedikit. Ada bunyi kuku menguis pintu dari dalam. Irfan tak tunduk atau cuba menyentuhnya. Dia cuma alihkan kerusi yang menghalang laluan, kemudian tunggu sampai staff bawa carrier itu ke belakang. Aku perasan dia tak cuba jadi hero dengan kucing yang dia tak kenal.
+Sebuah carrier di hujung kaunter bergerak sedikit. Ada bunyi kuku menguis pintu dari dalam. Irfan tak tunduk atau cuba menyentuhnya. Dia cuma alihkan kerusi yang menghalang laluan, kemudian tunggu sampai staff bawa carrier itu ke belakang sebelum menarik kerusinya semula.
 
 “Busy day?” dia tanya.
 
@@ -1034,7 +1034,7 @@ Aku rasa macam ada orang baru tukar bahasa dalam bilik ini dan aku seorang saja 
 
 “Wait. Stop.”
 
-Dia berhenti. Jari telunjuknya yang tadi dekat hujung dokumen ditarik semula ke sisinya. Dia tak cuba menolak fail itu ke arah aku.
+Dia berhenti. Kemudian dia tarik kedua-dua tangan ke pangkuan. Dia tak cuba menolak fail itu ke arah aku.
 
 Aku letak pen atas meja. Perlahan-lahan, sebab kalau aku pegang lama sangat, mungkin aku akan ketuk meja dengan benda itu.
 
