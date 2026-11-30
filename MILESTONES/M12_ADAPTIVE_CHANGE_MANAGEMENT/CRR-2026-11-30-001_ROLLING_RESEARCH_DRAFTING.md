@@ -107,3 +107,33 @@ The author clarified that narrative prose and internal monologue must use the sa
 - No new canon decisions made. Marriage terms, allowance amount and structure, business investment, Maya's legal/care status, exact ages, and Nadia / Izzati future actions remain open.
 - Research was not required for these bounded negotiation scenes because no specific legal, religious, cultural or financial mechanism was asserted. Research remains a gate before any formal arrangement, ceremony, legal status, or binding terms are drafted.
 
+
+
+## Additional author direction — romance emotional execution and Maya's school year
+
+**Date:** 1 December 2026
+
+The author reviewed D0.8 and identified that the romance felt dry, with insufficient emotional roller-coaster, emotion, show-don't-tell through small actions, and believable reactions.
+
+### Engine change authorised
+
+- Add `MILESTONES/M07_CHAPTER_PLANNING_ENGINE/JANJI_YANG_TIDAK_JADI_ROMANCE_EMOTIONAL_EXECUTION_ENGINE_V1.md`.
+- Upgrade the Author Voice Guide so narrative, monologue, dialogue, action and reaction operate as one character-specific emotional voice.
+- Require scene-level emotional movement, specific action, believable reaction, subtext, relationship movement and consequence.
+- Track attraction, respect, trust / safety and emotional intimacy separately.
+- Use emotional rise / fall without forcing melodrama, jealousy, artificial misunderstandings or constant romantic beats.
+- Apply a 20-point QC rubric; target 15/20 minimum, with no zero in reaction, agency or naturalness.
+- The engine upgrade changes craft and QC rules only. It does not make any new plot or relationship event canon.
+
+### Maya update — DEC-028
+
+- Author decision: Maya is in Darjah 2 during the current story timeline.
+- Exact age and date of birth remain OPEN.
+- Her voice, reasoning, schoolwork and understanding must be plausible for a Year 2 pupil.
+- She must not become a miniature adult, therapist, matchmaker or romance device.
+
+### Implementation boundary
+
+- Current working manuscript copied to D0.9 to record the school-year fact and engine references.
+- D0.9 is not a full rewrite of Prologue–Chapter 6. A scene-by-scene romance revision remains a separate production pass.
+- No new legal, religious, financial or child-custody claims are introduced.
