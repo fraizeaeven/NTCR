@@ -274,7 +274,7 @@ Dan kenapa aku rasa lawatan ini mungkin tak akan berhenti setakat penilaian busi
 **POV:** First person — FL  
 **Timeline:** Sambungan lawatan dan perbualan FL–ML di cat hotel; selepas penilaian operasi awal dalam Bab 1  
 **Location:** cat hotel FL  
-**Status:** D0.6 — WORKING PROSE
+**Status:** D0.7 — WORKING PROSE
 
 “Marriage?”
 
@@ -448,7 +448,7 @@ Dan bolehkah aku percaya dia akan hormat semua batas yang aku dah letakkan?
 **POV:** First person — ML  
 **Timeline:** Selepas pertemuan dan perbincangan tawaran di cat hotel; ML menyediakan proposal bertulis  
 **Location:** ML's car and home; exact location OPEN  
-**Status:** D0.6 — WORKING PROSE
+**Status:** D0.7 — WORKING PROSE
 
 Aku tak terus hidupkan enjin selepas masuk kereta.
 
