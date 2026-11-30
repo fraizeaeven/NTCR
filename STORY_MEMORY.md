@@ -67,8 +67,17 @@
 - Nadia's knowledge, secret evidence, letter or promise.
 - Exact marriage / divorce legal mechanism, confession trigger, destination country or primary residence.
 - Do not confuse ML's evaluation of the cat hotel with a completed investment or acquisition. Keep the business allowance separate from equity, loan, salary or business revenue until terms are selected.
-- Any assistant-written premise, plot beat, scene, ending or chapter plan.
+- Any assistant-written future premise, plot beat, scene, ending or chapter plan not yet approved by the author. D1.0 Prologue + Chapters 1–6 are the exception: explicitly approved canon under DEC-029.
 
 ## Next safe work
 
-Continue M2 premise development by resolving P0 questions in OPEN_QUESTIONS.md. Research legal / religious / adat / professional claims before presenting a recommendation. Do not promote the premise or chapter prose to canon until the author explicitly approves it. Continue the authorised rolling-draft scope and research dependencies as they arise.
+D1.0 Prologue + Chapters 1–6 are approved canon. Continue with the newly authorised Chapters 7–9 in RRD mode; keep new prose provisional until separately approved. Research legal / religious / adat / professional claims just-in-time before a scene depends on them. The overall M2 premise remains unapproved; do not treat DEC-029 as blanket premise approval.
+
+
+## Latest author approval — DEC-029 (1 December 2026)
+
+- D1.0 Prologue + Chapters 1–6 are APPROVED CANON, including on-page events, dialogue, actions, scene hooks and proposal figures.
+- RM3,000 is the initial proposal figure; RM4,000 and RM6,000 are spoken alternatives, not accepted/final terms.
+- Alya has not accepted the marriage arrangement at the end of Chapter 6.
+- Izzati's on-page introduction/name are approved; biography and future actions remain open.
+- Next authorised writing scope: Chapters 7–9. New prose is provisional pending review.
