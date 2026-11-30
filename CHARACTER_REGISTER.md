@@ -99,7 +99,7 @@ Do not infer character knowledge from family relationship or physical proximity.
 
 ## 6. Current status
 
-The author approved the three full names, calling names, address matrix (including staff → FL: “Kak Alya”) and all three dialogue-voice profiles on 30 November 2026. These are APPROVED CANON within the naming-and-voice scope. Exact ages, complete dossiers, biographies beyond established facts and character arcs remain OPEN. See the authoritative M3 profile.
+The author approved the three full names, calling names, staff → FL address “Kak Alya” and all three dialogue-voice profiles on 30 November 2026. Other forms of address in the M3 matrix remain provisional. These are APPROVED CANON within the naming-and-voice scope. Exact ages, complete dossiers, biographies beyond established facts and character arcs remain OPEN. See the authoritative M3 profile.
 
 
 ## 7. Proposed personality and POV voice matrix — D0.2
