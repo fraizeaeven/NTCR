@@ -205,3 +205,30 @@ These actions are intended to prompt questions about respect, choice, care, resp
 Do not force a cryptic action into every chapter. The action must be natural, specific, character-consistent and interpretable. Curiosity should concern emotional meaning, not basic causality. One strong micro-action is preferable to multiple decorative gestures.
 
 D1.0 remains WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON.
+
+
+---
+
+## DEC-029 — Author approval of D1.0 and next writing scope
+
+**Date:** 1 December 2026  
+**Status:** D1.0 APPROVED CANON; Chapters 7–9 AUTHORISED FOR PROVISIONAL DRAFTING  
+**Scope:** Prologue + Chapters 1–6 approved; Chapters 7–9 next.
+
+### Author decision
+
+The author explicitly instructed: “done review, approve to canon, start write”. This approves the complete D1.0 Prologue + Chapters 1–6 manuscript as canon, including all on-page events, dialogue, actions, scene endings and continuity.
+
+### Canon consequences
+
+- The RM3,000 initial allowance figure in Irfan's proposal is canon as an on-page proposal term.
+- The RM4,000 and RM6,000 alternatives are canon as spoken offers in Chapter 6, not as accepted terms.
+- Alya has not accepted the marriage arrangement by the end of Chapter 6.
+- Izzati's on-page introduction and name are approved; her biography and future actions remain open.
+- The complete story premise and all facts not established in D1.0 remain under their existing status. DEC-029 is not blanket approval of M2.
+
+### Next authorised work
+
+Draft Chapters 7–9 using RRD. Begin with the immediate emotional and practical aftermath of the second meeting; maintain first-person POV, the approved conversational voice, emotional movement, show-don't-tell, one memorable micro-action per chapter, FL agency, cat-only business continuity and Maya's Darjah 2 characterisation. Avoid inventing exact business finances, legal/religious mechanisms, custody status, family pressure, or any unresolved biographical detail. Research only when a chapter materially depends on an external factual claim.
+
+**Draft status for Chapters 7–9:** PROVISIONAL WORKING PROSE — NOT CANON pending author review.
