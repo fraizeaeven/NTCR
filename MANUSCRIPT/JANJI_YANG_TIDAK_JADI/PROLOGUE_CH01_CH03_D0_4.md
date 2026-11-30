@@ -1,0 +1,668 @@
+# JANJI YANG TIDAK JADI — INITIAL PROSE DRAFT
+
+**Draft ID:** JYTJ-PROSE-D0.4  
+**Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
+**Branch:** `engine-foundation`  
+**Scope:** Prologue + Chapters 1–3  
+**Revision:** D0.4 applies the author-requested scene-ending hook rule and repairs Chapter 1 to maintain FL first-person POV throughout. Story prose remains provisional pending chapter-level approval.  
+**Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1)  
+**Character proposal:** Section 7 of `CHARACTER_REGISTER.md`
+
+## Boundaries
+
+- Names remain [Nama FL] and [Nama ML].
+- Exact ages, child age, overseas country, legal marriage mechanism, custody / guardianship status and financial figures remain OPEN.
+- FL and ML's personality / POV matrix is author-approved as writing direction; complete character dossiers and unresolved facts remain open.
+- The opening is now a Prologue: FL receives ML's marriage-arrangement proposal. The overseas reunion is not used as the opening; the eventual ending remains to be drafted in its proper place.
+- The story's existing plot and relationship directions are unchanged.
+
+---
+
+# PROLOGUE — Proposal Yang Tak Pernah Aku Minta
+
+**POV:** First person — FL  
+**Timeline:** Selepas Bab 1–3 dari segi kronologi; FL menerima proposal bertulis yang ML janjikan pada penghujung Bab 3  
+**Status:** D0.4 — PROPOSED PROSE
+
+Aku ingat dia nak hantar proposal investment.
+
+Serius. Bila nama dia muncul dekat notification phone, itu benda pertama yang terlintas dalam kepala aku.
+
+Mungkin dia dah tengok numbers yang aku bagi. Mungkin dia nak tanya pasal kos operasi. Atau mungkin dia nak minta dokumen tambahan yang aku belum sempat susun.
+
+Aku buka mesej itu sambil duduk di kaunter cat hotel.
+
+*I've sent the proposal. Take your time to review it.*
+
+Okay. Proposal.
+
+Aku tekan attachment.
+
+Nama fail itu muncul dekat skrin.
+
+**Marriage Arrangement — Proposal**
+
+Aku baca sekali.
+
+Kemudian dua kali.
+
+Lepas itu aku letak phone atas kaunter, macam phone tu baru saja beritahu sesuatu yang sangat kurang ajar.
+
+Marriage arrangement?
+
+Aku ambil semula phone.
+
+Buka fail.
+
+Tengok tajuk sekali lagi.
+
+Bukan salah baca. Bukan typo. Bukan proposal untuk invest dalam cat hotel aku.
+
+Dia betul-betul hantar proposal kahwin.
+
+Aku scroll sedikit. Dokumen itu nampak kemas. Terlalu kemas, sebenarnya. Ada tajuk, bahagian yang disusun ikut perkara, dan beberapa perkara yang dia kata boleh dibincangkan bersama.
+
+Aku belum baca semuanya.
+
+Bukan sebab tak mahu. Aku cuma perlukan beberapa saat untuk menerima hakikat bahawa seorang lelaki yang datang ke cat hotel aku untuk menilai business, sekarang sedang menawarkan satu arrangement yang melibatkan perkahwinan.
+
+Macam mana kita boleh sampai ke sini?
+
+Aku pandang pintu kaca. Di luar, seorang customer sedang berjalan ke kereta sambil membawa carrier kucing. Staff aku pula sedang kemas kawasan grooming kucing.
+
+Semua benda nampak normal.
+
+Kecuali phone di tangan aku.
+
+Aku buka semula mesej dia.
+
+*Take your time to review it.*
+
+Senanglah cakap. Dia bukan orang yang baru dapat dokumen tawaran kahwin daripada seseorang yang baru dikenalinya.
+
+Aku mula menaip.
+
+*Can I ask you something?*
+
+Padam.
+
+Aku cuba lagi.
+
+*Are you actually serious about this?*
+
+Aku berhenti. Baca ayat itu. Kemudian tekan send.
+
+Tak sampai seminit, dua tick bertukar biru.
+
+Dia sedang online.
+
+Dan entah kenapa, itu buat aku lebih nervous daripada yang sepatutnya.
+
+Balasan masuk.
+
+*Yes. I'm serious. You don't have to decide now.*
+
+Aku hembus nafas.
+
+Bagus. Sekurang-kurangnya dia masih ada common sense.
+
+Aku pandang semula dokumen itu. Ada satu perkara yang aku tahu dengan pasti: aku tak akan tandatangan apa-apa hanya kerana seseorang datang dengan proposal yang nampak tersusun.
+
+Aku ada business sendiri. Ada tanggungjawab sendiri. Dan aku bukan seseorang yang boleh dimasukkan ke dalam spreadsheet, kemudian dianggap selesai bila semua angka dah balance.
+
+Kalau dia betul-betul serius, dia kena bersedia untuk aku tanya banyak soalan.
+
+Banyak.
+
+Aku letak phone, tarik kerusi rapat ke meja, kemudian buka semula dokumen itu dari muka pertama.
+
+Okay.
+
+Mari kita tengok apa sebenarnya yang lelaki ni tawarkan.
+
+Tapi kenapa dia pilih aku?
+
+Apa sebenarnya yang dia perlukan daripada perkahwinan ini?
+
+Apa yang dia sanggup tawarkan, dan apa yang dia harapkan sebagai balasan?
+
+Dan kalau aku baca sampai habis, adakah aku masih boleh anggap ini sekadar satu proposal?
+
+# CHAPTER 1 — Sebelum Dia Datang
+
+**Stage:** Hook  
+**POV:** First person — FL for the full chapter  
+**Timeline:** Beberapa jam sebelum pertemuan dan proposal; hari yang sama  
+**Location:** hotel kucing FL; exact address OPEN  
+**Status:** D0.4 — PROPOSED PROSE
+
+Pukul sebelas pagi, aku dah check jadual tempahan tiga kali.
+
+Bukan sebab aku lupa. Aku cuma berharap ada satu slot yang tiba-tiba kosong. Entah, mungkin ada customer tersalah tarikh atau berubah fikiran. Kita boleh berharap.
+
+Tapi tak ada.
+
+Dua ekor kucing ada appointment grooming petang nanti. Satu lagi tempahan boarding masuk malam semalam, dan owner dia dah hantar mesej bertanya tentang kawasan boarding serta rutin penjagaan kucing sepanjang penginapan.
+
+Aku baca mesej tu sekali lagi.
+
+*Yes, separate area. We'll also send you updates and photos.*
+
+Aku taip. Padam. Taip semula.
+
+Send.
+
+Okay. Satu selesai.
+
+Dari belakang, bunyi dryer memenuhi ruang. Staff aku tengah keringkan bulu seekor kucing yang baru selesai grooming. Aku sempat jenguk sekejap untuk pastikan keadaan kucing tu okay sebelum kembali ke kaunter.
+
+Hotel kucing aku bukan besar mana. Ruang depan untuk customer dan grooming kucing, bahagian belakang untuk boarding kucing. Ada banyak benda aku nak upgrade. Banyak sangat, sebenarnya. Tapi buat masa sekarang, aku perlu pastikan operasi berjalan dulu.
+
+Itu pun dah cukup mencabar.
+
+Aku buka aplikasi bank.
+
+Tengok baki.
+
+Tutup balik.
+
+Apa faedahnya aku tengok lima kali? Nombor tu takkan tiba-tiba bertambah sebab aku tenung lama-lama. Kalau boleh macam tu, aku dah lama buat.
+
+Phone bergetar. Notifikasi bayaran masuk. Aku baca dari notification bar saja, kemudian letak phone terbalik atas kaunter.
+
+“[Nama FL], customer tadi dah confirm pickup pukul dua,” staff aku beritahu.
+
+“Okay. Thank you. Before dia sampai, send gambar dekat owner.”
+
+“Sure.”
+
+Aku capai buku nota kecil. Stok syampu. Jadual staff. Bil utiliti. Satu panggilan yang aku masih belum buat.
+
+Aku tulis satu-satu.
+
+Kalau fikir semua benda serentak, memang boleh pening. Jadi aku buat apa yang boleh dibuat hari ni. Esok punya masalah, esok kita gaduh.
+
+***
+
+Beberapa jam kemudian, lelaki yang datang untuk menilai business aku akhirnya sampai.
+
+Aku memang tak suka meeting tanpa tahu apa yang orang nak tengok. Tapi kali ini, aku cuma tahu dia datang untuk buat penilaian awal. Selebihnya, aku kena tengok sendiri cara dia bekerja.
+
+Dia perkenalkan diri secara ringkas. Aku sambut dia sambil masih pegang tablet.
+
+“Hi. You must be here for the business evaluation?”
+
+“That's right.”
+
+“Saya [Nama FL]. Sorry, agak busy sikit hari ni.”
+
+“It's fine. I can wait.”
+
+Aku tunjuk tempat duduk di tepi kaunter. Dia belum duduk. Sebaliknya, dia tengok sekeliling dulu. Seorang staff sedang terima customer. Seorang lagi uruskan seekor kucing yang baru selesai grooming. Papan jadual dekat dinding penuh dengan tempahan.
+
+“Busy day?” dia tanya.
+
+“Depends. Kalau semua customer datang on time, it's a good day.”
+
+“Kalau tak?”
+
+“Then it's character development.”
+
+Dia terlepas ketawa kecil.
+
+Okay. At least dia ada sense of humour.
+
+Kami mula dengan soalan operasi. Jumlah tempahan, jenis servis, kapasiti boarding, jadual staff dan kos yang paling susah dikawal. Soalan dia agak tepat. Bukan jenis datang, tengok tempat, kemudian terus bagi pendapat seolah-olah dia dah faham semuanya.
+
+Aku jawab satu-satu. Ada perkara yang aku tahu terus. Ada juga yang aku perlu semak.
+
+Dia tak banyak mencelah.
+
+“Kalau boarding penuh, siapa handle grooming kucing?” dia tanya.
+
+“Staff lain. Tapi saya tetap monitor.”
+
+“Kalau awak tak ada?”
+
+“Business still runs.”
+
+“Good.”
+
+Aku pandang dia. “Why?”
+
+“Because if everything depends on the owner being physically present, that's not a system. That's just a job with extra bills.”
+
+Aku diam sekejap.
+
+Entah dia memang selalu bercakap macam tu atau sengaja nak tengok reaksi aku. Tapi ayat itu ada betulnya, walaupun cara dia sampaikan agak straight.
+
+“That's why I'm trying to improve the workflow.”
+
+“Any plan?”
+
+“Ada. Cuma capital is a problem.”
+
+Aku sebut macam satu fakta. Bukan minta simpati. Bukan juga cuba sembunyikan.
+
+Dia tutup buku nota.
+
+“Maybe we should talk somewhere quieter. I have a few more questions.”
+
+“Sure. But I need to settle one customer first.”
+
+“Take your time.”
+
+Aku kembali ke kaunter. Dia tunggu sambil perhatikan operasi sekali lagi.
+
+Tempat ini memang ada ruang untuk diperbaiki. Aku tahu itu lebih daripada sesiapa. Tapi aku juga tahu apa yang aku dah bina setakat ini. Aku tak perlukan orang datang dan pura-pura semuanya sempurna.
+
+Aku cuma nak tahu sama ada lelaki ini nampak masalah sebenar, atau sekadar nampak angka yang tak cantik.
+
+Apa lagi yang dia nak tanya selepas ini?
+
+Adakah dia nampak potensi tempat ini, atau cuma kelemahannya?
+
+Kalau dia betul-betul berminat, apa yang dia akan minta sebagai balasan?
+
+Dan kenapa aku rasa lawatan ini mungkin tak akan berhenti setakat penilaian business?
+
+---
+
+# CHAPTER 2 — Tawaran Yang Tak Masuk Akal
+
+**Stage:** Inciting Incident  
+**POV:** First person — FL  
+**Timeline:** Sambungan lawatan dan perbualan FL–ML di cat hotel; selepas penilaian operasi awal dalam Bab 1  
+**Location:** cat hotel FL  
+**Status:** D0.4 — PROPOSED PROSE
+
+“Marriage?”
+
+Aku pandang lelaki depan aku.
+
+Aku tunggu kalau-kalau dia nak ketawa dan cakap itu cuma joke. Joke yang sangat tak kelakar, by the way.
+
+Tapi dia tak ketawa.
+
+“Saya serius.”
+
+Aku letak tablet atas meja. Perlahan-lahan.
+
+“Okay. Wait. You datang sini untuk evaluate business saya, betul?”
+
+“Betul.”
+
+“Then sekarang awak offer saya marriage?”
+
+“Ya.”
+
+Aku pandang dia beberapa saat sebelum terkeluar satu ketawa kecil. Bukan sebab lucu. Aku cuma tak tahu reaksi apa yang sesuai untuk situasi macam ni.
+
+“Is this some kind of investment strategy I don't know about?”
+
+“No.”
+
+“Good. Sebab kalau ini cara baru nak acquire company, saya rasa awak perlu tukar consultant.”
+
+Dia tak nampak tersinggung. Dia tunggu aku habiskan ayat.
+
+“Kenapa saya?”
+
+Soalan itu keluar lebih cepat daripada yang aku rancang.
+
+Dia diam sekejap.
+
+“Saya rasa awak faham apa yang awak bina. Awak tahu bahagian mana yang tak berjalan, dan awak tak cuba salahkan orang lain untuk semua masalah itu.”
+
+“That's it?”
+
+“Bukan.”
+
+“Then?”
+
+Dia pandang aku tepat.
+
+“Saya perlukan seseorang untuk satu arrangement. Saya fikir awak mungkin sesuai.”
+
+Aku sandar pada kerusi.
+
+“Sesuai sebab saya ada business yang tengah susah?”
+
+“Bukan itu sahaja.”
+
+Aku nak tanya lagi, tapi phone atas meja bergetar. Nama customer muncul. Aku reject panggilan itu dan letak phone semula.
+
+“Awak sedar tak betapa suspicious bunyi semua ni?”
+
+“Saya sedar.”
+
+“Awak nak saya kahwin dengan awak. Kita baru kenal hari ini.”
+
+“Saya tak expect awak terus setuju.”
+
+“Bagus. Sebab memang tak.”
+
+Dia angguk.
+
+“Saya boleh sediakan proposal bertulis. Semua perkara boleh dibincangkan. Termasuk tempoh arrangement, tanggungjawab masing-masing, privacy dan financial terms.”
+
+Aku terus tangkap satu perkataan.
+
+“Financial terms?”
+
+“Ada allowance yang saya boleh sediakan.”
+
+“Untuk apa?”
+
+“Untuk awak.”
+
+Aku geleng.
+
+“Tak. Jangan campur.”
+
+Dia angkat kening sedikit.
+
+“Explain.”
+
+“Kalau awak nak invest dalam cat hotel ni, itu satu benda. Awak evaluate business, tengok numbers, buat offer kalau awak rasa sesuai. Tapi kalau awak nak bagi saya allowance sebab marriage arrangement, itu benda lain. Jangan campur dua-dua.”
+
+Aku cakap perlahan, tapi aku memang nak dia faham.
+
+Aku tak nak satu hari nanti dia boleh cakap duit yang dia bagi tu sebenarnya sebab dia dah ada hak dalam business aku.
+
+“Saya faham.”
+
+“Dan saya tak nak awak gunakan investment sebagai alasan untuk control cara saya operate.”
+
+“Investment terms would be separate.”
+
+Aku pandang dia.
+
+“Good. Keep it that way.”
+
+Dari bahagian belakang, anjing menyalak sekali sebelum senyap semula.
+
+Lelaki itu susun dokumen di depannya.
+
+“Saya akan hantar proposal. Awak boleh baca, tanya apa-apa, atau reject.”
+
+“Awak cakap macam benda ni normal.”
+
+“Bagi saya pun bukan.”
+
+“Then why are you doing it?”
+
+Kali ini dia tak terus jawab.
+
+Ada sesuatu berubah pada muka dia. Tak banyak. Cuma cukup untuk aku perasan dia sedang memilih apa yang patut dikatakan.
+
+“Because I have my reasons.”
+
+Of course. Lelaki ni memang suka simpan jawapan.
+
+Aku hampir mengeluh.
+
+“Saya tak akan paksa awak,” katanya.
+
+“Good. Sebab saya bukan item dalam acquisition list awak.”
+
+Dia pandang aku sekejap, kemudian angguk.
+
+“I know.”
+
+Dia bangun dan ambil semula dokumen.
+
+“Saya akan tunggu jawapan awak.”
+
+“Don't wait too long. Saya mungkin ambil masa.”
+
+“That's fine.”
+
+Bila dia keluar, aku duduk semula.
+
+Aku pandang pintu kaca. Kemudian pandang tablet, jadual tempahan dan phone yang masih simpan notifikasi bayaran yang belum aku buka.
+
+Marriage.
+
+Aku ulang perkataan itu dalam kepala.
+
+Kalau orang lain dengar, mungkin mereka fikir aku dah hilang akal.
+
+Aku sendiri pun belum pasti apa yang aku fikir.
+
+Tapi satu benda jelas. Hari ni baru sahaja jadi jauh lebih complicated.
+
+Kenapa dia pilih aku untuk arrangement macam ini?
+
+Apa yang dia tak ceritakan tentang sebab sebenar dia?
+
+Kalau aku setuju untuk dengar lebih lanjut, sejauh mana hidup aku akan berubah?
+
+Dan bolehkah aku percaya dia akan hormat semua batas yang aku dah letakkan?
+
+---
+
+# CHAPTER 3 — Benda Yang Dia Tak Ceritakan
+
+**Stage:** Inciting Incident  
+**POV:** First person — ML  
+**Timeline:** Selepas pertemuan dan perbincangan tawaran di cat hotel; ML menyediakan proposal bertulis  
+**Location:** ML's car and home; exact location OPEN  
+**Status:** D0.4 — PROPOSED PROSE
+
+Aku tak terus hidupkan enjin selepas masuk kereta.
+
+Aku letak kedua-dua tangan pada stereng dan pandang ke depan.
+
+Perbualan tadi masih bermain dalam kepala.
+
+Dia tak terima tawaran aku. Dia juga tak terus tolak. Sebaliknya, dia asingkan setiap perkara yang aku cuba letakkan dalam satu arrangement.
+
+Business. Allowance. Marriage.
+
+Dia tak mahu satu pun bercampur.
+
+Good.
+
+Sekurang-kurangnya aku tahu apa yang perlu dijelaskan selepas ini.
+
+Phone dekat tempat duduk sebelah bergetar. Mesej daripada ibu.
+
+*Jangan lupa Ahad. Nadia pun datang.*
+
+Aku baca tanpa membalas.
+
+Nadia bukan masalah. Aku tahu dia baik. Aku juga tahu perasaan dia terhadap aku bukan sesuatu yang patut dipermainkan.
+
+Tapi aku tak mahu hidup aku dipilihkan hanya sebab semua orang dah selesa dengan satu rancangan.
+
+Aku hidupkan enjin.
+
+***
+
+Bila sampai rumah, suasana dah tenang.
+
+Aku letak kunci atas meja dan buka jam tangan. Dari ruang tengah, ada bunyi televisyen perlahan.
+
+Anak saudara aku duduk atas sofa.
+
+“Dah balik?”
+
+“Dah.”
+
+“Lambat.”
+
+“Work.”
+
+Dia kembali pandang televisyen. Atas meja ada buku yang belum ditutup dan beberapa pensel warna. Aku kutip satu pensel yang hampir jatuh, kemudian letak semula.
+
+“Dah makan?”
+
+Dia angguk.
+
+“Homework?”
+
+“Almost.”
+
+Aku pandang buku atas meja.
+
+“Almost tu maksudnya belum siap?”
+
+Kali ni dia senyum sedikit.
+
+Aku tak desak. Aku dah belajar ada hari dia mahu bercerita, ada hari dia lebih selesa dengan dunia sendiri.
+
+Aku masuk dapur dan ambil air. Sebelum minum, mata aku singgah pada satu gambar kecil di rak.
+
+Kakak aku.
+
+Senyuman yang sama seperti dalam ingatan. Gambar itu dah lama di situ, tapi aku masih belum biasa melihatnya tanpa teringat panggilan terakhir yang tak sempat aku jawab.
+
+Aku letak gelas.
+
+Ada banyak perkara yang aku tak ceritakan kepada sesiapa.
+
+Tentang perkahwinan kakak. Tentang anak yang lahir daripada perkahwinan itu. Tentang bagaimana satu kemalangan mengubah semuanya dalam satu hari.
+
+Dan tentang keputusan yang aku buat selepas itu.
+
+Keluarga aku tak tahu keseluruhan cerita. Mereka tak tahu siapa sebenarnya anak kecil yang tinggal dengan aku. Mereka juga tak tahu berapa banyak perkara yang aku susun supaya kehidupan dia boleh berjalan seperti biasa.
+
+Aku tak pernah anggap diri aku hero.
+
+Aku cuma tak mahu seorang lagi orang yang aku sayang kehilangan tempat untuk pulang.
+
+“Uncle?”
+
+Aku menoleh.
+
+“Ya?”
+
+“Esok boleh ambil saya?”
+
+“Boleh.”
+
+“Promise?”
+
+Aku angguk.
+
+“Promise.”
+
+Dia kembali sambung buku.
+
+Aku berdiri sekejap sebelum ambil phone dan check jadual esok. Ada beberapa perkara yang perlu aku susun semula. Aku akan pastikan aku sendiri yang ambil dia.
+
+Phone berdering.
+
+Ibu.
+
+Aku jawab selepas deringan kedua.
+
+“Ya, Ma.”
+
+“Kamu dah sampai rumah?”
+
+“Dah.”
+
+“Ahad jangan lupa. Nadia nak datang awal. Ma ingat kamu boleh bawa dia keluar sekejap sebelum makan malam.”
+
+Aku tarik nafas perlahan.
+
+“Ma, saya belum confirm lagi.”
+
+“Kenapa susah sangat? Kamu dengan Nadia dah kenal lama. Dia pun rapat dengan arwah kakak kamu.”
+
+Nama kakak buat aku diam.
+
+Ibu sambung, “Ma cuma rasa dia orang yang sesuai. Dia faham keluarga kita.”
+
+Aku pandang semula ke ruang tengah.
+
+Anak saudara aku tunduk, tekun mewarna satu bahagian kecil dalam buku.
+
+“Ma, nanti kita cakap.”
+
+“Kamu selalu cakap nanti.”
+
+“I know.”
+
+Aku tamatkan panggilan selepas ucap selamat malam.
+
+Aku tahu ibu fikir aku sedang mengelak soal jodoh. Mungkin itu yang paling mudah untuk dia faham.
+
+Dia tak tahu ada perkara yang jauh lebih besar sedang aku cuba lindungi.
+
+***
+
+Aku kembali ke ruang tengah.
+
+“Dah siap?”
+
+“Almost.”
+
+Aku duduk di kerusi bertentangan.
+
+“Awak tahu tak, kalau cakap almost banyak kali, homework tu tak akan siap sendiri.”
+
+Dia angkat muka.
+
+“Uncle pun selalu cakap almost.”
+
+Aku terdiam.
+
+Kemudian aku ketawa kecil.
+
+“Okay. Fair.”
+
+Untuk beberapa minit, kami duduk dalam suasana yang selesa. Tak banyak bercakap. Tak perlu pun.
+
+Selepas dia masuk bilik, aku buka semula phone.
+
+Aku cari nombor yang baru disimpan selepas pertemuan petang tadi. Belum ada nama. Hanya nombor telefon dan nota ringkas: *cat hotel — owner.*
+
+Aku taip satu mesej.
+
+*I’ll send the proposal tomorrow. Take your time to review it.*
+
+Aku baca semula sebelum hantar.
+
+Kemudian aku letak phone.
+
+Aku tahu tawaran itu akan buat dia persoalkan banyak perkara. Aku juga tahu aku sendiri belum beri semua jawapan.
+
+Tapi buat masa ini, aku tak mahu tarik balik tawaran itu.
+
+Bukan selepas aku tengok bagaimana dia pertahankan sesuatu yang dia bina sendiri.
+
+Dan bukan selepas aku sedar bahawa mungkin, untuk sekali ini, aku perlu minta seseorang memilih untuk masuk ke dalam hidup aku — bukan sekadar susun hidup orang itu mengikut apa yang aku fikir paling selamat.
+
+Esok aku akan siapkan proposal itu dengan jelas. Aku akan asingkan perkara yang melibatkan perkahwinan, allowance dan business supaya dia boleh menilai setiap satunya tanpa tekanan. Selepas itu, aku perlu beri dia ruang untuk fikir.
+
+Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapannya.
+
+---
+
+## 4. Continuity and research flags
+
+| Item | Current treatment | Next action |
+|---|---|---|
+| FL / ML names and exact ages | Placeholders | Author decision before clean manuscript |
+| Primary setting | General; Seremban / KL direction remains | Specify only when scene needs it |
+| Cat hotel operations | Cat-only scope; no invented figures | Research when a specific operating issue matters |
+| ML's investment role | Evaluation only | Keep separate from marriage allowance |
+| Niece's age and legal status | Not stated | Research before plot depends on it |
+| ML's mother / Nadia | Family pressure introduced | Develop knowledge map and independent motivations later |
+| Marriage arrangement | Offer only | Research legal and religious details before formal terms or ceremony |
+| Prologue | FL receives ML's marriage-arrangement proposal | Hook established; exact proposal terms remain open |
+
+## 5. D0.3 self-check
+
+- Prologue and Chapters 1–3 use first-person POV; Chapter 1 has been repaired to keep FL as the narrator throughout.
+- FL-led scene endings now close with 3–5 natural questions grounded in the scene.
+- ML-led scene ending closes with a brief, practical next-action monologue.
+- FL and ML have distinct narrative rhythms and attention patterns.
+- Casual narration is conversational but remains prose, not a WhatsApp transcript.
+- No exact names, ages, figures, legal outcomes, cultural practices or destination are invented.
+- Story events remain provisional; this revision does not approve them as canon.
+- Chapter length remains below the intended 1,400–1,700-word target. Expand only where the scene needs more development.
+- **Approval state:** D0.4 — AUTHOR REVIEW REQUIRED — NOT CANON.
