@@ -20,7 +20,7 @@ This register tracks atomic story statements and their authority. A recorded aut
 | SUPERSEDED | Replaced by a later author decision; retain provenance |
 | ESTABLISHED ON-PAGE | Approved fact has been revealed in an author-approved manuscript |
 
-**Current state:** The story premise remains unapproved under M2. The author has separately approved the central-character names, calling names, staff address and dialogue-voice profile; those scoped items are recorded as APPROVED CANON below. This does not approve the full premise or manuscript prose.
+**Current state:** The story premise remains unapproved under M2. The author has separately approved the central-character names, calling names, the staff address “Kak Alya” and the three dialogue-voice profiles; those scoped items are recorded as APPROVED CANON below. Other forms of address in the M3 matrix remain provisional. This does not approve the full premise or manuscript prose.
 
 ## 2. Project-level constraints
 
@@ -136,3 +136,4 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | NAME-004 | Staff address FL as **“Kak Alya”** by default in the cat-hotel workplace; “Boss” is not the default | APPROVED CANON | DEC-026; adapt only where an individual relationship/context warrants a different form |
 | NAME-005 | The three dialogue-voice profiles for Alya, Irfan and Maya are approved as specified in the M3 profile | APPROVED CANON | DEC-026; voice direction does not close age, biography, legal status or complete character dossiers |
 
+| NAME-006 | Other speaker-to-listener forms in the M3 address matrix (e.g. “Encik Irfan”, “awak”, “Uncle”, “Aunty Alya”) | PROPOSED / NON-CANON | Not explicitly selected by DEC-026; treat as provisional scene guidance, not fixed canon |
