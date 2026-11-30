@@ -1,273 +1,219 @@
 # M1 — Market & Reader Research
 
-**Version:** 0.1  
-**Status:** Initial evidence review; not a final market validation  
-**Target reader:** 18–29  
+**Version:** 0.2  
+**Status:** Expanded exploratory research; ready for author decision, not a representative market study  
+**Target reader:** Adults aged 18–29  
 **Primary market:** Malay-language fiction readers in Malaysia  
-**Primary genre:** Romance
+**Primary genre:** Romance  
+**Last research refresh:** 30 November 2026
 
 ## 1. Research objective
 
 Build a defensible understanding of the Malay romance reading environment before locking story formulas, tropes, chapter mechanics, or platform strategy.
 
-M1 must answer:
+M1 asks:
 - Where do relevant readers discover and read Malay romance?
-- What can available evidence tell us about age groups and reading behaviour?
+- What can public evidence tell us about age groups and reading behaviour?
 - Which themes and tropes are visible in Malaysian romance publishing?
-- What emotional and narrative patterns are documented in notable works?
-- What evidence is missing, and how should the engine validate assumptions?
-- Which market signals should influence the writing system, and which should not?
+- What emotional and narrative patterns appear in reader reviews?
+- What can author case studies teach us about creative workflow and career pathways?
+- What does public platform documentation establish about monetisation and rights?
+- Which evidence gaps must remain visible in the engine?
 
 ## 2. Scope and limits
 
-The available public evidence is uneven. National reading statistics, platform descriptions, academic studies, app-store metadata, and individual book examples measure different things. They must not be combined as if they were one representative survey.
+Available public evidence is uneven. National reading statistics, platform descriptions, academic studies, public title pages, reader reviews, author interviews, and creator posts measure different things.
 
-This report does **not** claim:
+This report does NOT claim:
 - A precise 2026 market size for Malay romance readers aged 18–29.
-- That a platform's advertised tropes are necessarily its highest-selling tropes.
-- That reads, votes, comments, or app downloads equal paid readers or author income.
+- That platform-advertised tropes are necessarily the highest-selling tropes.
+- That reads, votes, comments, ratings, or app downloads equal paid readers or author income.
 - That one successful title's plot formula will work for every new novel.
-- That the research sample represents all Malaysian readers, including all regions, languages, genders, and socioeconomic groups.
+- That the research sample represents all Malaysian readers, regions, languages, genders, or socioeconomic groups.
+- That a public FAQ substitutes for a signed author agreement.
 
-## 3. Evidence register
+## 3. Core evidence register
 
 ### E01 — PNM: e-book reading hours and genres
 
 **Source:** National Book / Perpustakaan Negara Malaysia report  
 **URL:** https://www.pnm.gov.my/pnm/resources/pdf%20file/KAJIAN%20DATA%20PERBUKUAN_B.INGGERIS.pdf  
-**Finding:** The report states that readers recorded 400,000 hours of e-book reading across 2019–2023, and more than 90% of those hours fell under general, romance, and young-adult novels.  
-**Evidence type:** Official national library report.  
-**Confidence:** Medium for the broad e-book genre signal; low for romance-only demand because romance is grouped with other categories.  
-**Limitations:** The cited figure does not isolate Malay romance, the 18–29 segment, commercial platform use, or paid conversion.
+**Finding:** The report states 400,000 hours of e-book reading across 2019–2023, with more than 90% under general, romance, and young-adult novels.  
+**Confidence:** Medium for broad e-book genre signal; low for romance-only demand because categories are grouped.  
+**Limit:** Does not isolate Malay romance, ages 18–29, commercial platform use, or paid conversion.
 
 ### E02 — IYRES: young readers and Malay novels
 
-**Source:** Institut Penyelidikan Pembangunan Belia Malaysia (IYRES), “Belia 19–24 Tahun Golongan Pembaca Aktif” (11 December 2025)  
+**Source:** IYRES, “Belia 19–24 Tahun Golongan Pembaca Aktif” (11 December 2025)  
 **URL:** https://www.iyres.gov.my/bm/pengumuman/belia-19-24-tahun-golongan-pembaca-aktif  
-**Finding:** The report says the 19–24 age group was identified as the most active reading group in the DBP Malay novel perception study discussed at a research workshop. It also notes difficulty targeting the 15–18 and 25–30 groups precisely.  
-**Evidence type:** Government youth research institute reporting research findings.  
-**Confidence:** Medium for the existence of an active 19–24 segment; low-to-medium for direct application to commercial digital romance.  
-**Limitations:** The reported research concerns DBP novels and reading perception, not a representative survey of all romance platform readers. The target 18–29 band spans multiple age groups.
+**Finding:** The 19–24 group was identified as an active reading group in the DBP Malay novel perception research discussed at a workshop.  
+**Confidence:** Medium for the reported segment; low-to-medium for direct application to commercial digital romance.  
+**Limit:** Not a representative survey of all romance-app readers; target age 18–29 spans several cohorts.
 
-### E03 — Alicia Izharuddin: Reading the Digital Muslim Romance
+### E03 — Reading the Digital Muslim Romance
 
-**Source:** Alicia Izharuddin, CyberOrient, Vol. 15, Issue 1 (2021), pp. 146–171  
+**Source:** Alicia Izharuddin, CyberOrient, 15(1), 2021, pp. 146–171  
 **URL:** https://cyberorient.net/2021/06/30/reading-the-digital-muslim-romance/  
-**PDF:** https://cyberorient.net/wp-content/uploads/sites/3/2021/06/CyberOrient_Vol_15_Iss_1_Izharuddin.pdf  
-**Finding:** The study examines Malay-language Wattpad romance, including widely read forced-marriage narratives and romantic Islamic masculinity. It frames Wattpad as a participatory and affective reading space, where fiction intersects with vernacular religious engagement.  
-**Evidence type:** Peer-reviewed academic research.  
-**Confidence:** High for the themes and platform practices examined in the study; medium for broad market generalisation.  
-**Limitations:** Published in 2021; qualitative and focused on selected material, not a current platform-wide ranking.
+**Finding:** Qualitative study of Malay-language Wattpad romance, including widely read forced-marriage narratives, romantic Islamic masculinity, and digital reading publics.  
+**Confidence:** High for themes in the material examined; medium for wider market generalisation.  
+**Limit:** 2021 qualitative research, not current platform-wide ranking or sales evidence.
 
-### E04 — NovelPlus official platform positioning
-
-**Source:** NovelPlus official website  
-**URL:** https://www.novelplus.co/  
-**Finding:** The platform markets Malay romance and drama, and explicitly highlights tropes such as forced marriage, CEO romance, and second-chance love. It promotes free chapters, unlocking additional stories, mobile reading, and new chapters.  
-**Evidence type:** First-party platform marketing.  
-**Confidence:** High for what the platform currently promotes; low for claims about relative sales or reader preference.  
-**Limitations:** Marketing copy is not audited sales, retention, or reader survey data.
-
-### E05 — NovelPlus app listing
-
-**Source:** Google Play, NovelPlus: Novel Cinta Melayu  
-**URL:** https://play.google.com/store/apps/details?id=com.mmode.novel  
-**Finding:** The listing describes romance, family drama, CEO, forced marriage, post-marriage love, infidelity, revenge, family secrets, forbidden love, and recurring chapter updates. It also promotes comments and following favourite writers.  
-**Evidence type:** App-store product description and public listing metadata.  
-**Confidence:** High for the app's declared content positioning; low for actual trope performance.  
-**Limitations:** Descriptive marketing is not a reader-preference dataset. Ratings and downloads can change and should be checked again during platform-specific research.
-
-### E06 — Digital social reading and manuscript acquisition
-
-**Source:** Norsyuhada Ahmad Rashidi & Zaiha Ahmad, “Shift in Publishing Practices: Manuscript Acquisition Through Digital Social Reading,” Quality Journal of Social Sciences and Humanities (2025).  
-**URL:** https://www.qjssh.com/index.php/qjssh/article/view/1344  
-**DOI:** https://doi.org/10.55197/qjssh.v7i4.1344  
-**Finding:** The study examines Malay-language titles at KLIBF 2025 and SIBF, reporting that reads, votes, and comments can act as decentralised validation signals, and that romance, religious fiction, and thriller appear in digital-to-print transitions.  
-**Evidence type:** Academic study using content analysis.  
-**Confidence:** Medium for the publishing-practice signal.  
-**Limitations:** The study's sample is book-fair titles, not all publishers or all digital fiction. Engagement metrics are not equivalent to revenue or long-term readership.
-
-### E07 — Alicia Izharuddin: Malay romance and forced-marriage narratives
+### E04 — Malay forced-marriage narratives and religious virtue
 
 **Source:** Alicia Izharuddin, “Redha tu Ikhlas”: The Social–Textual Significance of Islamic Virtue in Malay Forced Marriage Narratives, Religions (2021).  
 **DOI:** https://doi.org/10.3390/rel12050310  
-**Finding:** The article analyses how forced-marriage romance narratives frame suffering, religious virtue, acceptance, and the heroine's moral journey. It provides a critical lens for understanding the social and ideological work performed by familiar romance conventions.  
-**Evidence type:** Peer-reviewed academic case analysis.  
-**Confidence:** High for the analysis of the selected text and discourse; not a measure of contemporary audience approval.  
-**Limitations:** A case study should not be treated as proof that all readers endorse the depicted relationships.
+**Finding:** Analyses how selected forced-marriage narratives frame suffering, religious virtue, acceptance, and the heroine's moral journey.  
+**Confidence:** High for the selected text/discourse; not a measure of current audience approval.
 
-### E08 — “Ombak Rindu” as a literary case study
+### E05 — NovelPlus current platform positioning
 
-**Source:** Alicia Izharuddin, “Counterpublics of care: making space for mediated intimacy and romantic self-making in Malaysia.”  
-**URL:** https://www.tandfonline.com/doi/pdf/10.1080/0966369X.2021.1994928  
-**Finding:** The article discusses the enduring cultural visibility of *Ombak Rindu* and its forced-marriage / coercion narrative, including its adaptations and role in shaping popular Malay romance.  
-**Evidence type:** Academic discussion of a notable work and its cultural reception.  
-**Confidence:** High for its status as a discussed cultural case; not a current sales or reader-retention measurement.  
-**Limitations:** It is a historical/cultural case, not a template to reproduce. Its coercive relationship dynamics require critical treatment rather than automatic romanticisation.
+**Source:** NovelPlus official website  
+**URL:** https://www.novelplus.co/  
+**Finding:** Current positioning highlights Malay romance and drama, free chapters and unlocks, and familiar setups such as forced marriage, CEO romance, and second chance.  
+**Confidence:** High for current platform marketing; low for relative sales or reader preference.
 
-### E09 — Wattpad social reading research
+### E06 — NovelPlus app listing
 
-**Source:** “Wattpad as a resource for literary studies. Quantitative and qualitative examples of the importance of digital social reading and readers’ comments in the margins.”  
-**URL:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6961871/  
-**Finding:** The study analyses large-scale Wattpad material and reader comments, finding that social reading includes substantial reader interaction and emotional engagement. It reports a sizeable corpus of Malaysian-language stories in the dataset.  
-**Evidence type:** Peer-reviewed mixed-methods platform research.  
-**Confidence:** High for the analysed dataset and method; medium for applying its results to the current Malaysian commercial romance market.  
-**Limitations:** Not a current sales study and not limited to Malay romance.
+**Source:** Google Play, NovelPlus: Novel Cinta Melayu  
+**URL:** https://play.google.com/store/apps/details?id=com.mmode.novel  
+**Finding:** The app listing promotes romance, family drama, CEO, forced marriage, love after marriage, infidelity, revenge, family secrets, forbidden love, and chapter updates.  
+**Limit:** Product description is marketing, not an independent preference dataset.
 
-## 4. Reader and market observations
+### E07 — Digital social reading and manuscript acquisition
 
-### 4.1 Audience overlap
+**Source:** Norsyuhada Ahmad Rashidi & Zaiha Ahmad, Quality Journal of Social Sciences and Humanities (2025).  
+**URL:** https://www.qjssh.com/index.php/qjssh/article/view/1344  
+**Finding:** Reads, votes, and comments can act as decentralised validation signals in digital-to-print manuscript discovery.  
+**Limit:** Book-fair content analysis, not all publishers or revenue data.
 
-The 18–29 target is plausible because:
-- The 19–24 segment is identified as active in Malay novel reading in the IYRES report.
-- PNM's e-book statistics indicate substantial participation among young adults, although the age-band data should be checked against the original full report before being quoted precisely.
-- Digital social reading research shows that young readers can interact with fiction through comments and other platform features.
+### E08 — NovelPlus public terms and FAQ
 
-**Engine implication:** Write for adult readers with varied life experiences. Do not automatically write teen dialogue, school settings, or simplistic emotional logic merely because the target includes younger adults.
+**Sources**
+- https://novelplus.cc/terms-of-use/
+- https://m.novelplus.co/help
+- https://novelplus.co/faq/
 
-### 4.2 Romance conventions visible in Malaysia
+**Finding:** Public terms describe a gift programme with a 40% recipient share and 60% platform share, a 1:200 money-to-nCoins ratio, and a worked example of 50,000 nCoins yielding approximately RM150. The Help Centre states a 50,000 nCoin reward redemption threshold and approximate 10-day processing after email request. The FAQ says author exclusive rights remain the author's property when uploading work.
 
-Recurring visible conventions include:
-- Forced or arranged marriage.
-- Love after marriage.
-- CEO / wealthy or powerful male lead.
-- Second-chance romance.
-- Betrayal, infidelity, revenge, and family secrets.
-- Forbidden love and social/family opposition.
-- Religious identity, virtue, family expectations, and moral negotiation.
+**Confidence:** High for what the public pages state.  
+**Limit:** Gift terms are not locked-chapter revenue share. Public FAQ does not replace the author's signed agreement.
 
-These are market signals, not mandatory ingredients. A trope should be selected because it creates the right conflict for the story, not because it appears in a platform description.
+### E09 — Goodreads public reader reviews
 
-### 4.3 Digital reading and serial engagement
+**Sources include**
+- https://goodreads.com/book/show/61256104.Cinta_Terbelah_di_Laut_Merah
+- https://goodreads.com/book/show/54821949
+- https://goodreads.com/book/show/11201235
+- https://www.goodreads.com/en/book/show/44696497-memori-inara
+- https://www.goodreads.com/en/book/show/12544694
+- https://www.goodreads.com/en/book/show/28095641-cik-calla-lily-dan-encik-bos
+- https://goodreads.com/book/show/17382171
+- https://www.goodreads.com/book/show/25399803
 
-The research supports treating reader participation as part of the digital fiction environment. Comments, votes, reads, follows, and chapter updates can create feedback loops.
+**Finding:** An exploratory pilot of 11 publicly surfaced review excerpts across 8 titles includes praise for emotional prose, relatable characters, realistic characterisation, and accessible style, alongside criticism of weak heroine agency, repetitive arguments, pacing, and romanticised abuse.
 
-**Engine implication:** The chapter system should produce:
-- A clear emotional or plot movement per chapter.
-- A satisfying local beat plus a forward question.
-- A meaningful ending rather than an arbitrary cliffhanger every time.
-- Optional author engagement notes that invite discussion without manipulating readers or spoiling the story.
+**Confidence:** High for the existence of these individual reactions; low for prevalence or population-level inference.  
+**Limit:** Small convenience sample; review dates span multiple years; not a 2026 reader survey.
 
-### 4.4 Cultural and religious tension
+### E10 — Author case studies
 
-Malay romance can engage with the relationship between love, family, gender expectations, religious values, adat, and personal agency. Academic work shows that forced-marriage narratives have been a significant convention and a subject of debate.
+**Sources**
+- Claudia Tan interview, BURO Malaysia (22 May 2023): https://www.buro247.my/culture/music/stripped-back-with-claudia.html
+- Sara Aisha interview: https://www.zalora.com.my/blog/lifestyle/temu-bual-penulis-novel-malaysia-sara-aisha/
+- Amanda Rose creator post (2024): https://www.lemon8-app.com/%40_amandaxrose/7352141738711974416
+- Additional interviews listed in AUTHOR_CASE_STUDIES.md.
 
-**Engine implication:** Keep separate fields for:
-- Islamic teaching or legal question.
-- Local adat or customary expectation.
-- Family rule or personal belief.
-- Community judgement or social pressure.
-- The character's own understanding and decision.
+**Finding:** Digital writing can lead to publication and adaptation opportunities; authors use different idea-generation, research, and production methods.  
+**Limit:** Individual public cases are not representative; reads and views are not earnings.
 
-The engine must never treat these as interchangeable. It should flag claims that require qualified religious or legal review.
+## 4. Market and reader observations
 
-## 5. Case studies and what the engine should learn
+### 4.1 Audience
 
-### Case Study A — Wattpad Malay digital romance (Izharuddin, 2021)
+The 18–29 target is plausible as a project audience because public Malaysian reading research identifies young-adult reading activity, and digital social-reading studies document Malay-language fiction engagement. However, there is no robust public evidence here that quantifies the exact commercial Malay romance segment aged 18–29.
 
-**What is documented:** Selected popular Malay-language Wattpad stories use forced marriage and romantic Islamic masculinity as central material; Wattpad also enables reader interaction and vernacular religious discussion.
+**Engine implication:** Write for adult readers with varied life experiences. Do not assume simplistic emotional logic or teen settings solely because the audience includes younger adults.
 
-**What to learn:**
-- Romance can be a space where readers negotiate moral and religious questions, not only consume a love plot.
-- Relationship power, gender expectations, and religious language can carry substantial emotional weight.
-- Comments and reader interaction may reveal interpretations that the author did not anticipate.
+### 4.2 Visible romance conventions
 
-**What not to copy:**
-- Do not assume forced marriage is required for a successful Malay romance.
-- Do not automatically frame coercion, abuse, or lack of consent as proof of love.
-- Do not infer that every reader approves of a trope simply because a story receives attention.
+Across the 30-title exploratory sample and current NovelPlus positioning, visible conventions include:
+- arranged, forced, contract, or secret marriage;
+- love after marriage;
+- CEO / wealthy or powerful male lead;
+- second chance;
+- betrayal, infidelity, revenge, and family secrets;
+- forbidden love and family / social opposition;
+- religious identity, virtue, family expectations, and moral negotiation.
 
-### Case Study B — Ombak Rindu (academic discussion)
+These are discoverability signals, not mandatory ingredients or proven sales rankings.
 
-**What is documented:** Academic writing identifies *Ombak Rindu* as a culturally prominent example of Malay romance built around coercion, marriage, suffering, and later emotional / spiritual transformation.
+### 4.3 Reader response pilot
 
-**What to learn:**
-- A central emotional wound can organise the entire relationship arc.
-- Marriage can function as the starting condition of a story rather than its ending.
-- Moral interpretation and emotional payoff can be major parts of the reader experience.
+The 11-review exploratory pilot suggests:
+- fulfil the character promise made by the synopsis;
+- emotional authenticity and relatable characters matter to individual reviewers;
+- pacing suffers when arguments repeat without changing the situation;
+- familiar tropes can be comforting when execution matches the reader's desired experience;
+- tone should signal whether the book is light comfort romance or heavy emotional drama;
+- readers can object to abuse being minimised or quickly forgiven.
 
-**What to improve in a new engine:**
-- Give the heroine meaningful choices and a life beyond the romantic lead.
-- Make accountability and change observable.
-- Do not use forgiveness as an obligation imposed on a harmed character.
-- Ensure the resolution follows from changed behaviour, not merely a dramatic confession.
+The sample is too small to say how common each response is.
 
-### Case Study C — NovelPlus current positioning
+### 4.4 Digital reading and serial engagement
 
-**What is documented:** The platform explicitly presents familiar romance/drama tropes and a mobile-first, chapter-unlock reading experience.
+Academic and platform evidence supports treating comments, votes, follows, and updates as part of the digital fiction environment. These metrics can support feedback and discovery, but are not equivalent to sales or income.
 
-**What to learn:**
-- Familiar trope labels help readers recognise a story's promise.
-- The platform environment rewards clear serial packaging and recurring chapter delivery.
+**Engine implication:** Each chapter should create a meaningful local payoff and a forward-moving question. Not every chapter needs an artificial cliffhanger.
 
-**What not to infer:**
-- Platform marketing does not prove which trope earns the most.
-- The listing does not disclose title-level revenue, completion rates, or paid conversion.
-- Do not optimise story quality solely for app-store keywords.
+### 4.5 Cultural and religious tension
 
-### Case Study D — Digital social reading and print acquisition (2025)
+Malay romance may explore love, family, gender expectations, religious values, adat, and personal agency. Academic work shows that forced-marriage narratives have been prominent and critically examined.
 
-**What is documented:** A study of Malay-language titles presented at KLIBF 2025 and SIBF reports that digital engagement metrics can influence publisher interest and that romance is among genres appearing in digital-to-print pathways.
+**Engine implication:** Keep separate fields for religious principles, law, local adat, family rules, community stigma, and the character's own understanding. Flag plot-critical claims for credible research and qualified review.
 
-**What to learn:**
-- Reader engagement can become evidence of an audience when approaching publishers.
-- A serial release can serve as a feedback and discovery environment.
+## 5. Author case-study synthesis
 
-**What to validate separately:**
-- Whether the specific target platform shares meaningful analytics with authors.
-- Whether reads convert to paid unlocks or print purchases.
-- What engagement threshold, if any, publishers actually use.
+The public cases show:
+1. Digital-to-print is one possible route, not a guaranteed career path.
+2. Research and observation can generate premise ideas.
+3. Production schedules differ widely.
+4. Emotional authenticity requires more than repeated suffering.
+5. Rights and adaptation terms matter.
+6. Audience reach is not author income.
+7. A sustainable writing workflow should be designed around the author's capacity, not copied from a single successful author.
 
-## 6. Initial strategic recommendations
+See AUTHOR_CASE_STUDIES.md for individual case evidence and limitations.
 
-These are **working hypotheses**, not final story rules.
+## 6. Commercial interpretation
 
-1. Use a recognisable romance promise with one distinctive emotional or moral dilemma.
-2. Give both leads independent goals, agency, and meaningful consequences.
-3. Treat taboo / forbidden actions as the beginning of a layered conflict, not a shortcut to villainising the heroine.
-4. Build romantic progression through changed choices, trust, boundaries, and earned vulnerability.
-5. Use family and community as believable social systems with varied viewpoints, not a single chorus of judgement.
-6. Design chapter endings around emotional consequence, new information, a difficult choice, or an unresolved question.
-7. Track reader response qualitatively; do not treat raw views as proof of commercial success.
-8. Avoid a fixed happy-ending mandate until the author selects the intended romance promise and publishing category.
+NovelPlus is a candidate platform. Current public documentation is clearer about the gift mechanism than locked-chapter author revenue. The project should not choose a platform or forecast income until actual programme and contract terms are available.
 
-## 7. Research gaps and next investigation
+See PLATFORM_MONETIZATION.md for the distinction between public gift terms, FAQ statements, and unresolved private contract clauses.
 
-Before M1 can be marked complete, the engine needs a deeper, repeatable title-level study:
+## 7. Provisional engine implications
 
-- Sample at least 30 Malay romance titles across two or more platforms.
-- Record title, author, platform, publication status, visible reads/ratings/reviews, synopsis, tags, update pattern, and access date.
-- Sample at least 300 reader reviews/comments where publicly accessible, while respecting platform terms and privacy.
-- Code reader reactions by emotional response: chemistry, frustration, empathy, anger, satisfaction, pacing, character agency, cultural plausibility, and ending.
-- Study at least 5 author case studies/interviews with transparent details about platform, release schedule, readership, and monetisation where available.
-- Separate free reads, paid unlocks, subscriptions, print sales, and other revenue; never combine them without explanation.
-- Re-check current platform policies, monetisation terms, and content rules before choosing a launch platform.
+1. Use familiar tropes as entry points, not as a formula.
+2. Give each lead an independent goal.
+3. Make the heroine's choices materially change the plot.
+4. Ensure the male lead's transformation is earned and observable.
+5. Tie romance to an external problem with escalating consequences.
+6. Avoid repetitive misunderstandings and arguments that do not change the story state.
+7. Match the synopsis promise to the heroine's actual behaviour.
+8. Keep religious, legal, customary, family, and social claims distinct.
+9. Treat platform metrics as signals, not income.
+10. Research a specific premise before presenting it as culturally, legally, or religiously accurate.
 
-## 8. M1 provisional decisions
+## 8. Research limitations and next validation opportunities
 
-| Decision area | Provisional position | Confidence |
-|---|---|---|
-| Reader target | 18–29 | Author-defined |
-| Core genre | Malay romance | Author-defined |
-| Platform environment | Digital serial fiction is a relevant route to investigate | Medium |
-| Familiar trope pool | Forced/arranged marriage, post-marriage love, CEO/power imbalance, second chance, betrayal, family secrets, forbidden love | Medium as visible platform conventions |
-| Emotional core | Agency, trust, consequence, longing, moral conflict, transformation | Hypothesis to test |
-| Chapter experience | Local emotional payoff + forward momentum | Hypothesis to test |
-| Commercial viability | Not established by this report | Unknown |
+- The 30-title sample is purposive, not random.
+- The 11-review pilot is small and non-representative.
+- No representative survey of the 18–29 target group was conducted.
+- Public author interviews and creator posts are not direct interviews commissioned for NTCR.
+- No signed author contract was obtained.
+- No locked-chapter revenue share, paid conversion rate, or typical author income is established.
 
-## 9. M1 acceptance checklist
+A later validation phase may expand the reader review sample to 50–100 accessible reviews, conduct permission-based author interviews, and request current written contract information from platforms.
 
-- [x] Research objective and scope defined.
-- [x] Official, academic, platform, and case-study evidence collected.
-- [x] Evidence limitations documented.
-- [x] Initial market observations and writing implications recorded.
-- [x] Research gaps and next-stage sampling protocol defined.
-- [ ] Title-level sample of 30 titles completed.
-- [ ] Reader-review sample coded.
-- [ ] Five author case studies/interviews completed.
-- [ ] Current platform monetisation comparison completed.
-- [ ] Author approves the market strategy.
+## 9. Current M1 status
 
-**Milestone result:** INITIAL RESEARCH BASELINE — NOT COMPLETE.
-
-No genre sub-trope, plot formula, character, or story premise is locked by M1.
+**Research package ready for author decision.** M1 remains pending explicit author approval of the market strategy and acceptance of the evidence limitations. No story premise, trope formula, platform choice, or income forecast is locked by this report.
