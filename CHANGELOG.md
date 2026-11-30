@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.19.0] — M12 Adaptive Change Management Engine foundation
+- Added controlled change-request intake, classification, evidence/research gate, and impact analysis.
+- Added dependency and downstream-impact matrix spanning M0–M11, canon, chapters, QC, and publishing.
+- Added explicit proposal / author-approval / implementation / regression / revalidation lifecycle.
+- Added immutable baseline, decision, version, rollback, and supersession records.
+- Added conflict handling, scope control, emergency containment, and partial-approval rules.
+- Added provisional Janji Yang Tidak Jadi application without approving any new story canon.
+- Added acceptance checklist and 40-test suite.
+- M12 remains ACTIVE pending end-to-end validation on a real author-approved change request.
+- Changes limited to engine-foundation; main untouched.
+
 ## [0.18.0] — M11 Publishing & Improvement Engine foundation
 - Added platform-selection and rights due-diligence framework; no publishing destination selected.
 - Added publishing readiness gate, release lifecycle, metadata packet, and archive protocol.
