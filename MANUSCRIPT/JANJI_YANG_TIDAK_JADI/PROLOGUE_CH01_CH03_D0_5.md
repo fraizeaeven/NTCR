@@ -14,7 +14,7 @@
 - Exact ages, child age, overseas country, legal marriage mechanism, custody / guardianship status and financial figures remain OPEN.
 - FL and ML's personality / POV matrix is author-approved as writing direction; complete character dossiers and unresolved facts remain open.
 - The opening is now a Prologue: FL receives ML's marriage-arrangement proposal. The overseas reunion is not used as the opening; the eventual ending remains to be drafted in its proper place.
-- The story's existing plot and relationship directions are unchanged.
+- The core story direction remains unchanged; a new supporting-character tension is introduced under DEC-027.
 
 ---
 
@@ -134,7 +134,7 @@ Dan kalau aku baca sampai habis, adakah aku masih boleh anggap ini sekadar satu 
 **POV:** First person — FL for the full chapter  
 **Timeline:** Beberapa jam sebelum pertemuan dan proposal; hari yang sama  
 **Location:** hotel kucing FL; exact address OPEN  
-**Status:** D0.6 — WORKING PROSE
+**Status:** D0.7 — WORKING PROSE
 
 Pukul sebelas pagi, aku dah check jadual tempahan tiga kali.
 
@@ -520,11 +520,7 @@ Pintu tertutup. Aku dengar bunyi langkahnya menjauh sebelum rumah kembali senyap
 
 Izzati pengasuh tetap Maya. Aku ambil dia secara bulanan supaya rutin Maya terjaga ketika aku bekerja—makan, homework, dan perkara-perkara kecil yang tak patut terlepas pandang hanya kerana aku tak ada di rumah. Setakat ini, dia buat kerja dengan baik. Itu yang penting.
 
-Maya, anak saudara aku, duduk atas sofa.
-
-“Dah balik?”
-
-“Dah.”
+Maya pandang aku sebaik pintu tertutup.
 
 “Lambat.”
 
