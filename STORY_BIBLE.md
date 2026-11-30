@@ -84,3 +84,8 @@ For every new author decision:
 5. If it changes an approved canon item, follow M12; do not overwrite history.
 6. Run the relevant checks in STORY_CANON_SYSTEM_TESTS.md.
 7. Never infer approval from silence, a request to continue, or approval of an adjacent proposal.
+
+
+## 7. Proposed central-character naming and dialogue profile
+
+The current M3 proposal uses Alya Nadhirah binti Azlan (FL; Alya), Irfan Hakimi bin Zulkifli (ML; Irfan), and Maya Qistina binti Faris (niece; Maya). The everyday staff address for FL is “Kak Alya”, not “Boss”. These names, patronymic elements, forms of address and dialogue voices are PROPOSED / NON-CANON pending explicit author approval. See `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_CHARACTER_NAMING_AND_DIALOGUE_VOICE_PROFILE_V1.md`. Maya's age remains OPEN.
