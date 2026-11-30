@@ -73,3 +73,10 @@
 - M11 remains ACTIVE. No platform selected, no manuscript published, no chapter prose authorised.
 
 All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
+
+## [0.23.0] — Cat-Only Hotel and Grooming Scope
+- Narrowed FL's business from a broad pet hotel / grooming operation to a cat-only hotel and cat-grooming business, following the author's direction.
+- Updated the canon register, decision log, open questions, Story Bible, Story Memory, character register, M2–M7 applications and D0.3 Prologue–Chapters 1–3 draft where affected.
+- Removed the dog-grooming/boarding example from Chapter 1; other species are not part of FL's business.
+- Left capacity, exact services, staffing, premises, customer profile, finances and underperformance causes OPEN; no veterinary qualification or veterinary service has been implied.
+- No marriage, family, relationship or other story direction changed.
