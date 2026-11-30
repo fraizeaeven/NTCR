@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.15.0] — M8 Malay Writing Style Engine foundation
+- Added manuscript style constitution, character voice bible, dialogue/register matrix, and prose/emotion guide.
+- Added style calibration worksheet with explicit author-approval gate.
+- Added provisional Janji Yang Tidak Jadi style application without inventing character voices or drafting prose.
+- Added research log on Malay fiction POV, Malaysian code-switching, speech/thought presentation, and DBP editorial conventions.
+- Added acceptance checklist and 26-test suite covering POV, voice, register, naturalness, canon safety, and style drift.
+- M8 remains ACTIVE pending author decisions and calibration. No chapter prose authorised.
+- Changes limited to engine-foundation; main untouched.
+
 ## [0.14.0] — M7 Chapter Planning Engine foundation
 - Added reusable chapter-planning framework converting M6 architecture into chapter and scene plans.
 - Added chapter blueprint, scene card, and chapter grid templates.
