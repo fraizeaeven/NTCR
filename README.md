@@ -28,6 +28,7 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 - M2 — Premise & Story Foundation
 - M3 — Character Psychology Engine
 - M4 — Malay Romance & Cultural Engine
+- M4 — Malay Romance & Cultural Engine
 - M5 — Romance Progression Engine
 - M6 — Eight-Stage Story Architecture
 - M7 — Chapter Planning Engine
@@ -59,3 +60,10 @@ Active development branch: `engine-foundation`.
 - ML learned the approach from a mentor during his student years. The recommended mentor is a hands-on turnaround specialist with investor experience (C + B).
 - Detailed proposal: `MILESTONES/M02_PREMISE_STORY_FOUNDATION/ML_CAREER_MENTOR_BLUEPRINT_V0.md`.
 - All new story details remain PROPOSED / NON-CANON; M2 remains active. No chapters are authorised.
+
+## M4 status (30 November 2026)
+
+- M4 Malay Romance & Cultural Engine foundation drafted on `engine-foundation`.
+- Negeri Sembilan selected by the author as the working jurisdiction for `Janji Yang Tidak Jadi`; town / locality / luak remains OPEN.
+- Initial research identifies Enakmen Undang-Undang Keluarga Islam (Negeri Sembilan) 2003 and official cultural sources; current amendments and plot-critical legal mechanisms remain to be verified.
+- M4 story application is PROPOSED / NON-CANON. M2 and M3 remain active; no chapter drafting is authorised.
