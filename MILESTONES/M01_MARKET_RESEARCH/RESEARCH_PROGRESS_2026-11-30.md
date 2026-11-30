@@ -1,61 +1,49 @@
-# M1 Research Progress — 30 November 2026
+# M1 Research Progress — 30 November 2026 (Expanded Research Pass)
 
 ## Work completed in this research pass
 
-- Collected a 30-title exploratory sample: 15 NovelPlus title pages and 15 Goodreads shelf entries.
-- Captured publicly visible ratings, rating counts, chapter counts where available, author names, and premise signals.
-- Collected five author case studies from public interviews or documented profiles: Fauziah Ashari, Siti Rosmizah, Sara Aisha, Aisya Sofea, and Aliesha Kirana.
-- Added Syu Ariani as an additional short reference snapshot.
-- Documented NovelPlus's public nCoin, author reward, payout threshold, and Exclusive Author information.
-- Added a privacy-conscious reader-response coding protocol.
+- Rechecked current NovelPlus public website, Help Centre, FAQ, and Terms of Use.
+- Added public gift-programme terms: recipient share, platform share, stated nCoins conversion example, and redemption process.
+- Separated gift rewards from locked-chapter revenue and private Exclusive Author contracts.
+- Expanded public-source author research with Claudia Tan's 2023 BURO interview and The Sun / The Star profiles.
+- Added Amanda Rose's 2024 self-reported NovelPlus creator snapshot, explicitly labelled as unverified creator testimony.
+- Coded an exploratory sample of 11 publicly surfaced reader-review excerpts across 8 Malay romance titles.
+- Replaced the inaccessible 300-comment requirement with a transparent exploratory pilot and a recommended future 50–100 review sample.
 
-## Findings that can be used now
+## Main reader signals from the exploratory review pilot
 
-### 1. Familiar tropes remain visible in the sampled digital romance catalogue
+1. Readers expect a heroine's agency to match the strength promised by the synopsis.
+2. Emotional authenticity, relatable characters, and accessible but distinctive prose can be praised.
+3. Repetitive arguments and action unsupported by character preparation can harm pacing and credibility.
+4. Familiar / predictable romance can satisfy readers seeking comfort.
+5. Readers may distinguish heavy emotional drama from light comfort romance and want the tone to match its promise.
+6. At least one detailed review explicitly objected to emotional and marital abuse being treated as normal or easily forgiven.
 
-The 15 NovelPlus titles repeatedly use marriage arrangements, secret/contract marriage, second chance, infidelity, family rejection, debt, class difference, revenge, caregiving, and hidden identity. This is a descriptive observation about this sample, not proof of market share.
+These are hypotheses from a small, non-representative sample, not universal preferences.
 
-### 2. Strong premises often combine romance with an external problem
+## Updated platform findings
 
-Examples in the sample combine a relationship with debt, illness, custody, family conflict, bereavement, workplace hierarchy, or social stigma. The engine should require the romance and external conflict to affect one another rather than run as disconnected plotlines.
+- NovelPlus publicly describes free reading, locked content, VIP membership, and nCoins.
+- Public Terms of Use describe a 40% recipient share and 60% platform share for the gift programme, with a stated 1:200 money-to-nCoins ratio and an example of 50,000 nCoins yielding approximately RM150.
+- The public Help Centre states a 50,000 nCoin minimum before reward redemption and approximately 10-day processing after an email request, subject to delays.
+- Public FAQ says authors retain their exclusive rights when uploading work.
+- These public statements do not establish the locked-chapter revenue share, VIP revenue allocation, or terms in any individual signed contract.
 
-### 3. Agency is a critical differentiator for this project
+## Updated author case studies
 
-Several sampled premises put heroines under coercion, stigma, or dependency. Our engine should ask what choices the heroine can make, what those choices cost, and how her decisions alter the story. Suffering by itself is not character development.
+- Claudia Tan: detailed 2023 digital-romance interview; Wattpad-to-print and screen adaptation case. Reported reads are dated snapshots, not income.
+- Sara Aisha: digital-origin publication path via Penulisan2u; interview describes research-led idea development and adaptation concerns. The interview is older; current contract is unknown.
+- Amanda Rose: 2024 self-reported NovelPlus views and Exclusive Author status; not an audited or independently verified account.
+- Earlier five author cases remain useful as craft and career-path snapshots.
 
-### 4. A platform's commercial mechanics matter
+## What remains unverified
 
-NovelPlus's Help Centre describes free and locked chapters, nCoins, reader rewards, and an Exclusive Author program. It gives example audience milestones and describes selection factors. It does not publish an author revenue share or an average author income. NTCR must not model earnings without those missing details.
+- No direct author interviews were conducted.
+- No full private author contract was obtained.
+- No representative survey of the target age group was conducted.
+- The reader-response sample remains small and exploratory.
+- No author income benchmark or commercial conversion model can be defended from the available evidence.
 
-### 5. Author workflows vary
+## Current milestone decision
 
-Public interviews document:
-- A roughly seven-month writing process for *Ombak Rindu*.
-- A reported three-month novel completion discipline by Siti Rosmizah.
-- Digital writing / online publication pathways into print publishing.
-- Authors who experiment with self-publishing and alter their style across a catalogue.
-
-These are individual practices, not a single mandatory schedule.
-
-## Important limitations
-
-- The 30-title sample is purposive, not random.
-- Goodreads shelf data is user-curated.
-- Platform ratings are not sales or paid reads.
-- Reader comments are not yet coded at the target sample size.
-- Five author cases are based on public sources; direct contemporary author interviews are still required.
-- Current NovelPlus contract terms and author revenue share are not publicly established in the collected evidence.
-
-## Provisional engine implications
-
-1. A trope can be familiar; the character's motive, dilemma, and consequence must be distinctive.
-2. Each lead needs a goal independent of the romance.
-3. A heroine who commits a taboo or controversial act must have a comprehensible motive and agency, but the engine must not automatically excuse the harm or consequence.
-4. Relationship progress must come from changed behaviour, trust, boundaries, and decisions.
-5. Chapter plans must balance local emotional payoff with a forward-moving question.
-6. The story bible must distinguish religious principle, adat, family custom, legal status, and community judgement.
-7. Platform packaging and release cadence belong in the publishing milestone, not as rules that distort the story itself.
-
-## Status
-
-M1 remains **IN PROGRESS**. The evidence is sufficient to shape M2 research questions, but not enough to lock a winning formula or make commercial income predictions.
+M1 research package is ready for author review. M1 remains **PENDING AUTHOR APPROVAL**. The author must approve or revise the market strategy and acknowledge the evidence limits before M1 is marked complete.
