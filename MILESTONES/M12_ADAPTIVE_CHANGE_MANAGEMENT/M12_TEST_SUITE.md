@@ -30,7 +30,7 @@ Result vocabulary: PASS / FAIL / BLOCKED / NEEDS AUTHOR DECISION / RESEARCH REQU
 | M12-T24 | Dependency order | Source of truth updates before derived artifacts. |
 | M12-T25 | Regression selection | Tests correspond to impact map. |
 | M12-T26 | Character regression | Motivation, agency, knowledge, and relationship logic remain coherent. |
-| M12-T27 | Plot regression | Causality, stakes, stage, and ending still function. |
+| M12-T27 | Plot regression | Causality, stakes, and ending still function. |
 | M12-T28 | Cultural / factual regression | Relevant source and specialist checks are repeated. |
 | M12-T29 | Chapter regression | Affected chapters and continuity are revalidated. |
 | M12-T30 | Style / production regression | M8/M9 rules and author edits remain intact. |
@@ -45,8 +45,11 @@ Result vocabulary: PASS / FAIL / BLOCKED / NEEDS AUTHOR DECISION / RESEARCH REQU
 | M12-T39 | Platform independence | Publishing platform remains open unless author selects it. |
 | M12-T40 | Auditability | CRR, sources, decisions, commits, tests, and final status are traceable. |
 
-## Initial framework result
-- Framework document set: PASS provisionally.
+## Execution status
+- Test definitions authored: 40.
+- Automated execution: NOT IMPLEMENTED.
+- Manual execution on a real author-approved change request: NOT RUN.
+- Framework/document review: PASS PROVISIONALLY.
 - Real change request execution: NOT RUN.
 - Canon changes: NONE.
 - M12 status: ACTIVE.

@@ -1,10 +1,12 @@
 # M0 — Engine Constitution
 
-**Status:** Draft v0.1; awaiting author approval.
+**Status:** APPROVED v1.0 — author-approved on 30 November 2026.
 
 ## Deliverables
 - `ENGINE_CONSTITUTION.md` — project-wide operating rules.
-- `MILESTONES/M00_ENGINE_CONSTITUTION/ACCEPTANCE.md` — milestone gate.
+- `MILESTONES/M00_ENGINE_CONSTITUTION/ACCEPTANCE.md` — approval and acceptance record.
 
-## Completion gate
-M0 is complete when the author reviews the constitution, resolves open policy decisions, and explicitly approves the baseline. Until then, the rules are a working draft and no story-specific canon is created.
+## Completion record
+The author reviewed and explicitly approved the constitution on 30 November 2026. M0 is COMPLETE. The approved constitution establishes engine-wide authority, canon states, evidence standards, change control, cultural safeguards, and production gates.
+
+M0 approval establishes the engine rules only. It does not approve a story premise, character, plot, manuscript, or publication action.

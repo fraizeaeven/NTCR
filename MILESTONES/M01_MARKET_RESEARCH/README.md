@@ -10,8 +10,8 @@
 5. `PLATFORM_MONETIZATION.md` — refreshed NovelPlus public monetisation, rights, and contract evidence boundaries.
 6. `READER_RESPONSE_CODING.md` — coding protocol and 11-review exploratory pilot across 8 titles.
 7. `RESEARCH_LOG_TEMPLATE.md` — reusable source collection format.
-8. `DECISION_MEMO.md` — proposed market strategy requiring author approval.
-9. `ACCEPTANCE.md` — milestone gates and evidence limitations.
+8. `DECISION_MEMO.md` — market strategy approved by the author on 30 November 2026.
+9. `ACCEPTANCE.md` — milestone approval record and evidence limitations.
 
 ## Research workflow
 1. Define the research question before searching.
@@ -24,13 +24,11 @@
 8. Present findings and limitations for author approval.
 
 ## Current findings
-
 - Familiar marriage-centred romance, family pressure, betrayal, second chances, class and power differences, and taboo/social stigma recur in the exploratory title sample.
 - Reader review excerpts highlight emotional authenticity, accessible language, heroine agency, pacing, and the danger of minimising abuse.
 - NovelPlus publicly documents free/locked reading, nCoin gifts, reward redemption, and a public FAQ statement about author rights. The public gift share is not the same as locked-chapter revenue share.
 - Digital-origin author case studies show multiple routes to publication and audience discovery, but not a guaranteed path or typical income.
 - Public reads, ratings, and followers are discovery signals, not proof of paid conversion or author earnings.
 
-## Completion gate
-
-M1 research deliverables are ready for author review. M1 becomes COMPLETE only after the author approves or revises the market strategy and acknowledges the evidence limitations recorded in `ACCEPTANCE.md`.
+## Completion record
+The author explicitly approved the M1 Decision Memo on 30 November 2026 and accepted the evidence limitations recorded in `ACCEPTANCE.md`. M1 is COMPLETE. This approval establishes the market-strategy foundation for M2; it does not approve a story premise or select a publishing / monetisation platform.

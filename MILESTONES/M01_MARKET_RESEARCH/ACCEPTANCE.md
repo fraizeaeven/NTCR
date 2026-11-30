@@ -16,19 +16,10 @@
 | M1-10 | Market strategy approved by author | PASS | Author approved the M1 Decision Memo on 30 November 2026 |
 
 ## Important evidence boundaries
-
-- The original 300-review target has been replaced with a transparent exploratory pilot because a large share of platform comments are not openly accessible. A larger 50–100 review sample is recommended if a later research phase obtains sufficient access.
+- The original 300-review target was replaced with a transparent exploratory pilot because a large share of platform comments are not openly accessible. A larger 50–100 review sample is recommended if a later research phase obtains sufficient access.
 - Direct interviews with authors were not conducted. Public interviews and creator statements are used and labelled as such.
 - Public platform terms do not reveal all signed author contract terms, locked-chapter revenue share, or typical author earnings.
 - No representative survey of Malaysian romance readers aged 18–29 has been completed.
 
-## Gate decision
-
-The research deliverables are ready for author review. M1 is not COMPLETE until the author explicitly approves, revises, or rejects the proposed market strategy and acknowledges the evidence limitations.
-
-No story premise, trope formula, platform choice, or income forecast is automatically approved by this milestone.
-
-
-## Author approval record
-
-On 30 November 2026, the author explicitly approved the M1 Decision Memo as the market-strategy foundation and accepted the stated evidence limitations. M1 is COMPLETE. The approved strategy is the basis for M2 premise development; this approval does not lock a story premise or select a publishing / monetisation platform.
+## Final gate decision
+M1 is COMPLETE. The author explicitly approved the M1 Decision Memo on 30 November 2026 and accepted the evidence limitations above. The approved strategy informs M2 premise development but does not lock a story premise, trope formula, publishing platform, monetisation route, or income forecast.

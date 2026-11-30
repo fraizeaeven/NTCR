@@ -28,9 +28,15 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 - M9 Chapter Production Engine — ACTIVE
 - M10 Quality Control & Reader Retention — ACTIVE
 - M11 Publishing & Improvement Engine — ACTIVE
-- M12 Adaptive Change Management — ACTIVE (framework foundation; story-change workflow not yet validated)
+- M12 Adaptive Change Management — ACTIVE (framework foundation; real change workflow not yet validated)
 
 Active branch: engine-foundation. Main is untouched.
+
+## Audit
+- [ENGINE_AUDIT_M0_M12_2026-11-30.md](ENGINE_AUDIT_M0_M12_2026-11-30.md) — full documentation, dependency, status, and test-readiness audit.
+- M0/M1 status contradictions corrected in the audit commit.
+- Open priority: create the approved Story Bible, canon register, character register, open-question register, and author decision log before premise approval.
+- Test suites are currently manual specifications; execution records and an automated harness are not yet present.
 
 ## Janji Yang Tidak Jadi — current working directions
 - FL's family is lower M40; FL is 4–5 years younger than ML. Exact ages remain open.
