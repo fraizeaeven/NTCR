@@ -85,3 +85,25 @@ This approval does not approve the full story premise, all chapter beats, any un
 - Character canon: no changes.
 - M2–M8 completion state: unchanged.
 - Main branch: untouched.
+
+
+## Additional author-authorised scope — Chapters 4–6
+
+**Author instruction date:** 1 December 2026  
+**Scope:** Continue the working manuscript with Chapters 4, 5 and 6 after the Prologue + Chapters 1–3 draft.
+
+### Additional style instruction
+
+The author clarified that narrative prose and internal monologue must use the same character-specific voice as dialogue. First-person POV remains the active direction for FL and ML for the current drafting phase. Each chapter / scene has one clear narrator; no third-person omniscient access or unmarked POV switching.
+
+### Execution record
+
+- Drafted Chapter 4 in Alya first-person POV.
+- Drafted Chapter 5 in Irfan first-person POV.
+- Drafted Chapter 6 in Alya first-person POV.
+- Added the narration / monologue voice-consistency rule to the Author Voice Guide.
+- New working manuscript: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D0_8.md`.
+- Status: D0.8 — AUTHOR REVIEW REQUIRED — NOT CANON.
+- No new canon decisions made. Marriage terms, allowance amount and structure, business investment, Maya's legal/care status, exact ages, and Nadia / Izzati future actions remain open.
+- Research was not required for these bounded negotiation scenes because no specific legal, religious, cultural or financial mechanism was asserted. Research remains a gate before any formal arrangement, ceremony, legal status, or binding terms are drafted.
+
