@@ -232,3 +232,17 @@ The author explicitly instructed: “done review, approve to canon, start write�
 Draft Chapters 7–9 using RRD. Begin with the immediate emotional and practical aftermath of the second meeting; maintain first-person POV, the approved conversational voice, emotional movement, show-don't-tell, one memorable micro-action per chapter, FL agency, cat-only business continuity and Maya's Darjah 2 characterisation. Avoid inventing exact business finances, legal/religious mechanisms, custody status, family pressure, or any unresolved biographical detail. Research only when a chapter materially depends on an external factual claim.
 
 **Draft status for Chapters 7–9:** PROVISIONAL WORKING PROSE — NOT CANON pending author review.
+
+
+### DEC-029 execution — Chapters 7–9 drafted
+
+**Date:** 1 December 2026  
+**Draft:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md`  
+**Status:** PROVISIONAL WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON
+
+- **Chapter 7 — “Yang Tertinggal Selepas Perbualan” (Alya POV):** Immediate aftermath of the second meeting; Alya keeps business evaluation and marriage proposal physically and conceptually separate; she does not decide.
+- **Chapter 8 — “Perkara Yang Aku Boleh Urus” (Irfan POV):** Domestic scene with Maya and Izzati; Irfan's practical care is shown without turning Maya into a romance device or assigning Izzati new plot behaviour.
+- **Chapter 9 — “Bukan Semua Benda Perlu Disentuh” (Alya POV):** Separate business walkthrough at the cat hotel; Irfan follows Alya's lead around a nervous cat and explicitly avoids pressing her for a marriage decision.
+- Every chapter contains one distinct micro-action and a scene-based ending hook consistent with the approved voice guide.
+- No new legal, religious, custody, adat, financial or technical pet-care claims were introduced; no new investment, allowance agreement, marriage acceptance or family-history fact was created.
+- The draft uses only the next bounded scope authorised by DEC-029. New prose remains provisional pending author review.
