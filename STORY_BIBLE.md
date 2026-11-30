@@ -88,4 +88,4 @@ For every new author decision:
 
 ## 7. Approved central-character naming and dialogue profile
 
-The author approved Alya Nadhirah binti Azlan (Alya), Irfan Hakimi bin Zulkifli (Irfan), and Maya Qistina binti Faris (Maya), the staff address “Kak Alya”, and all three dialogue-voice profiles on 30 November 2026 (DEC-026). These are APPROVED CANON only within the naming-and-voice scope. Maya's age, full dossiers and other unresolved details remain OPEN. See `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_CHARACTER_NAMING_AND_DIALOGUE_VOICE_PROFILE_V1.md`.
+The author approved Alya Nadhirah binti Azlan (Alya), Irfan Hakimi bin Zulkifli (Irfan), and Maya Qistina binti Faris (Maya), the staff address “Kak Alya”, and all three dialogue-voice profiles on 30 November 2026 (DEC-026). Other address-matrix suggestions remain provisional. These are APPROVED CANON only within the naming-and-voice scope. Maya's age, full dossiers and other unresolved details remain OPEN. See `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_CHARACTER_NAMING_AND_DIALOGUE_VOICE_PROFILE_V1.md`.
