@@ -1,27 +1,31 @@
-# M4 Research Log — Negeri Sembilan
+# M4 Research Log — Negeri Sembilan / Rembau
 
-Status: initial source scan; not a legal opinion or complete cultural dossier. Locality / luak: OPEN. Last reviewed: 30 November 2026.
+Status: initial source scan; not a legal opinion or complete customary genealogy dossier. Negeri Sembilan is the working jurisdiction; Rembau is the author-selected maternal-family origin to research. Last reviewed: 30 November 2026.
 
-| ID | Question / finding | Evidence | Limits / story use |
+| ID | Finding | Evidence | Limits / story use |
 |---|---|---|---|
-| NS-M4-001 | JKSM library Gazette copy identifies Enakmen Undang-Undang Keluarga Islam (Negeri Sembilan) 2003, Enakmen No. 11 Tahun 2003; assent 28 Feb 2004; commencement 1 Mar 2004. | VERIFIED — PRIMARY HISTORICAL TEXT | High for copy's text and dates; not proof of latest consolidated law. Starting point for family-law research. |
-| NS-M4-002 | Index covers marriage ss. 7–24; registration ss. 25–34; dissolution ss. 45–59; maintenance ss. 60–81; hadhanah ss. 82–88; guardianship ss. 89–105. | VERIFIED — PRIMARY HISTORICAL TEXT | Index only; full current provisions and amendments must be checked. |
-| NS-M4-003 | State portal describes Adat Perpatih and matrilineal roots; customary authority describes variation among luak and areas with other systems. | OFFICIAL CULTURAL SOURCES | Strong basis to avoid blanket assumptions; specific practice requires locality and family research. |
-| NS-M4-004 | JKSNS FAQ explains hadhanah but cites Act 303 in its answer. | OFFICIAL GUIDANCE — SCOPE CAUTION | Orientation only; do not copy its section numbering as Negeri Sembilan law without checking state enactment. |
-| NS-M4-005 | JKSNS Punca Kuasa lists the Negeri Sembilan Islamic Family Law Enactment among legal sources for Syariah Court matters. | OFFICIAL AGENCY SOURCE | Confirms relevant state framework; not a substitute for full provisions. |
+| NS-M4-001 | JKSM library Gazette copy identifies Enakmen Undang-Undang Keluarga Islam (Negeri Sembilan) 2003, Enakmen No. 11 Tahun 2003; assent 28 Feb 2004; commencement 1 Mar 2004. | VERIFIED — PRIMARY HISTORICAL TEXT | Not proof of latest consolidated law. |
+| NS-M4-002 | Index covers marriage, registration, dissolution, maintenance, hadhanah, and guardianship. | VERIFIED — PRIMARY HISTORICAL TEXT | Current provisions and amendments must be checked. |
+| NS-M4-003 | Negeri Sembilan official portal describes Adat Perpatih's matrilineal foundation. | VERIFIED — OFFICIAL STATE CULTURAL SOURCE | Does not prove a particular family's suku. |
+| NS-M4-004 | Rembau District and Land Office describes Adat Perpatih and customary domains including family, marriage, leadership, and inheritance. | VERIFIED — OFFICIAL DISTRICT SOURCE | Broad explainer, not a genealogy or ruling. |
+| NS-M4-005 | Majlis Dato Lembaga Adat Sungei Ujong states not all luak practise Adat Perpatih and identifies Rembau among the areas where it is practised. | VERIFIED — CUSTOMARY AUTHORITY SOURCE | Exact lineage and current practice still require local confirmation. |
+| NS-M4-006 | Specialist cultural portal describes suku as maternal descent and notes variation among luak. | SECONDARY / SPECIALIST CULTURAL REFERENCE | Verify a specific family line with relevant Rembau customary authority. |
+| NS-M4-007 | JKSNS FAQ explains hadhanah but cites Act 303 in its answer. | OFFICIAL GUIDANCE — SCOPE CAUTION | Do not copy its section numbering as Negeri Sembilan law without checking. |
 
 ## Source register
-1. JKSM Library, Gazette PDF — Enakmen Undang-Undang Keluarga Islam (Negeri Sembilan) 2003: https://library.jksm.gov.my/cgi-bin/koha/opac-retrieve-file.pl?id=cfd25a31c8258a9049691fb0e3a70440
-2. JKSNS, Punca Kuasa: https://jksns.ns.gov.my/organization/profil-korporat/punca-kuasa/
-3. JKSNS, Soalan Lazim — Hadhanah: https://jksns.ns.gov.my/soalan-lazim/
-4. Portal Rasmi Kerajaan Negeri Sembilan, Adat Perpatih: https://www.ns.gov.my/kerajaan/info-negeri/adat-perpatih
-5. Majlis Dato Lembaga Adat Sungei Ujong, Tidak Semua Luak Amal Adat Perpatih: https://majlisdatolsu.gov.my/tidak-semua-luak-amal-adat-perpatih-di-negeri-sembilan/
+1. JKSM Library Gazette PDF: https://library.jksm.gov.my/cgi-bin/koha/opac-retrieve-file.pl?id=cfd25a31c8258a9049691fb0e3a70440
+2. JKSNS Punca Kuasa: https://jksns.ns.gov.my/organization/profil-korporat/punca-kuasa/
+3. JKSNS Soalan Lazim: https://jksns.ns.gov.my/soalan-lazim/
+4. Negeri Sembilan official portal, Adat Perpatih: https://www.ns.gov.my/kerajaan/info-negeri/adat-perpatih
+5. Rembau District and Land Office, Adat Perpatih: https://rembau.ns.gov.my/kerajaan/info-negeri/adat-perpatih/
+6. Majlis Dato Lembaga Adat Sungei Ujong: https://majlisdatolsu.gov.my/tidak-semua-luak-amal-adat-perpatih-di-negeri-sembilan/
+7. Adat Perpatih, Luak & Suku: https://adatperpatih.my/luak/
+8. Adat Perpatih, Struktur Adat: https://adatperpatih.my/struktur/
 
 ## Open research tasks
-- Verify latest consolidated / amended Enakmen No. 11 Tahun 2003 from an authoritative state source.
+- Verify latest consolidated / amended Enakmen No. 11 Tahun 2003.
 - Read current provisions on marriage, consent, registration, ta'liq, divorce, hadhanah, guardianship, orphan care, and child travel.
-- Research any legal significance of the private confession / separation promise; no conclusion yet.
-- Research process for confirming / registering late sister's marriage if needed.
-- Determine niece's legal arrangements only after age, surviving relatives, documents, and chronology are known.
-- Select locality before using adat or dialect as plot mechanism.
-- Obtain specialist review before canon approval if legal mechanism remains central.
+- Confirm the maternal line, suku, perut, and present-day practice with appropriate Rembau customary authority.
+- Determine what “follow adat” means in this story: identity, family recognition, participation, ceremony, property, or another mechanism.
+- Determine the child's knowledge, preferences, and relationship with maternal relatives.
+- Obtain specialist review before canon approval if legal or customary status is plot-critical.

@@ -1,43 +1,52 @@
-# Janji Yang Tidak Jadi — M4 Story Application V0
+# Janji Yang Tidak Jadi — M4 Story Application V0.1
 
-Status: PROPOSED / NON-CANON. Jurisdiction: Negeri Sembilan (author-selected). Locality: OPEN.
+Status: PROPOSED / NON-CANON except author-selected working directions. Jurisdiction: Negeri Sembilan. Maternal-family origin for adat research: Rembau (author-selected). Exact locality, suku, and lineage: OPEN / VERIFICATION REQUIRED.
 
-## 1. Working direction versus open facts
-Working direction: Negeri Sembilan; FL lower M40; FL 4–5 years younger than ML; ML's proposed career in corporate strategy / business advisory and turnaround investing; all characters Muslim.
+## 1. Working direction and open facts
+Author-selected directions:
+- Negeri Sembilan is the working jurisdiction.
+- The niece's maternal family is to be developed from an Adat Perpatih lineage originating in Rembau.
+- FL's family is lower M40; FL is 4–5 years younger than ML.
+- ML's proposed career is corporate strategy / business advisory and turnaround investing.
 
-Open: town / luak, exact ages, family lineage / suku / adat participation, marriage mechanism and status, late sister's marriage records, niece's age / relatives / legal documents, migration destination.
+Open:
+- Exact locality, perut, suku, and maternal genealogy.
+- Whether the late sister's family actively practises or participates in adat today.
+- The child's knowledge, preferences, and relationship with maternal relatives.
+- Main residential base and travel pattern between Seremban 2 and Kuala Lumpur.
+- Marriage facts, legal care arrangement, and plot-critical documents.
 
-## 2. FL household — lower M40
-Show the household through monthly commitments, modest savings, unexpected costs, postponed training, depleted savings, and the opportunity cost of care work. Do not equate lower M40 with poor education, manners, intelligence, or ambition. Do not make every sibling selfish. The mother's health needs remain unspecified until researched and selected.
+## 2. Adat Perpatih — story-specific reasoning
+The relevant line is the child's mother's line: she is the daughter of ML's late older sister. The child's caregiver, father's origin, and current address do not establish her maternal suku.
 
-## 3. ML professional circle
-ML is proposed to be unusually successful for his age and known within a high-income business / investment network, not a public celebrity. Show access through private meetings, deal processes, specialist advisers, investor reporting, and credible management teams. He can arrange capital but does not have unlimited personal money. His buy-rebuild-stabilise-exit model is closer to turnaround investing / private equity / entrepreneurship through acquisition than conventional venture capital. He leads and hires specialists; he is not simultaneously the accountant, lawyer, HR lead, and operations expert.
+Official Negeri Sembilan and Rembau district sources describe Adat Perpatih's matrilineal basis and its customary domains. These support Rembau as a plausible research anchor, but do not establish the fictional family's actual membership or suku.
 
-## 4. Contract marriage — legal realism gate
-The private agreement is a dramatic promise, not a temporary akad. Do not claim that it automatically ends the marriage, that moving abroad cancels Malaysian obligations, or that the confession clause is a legally effective ta'liq without specialist review.
+Keep these separate:
+1. Maternal descent / suku identity: if the late sister is established as belonging to a specific Rembau maternal line, the niece's descent can be researched through that line.
+2. Active adat participation: descent does not mean the child must perform every custom, attend every event, or hold a particular role. Participation depends on family practice, circumstances, and local context.
+3. Customary authority: do not assign a Buapak, Lembaga, or other role without verifying the exact lineage and local structure.
+4. Inheritance / tanah adat: do not infer a land entitlement. This requires exact suku, property status, documents, and specialist review.
+5. Modern residence: living in Seremban 2, Kuala Lumpur, or overseas does not by itself prove or erase maternal lineage.
 
-Before locking the mechanism research: valid akad, consent, wali / authorisation, registration, private clause's possible legal relevance, lawful divorce / dissolution, and consequences if one party confesses alone.
+Do not use “follow adat” as one vague obligation. Specify whether the story concerns identity, family recognition, a ceremony, maternal relatives, property, or a personal choice.
 
-Interim scene constraint: the pair may make a private moral promise about what they intend to choose if genuine love is confessed. Actual marital status remains governed by applicable religious and legal process. This is a temporary craft constraint, not a legal conclusion.
+## 3. Legal and religious realism
+- The original JKSM library Gazette copy of Enakmen Undang-Undang Keluarga Islam (Negeri Sembilan) 2003 is historical text, not proof of the latest consolidated law.
+- Verify current amendments and official procedures before relying on a section or process.
+- Family disapproval alone does not establish that the late sister's marriage was invalid.
+- Distinguish daily caregiving, hadhanah, guardianship of person, guardianship of property, maintenance, and child welfare.
+- Do not assume a maternal uncle automatically acquires all legal rights by caring for the child.
+- Do not conflate adat inheritance with faraid, state enactments, or land law.
+- Seek qualified legal, religious, and customary review for plot-critical conclusions.
 
-## 5. Late sister and niece
-Family disapproval does not establish invalidity of the late sister's marriage. Open facts: akad, wali, authorisation, place/date, registration, documents, parentage records, surviving relatives, parental appointment / will, court orders. Distinguish ML's daily care, hadhanah, guardianship of person, guardianship of property, maintenance, and child's welfare. The scar is not a symbol of shame. The child has age-appropriate voice, privacy, grief, and agency.
+## 4. Dialogue and setting
+Until the exact locality and family lineage are verified, use natural contemporary Bahasa Melayu without strong district-specific dialect. Seremban 2 and Kuala Lumpur are candidate modern-life locations, not locked settings.
 
-## 6. Family pressure and religious language
-The mother's reliance on FL is this family's dynamic, not a universal Malay norm. If religious language is used to pressure someone, show whether it reflects sincere belief, selective interpretation, emotional leverage, or a mixture. Narration must not endorse an unverified ruling.
+## 5. Author decisions still required
+1. Verify the late sister's maternal lineage and exact suku through credible family/customary sources.
+2. Decide what the adat connection means in the plot: identity, family recognition, participation, ceremony, property, or another mechanism.
+3. Establish the child's age, knowledge, preferences, and relationship with maternal relatives.
+4. Research current state law and the child's actual legal care arrangement.
+5. Choose residential and commuting locations only after family and plot logic are clear.
 
-## 7. Dialogue
-Until locality is selected, use natural contemporary Bahasa Melayu without strong district-specific dialect. Forms of address follow relationship, age, intimacy, and setting. Code-switching reflects character and professional context, not class caricature. Religious phrases should not be decorative.
-
-## 8. Scene audit
-For every sensitive scene ask: What does each character know? What do they believe and why? Which context applies? Is the factual claim sourced? Is social pressure confused with legal authority? Does the character retain agency? Is the child's welfare respected? Does dialogue fit these people? What uncertainty remains?
-
-## 9. Author decisions still required
-1. Choose town / locality.
-2. Decide whether adat is central, background-only, or irrelevant.
-3. Finalise marriage and private-promise mechanism after research.
-4. Define late sister's marriage facts and documents.
-5. Define niece's age, surviving relatives, and legal care arrangement.
-6. Decide dialect intensity and which characters use it.
-
-Nothing in this document becomes canon by inclusion.
+Nothing here becomes canon merely by inclusion.
