@@ -166,3 +166,42 @@ The author reviewed D0.8 and identified that the romance felt dry, with insuffic
 ### Review boundary
 
 D1.0 remains WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON. The author must explicitly approve or revise the prose and any proposed allowance amount before canon status can change.
+
+
+---
+
+## CRR-2026-12-01-002 — Memorable micro-action per chapter
+
+**Date:** 1 December 2026  
+**Status:** Implemented in D1.0 and production rules  
+**Scope:** Prologue + Chapters 1–6; future chapter drafting
+
+### Author direction
+
+Each chapter should contain a small scene or action that stays with the reader and makes them wonder why the character did it. Show-don't-tell is the primary writing approach.
+
+### Implementation in D1.0
+
+Added one distinctive action to each section:
+- **Prologue:** Alya pins Irfan's short message saying she does not need to decide immediately.
+- **Chapter 1:** Irfan clears a carrier's path rather than reaching for an unfamiliar cat.
+- **Chapter 2:** Alya opens a carrier and waits for the cat to approach by choice.
+- **Chapter 3:** Irfan quietly records Maya's pickup promise in his calendar.
+- **Chapter 4:** Alya underlines “untuk aku” twice but leaves the allowance amount unmarked.
+- **Chapter 5:** Irfan places a blank sheet beneath Maya's nearly torn exercise-book page without taking over.
+- **Chapter 6:** Irfan withdraws his hand from the proposal when Alya says “stop”.
+
+These actions are intended to prompt questions about respect, choice, care, responsibility and emotional meaning. They are not new major plot events and do not change canon.
+
+### Production-rule upgrade
+
+- Added section 11A to the Romance Emotional Execution Engine.
+- Added section 6B to the Author Voice & Writing Style Guide.
+- Updated the engine QC criterion and Story Memory.
+- Added a chapter memory-action map to D1.0.
+
+### Safeguard
+
+Do not force a cryptic action into every chapter. The action must be natural, specific, character-consistent and interpretable. Curiosity should concern emotional meaning, not basic causality. One strong micro-action is preferable to multiple decorative gestures.
+
+D1.0 remains WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON.
