@@ -69,6 +69,27 @@ Author-selected working direction: use recommendation C — Nadia is a close fri
 - She should have dignity, boundaries, her own goals, and flaws. Avoid turning her into a caricature or a disposable rival.
 - A possible moral flaw is withholding important information for too long because she believes she is protecting the child or ML. If used, that choice must have consequences.
 
+### 2.7 FL's independent goal and childhood interest
+
+Author-selected working direction (still PROPOSED / NON-CANON):
+- FL's adult ambition combines building her own business, resuming a deferred dream / qualification, and proving she is not a burden.
+- The business direction is a pet hotel and grooming operation.
+- Her interest in animal care began in childhood.
+- The author selected the childhood memory direction that FL befriended a stray cat and eventually kept it as a pet. "Oyen" is only a working placeholder; the cat's name, appearance, sex, age, and status in the main timeline remain open.
+- The business should begin at a realistic scale and require credible animal-care knowledge, hygiene, safe handling, records, customer communication, and veterinary referral where needed. FL is not a veterinarian unless later established.
+
+### 2.8 FL's family structure and pressure pattern
+
+Author-selected working directions (still PROPOSED / NON-CANON):
+- FL is the youngest of four children.
+- The author selected A+B+D as the proposed pressure combination: family financial strain, the mother's unspecified health needs, and emotional dependence on FL.
+- The author selected E as the pattern of FL's greatest sacrifices: she gradually postpones an education / training opportunity, uses personal savings intended for her future to help the family, and later loses or cannot take a small-business opportunity.
+- The mother direction is E (A+C blend): she recognises and appreciates FL's sacrifices, but repeated dependence has become familiar enough that she unconsciously treats FL's availability as normal.
+- Proposed family roles: father values financial stability; mother is loving and reliant on FL; the three older siblings each have separate lives and different blind spots; FL is the dependable youngest who struggles to refuse requests. Sibling genders, identities, jobs, ages, and marital statuses remain open.
+- These pressures must be developed gradually and without turning the family into a uniformly cruel or exploitative group. Exact financial causes, medical details, course, chronology, and business opportunity remain undecided.
+
+See `FL_FAMILY_DYNAMICS_BLUEPRINT_V0.md` for the detailed proposed family and sacrifice map.
+
 ## 3. Assistant proposals — not author-approved
 
 ### 3.1 FL's apparent financial motive
@@ -111,7 +132,8 @@ This is only one possible route. Do not assume a letter or promise exists.
 - What exactly does ML's mother believe Nadia can restore or preserve in the family, and what does she misunderstand about Nadia's connection to the late sister?
 - What is the exact leverage / deadline that makes ML feel he must act now rather than simply refuse?
 - Why does ML choose FL specifically, and what does FL gain besides money?
-- What is FL's deeper motive beneath the apparent financial greed?
+- What exact sum, practical need, and contract terms make the apparent financial motive credible, without reducing FL's deeper goal to money alone?
+- What are the precise circumstances and chronology behind FL's postponed training, use of savings, and lost business opportunity?
 - What is the child's age and what does she understand about her parents' death?
 - What is the child's current legal caregiving / custody / guardianship arrangement?
 - What exactly is Nadia's hidden connection and what is she withholding, if anything?
@@ -120,4 +142,4 @@ This is only one possible route. Do not assume a letter or promise exists.
 - Which country do they migrate to, and why is it a credible destination for both independently?
 
 ## 6. Current status
-M2 remains ACTIVE. This is a consolidated direction record, not an approved premise. The next working deliverables are the FL Reader Affinity Blueprint and a premise logic test, followed by an eight-beat feasibility map.
+M2 remains ACTIVE. This is a consolidated direction record, not an approved premise. The FL Reader Affinity Blueprint and FL Family Dynamics Blueprint now provide proposed craft inputs. M2 still needs premise logic testing, research closure for plot-critical facts, an eight-beat feasibility map, and explicit author approval before it can exit.
