@@ -111,3 +111,16 @@ An item can become APPROVED CANON only when:
 5. M12 change control is used if an already approved item is being changed.
 
 Never use “looks good”, “continue”, selection of one option for further development, or silence as blanket approval of unrelated details.
+
+
+## 7. Proposed names and dialogue profiles — not canon
+
+| ID | Proposal | Status | Handling |
+|---|---|---|---|
+| PROP-007 | FL: Alya Nadhirah binti Azlan (Alya) | PROPOSED / NON-CANON | Use only as a draft label until author approval |
+| PROP-008 | ML: Irfan Hakimi bin Zulkifli (Irfan) | PROPOSED / NON-CANON | Use only as a draft label until author approval |
+| PROP-009 | ML's niece: Maya Qistina binti Faris (Maya) | PROPOSED / NON-CANON | Name proposal only; age and full child dossier remain OPEN |
+| PROP-010 | Staff address FL as “Kak Alya” by default; do not use “Boss” as the standard address | PROPOSED / NON-CANON | Adapt for individual staff age / relationship if later established |
+| PROP-011 | Distinct dialogue profiles for Alya, Irfan and Maya | PROPOSED / NON-CANON | See M3 Character Naming & Dialogue Voice Profile; do not treat as fully approved character dossiers |
+
+The author requested this work. The names and exact profile contents are assistant recommendations awaiting explicit author selection; the request itself does not approve them.
