@@ -6,7 +6,7 @@
 **Scope:** Prologue + Chapters 1–3  
 **Revision:** D0.5 applies proposed names and forms of address for FL, ML and the niece, plus distinct dialogue voices. Names and dialogue profile remain provisional pending author approval.  
 **Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1 + proposed M3 character voice profile)  
-**Character proposal:** Section 7 of `CHARACTER_REGISTER.md`
+**Character voice proposal:** Section 8 of `CHARACTER_REGISTER.md`; full profile in M3 Character Naming & Dialogue Voice Profile
 
 ## Boundaries
 
@@ -274,7 +274,7 @@ Dan kenapa aku rasa lawatan ini mungkin tak akan berhenti setakat penilaian busi
 **POV:** First person — FL  
 **Timeline:** Sambungan lawatan dan perbualan FL–ML di cat hotel; selepas penilaian operasi awal dalam Bab 1  
 **Location:** cat hotel FL  
-**Status:** D0.4 — PROPOSED PROSE
+**Status:** D0.5 — PROPOSED PROSE
 
 “Marriage?”
 
@@ -448,7 +448,7 @@ Dan bolehkah aku percaya dia akan hormat semua batas yang aku dah letakkan?
 **POV:** First person — ML  
 **Timeline:** Selepas pertemuan dan perbincangan tawaran di cat hotel; ML menyediakan proposal bertulis  
 **Location:** ML's car and home; exact location OPEN  
-**Status:** D0.4 — PROPOSED PROSE
+**Status:** D0.5 — PROPOSED PROSE
 
 Aku tak terus hidupkan enjin selepas masuk kereta.
 
