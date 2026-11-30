@@ -1,7 +1,7 @@
 # Canon Register — Janji Yang Tidak Jadi
 
-**Version:** 0.2.0  
-**Status:** INITIAL RECONCILIATION — NO APPROVED STORY CANON PROMOTED  
+**Version:** 0.3.0  
+**Status:** PARTIAL CANON — AUTHOR-APPROVED CHARACTER NAMING & DIALOGUE; PREMISE REMAINS UNAPPROVED  
 **Last reconciled:** 30 November 2026
 
 ## 1. Purpose and status vocabulary
@@ -20,7 +20,7 @@ This register tracks atomic story statements and their authority. A recorded aut
 | SUPERSEDED | Replaced by a later author decision; retain provenance |
 | ESTABLISHED ON-PAGE | Approved fact has been revealed in an author-approved manuscript |
 
-**Current rule:** No story item in this initial register is marked APPROVED CANON. The story premise remains unapproved under M2. This is deliberate, not a missing-data error.
+**Current state:** The story premise remains unapproved under M2. The author has separately approved the central-character names, calling names, staff address and dialogue-voice profile; those scoped items are recorded as APPROVED CANON below. This does not approve the full premise or manuscript prose.
 
 ## 2. Project-level constraints
 
@@ -123,4 +123,16 @@ Never use “looks good”, “continue”, selection of one option for further 
 | PROP-010 | Staff address FL as “Kak Alya” by default; do not use “Boss” as the standard address | PROPOSED / NON-CANON | Adapt for individual staff age / relationship if later established |
 | PROP-011 | Distinct dialogue profiles for Alya, Irfan and Maya | PROPOSED / NON-CANON | See M3 Character Naming & Dialogue Voice Profile; do not treat as fully approved character dossiers |
 
-The author requested this work. The names and exact profile contents are assistant recommendations awaiting explicit author selection; the request itself does not approve them.
+These PROP-007–PROP-011 rows preserve the earlier proposal state for audit history. They were superseded by author approval DEC-026 on 30 November 2026. The approved replacement records are NAME-001–NAME-005 below.
+
+
+## 8. Author-approved central-character naming and dialogue
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| NAME-001 | FL's full name is **Alya Nadhirah binti Azlan**; calling name **Alya** | APPROVED CANON | DEC-026; name only, no additional paternal biography inferred |
+| NAME-002 | ML's full name is **Irfan Hakimi bin Zulkifli**; calling name **Irfan** | APPROVED CANON | DEC-026; name only, no additional paternal biography inferred |
+| NAME-003 | ML's niece's full name is **Maya Qistina binti Faris**; calling name **Maya** | APPROVED CANON | DEC-026; Maya's age and full dossier remain OPEN |
+| NAME-004 | Staff address FL as **“Kak Alya”** by default in the cat-hotel workplace; “Boss” is not the default | APPROVED CANON | DEC-026; adapt only where an individual relationship/context warrants a different form |
+| NAME-005 | The three dialogue-voice profiles for Alya, Irfan and Maya are approved as specified in the M3 profile | APPROVED CANON | DEC-026; voice direction does not close age, biography, legal status or complete character dossiers |
+
