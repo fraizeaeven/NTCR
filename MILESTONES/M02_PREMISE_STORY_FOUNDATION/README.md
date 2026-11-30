@@ -1,8 +1,8 @@
 # M2 — Premise & Story Foundation
 
 **Version:** 0.1.0  
-**Status:** DRAFT — ready for author review; no premise approved  
-**Depends on:** M0 approved; M1 partial/provisional  
+**Status:** ACTIVE — M2 premise exploration in progress; no premise approved  
+**Depends on:** M0 approved; M1 COMPLETE (author-approved 30 November 2026)  
 **Purpose:** Convert a broad romance direction or author-supplied idea into a small set of research-aware, testable premise candidates.
 
 ## 1. M2 contract
@@ -13,7 +13,11 @@ M2 does not write chapters, lock character canon, or decide the final story on t
 
 Every output is labelled PROPOSED until the author explicitly approves it. Approval of a premise does not automatically approve every suggested character detail, scene, ending, or cultural interpretation.
 
-## 2. Inputs
+## 2. Author-directed market channel
+
+The author has selected **Threads as the sole social / audience-marketing channel**. Follow `THREADS_MARKET_STRATEGY.md`. Do not build required workflows around other social platforms or cross-posting unless the author changes this decision. This is separate from the novel's eventual reading / publishing / monetisation platform, which remains undecided.
+
+## 3. Inputs
 
 Required:
 - Author's initial idea, if one exists. The author may also ask the engine to generate ideas from a broad direction.
@@ -30,7 +34,7 @@ Optional:
 
 If the author has not supplied a taboo premise, the engine must not force one. Generate alternatives that fit the author's direction.
 
-## 3. Workflow
+## 4. Workflow
 
 ### M2.1 — Capture the idea
 Use `PREMISE_INTAKE.md`. Preserve the author's wording and separate it from assistant interpretation.
@@ -88,7 +92,7 @@ A viable premise should:
 9. Fit the word budget and intended chapter length.
 10. Offer emotional specificity without relying on stereotypes or humiliation.
 
-## 5. Non-negotiable safeguards
+## 6. Non-negotiable safeguards
 
 - Do not equate Malay adat, family expectations, community stigma, Malaysian law, and Islamic principles.
 - Do not invent fatwa, legal outcomes, or universal cultural practices.
@@ -122,3 +126,12 @@ As a rough feasibility check only, 40,000 words at 1,500 words per chapter is ab
 M2 can be marked COMPLETE only when all mandatory acceptance items in `ACCEPTANCE.md` pass and the author has explicitly approved one premise or explicitly approved a defined hybrid. If the author is still exploring, M2 remains IN PROGRESS.
 
 **M2 does not authorize chapter drafting.** Chapter drafting remains blocked until later milestones and author approval of the story foundation and chapter plan.
+
+
+## Current M2 work
+
+- `THREADS_MARKET_STRATEGY.md`: author-directed Threads-only marketing plan.
+- `PREMISE_CANDIDATES_V0.md`: four exploratory premise directions, none canon.
+- `M2_RESEARCH_LOG.md`: targeted evidence log for selected premise.
+
+The next gate is author selection / combination / rejection of premise candidates. Only then will the engine conduct deeper premise-specific research and prepare an eight-beat story feasibility map.
