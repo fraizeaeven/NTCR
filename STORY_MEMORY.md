@@ -1,6 +1,6 @@
 # Story Memory — Janji Yang Tidak Jadi
 
-**Version:** 0.3.0  
+**Version:** 0.4.0  
 **Purpose:** Compact operational memory for AI-assisted work.  
 **Status:** PRE-CANON DEVELOPMENT; M2 ACTIVE  
 **Last reconciled:** 30 November 2026
@@ -23,10 +23,11 @@
 - Do not fill OPEN fields by inference or convenience.
 - Do not use old working-direction files as proof of canon; they are exploratory inputs.
 - APPROVED CANON (DEC-026): FL Alya Nadhirah binti Azlan (Alya); ML Irfan Hakimi bin Zulkifli (Irfan); niece Maya Qistina binti Faris (Maya); staff address FL as “Kak Alya” by default; all three dialogue-voice profiles are approved. Other forms of address in the M3 matrix remain provisional. Maya's age and full dossier remain OPEN.
+- DEC-027: Irfan hires a monthly babysitter for Maya. Assistant-selected name under explicit delegation: Nurul Izzati binti Rahman (Izzati). She develops feelings for Irfan; he treats her as a professional caregiver and does not reciprocate. This new character and her name remain PRE-CANON pending further author review; her age and biography remain OPEN.
 - When documents conflict, follow M0's source-of-truth hierarchy and record the conflict.
 - Any change to already approved canon must follow M12: intake, research where needed, impact analysis, proposal, author approval, scoped edit, regression and downstream revalidation.
 - “Proceed” authorises the current agreed workflow step only; it is not blanket approval of a canon proposal or unrelated chapter drafting.
-- Rolling Research-and-Drafting Mode is approved under CRR-2026-11-30-001. The author has specifically authorised Prologue and Chapters 1–3. D0.5 uses the author-approved first-person conversational voice and personality matrix, plus the author-requested scene-ending hook rule: FL POV endings use 3–5 natural scene-based questions; ML POV endings use a meaningful question or a short next-action monologue. The names, forms of address and dialogue voices for FL, ML and the niece are now APPROVED CANON under DEC-026 and recorded in the M3 Character Naming & Dialogue Voice Profile. The prose itself remains provisional and NOT CANON pending chapter-level approval.
+- Rolling Research-and-Drafting Mode is approved under CRR-2026-11-30-001. The author has specifically authorised Prologue and Chapters 1–3. D0.7 uses the author-approved first-person conversational voice and personality matrix, plus the author-requested scene-ending hook rule: FL POV endings use 3–5 natural scene-based questions; ML POV endings use a meaningful question or a short next-action monologue. The names, forms of address and dialogue voices for FL, ML and the niece are now APPROVED CANON under DEC-026 and recorded in the M3 Character Naming & Dialogue Voice Profile. The prose itself remains provisional and NOT CANON pending chapter-level approval.
 
 ## Rolling Research-and-Drafting Mode
 
