@@ -1,7 +1,7 @@
 # JANJI YANG TIDAK JADI — AUTHOR VOICE & WRITING STYLE GUIDE
 
-**Document status:** AUTHOR-APPROVED DIRECTION REQUIRED — PROPOSED V2  
-**Supersedes:** V1 third-person-limited default, only after author approval  
+**Document status:** AUTHOR-APPROVED — V2  
+**Supersedes:** V1 third-person-limited default  
 **Applies to:** All prose, dialogue, narration, and chapter drafting for *Janji Yang Tidak Jadi*
 
 ## 1. Core author voice
@@ -16,7 +16,7 @@ This is not a literal WhatsApp transcript. Keep narrative flow, scene constructi
 
 ## 2. Point of view
 
-- Use **first-person POV** as the default for every chapter and epilogue.
+- Use **first-person POV** as the default for the prologue, every chapter and the epilogue.
 - Each scene belongs to one narrator. Do not jump into another character's thoughts.
 - FL-narrated sections use FL's first-person perspective; ML-narrated sections use ML's.
 - Make POV shifts clear through chapter or scene breaks.
@@ -93,6 +93,6 @@ Before accepting a chapter, check:
 7. Are emotion and romance shown through specific behaviour?
 8. Have unnecessary explanations and repetitive thoughts been removed?
 
-## Canon boundary
+## Approval and canon boundary
 
-V1 remains the previously approved style until the author explicitly approves this V2 direction. This V2 proposal changes writing style and POV only. It does not alter plot, relationship, setting, legal, cultural or character-fact canon.
+The author has approved V2 as the writing direction for *Janji Yang Tidak Jadi*. First-person POV and the conversational style are now the default production voice. This approval changes writing style and POV only. It does not alter plot, relationship, setting, legal, cultural or character-fact canon.
