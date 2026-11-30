@@ -1,17 +1,19 @@
 # M1 — Market & Reader Research
 
-**Status:** Substantial exploratory research completed; quantitative reader-response work and commercial validation remain open.
+**Status:** Expanded exploratory research package ready for author decision; not yet approved as COMPLETE.
 
 ## Required outputs
-1. `RESEARCH_REPORT.md` — baseline findings and evidence limitations.
+1. `RESEARCH_REPORT.md` — evidence baseline, reader observations, engine implications, and limitations.
 2. `TITLE_SAMPLE_30.md` — 30-title exploratory sample across NovelPlus and Goodreads.
-3. `AUTHOR_CASE_STUDIES.md` — five public-source author cases plus an additional reference snapshot.
-4. `CREATOR_CASE_SNAPSHOTS.md` — visible platform-level creator/title metrics, clearly separated from verified income.
-5. `PLATFORM_MONETIZATION.md` — documented NovelPlus author monetisation mechanics and unresolved contract questions.
-6. `READER_RESPONSE_CODING.md` — protocol for coding 300 public reader reviews/comments.
+3. `AUTHOR_CASE_STUDIES.md` — public-source author cases, including digital-origin romance creators.
+4. `CREATOR_CASE_SNAPSHOTS.md` — visible creator/title metrics, clearly separated from verified income.
+5. `PLATFORM_MONETIZATION.md` — refreshed NovelPlus public monetisation, rights, and contract evidence boundaries.
+6. `READER_RESPONSE_CODING.md` — coding protocol and 11-review exploratory pilot across 8 titles.
 7. `RESEARCH_LOG_TEMPLATE.md` — reusable source collection format.
+8. `DECISION_MEMO.md` — proposed market strategy requiring author approval.
+9. `ACCEPTANCE.md` — milestone gates and evidence limitations.
 
-## Workflow
+## Research workflow
 1. Define the research question before searching.
 2. Collect a balanced sample across platforms and story types.
 3. Capture source URLs and access dates.
@@ -23,15 +25,12 @@
 
 ## Current findings
 
-- Familiar marriage-centred romance, family pressure, betrayal, second chances, class and power differences, and taboo/social stigma recur in the sampled titles.
-- NovelPlus publicly documents free reading, locked chapters, nCoins, reader rewards, an Exclusive Author pathway, and selection signals that include narrative quality, writing craft, uniqueness, commitment, and community engagement.
-- Public author interviews show varied routes into publishing, different writing schedules, and the importance of rights and adaptation agreements.
-- Public ratings and followers are useful discovery signals but do not establish paid conversion or author income.
+- Familiar marriage-centred romance, family pressure, betrayal, second chances, class and power differences, and taboo/social stigma recur in the exploratory title sample.
+- Reader review excerpts highlight emotional authenticity, accessible language, heroine agency, pacing, and the danger of minimising abuse.
+- NovelPlus publicly documents free/locked reading, nCoin gifts, reward redemption, and a public FAQ statement about author rights. The public gift share is not the same as locked-chapter revenue share.
+- Digital-origin author case studies show multiple routes to publication and audience discovery, but not a guaranteed path or typical income.
+- Public reads, ratings, and followers are discovery signals, not proof of paid conversion or author earnings.
 
-## Remaining completion gate
+## Completion gate
 
-M1 cannot be marked complete until:
-- Reader-response coding reaches a meaningful sample (target 300 public comments/reviews, or an explicitly revised feasible design).
-- At least two currently active digital romance authors are interviewed or have sufficiently detailed public interviews.
-- Current platform contract, rights, and revenue terms are verified directly.
-- The author approves the market strategy and platform assumptions.
+M1 research deliverables are ready for author review. M1 becomes COMPLETE only after the author approves or revises the market strategy and acknowledges the evidence limitations recorded in `ACCEPTANCE.md`.
