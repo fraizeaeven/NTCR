@@ -1,7 +1,7 @@
 # M0 — Engine Constitution
 
 **Project:** NTCR — Malay Romance Novel Engine  
-**Status:** APPROVED v1.1 — author-approved engine foundation and creative-flexibility amendment (30 November 2026)  
+**Status:** APPROVED v1.2 — author-approved rolling research-and-drafting amendment (30 November 2026)  
 **Audience:** Author, research assistant, writing assistant, QC assistant
 
 ## 1. Mission
@@ -104,9 +104,11 @@ Prefer primary research, platform documentation, transparent datasets, published
 
 ## 8. Writing workflow
 
-Research → premise options → author selection → Story Bible → relationship map → eight-stage architecture → chapter plan → draft → chapter QC → continuity audit → manuscript-level QC → author approval → publishing package.
+**Default complete-foundation path:** Research → premise options → author selection → Story Bible → relationship map → eight-stage architecture → chapter plan → draft → chapter QC → continuity audit → manuscript-level QC → author approval → publishing package.
 
-Do not begin full chapter drafting before the author approves the story foundation and chapter plan.
+**Author-directed rolling path:** The author may explicitly authorise a bounded chapter or scene draft before every upstream milestone or research item is complete. First verify available canon, character knowledge, chapter function and approved style; build a minimum viable chapter packet; draft only the authorised scope; and mark unresolved dependencies. Research and engine validation then proceed just-in-time as the manuscript reaches those dependencies.
+
+A missing upstream milestone does not automatically block unrelated scenes. Block only the scene or decision that materially depends on the unresolved item. Never invent a fact, legal or religious mechanism, cultural practice, child-welfare arrangement, financial term or canon detail to keep prose moving. Use a neutral placeholder or pause that scene. Rolling drafts remain provisional and are not canon or AUTHOR-APPROVED until the author explicitly approves them. This path does not permit the engine to claim that M2–M8 are complete or to bypass research, consent, continuity, QC or author sovereignty.
 
 ## 9. Chapter acceptance criteria
 
