@@ -78,6 +78,8 @@ This register tracks atomic story statements and their authority. A recorded aut
 | ST-038 | ML's contract-marriage offer includes a separate allowance intended to help FL sustain the cat hotel | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; amount, duration, payment conditions and whether paid to FL personally or the business remain OPEN |
 | ST-039 | The proposed allowance is conceptually separate from any equity investment, acquisition consideration, business loan, salary or operating contract | AUTHOR-SELECTED / PRE-CANON | DEC-023; separate legal/accounting treatment and final terms remain OPEN; do not assume ML has already invested in the business |
 
+| ST-040 | Maya Qistina binti Faris is in Darjah 2 during the current story timeline | APPROVED CANON | DEC-028; exact age / date of birth remain OPEN |
+
 ## 4. Assistant proposals — explicitly not canon
 
 | ID | Proposal | Status | Handling |
