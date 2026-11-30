@@ -1,12 +1,12 @@
 # JANJI YANG TIDAK JADI — INITIAL PROSE DRAFT
 
-**Draft ID:** JYTJ-PROSE-D0.6  
+**Draft ID:** JYTJ-PROSE-D0.7  
 **Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
 **Branch:** `engine-foundation`  
 **Scope:** Prologue + Chapters 1–3  
-**Revision:** D0.6 applies the author-approved names, staff address “Kak Alya” and dialogue voices for FL, ML and the niece (DEC-026).  
+**Revision:** D0.7 adds Izzati, the monthly babysitter, to Chapter 3 under the author's delegated character-creation request (DEC-027); existing DEC-026 naming and voice approvals remain unchanged.  
 **Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1 + author-approved M3 character voice profile)  
-**Character voice proposal:** Section 8 of `CHARACTER_REGISTER.md`; full profile in M3 Character Naming & Dialogue Voice Profile
+**Character voice references:** Approved core-character profile in M3; Izzati's provisional profile in `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_IZZATI_BABYSITTER_PROFILE_V1.md`.
 
 ## Boundaries
 
@@ -22,7 +22,7 @@
 
 **POV:** First person — FL  
 **Timeline:** Selepas Bab 1–3 dari segi kronologi; FL menerima proposal bertulis yang ML janjikan pada penghujung Bab 3  
-**Status:** D0.6 — WORKING PROSE
+**Status:** D0.7 — WORKING PROSE
 
 Aku ingat dia nak hantar proposal investment.
 
@@ -484,6 +484,42 @@ Bila sampai rumah, suasana dah tenang.
 
 Aku letak kunci atas meja dan buka jam tangan. Dari ruang tengah, ada bunyi televisyen perlahan.
 
+Izzati sedang mengemas bekas makanan di atas meja. Beg tangannya sudah tersangkut pada bahu, tanda waktu kerjanya hampir selesai.
+
+“Encik Irfan, saya dah nak balik.”
+
+Aku angguk. “Maya okay hari ni?”
+
+“Okay. Dia dah makan. Homework tinggal sikit saja.” Izzati pandang ke arah sofa. “Tadi dia tanya pukul berapa encik balik.”
+
+Maya terus menoleh. “Saya tanya sekali saja.”
+
+Izzati ketawa kecil. “Dua kali, Maya.”
+
+“Itu bukan banyak.”
+
+Aku pandang mereka berdua. Maya kembali menghadap televisyen, seolah-olah perbualan itu tak pernah berlaku.
+
+“Terima kasih. Esok macam biasa?”
+
+“Ya. Saya datang ikut jadual.” Izzati mengangkat bekas kosong yang terakhir. “Saya ada asingkan lauk lebih untuk encik. Kalau belum makan, boleh panaskan.”
+
+“Tak perlu. Terima kasih. Saya boleh uruskan makan sendiri.”
+
+“Oh, baik.” Senyumannya kekal, walaupun sekejap tadi dia nampak seperti mahu menawarkan sesuatu lagi. “Kalau ada apa-apa tentang Maya, encik boleh mesej saya.”
+
+“Baik. Hati-hati balik.”
+
+Izzati mengangguk. Sebelum melangkah keluar, dia sempat pandang ke arah aku sekali lagi.
+
+“Selamat malam, Encik Irfan.”
+
+“Selamat malam.”
+
+Pintu tertutup. Aku dengar bunyi langkahnya menjauh sebelum rumah kembali senyap.
+
+Izzati pengasuh tetap Maya. Aku ambil dia secara bulanan supaya rutin Maya terjaga ketika aku bekerja—makan, homework, dan perkara-perkara kecil yang tak patut terlepas pandang hanya kerana aku tak ada di rumah. Setakat ini, dia buat kerja dengan baik. Itu yang penting.
+
 Maya, anak saudara aku, duduk atas sofa.
 
 “Dah balik?”
@@ -655,7 +691,7 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 | Marriage arrangement | Offer only | Research legal and religious details before formal terms or ceremony |
 | Prologue | FL receives ML's marriage-arrangement proposal | Hook established; exact proposal terms remain open |
 
-## 5. D0.6 self-check
+## 5. D0.7 self-check
 
 - Prologue and Chapters 1–3 use first-person POV; Chapter 1 has been repaired to keep FL as the narrator throughout.
 - FL-led scene endings now close with 3–5 natural questions grounded in the scene.
@@ -663,7 +699,8 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 - FL and ML have distinct narrative rhythms and attention patterns.
 - Casual narration is conversational but remains prose, not a WhatsApp transcript.
 - Author-approved names, the staff address “Kak Alya” and dialogue voices are applied consistently in this draft. The manuscript events and prose remain provisional and NOT CANON until separately approved.
+- Izzati's name, role and one-sided attraction are assistant-selected / author-directed PRE-CANON under DEC-027; her age, background and future actions remain OPEN.
 - Child age, figures, legal outcomes, cultural practices and destination remain OPEN.
 - Story events remain provisional; this revision does not approve them as canon.
 - Chapter length remains below the intended 1,400–1,700-word target. Expand only where the scene needs more development.
-- **Approval state:** D0.6 — AUTHOR REVIEW REQUIRED — NOT CANON. Character naming and dialogue-voice decisions are approved separately under DEC-026.
+- **Approval state:** D0.7 — AUTHOR REVIEW REQUIRED — NOT CANON. Core-character naming and dialogue-voice decisions are approved separately under DEC-026; Izzati's profile remains PRE-CANON under DEC-027.
