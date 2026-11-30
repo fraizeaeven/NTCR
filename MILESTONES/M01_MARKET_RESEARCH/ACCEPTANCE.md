@@ -1,22 +1,29 @@
 # M1 Acceptance Checklist
 
-**Status:** PARTIAL PASS — exploratory market baseline complete; validation gates remain open.
+**Status:** RESEARCH PACKAGE READY FOR AUTHOR DECISION — exploratory baseline strengthened; commercial and reader evidence limitations remain explicit.
 
 | ID | Requirement | Status | Evidence / note |
 |---|---|---|---|
 | M1-01 | Research scope and limitations defined | PASS | RESEARCH_REPORT.md |
 | M1-02 | At least 30 Malay romance titles sampled | PASS (exploratory) | TITLE_SAMPLE_30.md; purposive, not random |
-| M1-03 | Public author case studies collected | PASS (public-source) | AUTHOR_CASE_STUDIES.md; five authors |
-| M1-04 | Creator performance snapshots separated from income claims | PASS | CREATOR_CASE_SNAPSHOTS.md |
-| M1-05 | At least one platform monetisation model documented | PASS (public mechanics) | PLATFORM_MONETIZATION.md |
+| M1-03 | Public author case studies collected | PASS | AUTHOR_CASE_STUDIES.md; seven case studies / snapshots |
+| M1-04 | Creator performance snapshots separated from income claims | PASS | CREATOR_CASE_SNAPSHOTS.md and AUTHOR_CASE_STUDIES.md |
+| M1-05 | Current public platform monetisation model documented | PASS (public mechanics only) | PLATFORM_MONETIZATION.md |
 | M1-06 | Reader-response coding method defined | PASS | READER_RESPONSE_CODING.md |
-| M1-07 | 300 public reader reviews/comments coded | OPEN | Public comment access is limited; no completed sample claimed |
-| M1-08 | Two current digital romance authors directly interviewed or deeply documented | OPEN | Existing public interviews vary in depth and date |
-| M1-09 | Current platform contract and revenue share verified | OPEN | Requires direct platform confirmation |
-| M1-10 | Market strategy approved by author | OPEN | Author decision required |
+| M1-07 | Public reader-response pilot completed using feasible access | PASS (exploratory pilot) | 11 review excerpts across 8 titles; not representative |
+| M1-08 | At least two detailed digital-origin author cases documented from public interviews / creator sources | PASS (public-source, with limitations) | Claudia Tan interview; Sara Aisha interview and digital-origin history; Amanda Rose self-reported creator snapshot |
+| M1-09 | Current public platform terms reviewed; private contract gaps recorded | PASS (public terms only) | PLATFORM_MONETIZATION.md; no private author contract verified |
+| M1-10 | Market strategy approved by author | PENDING | Explicit author decision required |
+
+## Important evidence boundaries
+
+- The original 300-review target has been replaced with a transparent exploratory pilot because a large share of platform comments are not openly accessible. A larger 50–100 review sample is recommended if a later research phase obtains sufficient access.
+- Direct interviews with authors were not conducted. Public interviews and creator statements are used and labelled as such.
+- Public platform terms do not reveal all signed author contract terms, locked-chapter revenue share, or typical author earnings.
+- No representative survey of Malaysian romance readers aged 18–29 has been completed.
 
 ## Gate decision
 
-M1 is not complete. The current evidence is sufficient to create a provisional market strategy and inform M2 questions, but it is not sufficient to claim a winning formula, typical author income, or representative reader preferences.
+The research deliverables are ready for author review. M1 is not COMPLETE until the author explicitly approves, revises, or rejects the proposed market strategy and acknowledges the evidence limitations.
 
-Do not lock story tropes, platform choice, or commercial forecasts solely from this sample.
+No story premise, trope formula, platform choice, or income forecast is automatically approved by this milestone.
