@@ -81,3 +81,13 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Continue with the newly autho
 - Alya has not accepted the marriage arrangement at the end of Chapter 6.
 - Izzati's on-page introduction/name are approved; biography and future actions remain open.
 - Next authorised writing scope: Chapters 7–9. New prose is provisional pending review.
+
+
+## Latest drafting status — Chapters 7–9 (1 December 2026)
+
+- Draft created: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md`.
+- Chapter 7: Alya POV, immediate aftermath and separation of business / marriage documents.
+- Chapter 8: Irfan POV, domestic scene with Maya and Izzati; no new biography or future action canonised.
+- Chapter 9: Alya POV, separate cat-hotel business walkthrough and a first shared-work moment.
+- All three chapters are PROVISIONAL WORKING PROSE — NOT CANON pending author review.
+- Preserve D1.0 as approved canon. Alya has not accepted the arrangement; no final allowance, investment, legal mechanism or new family fact is established.
