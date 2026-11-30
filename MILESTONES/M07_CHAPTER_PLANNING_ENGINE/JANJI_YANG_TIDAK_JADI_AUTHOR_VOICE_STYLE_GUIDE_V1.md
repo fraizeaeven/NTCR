@@ -53,6 +53,15 @@ For every major POV character, define and demonstrate at least four dimensions:
 
 Traits must be visible through scenes. Do not repeatedly tell readers that a character is “strong”, “kind”, “smart” or “cold”. Let their choices prove it.
 
+## 5A. Narrative and monologue must carry the POV voice
+
+- The narrator's voice does not stop when dialogue ends. Narrative description, internal monologue, memory, observation, rhetorical questions and scene transitions must sound like the same person who speaks in that POV.
+- Do not write dialogue in a conversational character voice and then switch to generic, formal, literary or explanatory narration.
+- **Alya POV:** narration should retain her spontaneous, practical, direct and lightly witty way of noticing things. Her inner thoughts may jump to a concrete concern, question an assumption or make a dry aside. Keep the humour natural and do not turn every paragraph into a joke.
+- **Irfan POV:** narration should retain his measured, observant, concise and controlled way of processing events. He tends to assess what matters, notice practical details and hold back conclusions until he has enough information. Keep it intimate and conversational; do not turn his inner voice into a corporate report or strategic essay.
+- These are voice tendencies, not rigid sentence templates. Emotional pressure may change their rhythm, but should not erase their identity.
+- In every POV scene, check dialogue, narration and monologue together. If the narrator's name were removed, the reader should still have a reasonable chance of recognising whose mind they are in.
+
 ## 6. Romance and emotional delivery
 
 - Build chemistry through small gestures, attention, teasing, awkwardness and conflicting habits.
@@ -96,14 +105,15 @@ Scene endings should create a natural reason to continue reading. The hook must 
 
 Before accepting a chapter, check:
 1. Is the first-person narrator clear and consistent?
-2. Does the prose feel like a friend telling a story, without becoming a chat transcript?
-3. Can the reader recognise the narrator from speech, reactions, actions and thinking?
-4. Does the narrator know only what they could know?
-5. Is BM-English natural rather than forced?
-6. Does the scene move the plot?
-7. Are emotion and romance shown through specific behaviour?
-8. Have unnecessary explanations and repetitive thoughts been removed?
-9. Does the scene ending follow the FL / ML hook rule naturally, without feeling formulaic?
+2. Do narration and internal monologue sound like the same character voice as that POV's dialogue?
+3. Does the prose feel like a friend telling a story, without becoming a chat transcript?
+4. Can the reader recognise the narrator from speech, reactions, actions and thinking?
+5. Does the narrator know only what they could know?
+6. Is BM-English natural rather than forced?
+7. Does the scene move the plot?
+8. Are emotion and romance shown through specific behaviour?
+9. Have unnecessary explanations and repetitive thoughts been removed?
+10. Does the scene ending follow the FL / ML hook rule naturally, without feeling formulaic?
 
 ## Approval and canon boundary
 
