@@ -1,7 +1,7 @@
 # M0 — Engine Constitution
 
 **Project:** NTCR — Malay Romance Novel Engine  
-**Status:** Draft v0.1 — foundation rules; author approval required before story canon  
+**Status:** APPROVED v1.0 — author-approved engine foundation (30 November 2026)  
 **Audience:** Author, research assistant, writing assistant, QC assistant
 
 ## 1. Mission
@@ -165,4 +165,4 @@ Every approved change is recorded in CHANGELOG.md.
 - [x] Research evidence policy defined.
 - [x] Cultural and religious representation guardrails defined.
 - [x] Change-control workflow defined.
-- [ ] Author reviews and approves M0.
+- [x] Author reviews and approves M0 — approved explicitly on 30 November 2026.
