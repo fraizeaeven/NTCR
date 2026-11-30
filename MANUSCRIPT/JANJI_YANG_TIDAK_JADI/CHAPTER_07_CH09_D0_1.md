@@ -21,7 +21,7 @@
 
 ---
 
-# CHAPTER 7 — Yang Tertinggal Selepas Perbualan
+# CHAPTER 7 — Batas Bukan Penolakan
 
 **Stage:** First Point — Emotional Aftermath  
 **POV:** First person — FL  
@@ -185,7 +185,7 @@ Atau mungkin aku cuma belum percaya kepada keadaan yang sedang terbentuk.
 
 ---
 
-# CHAPTER 8 — Perkara Yang Aku Boleh Urus
+# CHAPTER 8 — Mampu Bukan Bermakna Mudah
 
 **Stage:** First Point — ML's Private Life  
 **POV:** First person — ML  
@@ -345,7 +345,7 @@ Dan kalau dia memilih untuk tidak masuk ke dalam hidup kami, adakah aku benar-be
 
 ---
 
-# CHAPTER 9 — Bukan Semua Benda Perlu Disentuh
+# CHAPTER 9 — Bukan Semua Perlu Dibaiki
 
 **Stage:** First Point — Shared Work, First Shift  
 **POV:** First person — FL  
