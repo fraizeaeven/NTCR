@@ -25,7 +25,7 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 - M6 Eight-Stage Story Architecture — ACTIVE
 - M7 Chapter Planning Engine — ACTIVE
 - M8 Malay Writing Style Engine — ACTIVE
-- M9 Chapter Production Engine — PLANNED
+- M9 Chapter Production Engine — ACTIVE
 - M10 Quality Control & Reader Retention — PLANNED
 - M11 Publishing & Improvement Engine — PLANNED
 - M12 Adaptive Change Management — PLANNED
@@ -42,6 +42,6 @@ Active branch: engine-foundation. Main is untouched.
 - No chapter drafting is authorised.
 
 ## M5–M12 delivery sequence
-M5 designs the reciprocal romance arc; M6 integrates it with the whole-story eight-stage architecture; M7 converts it into chapter-level cause and effect; M8 defines the Malay narrative voice; M9 defines repeatable chapter production; M10 supplies continuity, craft, cultural, and retention QC; M11 handles publishing operations and measured iteration; M12 governs author-requested changes through impact analysis, research, versioning, regression tests, and revalidation.
+M5 designs the reciprocal romance arc; M6 integrates it with the whole-story eight-stage architecture; M7 converts it into chapter-level cause and effect; M8 defines the Malay narrative voice; M9 defines controlled chapter production and author-approved revisions; M10 supplies continuity, craft, cultural, and retention QC; M11 handles publishing operations and measured iteration; M12 governs author-requested changes through impact analysis, research, versioning, regression tests, and revalidation.
 
 Frameworks may be built before the story is canon. Story applications remain proposed until the author approves them.

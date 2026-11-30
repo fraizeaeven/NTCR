@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.16.0] — M9 Chapter Production Engine foundation
+- Added controlled chapter-production lifecycle from preflight and authorisation through drafting, review, revision, approval, and continuity handoff.
+- Added chapter production packet, version/change log, chapter handoff, and revision pass templates.
+- Added explicit author-authorisation gate; milestone-level "proceed" does not authorise chapter prose.
+- Added version states, structural-first revision ladder, upstream issue routing, and M10/M12 handoff controls.
+- Added provisional Janji Yang Tidak Jadi M9 application; story production remains blocked by M2–M8 approval gates.
+- Added research log, acceptance checklist, and 28-test suite.
+- M9 remains ACTIVE. No chapter prose authorised.
+- Changes limited to engine-foundation; main untouched.
+
 ## [0.15.0] — M8 Malay Writing Style Engine foundation
 - Added manuscript style constitution, character voice bible, dialogue/register matrix, and prose/emotion guide.
 - Added style calibration worksheet with explicit author-approval gate.
