@@ -21,7 +21,7 @@
 
 ## 2. Goal layers — hypothesis
 
-- **External goal:** build a viable pet hotel / grooming business.
+- **External goal:** build a viable cat-only hotel and cat-grooming business.
 - **Secondary goal:** recover the training or qualification she postponed.
 - **Deeper stake:** gain the right and practical ability to shape her own future.
 - **Possible internal rule:** "My plans can wait; if I can help my family, I should."
