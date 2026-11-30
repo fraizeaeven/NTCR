@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.8.0] — FL family dynamics and sacrifice pattern
+
+- Recorded the author's selection of family pressure combination A+B+D: financial strain, the mother's unspecified health needs, and emotional dependence on FL.
+- Recorded the author's selection of sacrifice pattern E: postponing education/training, using personal savings for family needs, and losing or delaying a small-business opportunity.
+- Recorded the mother's selected E position (A+C blend): she appreciates FL's sacrifices but has become unconsciously accustomed to relying on her.
+- Added a proposed FL Family Dynamics Blueprint for a youngest-of-four family, preserving open questions about sibling identities, medical details, financial causes, and chronology.
+- Updated the working direction and M2 index. All new story details remain PROPOSED / NON-CANON; M2 remains active.
+- Began M3 Character Psychology Engine design as a separate milestone; this does not mark M2 complete or authorize chapter drafting.
+
 ## [0.7.0] — Nadia direction and FL reader-affinity design
 
 - Recorded the author's decision to proceed with the recommendation that Nadia is a close friend of ML's late sister and is viewed by ML's mother as a possible bridge to restoring fractured family relationships. This remains a working direction, not full story canon.
