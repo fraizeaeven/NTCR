@@ -31,7 +31,7 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 
 | ID | Open question | Why it matters | Dependency |
 |---|---|---|---|
-| OQ-011 | How old is the niece during the main story and what does she understand about her parents? | Determines agency, knowledge, voice and grief | M3, M4, M6, M7 |
+| OQ-011 | What is Maya's exact age / date of birth, and what does she understand about her parents? Her current school year is Darjah 2. | Determines agency, knowledge, voice and grief | M3, M4, M6, M7 |
 | OQ-012 | What is her actual daily-care, hadhanah and guardianship status? Who are the surviving relatives? | ML's care role must not be mistaken for automatic legal authority | M4, M6 |
 | OQ-013 | What documents, appointments, parental records or court orders exist, if any? | Plot-critical legal realism | M4 |
 | OQ-014 | What does the child want regarding her maternal family and adat connection? | Prevents adults from deciding identity for her | M3, M4, M6 |
@@ -87,7 +87,7 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 
 ## P3 — Deferred details
 
-- Exact ages, Maya's age, remaining character names and visual descriptions. The central names, staff address and dialogue voices were approved under DEC-026.
+- Exact ages (Maya's school year is Darjah 2; exact age / date of birth remain OPEN), remaining character names and visual descriptions. The central names, staff address and dialogue voices were approved under DEC-026.
 - Exact dates, addresses, business names and non-essential props.
 - Cat's name, breed, colour and other details unless plot-relevant.
 - Secondary characters and minor subplots.
