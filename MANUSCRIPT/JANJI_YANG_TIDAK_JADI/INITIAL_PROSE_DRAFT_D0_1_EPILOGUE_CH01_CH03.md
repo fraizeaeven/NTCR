@@ -1,262 +1,170 @@
 # JANJI YANG TIDAK JADI — INITIAL PROSE DRAFT
 
-**Draft ID:** JYTJ-PROSE-D0.1  
+**Draft ID:** JYTJ-PROSE-D0.2  
 **Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
 **Branch:** `engine-foundation`  
-**Authorisation:** Author explicitly requested Epilogue and Chapters 1–3 on 30 November 2026.  
-**Style authority:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md`  
-**Source plan:** `JANJI_YANG_TIDAK_JADI_MASTER_CHAPTER_BEAT_SHEET_V1.md`
+**Scope:** Epilogue + Chapters 1–3  
+**Revision:** First-person POV and conversational author-voice experiment; replaces D0.1 for review, does not canonise story events.  
+**Style proposal:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (proposed V2)  
+**Character proposal:** Section 7 of `CHARACTER_REGISTER.md`
 
-## Drafting notes and boundaries
+## Boundaries
 
-- The order in this file follows the author's requested workflow: Epilogue first, then Chapters 1–3. The intended reader order remains Prologue, Chapter 1 onward, and Epilogue last.
-- Character names are deliberately left as **[Nama FL]** and **[Nama ML]** because no final names have been approved.
-- The overseas country and city are not named because they remain open.
-- Seremban / Seremban 2 remains a provisional setting. The prose avoids exact addresses and travel times.
-- No exact ages, child age, diagnosis, loan amount, business revenue, legal status, or marriage mechanism is invented.
-- The epilogue follows the previously selected direction of independent migration and an unexpected reunion. The exact private promise and formal marriage status remain unresolved.
-- These are first prose drafts, not approved chapters. They are intentionally written forward so research can be triggered by specific scenes and decisions.
+- Names remain [Nama FL] and [Nama ML].
+- Exact ages, child age, overseas country, legal marriage mechanism, custody / guardianship status and financial figures remain OPEN.
+- FL and ML's personality matrix is proposed, not canon.
+- The reader order remains Prologue, Chapters 1 onward, then Epilogue. This file keeps the authorised drafting order: Epilogue, then Chapters 1–3.
+- The story's existing plot and relationship directions are unchanged.
 
 ---
 
 # EPILOGUE — Di Tempat Yang Sama
 
-**POV:** Third-person limited — FL  
-**Timeline:** After the main story; exact interval OPEN  
-**Location:** Overseas; country and city OPEN  
-**Status:** D0.1 — PROPOSED PROSE
+**POV:** First person — FL  
+**Timeline / location:** After the main story; overseas, exact country and interval OPEN  
+**Status:** D0.2 — PROPOSED PROSE
 
-Hujan baru berhenti ketika [Nama FL] keluar dari kedai kecil di hujung jalan.
+Hujan baru berhenti masa aku keluar dari kedai kecil di hujung jalan.
 
-Udara sejuk masih melekat pada kulit. Dia menarik zip jaket sampai ke dada, kemudian memeriksa telefon. Satu mesej daripada pekerjanya sudah masuk. Gambar seekor kucing yang tidur atas kaunter, dengan caption pendek yang buat dia tersenyum sendiri.
+Sejuk juga. Aku tarik zip jaket sampai ke dada, kemudian check phone. Ada satu mesej daripada staff.
 
-*Boss, customer baru datang. Dia tanya boleh boarding sebulan tak.*
+*Boss, customer baru tanya boleh boarding sebulan tak.*
 
-Dia membalas dengan beberapa soalan sebelum memasukkan telefon ke dalam poket.
+Aku senyum sendiri. Dulu, mesej macam ni boleh buat aku fikir sampai tengah malam. Sekarang pun aku masih fikir, obviously. Cuma aku dah belajar satu benda: tak semua masalah perlu diselesaikan dalam masa tiga puluh saat.
 
-Dulu, satu mesej macam itu cukup untuk buat kepalanya serabut sepanjang malam. Sekarang, dia masih risau. Cuma dia sudah belajar bahawa tak semua benda perlu diselesaikan pada saat itu juga.
+Aku balas beberapa soalan, masukkan phone dalam poket, lalu berjalan ke stesen.
 
-Dia berjalan menuju ke stesen.
+Bandar ni masih terasa asing walaupun aku dah tinggal di sini beberapa ketika. Ada hari aku suka. Ada hari aku rindu makanan Malaysia sampai rasa macam nak beli tiket balik semata-mata nak makan nasi lemak yang betul. Bukan nasi lemak versi yang kita makan sebab tak ada pilihan.
 
-Bandar itu masih terasa asing walaupun dia sudah tinggal di sana beberapa ketika. Ada hari dia suka. Ada hari dia rindu makanan Malaysia sampai rasa macam nak beli tiket balik semata-mata untuk makan nasi lemak yang betul.
+Tapi hidup aku di sini dah ada rutin sendiri. Tempat kerja. Kedai kopi yang aku selalu singgah. Jalan yang aku pilih kalau nak berjalan tanpa fikir banyak benda.
 
-Tapi hidup di sini ada rentaknya sendiri.
+Dan hidup yang tak lagi menunggu seseorang tentukan langkah seterusnya.
 
-Dia sudah ada rutin. Tempat kerja. Kedai kopi yang selalu dia singgah. Jalan yang dia pilih kalau mahu berjalan tanpa fikir apa-apa.
-
-Dan hidup yang tidak lagi menunggu seseorang untuk menentukan langkah seterusnya.
-
-Di hadapan pintu masuk stesen, dia berhenti sekejap untuk membetulkan tali beg.
+Aku berhenti sekejap dekat pintu masuk stesen untuk betulkan tali beg.
 
 Seseorang keluar dari pintu yang sama.
 
-Mereka hampir berselisih.
+Kami hampir berselisih.
 
 Hampir.
 
-Lelaki itu mengangkat muka pada saat yang sama dia menoleh.
+Aku angkat muka. Dia pun sama.
 
-Untuk beberapa saat, bunyi bandar seperti bergerak jauh ke belakang.
+Okay. Ini memang bukan orang yang aku jangka akan jumpa petang-petang macam ni.
 
-[Nama FL] tidak terus bercakap. Dia cuma berdiri, cuba menerima apa yang sedang dilihatnya.
+Untuk beberapa saat, aku tak tahu nak buat apa. Nak senyum? Nak jalan terus? Nak pura-pura tengah dapat emergency call daripada staff? Malangnya, phone aku senyap.
 
-Lelaki itu juga begitu.
+“Hi,” dia tegur dulu.
 
-Wajah yang pernah dia cuba biasakan untuk tidak cari dalam setiap orang yang lalu. Wajah yang dia fikir mungkin akan kekal sebagai sebahagian daripada hidup yang sudah selesai.
-
-“Hi,” lelaki itu akhirnya bersuara.
-
-Satu perkataan. Simple sangat sampai hampir kelakar.
-
-[Nama FL] melepaskan nafas kecil.
+Satu perkataan. Simple. Macam kami cuma terserempak selepas tak jumpa dua minggu, bukan selepas segala benda yang pernah berlaku.
 
 “Hi.”
 
-Mereka berdiri beberapa langkah antara satu sama lain. Tiada siapa terus mendekat. Tiada siapa juga berpura-pura tidak kenal.
+Kami berdiri beberapa langkah antara satu sama lain. Tak ada siapa terus mendekat. Tak ada juga yang buat-buat tak kenal.
 
-“Kau tinggal sini?” soalnya.
+“Kau tinggal sini?” dia tanya.
 
-“Untuk sekarang.” Dia memandang lelaki itu. “Awak?”
+“Untuk sekarang. Awak?”
 
 “Baru sampai beberapa minggu.”
 
 “Work?”
 
-Lelaki itu mengangguk. “Something like that.”
+Dia angguk. “Something like that.”
 
-Dia hampir tersenyum. Jawapan itu masih sama. Tidak pernah bagi lebih daripada yang perlu pada kali pertama.
+Aku hampir ketawa. Jawapan dia masih sama. Kalau boleh jawab tiga perkataan, tak perlu guna lima.
 
-“Still macam dulu,” katanya.
+“Still macam dulu,” aku kata.
 
 “Awak pun.”
 
 “That's not necessarily a compliment.”
 
-Kali ini, lelaki itu betul-betul tersenyum.
+Kali ni dia betul-betul senyum.
 
-Dan anehnya, senyuman itu tidak menyakitkan seperti yang dia bayangkan.
+Pelik. Aku ingat kalau jumpa dia lagi, semuanya akan terasa lebih berat. Rupanya aku masih boleh berdiri di depan dia, bercakap tentang benda biasa, dan bernafas macam manusia normal.
 
-Mereka mula berjalan ke arah yang sama, perlahan-lahan. Bukan kerana sudah tahu ke mana perbualan itu akan pergi. Bukan juga kerana ada janji lama yang tiba-tiba terbatal dengan sendirinya.
+Kami mula berjalan ke arah yang sama. Bukan sebab kami dah tahu apa akan jadi selepas ni. Cuma kaki masing-masing bergerak, dan buat masa ini, itu sudah cukup.
 
-Cuma untuk pertama kali selepas sekian lama, mereka berada di tempat yang sama.
-
-Tanpa kontrak.
-
-Tanpa syarat.
-
-Tanpa sesiapa meminta mereka membuat keputusan pada malam itu.
-
-Di hujung kaki lima, lelaki itu berhenti.
+Di hujung kaki lima, dia berhenti.
 
 “Coffee?”
 
-[Nama FL] memandang kedai di seberang jalan. Kemudian dia memandang semula lelaki itu.
+Aku pandang kedai di seberang jalan, kemudian pandang dia semula.
 
-Dulu, satu soalan semudah itu mungkin membawa terlalu banyak maksud.
-
-Sekarang, dia boleh memilih untuk menjawabnya sebagai satu soalan sahaja.
+Dulu, soalan semudah itu mungkin datang dengan seribu maksud. Sekarang aku boleh pilih untuk anggap ia sebagai soalan tentang kopi sahaja.
 
 “Okay. But I'm choosing the place.”
 
 “Of course.”
 
-Dia mula melangkah dahulu.
+Aku mula melangkah dulu.
 
-Kali ini, lelaki itu mengikut.
+Kali ini, dia ikut.
 
 ---
 
 # CHAPTER 1 — Sebelum Dia Datang
 
-**Stage:** Hook — rewind beberapa jam sebelum Prologue  
-**POV:** Third-person limited — FL, kemudian ML selepas scene break  
-**Timeline:** Hari yang sama dengan Prologue  
-**Location:** Pet hotel FL; bandar utama masih provisional  
-**Status:** D0.1 — PROPOSED PROSE
+**Stage:** Hook  
+**POV:** First person — FL for the full chapter  
+**Timeline:** Hari yang sama dengan Prologue, beberapa jam lebih awal  
+**Location:** Pet hotel FL; exact address OPEN  
+**Status:** D0.2 — PROPOSED PROSE
 
-Pukul sebelas pagi, [Nama FL] sudah tiga kali memeriksa jadual tempahan.
+Pukul sebelas pagi, aku dah check jadual tempahan tiga kali.
 
-Bukan sebab dia lupa. Dia cuma berharap ada satu slot yang tiba-tiba kosong.
+Bukan sebab aku lupa. Aku cuma berharap ada satu slot yang tiba-tiba kosong. Entah, mungkin ada customer tersalah tarikh atau berubah fikiran. Kita boleh berharap.
 
-Tak ada.
+Tapi tak ada.
 
-Seekor golden retriever perlu dimandikan sebelum tengah hari. Dua ekor kucing dijadualkan untuk grooming petang nanti. Satu lagi tempahan boarding baru masuk malam semalam, dan pemiliknya sudah menghantar mesej bertanya sama ada bilik haiwan peliharaan itu betul-betul berasingan daripada kawasan grooming.
+Seekor golden retriever perlu dimandikan sebelum tengah hari. Dua ekor kucing ada appointment grooming petang nanti. Satu lagi tempahan boarding masuk malam semalam, dan owner dia dah hantar mesej bertanya sama ada kawasan boarding betul-betul berasingan daripada grooming.
 
-Dia membaca mesej itu sekali lagi.
+Aku baca mesej tu sekali lagi.
 
-*Yes, separate area. We also update owners with photos.*
+*Yes, separate area. We'll also send you updates and photos.*
 
-Dia menaip jawapan, kemudian memadamnya. Terlalu panjang. Dia cuba sekali lagi.
-
-*Yes, the boarding area is separate. We'll send you updates throughout the stay.*
+Aku taip. Padam. Taip semula.
 
 Send.
 
-“Okay. Satu selesai.”
+Okay. Satu selesai.
 
-Dia meletakkan telefon di atas kaunter.
+Dari belakang, bunyi dryer memenuhi ruang. Staff aku tengah keringkan bulu anjing yang baru dimandikan. Aku sempat jenguk sekejap, check suhu dan keadaan anjing tu sebelum kembali ke kaunter.
 
-Dari belakang, bunyi pengering rambut haiwan memenuhi ruang. Seorang staf sedang mengeringkan bulu anjing yang baru dimandikan. [Nama FL] sempat memeriksa suhu air dan keadaan haiwan itu sebelum kembali ke kaunter.
+Pet hotel aku bukan besar mana. Ruang depan untuk customer dan grooming, bahagian belakang untuk boarding. Ada banyak benda aku nak upgrade. Banyak sangat, sebenarnya. Tapi buat masa sekarang, aku perlu pastikan operasi berjalan dulu.
 
-Pet hotel itu tidak besar. Ruangnya digunakan sebaik mungkin. Bahagian hadapan untuk penerimaan pelanggan dan grooming, manakala kawasan boarding terletak di bahagian belakang. Ada beberapa perkara yang dia mahu ubah sejak mula berniaga, tetapi buat masa ini, dia perlu pastikan operasi berjalan dahulu.
+Itu pun dah cukup mencabar.
 
-Itu pun sudah cukup mencabar.
+Aku buka aplikasi bank.
 
-Dia membuka aplikasi bank di telefon.
+Tengok baki.
 
-Baki akaun semasa muncul di skrin.
+Tutup balik.
 
-Dia menutupnya semula.
+Apa faedahnya aku tengok lima kali? Nombor tu takkan tiba-tiba bertambah sebab aku tenung lama-lama. Kalau boleh macam tu, aku dah lama buat.
 
-Tak guna tengok banyak kali. Nombor itu takkan berubah hanya sebab dia berharap.
+Phone bergetar. Notifikasi bayaran masuk. Aku baca dari notification bar saja, kemudian letak phone terbalik atas kaunter.
 
-Telefon bergetar. Mesej peringatan bayaran masuk. Dia membaca notifikasi itu tanpa membukanya, kemudian meletakkan telefon terbalik.
+“[Nama FL], customer tadi dah confirm pickup pukul dua,” staff aku beritahu.
 
-“[Nama FL], customer tadi dah confirm pickup pukul dua,” stafnya memberitahu.
-
-“Okay. Thank you. Nanti before dia sampai, send gambar dekat owner.”
+“Okay. Thank you. Before dia sampai, send gambar dekat owner.”
 
 “Sure.”
 
-Dia mengangguk dan mencapai buku nota kecil di bawah kaunter. Ada beberapa perkara yang perlu diperiksa sebelum petang. Stok syampu. Jadual staf. Bil utiliti. Dan satu panggilan yang dia masih belum buat.
+Aku capai buku nota kecil. Stok syampu. Jadual staff. Bil utiliti. Satu panggilan yang aku masih belum buat.
 
-Dia menulis semuanya.
+Aku tulis satu-satu.
 
-Satu demi satu.
-
-Kalau dia fikir terlalu jauh, memang boleh pening. Jadi dia buat apa yang boleh dibuat hari ini.
+Kalau fikir semua benda serentak, memang boleh pening. Jadi aku buat apa yang boleh dibuat hari ni. Esok punya masalah, esok kita gaduh.
 
 ***
 
-Pada masa yang sama, beberapa puluh kilometer dari situ, [Nama ML] menutup satu fail pembentangan.
+Aku memang tak suka datang meeting tanpa tahu apa yang aku nak tengok. Tapi hari ni, aku ada satu lawatan yang lebih kepada pemerhatian awal. Sebuah pet hotel kecil. Potential turnaround target, kata team.
 
-“Numbers are not the problem,” katanya.
+Aku tak buat keputusan berdasarkan spreadsheet semata-mata. Spreadsheet boleh nampak cantik walaupun operasi di belakangnya berterabur. Aku nak tengok sendiri bagaimana mereka urus customer, staff, tempahan dan kapasiti.
 
-Dua orang di hadapannya saling berpandangan.
-
-“Then what is?” salah seorang bertanya.
-
-“Management keeps treating the symptoms. Not the operation.”
-
-Dia menolak satu halaman ke tengah meja. Beberapa angka ditandakan dengan pen. Bukan semua masalah boleh diselesaikan dengan mengurangkan kos. Kadang-kadang, kos yang nampak besar itu sebenarnya datang daripada proses yang salah. Kadang-kadang, orang yang betul berada di tempat yang salah.
-
-Dia sudah biasa melihat syarikat yang hampir kehabisan ruang untuk membuat kesilapan.
-
-Tugasnya bukan sekadar mencari apa yang rosak. Dia perlu tahu apa yang masih boleh diselamatkan.
-
-Mesyuarat itu berakhir tidak lama kemudian. Dia menyimpan dokumen ke dalam beg dan memeriksa jadual seterusnya.
-
-Lawatan ke sebuah pet hotel.
-
-Satu perniagaan kecil yang sedang dipertimbangkan sebagai peluang turnaround. Belum ada keputusan untuk melabur. Dia mahu melihat operasi sebenar, bercakap dengan pemilik, dan memahami sama ada masalahnya boleh diperbaiki.
-
-Di atas kertas, perniagaan itu nampak menarik. Tetapi dia sudah lama belajar bahawa spreadsheet tidak boleh menggantikan pemerhatian.
-
-Telefon peribadinya menyala.
-
-Nama ibunya tertera pada skrin.
-
-Dia membiarkannya berdering beberapa saat sebelum menjawab.
-
-“Ya, Ma?”
-
-“Kamu balik hujung minggu ni?”
-
-“Belum pasti. Kenapa?”
-
-“Ma dah cakap dengan Nadia. Dia mungkin datang makan malam Ahad.”
-
-Dia berhenti menyemak jadual.
-
-“Okay.”
-
-“Jangan okay saja. Kamu datang, kan?”
-
-“I'll see.”
-
-Ibunya menghela nafas kecil. “Kamu ni, semua benda susah nak confirm.”
-
-Dia tidak membalas. Bukan kerana tiada jawapan. Cuma dia tahu perbualan itu akan bergerak ke arah yang sama seperti sebelum ini.
-
-“Ma cuma nak kamu fikir tentang masa depan,” ibunya menyambung. “Nadia tu baik. Kamu pun kenal dia lama.”
-
-“I know, Ma.”
-
-“Jadi?”
-
-“Saya ada kerja sekarang. Nanti saya call balik.”
-
-Dia menamatkan panggilan dengan sopan, kemudian menyimpan telefon.
-
-Di skrin jadual, nama pet hotel itu masih menunggu.
-
-Dia mengambil kunci kereta.
-
-***
-
-Apabila [Nama ML] sampai, keadaan di pet hotel itu sedang sibuk tetapi terkawal.
-
-Dia tidak terus masuk ke kawasan operasi. Sebaliknya, dia berdiri seketika di ruang hadapan, memerhatikan aliran kerja. Seorang staf menerima pelanggan. Seorang lagi menguruskan haiwan yang baru selesai grooming.
+Bila sampai, tempat itu sedang sibuk. Bukan sibuk sampai kelam-kabut, tapi cukup untuk aku nampak beberapa proses berjalan serentak.
 
 Pemiliknya muncul dari bahagian belakang sambil memegang tablet.
 
@@ -268,55 +176,53 @@ Pemiliknya muncul dari bahagian belakang sambil memegang tablet.
 
 “It's fine. I can wait.”
 
-Dia menunjukkan tempat duduk di tepi kaunter, tetapi lelaki itu tidak terus duduk. Matanya sempat melihat ruang penerimaan, kemudian papan jadual yang penuh dengan tempahan.
+Dia tunjuk tempat duduk di tepi kaunter, tapi aku belum duduk. Aku tengok sekeliling dulu. Seorang staff terima customer. Seorang lagi uruskan haiwan yang baru selesai grooming. Papan jadual dekat dinding penuh dengan tempahan.
 
-“Busy day?”
+“Busy day?” aku tanya.
 
 “Depends. Kalau semua customer datang on time, it's a good day.”
-
-Dia tersenyum sedikit.
 
 “Kalau tak?”
 
 “Then it's character development.”
 
-Lelaki itu ketawa pendek. Bukan ketawa yang dibuat-buat untuk menyenangkan pelanggan.
+Aku terlepas ketawa kecil.
 
-Perbualan mereka bermula dengan operasi. Jumlah tempahan, jenis perkhidmatan, kapasiti boarding, jadual staf dan kos yang paling sukar dikawal. [Nama FL] menjawab satu demi satu. Ada perkara yang dia tahu dengan tepat. Ada juga yang dia perlu semak semula.
+Okay. At least dia ada sense of humour.
 
-Dia tidak cuba menjadikan perniagaannya nampak lebih besar daripada keadaan sebenar.
+Kami mula dengan soalan operasi. Jumlah tempahan, jenis servis, kapasiti boarding, jadual staff dan kos yang paling susah dikawal. Dia jawab satu-satu. Ada perkara yang dia tahu terus. Ada juga yang dia perlu semak.
 
-Lelaki itu pula tidak terus memberi nasihat. Dia mendengar, mencatat, kemudian bertanya soalan yang lebih spesifik.
+Dia tak cuba buat bisnes dia nampak lebih besar daripada keadaan sebenar.
 
-“Kalau boarding penuh, siapa handle grooming?”
+Aku suka itu.
 
-“Staf lain. Tapi saya tetap monitor.”
+“Kalau boarding penuh, siapa handle grooming?” aku tanya.
+
+“Staff lain. Tapi saya tetap monitor.”
 
 “Kalau awak tak ada?”
-
-Dia memandang lelaki itu.
 
 “Business still runs.”
 
 “Good.”
 
-“Why?”
+Dia pandang aku. “Why?”
 
 “Because if everything depends on the owner being physically present, that's not a system. That's just a job with extra bills.”
 
-Dia terdiam sekejap.
+Dia diam sekejap.
 
-Bukan sebab terasa. Lebih kepada kerana ayat itu tepat pada satu perkara yang dia sendiri sudah lama fikirkan.
+Aku tak pasti sama ada dia setuju atau tengah fikir nak baling tablet dekat aku. Tapi dia jawab juga.
 
-“That's why I'm trying to improve the workflow,” katanya.
+“That's why I'm trying to improve the workflow.”
 
 “Any plan?”
 
 “Ada. Cuma capital is a problem.”
 
-Dia menyebutnya seperti satu fakta. Tidak meminta simpati.
+Dia sebut macam satu fakta. Bukan minta simpati. Bukan juga cuba sembunyikan.
 
-Lelaki itu menutup buku notanya.
+Aku tutup buku nota.
 
 “Maybe we should talk somewhere quieter. I have a few more questions.”
 
@@ -324,35 +230,35 @@ Lelaki itu menutup buku notanya.
 
 “Take your time.”
 
-Dia kembali ke kaunter.
+Dia kembali ke kaunter. Aku tunggu sambil perhatikan operasi sekali lagi.
 
-Lelaki itu memandang sekeliling sekali lagi. Pet hotel itu bukan operasi yang sempurna. Banyak ruang untuk diperbaiki. Tetapi pemiliknya tahu apa yang sedang berlaku di dalam perniagaan itu. Dia tidak cuba menyembunyikan kelemahan, dan dia tidak menunggu seseorang datang menyelamatkannya.
+Tempat itu memang ada ruang untuk diperbaiki. Tetapi pemiliknya tahu apa yang sedang berlaku dalam bisnes sendiri. Dia tak cuba sorok kelemahan dan tak tunggu orang datang selamatkan dia.
 
-Itu yang membuatkan lelaki itu mahu tahu lebih lanjut.
+Itu yang buat aku mahu tahu lebih lanjut.
 
-Dan beberapa jam kemudian, perbualan mereka akan bergerak jauh daripada urusan perniagaan.
+Aku belum tahu lagi perbualan selepas ini akan pergi sejauh mana.
 
 ---
 
 # CHAPTER 2 — Tawaran Yang Tak Masuk Akal
 
 **Stage:** Inciting Incident  
-**POV:** Third-person limited — FL  
-**Timeline:** Sambung terus selepas Prologue  
+**POV:** First person — FL  
+**Timeline:** Sambung selepas Prologue  
 **Location:** Pet hotel FL  
-**Status:** D0.1 — PROPOSED PROSE
+**Status:** D0.2 — PROPOSED PROSE
 
 “Marriage?”
 
-[Nama FL] memandang lelaki di hadapannya.
+Aku pandang lelaki depan aku.
 
-Dia menunggu kalau-kalau lelaki itu mahu ketawa dan memberitahu bahawa itu cuma satu joke yang sangat tidak kelakar.
+Aku tunggu kalau-kalau dia nak ketawa dan cakap itu cuma joke. Joke yang sangat tak kelakar, by the way.
 
-Tetapi lelaki itu tidak ketawa.
+Tapi dia tak ketawa.
 
 “Saya serius.”
 
-Dia meletakkan tablet di atas meja. Perlahan-lahan.
+Aku letak tablet atas meja. Perlahan-lahan.
 
 “Okay. Wait. You datang sini untuk evaluate business saya, betul?”
 
@@ -362,7 +268,7 @@ Dia meletakkan tablet di atas meja. Perlahan-lahan.
 
 “Ya.”
 
-Dia memandangnya beberapa saat sebelum ketawa kecil tanpa rasa lucu.
+Aku pandang dia beberapa saat sebelum terkeluar satu ketawa kecil. Bukan sebab lucu. Aku cuma tak tahu reaksi apa yang sesuai untuk situasi macam ni.
 
 “Is this some kind of investment strategy I don't know about?”
 
@@ -370,55 +276,49 @@ Dia memandangnya beberapa saat sebelum ketawa kecil tanpa rasa lucu.
 
 “Good. Sebab kalau ini cara baru nak acquire company, saya rasa awak perlu tukar consultant.”
 
-Lelaki itu tidak tersinggung. Dia cuma menunggu sehingga dia selesai.
-
-“Saya tahu ini kedengaran pelik,” katanya. “Saya juga tahu awak tak ada sebab untuk percaya saya sekarang.”
-
-“That's an understatement.”
-
-“Sebab itu saya tak minta jawapan hari ini.”
-
-Dia menyandarkan badan pada kerusi. Matanya masih pada lelaki itu.
+Dia tak nampak tersinggung. Dia tunggu aku habiskan ayat.
 
 “Kenapa saya?”
 
-Soalan itu keluar lebih cepat daripada yang dia jangka.
+Soalan itu keluar lebih cepat daripada yang aku rancang.
 
-Lelaki itu diam seketika.
+Dia diam sekejap.
 
 “Saya rasa awak faham apa yang awak bina. Awak tahu bahagian mana yang tak berjalan, dan awak tak cuba salahkan orang lain untuk semua masalah itu.”
 
-“Itu saja?”
+“That's it?”
 
 “Bukan.”
 
 “Then?”
 
-Dia memandangnya tepat.
+Dia pandang aku tepat.
 
 “Saya perlukan seseorang untuk satu arrangement. Saya fikir awak mungkin sesuai.”
+
+Aku sandar pada kerusi.
 
 “Sesuai sebab saya ada business yang tengah susah?”
 
 “Bukan itu sahaja.”
 
-Dia hampir mahu bertanya lagi, tetapi telefon di atas meja bergetar. Nama pelanggan muncul pada skrin. Dia menolak panggilan itu dan meletakkan telefon semula.
+Aku nak tanya lagi, tapi phone atas meja bergetar. Nama customer muncul. Aku reject panggilan itu dan letak phone semula.
 
 “Awak sedar tak betapa suspicious bunyi semua ni?”
 
 “Saya sedar.”
 
-“Awak nak saya kahwin dengan awak. Tapi kita baru kenal hari ini.”
+“Awak nak saya kahwin dengan awak. Kita baru kenal hari ini.”
 
 “Saya tak expect awak terus setuju.”
 
 “Bagus. Sebab memang tak.”
 
-Lelaki itu mengangguk.
+Dia angguk.
 
-“Saya boleh sediakan proposal bertulis. Semua perkara boleh dibincangkan. Termasuk tempoh arrangement, tanggungjawab masing-masing, privacy, dan financial terms.”
+“Saya boleh sediakan proposal bertulis. Semua perkara boleh dibincangkan. Termasuk tempoh arrangement, tanggungjawab masing-masing, privacy dan financial terms.”
 
-Dia memandang lelaki itu dengan lebih teliti.
+Aku terus tangkap satu perkataan.
 
 “Financial terms?”
 
@@ -428,19 +328,19 @@ Dia memandang lelaki itu dengan lebih teliti.
 
 “Untuk awak.”
 
-Dia terus menggeleng.
+Aku geleng.
 
 “Tak. Jangan campur.”
 
-Lelaki itu mengangkat kening sedikit.
+Dia angkat kening sedikit.
 
 “Explain.”
 
 “Kalau awak nak invest dalam pet hotel ni, itu satu benda. Awak evaluate business, tengok numbers, buat offer kalau awak rasa sesuai. Tapi kalau awak nak bagi saya allowance sebab marriage arrangement, itu benda lain. Jangan campur dua-dua.”
 
-Dia bercakap tanpa meninggikan suara. Tetapi kali ini, dia mahu lelaki itu faham.
+Aku cakap perlahan, tapi aku memang nak dia faham.
 
-“Saya tak nak satu hari nanti awak cakap duit yang awak bagi tu sebenarnya sebab awak dah ada hak dalam business saya.”
+Aku tak nak satu hari nanti dia boleh cakap duit yang dia bagi tu sebenarnya sebab dia dah ada hak dalam business aku.
 
 “Saya faham.”
 
@@ -448,13 +348,13 @@ Dia bercakap tanpa meninggikan suara. Tetapi kali ini, dia mahu lelaki itu faham
 
 “Investment terms would be separate.”
 
-Dia memandangnya.
+Aku pandang dia.
 
 “Good. Keep it that way.”
 
-Beberapa saat berlalu. Dari bahagian belakang, bunyi anjing menyalak sekali sebelum kembali senyap.
+Dari bahagian belakang, anjing menyalak sekali sebelum senyap semula.
 
-Lelaki itu menyusun semula dokumen di hadapannya.
+Lelaki itu susun dokumen di depannya.
 
 “Saya akan hantar proposal. Awak boleh baca, tanya apa-apa, atau reject.”
 
@@ -464,99 +364,93 @@ Lelaki itu menyusun semula dokumen di hadapannya.
 
 “Then why are you doing it?”
 
-Kali ini, lelaki itu tidak terus menjawab.
+Kali ini dia tak terus jawab.
 
-Ada sesuatu pada wajahnya yang berubah. Tidak banyak. Cuma cukup untuk membuatkan dia sedar bahawa lelaki itu juga sedang memilih apa yang patut dikatakan.
+Ada sesuatu berubah pada muka dia. Tak banyak. Cuma cukup untuk aku perasan dia sedang memilih apa yang patut dikatakan.
 
 “Because I have my reasons.”
 
-Dia hampir mengeluh.
+Of course. Lelaki ni memang suka simpan jawapan.
 
-“Of course you do.”
+Aku hampir mengeluh.
 
-“Saya tak akan paksa awak.”
+“Saya tak akan paksa awak,” katanya.
 
 “Good. Sebab saya bukan item dalam acquisition list awak.”
 
-Lelaki itu memandangnya seketika, kemudian mengangguk.
+Dia pandang aku sekejap, kemudian angguk.
 
 “I know.”
 
-Dia bangun dan menghulurkan tangan. Bukan untuk bersalaman, cuma mengambil semula dokumen yang dibawanya.
+Dia bangun dan ambil semula dokumen.
 
 “Saya akan tunggu jawapan awak.”
 
 “Don't wait too long. Saya mungkin ambil masa.”
 
-“That’s fine.”
+“That's fine.”
 
-Selepas lelaki itu keluar, [Nama FL] duduk semula.
+Bila dia keluar, aku duduk semula.
 
-Dia memandang pintu kaca yang baru tertutup.
-
-Kemudian dia memandang tablet, jadual tempahan, dan telefon yang masih menyimpan notifikasi bayaran yang belum dibuka.
+Aku pandang pintu kaca. Kemudian pandang tablet, jadual tempahan dan phone yang masih simpan notifikasi bayaran yang belum aku buka.
 
 Marriage.
 
-Dia mengulang perkataan itu dalam kepala.
+Aku ulang perkataan itu dalam kepala.
 
-Kalau orang lain yang dengar, mungkin mereka akan fikir dia sudah hilang akal.
+Kalau orang lain dengar, mungkin mereka fikir aku dah hilang akal.
 
-Dia sendiri belum pasti apa yang dia fikir.
+Aku sendiri pun belum pasti apa yang aku fikir.
 
-Tetapi satu perkara jelas.
-
-Hari ini baru sahaja menjadi jauh lebih complicated.
+Tapi satu benda jelas. Hari ni baru sahaja jadi jauh lebih complicated.
 
 ---
 
 # CHAPTER 3 — Benda Yang Dia Tak Ceritakan
 
 **Stage:** Inciting Incident  
-**POV:** Third-person limited — ML  
+**POV:** First person — ML  
 **Timeline:** Selepas pertemuan di pet hotel  
-**Location:** Rumah / ruang peribadi ML; lokasi tepat OPEN  
-**Status:** D0.1 — PROPOSED PROSE
+**Location:** ML's car and home; exact location OPEN  
+**Status:** D0.2 — PROPOSED PROSE
 
-[Nama ML] tidak terus menghidupkan enjin selepas masuk ke kereta.
+Aku tak terus hidupkan enjin selepas masuk kereta.
 
-Dia meletakkan kedua-dua tangan pada stereng dan memandang ke hadapan.
+Aku letak kedua-dua tangan pada stereng dan pandang ke depan.
 
 Perbualan tadi masih bermain dalam kepala.
 
-FL itu tidak menerima tawarannya. Dia juga tidak terus menolak. Sebaliknya, dia memisahkan setiap perkara yang lelaki itu cuba letakkan dalam satu arrangement.
+Dia tak terima tawaran aku. Dia juga tak terus tolak. Sebaliknya, dia asingkan setiap perkara yang aku cuba letakkan dalam satu arrangement.
 
 Business. Allowance. Marriage.
 
-Dia tidak mahu satu pun bercampur.
+Dia tak mahu satu pun bercampur.
 
-Good, fikirnya.
+Good.
 
-Sekurang-kurangnya dia tahu apa yang perlu dijelaskan selepas ini.
+Sekurang-kurangnya aku tahu apa yang perlu dijelaskan selepas ini.
 
-Telefon di tempat duduk sebelah bergetar. Satu mesej daripada ibunya.
+Phone dekat tempat duduk sebelah bergetar. Mesej daripada ibu.
 
 *Jangan lupa Ahad. Nadia pun datang.*
 
-Dia membaca mesej itu tanpa membalas.
+Aku baca tanpa membalas.
 
-Bukan Nadia yang menjadi masalah. Dia tahu perempuan itu baik. Dia juga tahu perasaan Nadia terhadapnya bukan sesuatu yang patut dipermainkan.
+Nadia bukan masalah. Aku tahu dia baik. Aku juga tahu perasaan dia terhadap aku bukan sesuatu yang patut dipermainkan.
 
-Tetapi dia tidak mahu hidupnya dipilihkan hanya kerana semua orang sudah selesa dengan satu rancangan.
+Tapi aku tak mahu hidup aku dipilihkan hanya sebab semua orang dah selesa dengan satu rancangan.
 
-Dia menghidupkan enjin.
+Aku hidupkan enjin.
 
 ***
 
-Apabila sampai di rumah, suasana sudah tenang.
+Bila sampai rumah, suasana dah tenang.
 
-Dia meletakkan kunci di atas meja dan menanggalkan jam tangan. Dari ruang tengah, dia terdengar bunyi televisyen perlahan.
+Aku letak kunci atas meja dan buka jam tangan. Dari ruang tengah, ada bunyi televisyen perlahan.
 
-Anak saudaranya sedang duduk di sofa.
+Anak saudara aku duduk atas sofa.
 
 “Dah balik?”
-
-Dia menoleh.
 
 “Dah.”
 
@@ -564,47 +458,47 @@ Dia menoleh.
 
 “Work.”
 
-Anak kecil itu kembali memandang televisyen. Di atas meja ada buku yang belum ditutup dan beberapa pensel warna. Dia mengutip satu pensel yang hampir jatuh, kemudian meletakkannya semula.
+Dia kembali pandang televisyen. Atas meja ada buku yang belum ditutup dan beberapa pensel warna. Aku kutip satu pensel yang hampir jatuh, kemudian letak semula.
 
 “Dah makan?”
 
-Anggukan kecil.
+Dia angguk.
 
 “Homework?”
 
 “Almost.”
 
-Dia memandang buku di atas meja.
+Aku pandang buku atas meja.
 
 “Almost tu maksudnya belum siap?”
 
-Kali ini, anak saudaranya tersenyum sedikit.
+Kali ni dia senyum sedikit.
 
-Dia tidak mendesak. Dia tahu ada hari budak itu mahu bercerita, ada hari dia lebih selesa dengan dunianya sendiri.
+Aku tak desak. Aku dah belajar ada hari dia mahu bercerita, ada hari dia lebih selesa dengan dunia sendiri.
 
-Dia masuk ke dapur dan mengambil air. Sebelum meneguk, matanya singgah pada satu gambar kecil yang diletakkan di rak.
+Aku masuk dapur dan ambil air. Sebelum minum, mata aku singgah pada satu gambar kecil di rak.
 
-Kakaknya.
+Kakak aku.
 
-Senyuman yang sama seperti dalam ingatannya. Gambar itu sudah lama berada di situ, tetapi dia masih belum biasa melihatnya tanpa teringat panggilan terakhir yang tidak sempat dijawab.
+Senyuman yang sama seperti dalam ingatan. Gambar itu dah lama di situ, tapi aku masih belum biasa melihatnya tanpa teringat panggilan terakhir yang tak sempat aku jawab.
 
-Dia meletakkan gelas.
+Aku letak gelas.
 
-Ada banyak perkara yang dia tidak ceritakan kepada sesiapa.
+Ada banyak perkara yang aku tak ceritakan kepada sesiapa.
 
-Tentang perkahwinan kakaknya. Tentang anak yang lahir daripada perkahwinan itu. Tentang bagaimana satu kemalangan mengubah semuanya dalam satu hari.
+Tentang perkahwinan kakak. Tentang anak yang lahir daripada perkahwinan itu. Tentang bagaimana satu kemalangan mengubah semuanya dalam satu hari.
 
-Dan tentang keputusan yang dia buat selepas itu.
+Dan tentang keputusan yang aku buat selepas itu.
 
-Keluarganya tidak tahu keseluruhan cerita. Mereka tidak tahu siapa sebenarnya anak kecil yang tinggal bersamanya. Mereka juga tidak tahu betapa banyak perkara yang dia lakukan untuk memastikan kehidupan anak itu terus berjalan seperti biasa.
+Keluarga aku tak tahu keseluruhan cerita. Mereka tak tahu siapa sebenarnya anak kecil yang tinggal dengan aku. Mereka juga tak tahu berapa banyak perkara yang aku susun supaya kehidupan dia boleh berjalan seperti biasa.
 
-Dia tidak pernah menganggap dirinya hero.
+Aku tak pernah anggap diri aku hero.
 
-Dia cuma tidak mahu satu lagi orang yang dia sayang kehilangan tempat untuk pulang.
+Aku cuma tak mahu seorang lagi orang yang aku sayang kehilangan tempat untuk pulang.
 
 “Uncle?”
 
-Dia menoleh.
+Aku menoleh.
 
 “Ya?”
 
@@ -614,19 +508,19 @@ Dia menoleh.
 
 “Promise?”
 
-Dia mengangguk.
+Aku angguk.
 
 “Promise.”
 
-Anak kecil itu kembali menyambung bukunya.
+Dia kembali sambung buku.
 
-Dia berdiri seketika sebelum mengambil telefon dan memeriksa jadual esok. Ada beberapa perkara yang perlu disusun semula. Dia akan pastikan dia sendiri yang mengambilnya.
+Aku berdiri sekejap sebelum ambil phone dan check jadual esok. Ada beberapa perkara yang perlu aku susun semula. Aku akan pastikan aku sendiri yang ambil dia.
 
-Telefon berdering.
+Phone berdering.
 
-Ibunya.
+Ibu.
 
-Dia menjawab selepas deringan kedua.
+Aku jawab selepas deringan kedua.
 
 “Ya, Ma.”
 
@@ -636,19 +530,19 @@ Dia menjawab selepas deringan kedua.
 
 “Ahad jangan lupa. Nadia nak datang awal. Ma ingat kamu boleh bawa dia keluar sekejap sebelum makan malam.”
 
-Dia menarik nafas perlahan.
+Aku tarik nafas perlahan.
 
 “Ma, saya belum confirm lagi.”
 
 “Kenapa susah sangat? Kamu dengan Nadia dah kenal lama. Dia pun rapat dengan arwah kakak kamu.”
 
-Nama kakaknya membuatkan dia diam.
+Nama kakak buat aku diam.
 
-Ibunya menyambung, “Ma cuma rasa dia orang yang sesuai. Dia faham keluarga kita.”
+Ibu sambung, “Ma cuma rasa dia orang yang sesuai. Dia faham keluarga kita.”
 
-Dia memandang semula ke arah ruang tengah.
+Aku pandang semula ke ruang tengah.
 
-Anak saudaranya sedang menunduk, tekun mewarna satu bahagian kecil dalam buku.
+Anak saudara aku tunduk, tekun mewarna satu bahagian kecil dalam buku.
 
 “Ma, nanti kita cakap.”
 
@@ -656,81 +550,77 @@ Anak saudaranya sedang menunduk, tekun mewarna satu bahagian kecil dalam buku.
 
 “I know.”
 
-Dia menamatkan panggilan selepas mengucapkan selamat malam.
+Aku tamatkan panggilan selepas ucap selamat malam.
 
-Beberapa saat dia hanya berdiri di dapur.
+Aku tahu ibu fikir aku sedang mengelak soal jodoh. Mungkin itu yang paling mudah untuk dia faham.
 
-Dia tahu ibunya fikir dia sedang mengelak soal jodoh. Mungkin itu yang paling mudah untuk difahami oleh keluarganya.
-
-Mereka tidak tahu bahawa ada perkara yang jauh lebih besar sedang dia cuba lindungi.
+Dia tak tahu ada perkara yang jauh lebih besar sedang aku cuba lindungi.
 
 ***
 
-Dia kembali ke ruang tengah.
+Aku kembali ke ruang tengah.
 
 “Dah siap?”
 
 “Almost.”
 
-Dia duduk di kerusi bertentangan.
+Aku duduk di kerusi bertentangan.
 
 “Awak tahu tak, kalau cakap almost banyak kali, homework tu tak akan siap sendiri.”
 
-Anak kecil itu mengangkat muka.
+Dia angkat muka.
 
 “Uncle pun selalu cakap almost.”
 
-Dia terdiam.
+Aku terdiam.
 
-Kemudian ketawa kecil.
+Kemudian aku ketawa kecil.
 
 “Okay. Fair.”
 
-Dia mengambil satu pensel yang terjatuh dan meletakkannya di atas meja.
+Untuk beberapa minit, kami duduk dalam suasana yang selesa. Tak banyak bercakap. Tak perlu pun.
 
-Untuk beberapa minit, mereka duduk dalam suasana yang selesa. Tidak banyak bercakap. Tidak perlu pun.
+Selepas dia masuk bilik, aku buka semula phone.
 
-Selepas anak saudaranya masuk ke bilik, dia membuka semula telefon.
+Aku cari nombor yang baru disimpan selepas pertemuan petang tadi. Belum ada nama. Hanya nombor telefon dan nota ringkas: *Pet hotel — owner.*
 
-Dia mencari nombor yang baru disimpan selepas pertemuan petang tadi. Belum ada nama. Hanya nombor telefon dan nota ringkas: *Pet hotel — owner.*
-
-Dia menaip satu mesej.
+Aku taip satu mesej.
 
 *I’ll send the proposal tomorrow. Take your time to review it.*
 
-Dia membaca semula ayat itu sebelum menghantar.
+Aku baca semula sebelum hantar.
 
-Kemudian dia meletakkan telefon.
+Kemudian aku letak phone.
 
-Dia tahu tawaran itu akan membuatkan perempuan itu mempersoalkan banyak perkara. Dia juga tahu dirinya sendiri belum memberikan semua jawapan.
+Aku tahu tawaran itu akan buat dia persoalkan banyak perkara. Aku juga tahu aku sendiri belum beri semua jawapan.
 
-Tetapi buat masa ini, dia tidak mahu menarik balik tawaran itu.
+Tapi buat masa ini, aku tak mahu tarik balik tawaran itu.
 
-Bukan selepas dia melihat bagaimana perempuan itu mempertahankan sesuatu yang dibinanya sendiri.
+Bukan selepas aku tengok bagaimana dia pertahankan sesuatu yang dia bina sendiri.
 
-Dan bukan selepas dia sedar bahawa mungkin, untuk sekali ini, dia perlu meminta seseorang memilih untuk masuk ke dalam hidupnya — bukan sekadar menyusun hidup orang itu mengikut apa yang dia fikir paling selamat.
+Dan bukan selepas aku sedar bahawa mungkin, untuk sekali ini, aku perlu minta seseorang memilih untuk masuk ke dalam hidup aku — bukan sekadar susun hidup orang itu mengikut apa yang aku fikir paling selamat.
 
 ---
 
-## 4. Continuity and research flags for the next pass
+## 4. Continuity and research flags
 
-| Item | Current treatment in draft | Next action |
+| Item | Current treatment | Next action |
 |---|---|---|
 | FL / ML names and exact ages | Placeholders | Author decision before clean manuscript |
-| Primary setting | Kept general; Seremban direction not named on-page | Confirm Seremban 2 / KL routine when needed |
-| Pet hotel operations | Generic small operating business; no invented figures | Research only when a specific operating or financial problem is selected |
-| ML's investment role | Evaluation / potential turnaround only | Keep separate from marriage allowance |
-| Niece's age and legal status | No age, legal claim, or custody mechanism stated | Research before a plot beat depends on it |
-| ML's mother / Nadia | Family pressure introduced; no villainisation | Develop knowledge map and exact family dynamics later |
-| Marriage arrangement | Offer only; no legal process described | Research when terms or ceremony are drafted |
-| Epilogue | Independent migration and unexpected reunion; country unnamed | Confirm final chronology and private promise later |
+| Primary setting | General; Seremban / KL direction remains | Specify only when scene needs it |
+| Pet hotel operations | No invented figures | Research when a specific operating issue matters |
+| ML's investment role | Evaluation only | Keep separate from marriage allowance |
+| Niece's age and legal status | Not stated | Research before plot depends on it |
+| ML's mother / Nadia | Family pressure introduced | Develop knowledge map and independent motivations later |
+| Marriage arrangement | Offer only | Research legal and religious details before formal terms or ceremony |
+| Epilogue | Independent migration and unexpected reunion | Confirm chronology and private promise later |
 
-## 5. Draft self-check
+## 5. D0.2 self-check
 
-- **Canon protection:** No final names, ages, sums, diagnoses, legal outcomes, or exact destination invented.
-- **Character agency:** FL challenges the offer and separates personal allowance from business investment.
-- **ML initiative:** ML makes the offer and follows up, consistent with the selected 70/30 initiative direction, without removing FL's right to refuse.
-- **Child welfare:** Niece is shown as a person with ordinary interaction; no legal or emotional shortcut is claimed.
-- **Style:** Contemporary BM-English, conversational dialogue, restrained romance, light humour.
-- **Known limitation:** These drafts are shorter than the usual 1,400–1,700-word chapter target. Expand only where scene development genuinely needs it; do not pad.
-- **Approval state:** D0.1 — AUTHOR REVIEW REQUIRED. None of these pages are established-on-page canon until the author approves them.
+- All four sections use first-person POV.
+- FL and ML have distinct narrative rhythms and attention patterns.
+- Casual narration is conversational but remains prose, not a WhatsApp transcript.
+- No exact names, ages, figures, legal outcomes, cultural practices or destination are invented.
+- Story events remain provisional; this revision does not approve them as canon.
+- Chapter length remains below the intended 1,400–1,700-word target. Expand only where the scene needs more development.
+- **Approval state:** D0.2 — AUTHOR REVIEW REQUIRED — NOT CANON.
