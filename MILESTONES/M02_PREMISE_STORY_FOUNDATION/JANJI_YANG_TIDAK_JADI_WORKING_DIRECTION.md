@@ -1,0 +1,121 @@
+# Janji Yang Tidak Jadi — Working Direction v0
+
+> **STATUS: PROPOSED / NON-CANON.** This document consolidates the author's latest direction and exploratory development. No character name, age, setting, legal arrangement, plot beat, or secret is canon until the author explicitly approves it. Where assistant suggestions are included, they are labelled as proposals.
+
+## 1. Project constraints carried into this story
+
+- Malay-language romance novel for readers aged 18–29.
+- Target manuscript: 40,000–55,000 words; chapters generally 1,400–1,700 words.
+- Eight-beat structure: Hook, Inciting Incident, First Point, Midpoint, Game Changing Point, Disaster Moment, Aha Moment, Resolution.
+- All characters in this story are Muslim, as directed by the author.
+- Threads is the only social / audience-marketing channel. This does not choose the reading or publishing platform.
+- Story development remains exploratory. Do not draft chapters or promote proposals to canon without the author's explicit approval.
+
+## 2. Author-confirmed direction
+
+### 2.1 Working title and broad shape
+- Working title: **Janji Yang Tidak Jadi**.
+- The earlier Candidate A concept has evolved into a contract-marriage romance with a good ending.
+- The title is provisional and may change.
+
+### 2.2 Contract-marriage emotional mechanism
+- FL and ML agree to a marriage arrangement governed by a private agreement.
+- The agreement includes a promise: if either one genuinely confesses love (not as a contractual performance), they will separate and migrate abroad, and will not meet again.
+- Later, both independently migrate to the same country and unexpectedly meet.
+- The private promise has reached its defined end according to its own terms; they can now choose whether to begin again freely.
+- The author wants a satisfying good ending.
+
+**Legal and religious guardrail:** The story must not portray the akad nikah itself as temporary or time-limited. The marriage must be a valid marriage under the applicable law and religious requirements. The private agreement is not a substitute for akad, divorce, court procedure, or any legal status. Moving abroad does not automatically invalidate a Malaysian contract or marriage. If the couple actually divorce, the story must follow the applicable state procedure. Research the chosen state and facts before fixing the mechanism.
+
+### 2.3 Initiative and apparent motivations
+The author selected a 30% FL / 70% ML push dynamic:
+- ML drives most of the proposal and negotiation.
+- FL contributes roughly 30% of the initiative.
+- FL initially appears somewhat weak and reckless because she feels she has little left to lose.
+- She may initially look money-hungry to readers, but has a deeper reason that is not immediately visible.
+- ML initially appears dominant and excessively pushy, but also has a hidden reason for pressing the arrangement.
+
+This ratio describes who pushes the plot mechanism; it does **not** mean FL should be passive or lack agency. She must understand the terms, make consequential choices, retain boundaries, and have goals independent of ML.
+
+### 2.4 ML, his late sister, and the child
+Author-confirmed elements:
+- ML's older sister secretly married against the family's wishes.
+- Only ML knew that she had married and had a daughter.
+- The sister and her husband later died in an accident.
+- Their daughter survived and has a scar from the accident.
+- ML took responsibility for raising the girl and regards her as his own child.
+- The child's existence and parentage are unknown to ML's mother / wider family.
+- ML fears the family's reaction, rejection of the child, and insults or insinuations directed at his late sister and the child.
+- ML's true motivation is to protect the niece's future.
+
+Unspecified: the child's age, accident details, exact timing of each death, current legal status, paternal and maternal relatives, and whether the child has any ongoing medical or psychological needs. Do not invent these as facts.
+
+### 2.5 ML's mother and her preferred match
+Author-confirmed:
+- ML's mother likes another woman and has selected her as the woman ML should marry.
+- This pressure forms part of the reason ML pushes the contract marriage.
+- The selected woman should initially appear to readers as if she is obsessed or desperate for ML, but has a deeper story unknown to the reader.
+- The author selected the direction that this woman genuinely loves ML.
+
+### 2.6 The selected woman (working placeholder: Nadia)
+All details below beyond the author's explicit points are exploratory proposals:
+- “Nadia” is only a placeholder; no name or age is canon.
+- She genuinely loves ML.
+- A possible connection is that she was close to ML's late sister and knew about the secret marriage and child.
+- She may know part of the late sister's wishes or hold an item/message entrusted to her.
+- Her apparent clinginess could come from unresolved love, guilt, loyalty, and fear of losing her place in ML's life, rather than simple villainy.
+- She should have dignity, boundaries, her own goals, and flaws. Avoid turning her into a caricature or a disposable rival.
+- A possible moral flaw is withholding important information for too long because she believes she is protecting the child or ML. If used, that choice must have consequences.
+
+## 3. Assistant proposals — not author-approved
+
+### 3.1 FL's apparent financial motive
+A possible surface explanation is that FL needs a substantial sum to save her family home from auction due to her father's debt. Her deeper motive may concern exhaustion from always sacrificing, the need to reclaim control of her life, or protecting someone in her family.
+
+This is not confirmed. Do not write it into canon until the author chooses or revises it.
+
+### 3.2 Why ML chooses marriage
+A possible dramatic explanation is that the mother's preferred match creates an immediate family deadline or public expectation. ML sees a contract marriage as a way to refuse that arrangement while building a household on his own terms and protecting the child's privacy.
+
+Important: marriage must not be described as legally necessary to retain custody of the niece. The exact practical pressure must be developed without inventing law.
+
+### 3.3 Nadia's connection to the late sister
+Possible version:
+- Nadia was the late sister's close friend.
+- She knew the secret marriage and the child's existence.
+- The sister may have entrusted her with a letter, photograph, or message for ML or the child.
+- Nadia may believe the child should eventually have the option to know her maternal family, while ML believes distance is the safest protection.
+- Nadia's love for ML conflicts with her loyalty to her late friend.
+
+This is only one possible route. Do not assume a letter or promise exists.
+
+## 4. Story safeguards and continuity rules
+
+1. Do not imply that the child is illegitimate or morally tainted because the family disapproved of her parents' marriage. Establish the actual validity and registration facts only after research.
+2. Do not use the child's scar as a shorthand for ugliness, shame, or lesser worth.
+3. Do not make FL instantly become “mother” to the child. Trust should develop at the child's pace.
+4. Do not make marriage a shortcut to custody or guardianship.
+5. Distinguish day-to-day caregiving, hadhanah/custody, guardianship of property, legal guardianship, and family consent. Their application depends on facts and state law.
+6. A maternal uncle does not automatically receive every legal right simply because he is the caregiver. Research surviving relatives, appointment documents, and applicable law.
+7. Explain ML's protective choices without automatically excusing secrecy, controlling behaviour, or decisions made without the child's voice.
+8. Give the child age-appropriate agency, preferences, grief, memories, and relationships.
+9. Nadia's genuine love does not entitle her to ML. Her connection to the sister does not entitle her to control the child's future.
+10. The mother must be a rounded character whose past rejection or pressure has consequences; do not resolve it with one convenient apology.
+11. The contract clause must be emotionally credible and operationally clear: define what counts as a genuine confession, who determines it, what the separation promise means, and what happens if only one person confesses.
+12. The overseas reunion must not rely on the false claim that moving abroad automatically cancels Malaysian legal obligations.
+
+## 5. Open decisions before premise lock
+
+- Why does ML's mother insist on this particular woman?
+- What is the exact leverage / deadline that makes ML feel he must act now rather than simply refuse?
+- Why does ML choose FL specifically, and what does FL gain besides money?
+- What is FL's deeper motive beneath the apparent financial greed?
+- What is the child's age and what does she understand about her parents' death?
+- What is the child's current legal caregiving / custody / guardianship arrangement?
+- What exactly is Nadia's hidden connection and what is she withholding, if anything?
+- What triggers the contract's end, and how does the actual marriage status change (if it changes)?
+- Which Malaysian state is the main setting? This is required before state-specific legal research.
+- Which country do they migrate to, and why is it a credible destination for both independently?
+
+## 6. Current status
+M2 remains ACTIVE. This is a consolidated direction record, not an approved premise. The next working deliverable is the Character Relationship & Secret Map v0, followed by a premise logic test and an eight-beat feasibility map.
