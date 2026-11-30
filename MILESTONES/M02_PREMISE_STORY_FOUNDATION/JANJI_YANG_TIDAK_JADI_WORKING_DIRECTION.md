@@ -174,7 +174,7 @@ Terminology guardrail:
 See `ML_CAREER_MENTOR_BLUEPRINT_V0.md` for the detailed proposed career model, operating cycle, mentor design, timeline scaffold, character strengths/flaws, FL connection, and open decisions. All specifics remain PROPOSED / NON-CANON.
 
 
-## 9. Latest author-confirmed direction — operating pet hotel and contract-marriage offer
+## 9. Latest author-confirmed direction — operating cat-only hotel and contract-marriage offer
 
 The author clarified the current premise sequence on 30 November 2026. Record this as AUTHOR-CONFIRMED / PRE-CANON; M2 remains active and the complete premise is not approved.
 
