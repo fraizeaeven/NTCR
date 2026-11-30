@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.24.0] — Rolling Research-and-Drafting Mode
+- Added author-approved RRD workflow under CRR-2026-11-30-001, allowing bounded chapter drafting before all upstream research / milestones are complete.
+- Preserved complete-foundation production as the default; added minimum viable chapter packet, scene-level research holds, neutral placeholders and explicit author-scope requirements.
+- Updated M0 Constitution to v1.2 and M9 production lifecycle; updated Story Memory.
+- Drafted Epilogue and Chapters 1–3 as D0.1 in MANUSCRIPT/JANJI_YANG_TIDAK_JADI/; drafts remain provisional and NOT CANON pending author review.
+- No story canon promoted; M2–M8 completion states unchanged; main branch untouched.
+
+
 ## [0.23.0] — Character Instinct & Narrative Momentum Layer
 - Added cross-milestone CINM-01 and the Minimum Sufficient Motivation principle.
 - Formalised instinctive, incomplete and delayed motivation as valid character behaviour without requiring exhaustive on-page explanations.
