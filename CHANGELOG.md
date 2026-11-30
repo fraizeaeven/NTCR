@@ -1,6 +1,15 @@
 # Changelog
 
-## [0.10.0] — ML turnaround-investor career and mentor direction
+## [0.11.0] — M4 Malay Romance & Cultural Engine foundation
+
+- Added reusable cultural context classification separating Islamic principles, state law, adat, family expectations, social norms, and individual values.
+- Recorded the author's selection of Negeri Sembilan as the working jurisdiction for Janji Yang Tidak Jadi; specific town / locality / luak remains open.
+- Added research protocol, source log, story application, acceptance checklist, and 18-test suite.
+- Added safeguards for Adat Perpatih variation, current-law verification, contract-marriage realism, and distinctions between daily care, hadhanah, guardianship of person/property, and maintenance.
+- Initial legal research uses a JKSM library Gazette copy of Enakmen No. 11 Tahun 2003 and official Negeri Sembilan cultural / judicial sources. The original enactment copy is not treated as proof of the latest consolidated law.
+- All story-specific details remain PROPOSED / NON-CANON. M2 and M3 remain active; no chapters drafted. Changes limited to engine-foundation; main untouched.
+
+### [0.10.0] — ML turnaround-investor career and mentor direction
 
 - Recorded the author's proposed ML career: corporate strategy / business advisory combined with acquiring distressed businesses, rebuilding teams and business systems, stabilising operations, and exiting through a sale.
 - Adopted the recommended mentor direction: an experienced hands-on turnaround operator with investor experience (C + B), who introduces ML to real business turnarounds during his student years.
