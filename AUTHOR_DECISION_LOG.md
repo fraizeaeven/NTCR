@@ -113,3 +113,15 @@ Copy this block for each new decision:
 - **Status:** AUTHOR-DIRECTED ROLE / AUTHOR-CONFIRMED RELATIONSHIP DIRECTION; NAME ASSISTANT-SELECTED UNDER EXPLICIT DELEGATION — PRE-CANON. No blanket approval of her full biography or future actions.
 - **OPEN:** Age, education, family and financial background, exact work hours, length of employment, childcare scope and the way her feelings develop or affect the plot.
 - **Affected files:** Character Register; Canon Register; Story Memory; Story Bible; Open Questions; M3 Izzati profile; Prologue + Chapters 1–3 working manuscript (D0.7).
+
+
+### DEC-028 — Maya is in Darjah 2
+
+- **Date:** 2026-12-01
+- **Author's exact decision:** “of as the Maya, dia darjah 2”
+- **Normalised decision:** Maya Qistina binti Faris is a Year 2 / Darjah 2 primary-school pupil during the current story timeline.
+- **Status:** APPROVED CANON — LIMITED TO CURRENT SCHOOL YEAR.
+- **Explicitly included:** Her school year is Darjah 2; write her behaviour, dialogue, schoolwork and understanding at a plausible Year 2 level.
+- **Still open:** Exact age, date of birth, school, teacher, classmates, school calendar and any specific academic strengths or difficulties.
+- **Affected files:** CANON_REGISTER.md; CHARACTER_REGISTER.md; STORY_BIBLE.md; STORY_MEMORY.md; OPEN_QUESTIONS.md; Romance Emotional Execution Engine; current working manuscript D0.9.
+- **Canon boundary:** This decision does not approve any new backstory, legal status, personality detail or future plot action for Maya.
