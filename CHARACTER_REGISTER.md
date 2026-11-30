@@ -100,3 +100,41 @@ Do not infer character knowledge from family relationship or physical proximity.
 ## 6. Current status
 
 No final character names, exact ages, complete dossiers, dialogue voices, or character arcs are approved in this register. M3 remains ACTIVE. Do not draft character scenes as if these fields were settled.
+
+
+## 7. Proposed personality and POV voice matrix — D0.2
+
+**Status:** PROPOSED FOR AUTHOR REVIEW — NOT CHARACTER CANON  
+**Purpose:** Make first-person narration and on-page behaviour recognisably different for FL and ML. These are working traits for the Epilogue and Chapters 1–3, not settled biography or diagnosis.
+
+### FL — working personality direction
+
+| Dimension | Proposed trait | How it appears on the page |
+|---|---|---|
+| Speech | Straightforward with dry humour | Asks direct questions, uses teasing to ease tension, says what she means when a boundary matters |
+| Reaction | Spontaneous but self-regulating | Immediate facial or verbal reaction; when pressure rises, she redirects herself toward the next practical task |
+| Action | Hands-on and attentive | Checks on animals, customers and staff; notices small operational details; tries to solve problems herself |
+| Thinking | Practical, independent and quietly worried | Breaks big problems into today's tasks; anticipates bills and risks; resists being treated as someone who needs rescuing |
+
+**First-person voice:** Close, lively and observant. She may make a quick side-comment to the reader, question someone's logic, or laugh at the absurdity of a situation. Her humour must not erase genuine financial pressure.
+
+### ML — working personality direction
+
+| Dimension | Proposed trait | How it appears on the page |
+|---|---|---|
+| Speech | Concise and measured | Uses short, clear answers; avoids unnecessary explanation; asks focused questions |
+| Reaction | Controlled and observant | Pauses before answering; notices workflow, inconsistencies and small changes in behaviour |
+| Action | Deliberate and practical | Plans ahead, organises information, follows through on commitments and shows care through useful actions |
+| Thinking | Analytical, strategic and private | Evaluates risks and long-term consequences; keeps personal concerns compartmentalised; can withhold too much information |
+
+**First-person voice:** Restrained, precise and quietly reflective. His humour is dry and less frequent than FL's. He tends to assess before reacting, but his narration should still feel human, not like a business report.
+
+### Contrast rules
+
+- FL notices the human / animal impact and immediate practical pressure first; ML tends to notice systems, risks and downstream consequences first.
+- FL often speaks to challenge an assumption; ML often asks a question to clarify the facts.
+- FL's internal narration may move quickly and make side-comments; ML's is more measured and selective.
+- Neither character is always right. FL can misread a situation; ML can over-plan or hide behind efficiency.
+- These traits are demonstrated through behaviour, not inserted as repeated labels.
+
+**Approval rule:** Do not promote this matrix to character canon until the author explicitly approves it.
