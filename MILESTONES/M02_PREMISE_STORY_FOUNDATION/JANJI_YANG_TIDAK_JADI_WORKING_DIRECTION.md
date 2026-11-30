@@ -172,3 +172,34 @@ Terminology guardrail:
 - The specific buy–repair–resell model is more accurately described as turnaround investing, private equity, or entrepreneurship through acquisition than conventional venture capital. The story should use an investment holding / acquisition structure and credible co-investment or deal capital rather than imply ML personally pays for every acquisition.
 
 See `ML_CAREER_MENTOR_BLUEPRINT_V0.md` for the detailed proposed career model, operating cycle, mentor design, timeline scaffold, character strengths/flaws, FL connection, and open decisions. All specifics remain PROPOSED / NON-CANON.
+
+
+## 9. Latest author-confirmed direction — operating pet hotel and contract-marriage offer
+
+The author clarified the current premise sequence on 30 November 2026. Record this as AUTHOR-CONFIRMED / PRE-CANON; M2 remains active and the complete premise is not approved.
+
+1. FL has already opened and is operating her pet hotel / grooming business.
+2. She established it using borrowed start-up capital / a business loan. Repayments remain due.
+3. The business is not performing as hoped and its income is not reliably covering the operating needs and loan instalments. Do not invent bankruptcy, arrears, a precise amount, or a specific cause.
+4. ML visits the premises in the course of evaluating a possible investment / turnaround target in his professional work. The visit is an evaluation, not a completed acquisition or equity investment.
+5. At the same time, ML is worried about the future of his niece and is under pressure from his mother to marry the woman she prefers.
+6. ML and FL speak during the visit. After that conversation, ML decides to propose a contract marriage to FL.
+7. His offer includes an allowance intended to help FL keep the pet hotel operating.
+
+### Recommended financial separation — author accepted for development
+
+Keep three arrangements conceptually distinct:
+
+- **Potential business investment:** ML's professional evaluation of the pet hotel. No investment, share transfer, acquisition, or operational control is assumed to have occurred.
+- **Contract-marriage allowance:** a separate amount offered as part of the marriage arrangement to help sustain the business. It is not automatically equity, a business loan, salary, purchase consideration, or business revenue. Its amount, duration, recipient, conditions and accounting treatment remain OPEN.
+- **Marriage agreement:** the private personal agreement between FL and ML. It does not replace a valid akad, legal registration, divorce procedure or any court process.
+
+This separation protects FL's ownership, business decision-making and freedom to refuse the marriage proposal. Any later investment must have separately negotiated terms, valuation, governance, risk allocation and exit provisions.
+
+### What is established and what remains open
+
+Established at pre-canon level: the operating business, borrowed start-up capital, underperformance / repayment pressure, ML's evaluation visit, the marriage proposal after their conversation, and the offer of an allowance to sustain the business.
+
+Still OPEN: exact loan type and amount; lender and guarantees; monthly instalment and arrears status; business scale and services; actual operational causes of weak performance; cash runway; allowance amount, duration and recipient; whether the business receives a separate investment; the conversation that triggers ML's decision; why ML chooses FL specifically; FL's deeper motive and the terms she negotiates.
+
+The earlier assistant suggestion that FL needs money to save the family home from auction due to her father's debt remains an unselected assistant proposal. It is not the current explanation for her immediate financial problem.

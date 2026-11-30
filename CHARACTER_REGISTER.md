@@ -1,6 +1,6 @@
 # Character Register — Janji Yang Tidak Jadi
 
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Status:** DEVELOPMENT REGISTER — NO CHARACTER DOSSIER APPROVED  
 **Last reconciled:** 30 November 2026
 
@@ -10,8 +10,8 @@
 
 | ID | Role / working label | Author-confirmed or selected direction | Status |
 |---|---|---|---|
-| FL | Female lead | Appears to accept contract marriage for money; deeper motive not yet selected. Has independent ambition for a pet hotel / grooming business and a childhood stray-cat connection. Youngest of four; lower-M40 family; 4–5 years younger than ML. | AUTHOR-SELECTED / PRE-CANON |
-| ML | Male lead | Pushes the arrangement more than FL; raises his late older sister's daughter; seeks to protect her future. Career direction is corporate strategy / advisory with turnaround investing. | AUTHOR-CONFIRMED / PRE-CANON |
+| FL | Female lead | Has already opened and operates a pet hotel / grooming business using borrowed start-up capital. Business is underperforming and loan instalments remain due. ML's offer includes an allowance intended to sustain the business. Her deeper motive and precise financial need remain open. | AUTHOR-CONFIRMED / PRE-CANON |
+| ML | Male lead | Pushes the arrangement more than FL; raises his late older sister's daughter; seeks to protect her future. Career direction is corporate strategy / advisory with turnaround investing. Visits FL's pet hotel as a potential investment / turnaround target, then proposes contract marriage and offers a separate business-sustaining allowance. | AUTHOR-CONFIRMED / PRE-CANON |
 | CHILD | ML's niece | Daughter of ML's late older sister and her husband; survived the accident and has a scar; raised by ML. | AUTHOR-CONFIRMED / PRE-CANON |
 | SISTER | ML's late older sister | Secretly married against family wishes; only ML knew she was married and had a daughter; died in an accident. | AUTHOR-CONFIRMED / PRE-CANON |
 | FATHER-CHILD | Niece's late father | Married the sister; died in the accident. Other details unknown. | AUTHOR-CONFIRMED / PRE-CANON |
@@ -26,7 +26,9 @@
 - The 30% / 70% ratio concerns who initiates the plot mechanism, not who controls the relationship.
 - FL must understand and negotiate the contract, retain the ability to refuse, set boundaries, make consequential choices and pursue goals beyond ML.
 - Her family pressures must not reduce her to a helpless victim or make every relative cruel.
-- The pet hotel is an ambition, not a guaranteed success or instant business.
+- The pet hotel is already operating but financially distressed; do not portray it as automatically bankrupt or beyond recovery.
+- FL retains ownership and operating decision rights unless a separate, explicitly negotiated investment transaction is later selected.
+- The allowance must not silently buy equity, control, unpaid labour or romantic consent.
 
 ### ML
 - His protective motive does not excuse unilateral control, secrecy or decisions that erase the child's voice.
@@ -53,6 +55,13 @@
 - Her connection to the late sister must be treated with dignity, not merely as a rival device.
 - Exact knowledge of the secret marriage and child, her independent goal, flaw and decisions remain OPEN.
 - Do not assume she holds a letter, secret promise or other evidence.
+
+### Business and financial boundaries
+- FL's business already exists; it is not merely a future dream or an idea ML gives her.
+- The exact loan, lender, amount, repayment schedule, arrears and guarantees remain OPEN.
+- ML's visit is an evaluation of a potential target, not proof that he has purchased or invested in it.
+- The contract-marriage allowance is conceptually separate from any business investment. The recipient, duration, conditions and accounting treatment remain OPEN.
+- FL must be able to negotiate the arrangement and retain meaningful business ownership / decision power.
 
 ## 3. Supporting ensemble — not yet defined
 

@@ -1,6 +1,6 @@
 # Author Decision Log — Janji Yang Tidak Jadi
 
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Status:** INITIAL RECONCILIATION  
 **Last reconciled:** 30 November 2026
 
@@ -41,6 +41,8 @@
 | DEC-019 | 2026-11-30 | Negeri Sembilan selected as state context for cultural / legal research | AUTHOR-SELECTED / PRE-CANON | Does not settle exact residence or legal issue |
 | DEC-020 | 2026-11-30 | Rembau selected as maternal-family origin for researching niece's Adat Perpatih connection | AUTHOR-SELECTED / PRE-CANON | No suku, practice, property right or residence inferred |
 | DEC-021 | 2026-11-30 | Seremban 2 suggested as candidate setting, with characters' lives largely spent in Kuala Lumpur | AUTHOR-CONFIRMED / PRE-CANON | Exact residence / primary setting OPEN |
+| DEC-022 | 2026-11-30 | FL has already opened a pet hotel / grooming business using borrowed start-up capital; the business is underperforming and struggles with operating costs and loan instalments. ML visits it as a potential turnaround / investment target. After speaking with FL, he decides to propose a contract marriage and offers an allowance to help sustain the business. | AUTHOR-CONFIRMED / PRE-CANON | Exact loan terms, business performance causes, visit details, proposal trigger, allowance amount/duration and FL's deeper motive remain OPEN. This is not approval of the full premise. |
+| DEC-023 | 2026-11-30 | Follow recommendation to keep the business investment decision and contract-marriage allowance conceptually separate. | AUTHOR-SELECTED / PRE-CANON | The visit is due diligence / evaluation; no completed equity investment or acquisition is implied. Allowance is not automatically equity, a loan, salary or business revenue. Final structure requires story and accounting/legal research if plot-critical. |
 
 ## Assistant proposals not selected as decisions
 

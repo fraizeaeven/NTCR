@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.22.0] — Pet Hotel Business & Contract Offer Reconciliation
+- Recorded FL's already-operating pet hotel / grooming business, borrowed start-up capital, underperformance and loan-repayment pressure as AUTHOR-CONFIRMED / PRE-CANON.
+- Recorded ML's visit as evaluation of a potential turnaround / investment target, followed by his contract-marriage proposal after speaking with FL.
+- Recorded the proposed allowance to sustain the business and adopted the recommendation to keep it distinct from any equity investment, acquisition, loan, salary or business revenue.
+- Added DEC-022 / DEC-023, story-register entries ST-033 to ST-039, and new open questions OQ-041 to OQ-043; refined OQ-001, OQ-003 and OQ-004.
+- Updated the M2 working direction, research log, Story Bible, Character Register and Story Memory.
+- No premise approved, no story fact promoted to APPROVED CANON, and no chapter prose drafted.
+- Changes limited to engine-foundation; main untouched.
+
+
 ## [0.21.0] — Story Bible & Canon Management System
 - Added root-level Story Bible, Canon Register, Character Register, Open Questions, Author Decision Log, and operational Story Memory for Janji Yang Tidak Jadi.
 - Added a 25-case manual integrity test suite; definitions are present but execution is explicitly NOT RUN.

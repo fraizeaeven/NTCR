@@ -1,6 +1,6 @@
 # Open Questions — Janji Yang Tidak Jadi
 
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Status:** ACTIVE REGISTER  
 **Last reconciled:** 30 November 2026
 
@@ -16,10 +16,10 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 
 | ID | Open question | Why it matters | Dependency |
 |---|---|---|---|
-| OQ-001 | What exact practical problem makes FL consider the arrangement now? | Establishes her apparent money motive and deeper agency | M2, M3, M6 |
+| OQ-001 | What is the exact scale and timing of FL's pet hotel's cash shortfall: loan instalments, fixed operating costs, available cash runway and immediate amount needed? The existence of the struggling operating business is now established. | Quantifies urgency without inventing a crisis or making money her only motive | M2, M3, M6 |
 | OQ-002 | What is FL's true motive, and why does she choose ML specifically? | Prevents her from becoming a passive financial recipient | M2, M3, M5 |
-| OQ-003 | What is ML's exact immediate motive and deadline? | Makes the 70% initiative credible without coercion | M2, M3, M6 |
-| OQ-004 | What does each lead gain, risk and give up in the private agreement? | Contract must be mutually intelligible and consequential | M2, M5 |
+| OQ-003 | What precise trigger makes ML propose marriage to FL at this particular visit, and what is his immediate deadline? His worries about his niece and his mother's pressure to marry are established context; the causal link and urgency remain open. | Makes the 70% initiative credible without making marriage a legal shortcut or coercive rescue | M2, M3, M6 |
+| OQ-004 | What exactly does each lead gain, risk and give up? Define the separate business allowance, any later investment, the private marriage agreement, each party's obligations and FL's ownership / decision rights. | Keeps money, business control and marriage consent distinct and mutually intelligible | M2, M5 |
 | OQ-005 | What precisely counts as a genuine confession of love? | The trigger must be operational, not conveniently ambiguous | M2, M5, M6 |
 | OQ-006 | Does a one-sided confession trigger the promise? Who decides whether it is genuine? | Determines power, fairness and emotional consequence | M2, M5, M6 |
 | OQ-007 | What does “separate”, “migrate” and “not meet again” mean in practical terms? | Avoids loopholes and plot contrivance | M2, M6 |
@@ -66,6 +66,14 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 | OQ-033 | Where do the leads and child actually live and work: KL, Seremban 2, Rembau or elsewhere? | Determines routine, travel, family access and jurisdiction | M4, M6 |
 | OQ-034 | Which state law and current consolidated legal provisions apply to each plot-critical marriage / child-care event? | Requires current primary legal sources and qualified review | M4 |
 | OQ-035 | What country do they migrate to, and what immigration / work / family reasons make the move plausible? | Avoids treating migration as a magical legal reset | M4, M6 |
+
+## P1 — Pet hotel and financial arrangement
+
+| ID | Open question | Why it matters | Dependency |
+|---|---|---|---|
+| OQ-041 | What is the pet hotel's current operating model, scale, customer base, services, staffing and actual reason it is underperforming? | ML must have a credible basis for evaluating it as a turnaround target; FL's competence and agency must remain visible | M2, M3, M4 |
+| OQ-042 | What are the source, amount, duration, recipient, conditions and accounting treatment of ML's allowance? | Prevents the allowance from being confused with business revenue, equity, a loan, salary or a purchase price | M2, M4, M5 |
+| OQ-043 | Does ML ultimately make a separate investment / acquisition offer for the pet hotel, or is his involvement limited to evaluating it and offering the contract-marriage allowance? | Determines ownership, control, conflict of interest and the business-romance causal link | M2, M3, M6 |
 
 ## P2 — Architecture, style and publication
 
