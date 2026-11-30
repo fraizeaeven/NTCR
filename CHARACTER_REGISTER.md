@@ -169,3 +169,14 @@ The author approved the three full names, calling names, staff → FL address �
 - **Relationship tension:** Izzati gradually develops feelings for Irfan. Irfan regards her as the paid caregiver he hired to look after Maya; he does not reciprocate, flirt or promise a personal relationship.
 - **Character guardrail:** She is competent and genuinely attentive to Maya. Do not reduce her to a jealous villain, make her neglect Maya, or have her use the child as leverage. Build unease through small shifts in attention, expectations and personal boundaries.
 - **OPEN:** Age, education, family background, financial circumstances, exact working hours, prior relationship history, how long she has worked for Irfan, and how her feelings eventually affect her choices.
+
+
+## 10. Maya — school-year update (DEC-028)
+
+**Status:** APPROVED CANON — current school year only.
+
+- Maya Qistina binti Faris is in **Darjah 2** during the current story timeline.
+- Her exact age and date of birth remain OPEN; do not infer a specific birthday or age from the school year.
+- Write her speech, reasoning, emotional regulation, schoolwork, independence and understanding of adult situations plausibly for a Darjah 2 pupil.
+- She is a child with her own ordinary concerns and agency, not a miniature adult, matchmaker, therapist or device for forcing romance.
+- Her relationship with Alya must grow through repeated, age-appropriate interactions and earned trust.
