@@ -26,7 +26,7 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 - M7 Chapter Planning Engine — ACTIVE
 - M8 Malay Writing Style Engine — ACTIVE
 - M9 Chapter Production Engine — ACTIVE
-- M10 Quality Control & Reader Retention — PLANNED
+- M10 Quality Control & Reader Retention — ACTIVE
 - M11 Publishing & Improvement Engine — PLANNED
 - M12 Adaptive Change Management — PLANNED
 

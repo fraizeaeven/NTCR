@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.17.0] — M10 Quality Control & Reader Retention Engine foundation
+- Added ten-layer QC workflow covering canon, architecture, continuity, character agency, romance, scene craft, POV/style, cultural/factual accuracy, reader experience, and publication readiness.
+- Added evidence-based severity model and QC report template.
+- Added continuity audit ledger, reader-retention diagnostic rubric, and cultural/factual evidence gate.
+- Added research log covering cliffhanger experiments, serial-fiction reading practices, editorial continuity checks, and platform-specific reader progression data with limitations.
+- Added provisional Janji Yang Tidak Jadi risk register without executing chapter QC or changing canon.
+- Added acceptance checklist and 34-test suite.
+- M10 remains ACTIVE pending validation against approved chapter material. No chapter prose authorised.
+- Changes limited to engine-foundation; main untouched.
+
+# Changelog
+
 ## [0.16.0] — M9 Chapter Production Engine foundation
 - Added controlled chapter-production lifecycle from preflight and authorisation through drafting, review, revision, approval, and continuity handoff.
 - Added chapter production packet, version/change log, chapter handoff, and revision pass templates.
