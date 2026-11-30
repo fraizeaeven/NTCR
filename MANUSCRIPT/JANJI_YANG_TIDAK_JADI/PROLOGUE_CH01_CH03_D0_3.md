@@ -1,11 +1,11 @@
 # JANJI YANG TIDAK JADI — INITIAL PROSE DRAFT
 
-**Draft ID:** JYTJ-PROSE-D0.3  
+**Draft ID:** JYTJ-PROSE-D0.4  
 **Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
 **Branch:** `engine-foundation`  
 **Scope:** Prologue + Chapters 1–3  
-**Revision:** Author-approved first-person conversational voice and personality direction; Prologue replaces the former overseas-reunion Epilogue opening. Story prose remains provisional pending chapter-level approval.  
-**Style proposal:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (proposed V2)  
+**Revision:** D0.4 applies the author-requested scene-ending hook rule and repairs Chapter 1 to maintain FL first-person POV throughout. Story prose remains provisional pending chapter-level approval.  
+**Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1)  
 **Character proposal:** Section 7 of `CHARACTER_REGISTER.md`
 
 ## Boundaries
@@ -22,7 +22,7 @@
 
 **POV:** First person — FL  
 **Timeline:** Selepas Bab 1–3 dari segi kronologi; FL menerima proposal bertulis yang ML janjikan pada penghujung Bab 3  
-**Status:** D0.3 — PROPOSED PROSE
+**Status:** D0.4 — PROPOSED PROSE
 
 Aku ingat dia nak hantar proposal investment.
 
@@ -120,13 +120,21 @@ Okay.
 
 Mari kita tengok apa sebenarnya yang lelaki ni tawarkan.
 
+Tapi kenapa dia pilih aku?
+
+Apa sebenarnya yang dia perlukan daripada perkahwinan ini?
+
+Apa yang dia sanggup tawarkan, dan apa yang dia harapkan sebagai balasan?
+
+Dan kalau aku baca sampai habis, adakah aku masih boleh anggap ini sekadar satu proposal?
+
 # CHAPTER 1 — Sebelum Dia Datang
 
 **Stage:** Hook  
 **POV:** First person — FL for the full chapter  
 **Timeline:** Beberapa jam sebelum pertemuan dan proposal; hari yang sama  
 **Location:** hotel kucing FL; exact address OPEN  
-**Status:** D0.3 — PROPOSED PROSE
+**Status:** D0.4 — PROPOSED PROSE
 
 Pukul sebelas pagi, aku dah check jadual tempahan tiga kali.
 
@@ -176,13 +184,11 @@ Kalau fikir semua benda serentak, memang boleh pening. Jadi aku buat apa yang bo
 
 ***
 
-Aku memang tak suka datang meeting tanpa tahu apa yang aku nak tengok. Tapi hari ni, aku ada satu lawatan yang lebih kepada pemerhatian awal. Sebuah hotel kucing kecil. Potential turnaround target, kata team.
+Beberapa jam kemudian, lelaki yang datang untuk menilai business aku akhirnya sampai.
 
-Aku tak buat keputusan berdasarkan spreadsheet semata-mata. Spreadsheet boleh nampak cantik walaupun operasi di belakangnya berterabur. Aku nak tengok sendiri bagaimana mereka urus customer, staff, tempahan dan kapasiti.
+Aku memang tak suka meeting tanpa tahu apa yang orang nak tengok. Tapi kali ini, aku cuma tahu dia datang untuk buat penilaian awal. Selebihnya, aku kena tengok sendiri cara dia bekerja.
 
-Bila sampai, tempat itu sedang sibuk. Bukan sibuk sampai kelam-kabut, tapi cukup untuk aku nampak beberapa proses berjalan serentak.
-
-Pemiliknya muncul dari bahagian belakang sambil memegang tablet.
+Dia perkenalkan diri secara ringkas. Aku sambut dia sambil masih pegang tablet.
 
 “Hi. You must be here for the business evaluation?”
 
@@ -192,9 +198,9 @@ Pemiliknya muncul dari bahagian belakang sambil memegang tablet.
 
 “It's fine. I can wait.”
 
-Dia tunjuk tempat duduk di tepi kaunter, tapi aku belum duduk. Aku tengok sekeliling dulu. Seorang staff terima customer. Seorang lagi uruskan seekor kucing yang baru selesai grooming. Papan jadual dekat dinding penuh dengan tempahan.
+Aku tunjuk tempat duduk di tepi kaunter. Dia belum duduk. Sebaliknya, dia tengok sekeliling dulu. Seorang staff sedang terima customer. Seorang lagi uruskan seekor kucing yang baru selesai grooming. Papan jadual dekat dinding penuh dengan tempahan.
 
-“Busy day?” aku tanya.
+“Busy day?” dia tanya.
 
 “Depends. Kalau semua customer datang on time, it's a good day.”
 
@@ -202,17 +208,17 @@ Dia tunjuk tempat duduk di tepi kaunter, tapi aku belum duduk. Aku tengok sekeli
 
 “Then it's character development.”
 
-Aku terlepas ketawa kecil.
+Dia terlepas ketawa kecil.
 
 Okay. At least dia ada sense of humour.
 
-Kami mula dengan soalan operasi. Jumlah tempahan, jenis servis, kapasiti boarding, jadual staff dan kos yang paling susah dikawal. Dia jawab satu-satu. Ada perkara yang dia tahu terus. Ada juga yang dia perlu semak.
+Kami mula dengan soalan operasi. Jumlah tempahan, jenis servis, kapasiti boarding, jadual staff dan kos yang paling susah dikawal. Soalan dia agak tepat. Bukan jenis datang, tengok tempat, kemudian terus bagi pendapat seolah-olah dia dah faham semuanya.
 
-Dia tak cuba buat bisnes dia nampak lebih besar daripada keadaan sebenar.
+Aku jawab satu-satu. Ada perkara yang aku tahu terus. Ada juga yang aku perlu semak.
 
-Aku suka itu.
+Dia tak banyak mencelah.
 
-“Kalau boarding penuh, siapa handle grooming kucing?” aku tanya.
+“Kalau boarding penuh, siapa handle grooming kucing?” dia tanya.
 
 “Staff lain. Tapi saya tetap monitor.”
 
@@ -222,13 +228,13 @@ Aku suka itu.
 
 “Good.”
 
-Dia pandang aku. “Why?”
+Aku pandang dia. “Why?”
 
 “Because if everything depends on the owner being physically present, that's not a system. That's just a job with extra bills.”
 
-Dia diam sekejap.
+Aku diam sekejap.
 
-Aku tak pasti sama ada dia setuju atau tengah fikir nak baling tablet dekat aku. Tapi dia jawab juga.
+Entah dia memang selalu bercakap macam tu atau sengaja nak tengok reaksi aku. Tapi ayat itu ada betulnya, walaupun cara dia sampaikan agak straight.
 
 “That's why I'm trying to improve the workflow.”
 
@@ -236,9 +242,9 @@ Aku tak pasti sama ada dia setuju atau tengah fikir nak baling tablet dekat aku.
 
 “Ada. Cuma capital is a problem.”
 
-Dia sebut macam satu fakta. Bukan minta simpati. Bukan juga cuba sembunyikan.
+Aku sebut macam satu fakta. Bukan minta simpati. Bukan juga cuba sembunyikan.
 
-Aku tutup buku nota.
+Dia tutup buku nota.
 
 “Maybe we should talk somewhere quieter. I have a few more questions.”
 
@@ -246,13 +252,19 @@ Aku tutup buku nota.
 
 “Take your time.”
 
-Dia kembali ke kaunter. Aku tunggu sambil perhatikan operasi sekali lagi.
+Aku kembali ke kaunter. Dia tunggu sambil perhatikan operasi sekali lagi.
 
-Tempat itu memang ada ruang untuk diperbaiki. Tetapi pemiliknya tahu apa yang sedang berlaku dalam bisnes sendiri. Dia tak cuba sorok kelemahan dan tak tunggu orang datang selamatkan dia.
+Tempat ini memang ada ruang untuk diperbaiki. Aku tahu itu lebih daripada sesiapa. Tapi aku juga tahu apa yang aku dah bina setakat ini. Aku tak perlukan orang datang dan pura-pura semuanya sempurna.
 
-Itu yang buat aku mahu tahu lebih lanjut.
+Aku cuma nak tahu sama ada lelaki ini nampak masalah sebenar, atau sekadar nampak angka yang tak cantik.
 
-Aku belum tahu lagi perbualan selepas ini akan pergi sejauh mana.
+Apa lagi yang dia nak tanya selepas ini?
+
+Adakah dia nampak potensi tempat ini, atau cuma kelemahannya?
+
+Kalau dia betul-betul berminat, apa yang dia akan minta sebagai balasan?
+
+Dan kenapa aku rasa lawatan ini mungkin tak akan berhenti setakat penilaian business?
 
 ---
 
@@ -419,6 +431,14 @@ Kalau orang lain dengar, mungkin mereka fikir aku dah hilang akal.
 Aku sendiri pun belum pasti apa yang aku fikir.
 
 Tapi satu benda jelas. Hari ni baru sahaja jadi jauh lebih complicated.
+
+Kenapa dia pilih aku untuk arrangement macam ini?
+
+Apa yang dia tak ceritakan tentang sebab sebenar dia?
+
+Kalau aku setuju untuk dengar lebih lanjut, sejauh mana hidup aku akan berubah?
+
+Dan bolehkah aku percaya dia akan hormat semua batas yang aku dah letakkan?
 
 ---
 
@@ -616,6 +636,10 @@ Bukan selepas aku tengok bagaimana dia pertahankan sesuatu yang dia bina sendiri
 
 Dan bukan selepas aku sedar bahawa mungkin, untuk sekali ini, aku perlu minta seseorang memilih untuk masuk ke dalam hidup aku — bukan sekadar susun hidup orang itu mengikut apa yang aku fikir paling selamat.
 
+Esok aku akan siapkan proposal itu dengan jelas. Aku akan asingkan perkara yang melibatkan perkahwinan, allowance dan business supaya dia boleh menilai setiap satunya tanpa tekanan. Selepas itu, aku perlu beri dia ruang untuk fikir.
+
+Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapannya.
+
 ---
 
 ## 4. Continuity and research flags
@@ -633,10 +657,12 @@ Dan bukan selepas aku sedar bahawa mungkin, untuk sekali ini, aku perlu minta se
 
 ## 5. D0.3 self-check
 
-- Prologue and Chapters 1–3 use first-person POV.
+- Prologue and Chapters 1–3 use first-person POV; Chapter 1 has been repaired to keep FL as the narrator throughout.
+- FL-led scene endings now close with 3–5 natural questions grounded in the scene.
+- ML-led scene ending closes with a brief, practical next-action monologue.
 - FL and ML have distinct narrative rhythms and attention patterns.
 - Casual narration is conversational but remains prose, not a WhatsApp transcript.
 - No exact names, ages, figures, legal outcomes, cultural practices or destination are invented.
 - Story events remain provisional; this revision does not approve them as canon.
 - Chapter length remains below the intended 1,400–1,700-word target. Expand only where the scene needs more development.
-- **Approval state:** D0.3 — AUTHOR REVIEW REQUIRED — NOT CANON.
+- **Approval state:** D0.4 — AUTHOR REVIEW REQUIRED — NOT CANON.
