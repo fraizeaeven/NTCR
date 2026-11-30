@@ -1,6 +1,6 @@
 # Janji Yang Tidak Jadi — Story Bible
 
-**Version:** 0.3.0  
+**Version:** 0.4.0  
 **Status:** WORKING SOURCE-OF-TRUTH INDEX — NOT AN APPROVED STORY BIBLE  
 **Project state:** M2 ACTIVE; premise not approved  
 **Last reconciled:** 30 November 2026
@@ -89,3 +89,8 @@ For every new author decision:
 ## 7. Approved central-character naming and dialogue profile
 
 The author approved Alya Nadhirah binti Azlan (Alya), Irfan Hakimi bin Zulkifli (Irfan), and Maya Qistina binti Faris (Maya), the staff address “Kak Alya”, and all three dialogue-voice profiles on 30 November 2026 (DEC-026). Other address-matrix suggestions remain provisional. These are APPROVED CANON only within the naming-and-voice scope. Maya's age, full dossiers and other unresolved details remain OPEN. See `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_CHARACTER_NAMING_AND_DIALOGUE_VOICE_PROFILE_V1.md`.
+
+
+## 8. Supporting character — Izzati (DEC-027)
+
+Irfan employs a regular babysitter on a monthly basis to oversee Maya's daily needs and routine while he works. The assistant-selected working name is **Nurul Izzati binti Rahman (Izzati)**, selected under the author's explicit delegation. Izzati develops feelings for Irfan; he regards her as the caregiver he hired and does not reciprocate. Her name, detailed profile and future actions remain PRE-CANON pending author review. Keep her competent and caring toward Maya; build reader unease through subtle boundary and expectation shifts rather than making her a stock villain. See the M3 Izzati profile and DEC-027.
