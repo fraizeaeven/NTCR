@@ -24,8 +24,17 @@
 - Do not use old working-direction files as proof of canon; they are exploratory inputs.
 - When documents conflict, follow M0's source-of-truth hierarchy and record the conflict.
 - Any change to already approved canon must follow M12: intake, research where needed, impact analysis, proposal, author approval, scoped edit, regression and downstream revalidation.
-- “Proceed” authorises the current agreed workflow step only; it is not blanket approval of a canon proposal or chapter drafting.
-- No chapter drafting is currently authorised.
+- “Proceed” authorises the current agreed workflow step only; it is not blanket approval of a canon proposal or unrelated chapter drafting.
+- Rolling Research-and-Drafting Mode is approved under CRR-2026-11-30-001. The author has specifically authorised Epilogue and Chapters 1–3. Their D0.1 draft is provisional and NOT CANON pending review.
+
+## Rolling Research-and-Drafting Mode
+
+- Draft what is sufficiently supported by available story information; research and reconcile unresolved dependencies just-in-time.
+- Use a minimum viable chapter packet and explicit chapter scope.
+- Block only the scene / claim that materially depends on missing legal, religious, cultural, factual, consent, child-welfare or canon information.
+- Do not invent names, ages, figures, legal mechanisms, cultural practices or hidden motives. Use neutral placeholders or leave the scene open.
+- D0.x drafts are not canon or AUTHOR-APPROVED until the author explicitly approves them.
+- Current authorised scope: Epilogue + Chapters 1–3; draft file is in MANUSCRIPT/JANJI_YANG_TIDAK_JADI/.
 
 ## Current project facts
 
@@ -60,4 +69,4 @@
 
 ## Next safe work
 
-Continue M2 premise development by resolving P0 questions in OPEN_QUESTIONS.md. Research legal / religious / adat / professional claims before presenting a recommendation. Do not approve the premise or create chapter prose until the author explicitly does so.
+Continue M2 premise development by resolving P0 questions in OPEN_QUESTIONS.md. Research legal / religious / adat / professional claims before presenting a recommendation. Do not promote the premise or chapter prose to canon until the author explicitly approves it. Continue the authorised rolling-draft scope and research dependencies as they arise.
