@@ -1,10 +1,10 @@
 # JANJI YANG TIDAK JADI — INITIAL PROSE DRAFT
 
-**Draft ID:** JYTJ-PROSE-D0.2  
+**Draft ID:** JYTJ-PROSE-D0.3  
 **Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
 **Branch:** `engine-foundation`  
-**Scope:** Epilogue + Chapters 1–3  
-**Revision:** First-person POV and conversational author-voice experiment; replaces D0.1 for review, does not canonise story events.  
+**Scope:** Prologue + Chapters 1–3  
+**Revision:** Author-approved first-person conversational voice and personality direction; Prologue replaces the former overseas-reunion Epilogue opening. Story prose remains provisional pending chapter-level approval.  
 **Style proposal:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (proposed V2)  
 **Character proposal:** Section 7 of `CHARACTER_REGISTER.md`
 
@@ -12,97 +12,113 @@
 
 - Names remain [Nama FL] and [Nama ML].
 - Exact ages, child age, overseas country, legal marriage mechanism, custody / guardianship status and financial figures remain OPEN.
-- FL and ML's personality matrix is proposed, not canon.
-- The reader order remains Prologue, Chapters 1 onward, then Epilogue. This file keeps the authorised drafting order: Epilogue, then Chapters 1–3.
+- FL and ML's personality / POV matrix is author-approved as writing direction; complete character dossiers and unresolved facts remain open.
+- The opening is now a Prologue: FL receives ML's marriage-arrangement proposal. The overseas reunion is not used as the opening; the eventual ending remains to be drafted in its proper place.
 - The story's existing plot and relationship directions are unchanged.
 
 ---
 
-# EPILOGUE — Di Tempat Yang Sama
+# PROLOGUE — Proposal Yang Tak Pernah Aku Minta
 
 **POV:** First person — FL  
-**Timeline / location:** After the main story; overseas, exact country and interval OPEN  
-**Status:** D0.2 — PROPOSED PROSE
+**Timeline:** Selepas pertemuan awal FL dan ML di pet hotel; sebelum Bab 1 dari segi urutan kronologi  
+**Status:** D0.3 — PROPOSED PROSE
 
-Hujan baru berhenti masa aku keluar dari kedai kecil di hujung jalan.
+Aku ingat dia nak hantar proposal investment.
 
-Sejuk juga. Aku tarik zip jaket sampai ke dada, kemudian check phone. Ada satu mesej daripada staff.
+Serius. Bila nama dia muncul dekat notification phone, itu benda pertama yang terlintas dalam kepala aku.
 
-*Boss, customer baru tanya boleh boarding sebulan tak.*
+Mungkin dia dah tengok numbers yang aku bagi. Mungkin dia nak tanya pasal kos operasi. Atau mungkin dia nak minta dokumen tambahan yang aku belum sempat susun.
 
-Aku senyum sendiri. Dulu, mesej macam ni boleh buat aku fikir sampai tengah malam. Sekarang pun aku masih fikir, obviously. Cuma aku dah belajar satu benda: tak semua masalah perlu diselesaikan dalam masa tiga puluh saat.
+Aku buka mesej itu sambil duduk di kaunter pet hotel.
 
-Aku balas beberapa soalan, masukkan phone dalam poket, lalu berjalan ke stesen.
+*I've sent the proposal. Take your time to review it.*
 
-Bandar ni masih terasa asing walaupun aku dah tinggal di sini beberapa ketika. Ada hari aku suka. Ada hari aku rindu makanan Malaysia sampai rasa macam nak beli tiket balik semata-mata nak makan nasi lemak yang betul. Bukan nasi lemak versi yang kita makan sebab tak ada pilihan.
+Okay. Proposal.
 
-Tapi hidup aku di sini dah ada rutin sendiri. Tempat kerja. Kedai kopi yang aku selalu singgah. Jalan yang aku pilih kalau nak berjalan tanpa fikir banyak benda.
+Aku tekan attachment.
 
-Dan hidup yang tak lagi menunggu seseorang tentukan langkah seterusnya.
+Nama fail itu muncul dekat skrin.
 
-Aku berhenti sekejap dekat pintu masuk stesen untuk betulkan tali beg.
+**Marriage Arrangement — Proposal**
 
-Seseorang keluar dari pintu yang sama.
+Aku baca sekali.
 
-Kami hampir berselisih.
+Kemudian dua kali.
 
-Hampir.
+Lepas itu aku letak phone atas kaunter, macam phone tu baru saja beritahu sesuatu yang sangat kurang ajar.
 
-Aku angkat muka. Dia pun sama.
+Marriage arrangement?
 
-Okay. Ini memang bukan orang yang aku jangka akan jumpa petang-petang macam ni.
+Aku ambil semula phone.
 
-Untuk beberapa saat, aku tak tahu nak buat apa. Nak senyum? Nak jalan terus? Nak pura-pura tengah dapat emergency call daripada staff? Malangnya, phone aku senyap.
+Buka fail.
 
-“Hi,” dia tegur dulu.
+Tengok tajuk sekali lagi.
 
-Satu perkataan. Simple. Macam kami cuma terserempak selepas tak jumpa dua minggu, bukan selepas segala benda yang pernah berlaku.
+Bukan salah baca. Bukan typo. Bukan proposal untuk invest dalam pet hotel aku.
 
-“Hi.”
+Dia betul-betul hantar proposal kahwin.
 
-Kami berdiri beberapa langkah antara satu sama lain. Tak ada siapa terus mendekat. Tak ada juga yang buat-buat tak kenal.
+Aku scroll sedikit. Dokumen itu nampak kemas. Terlalu kemas, sebenarnya. Ada tajuk, bahagian yang disusun ikut perkara, dan beberapa perkara yang dia kata boleh dibincangkan bersama.
 
-“Kau tinggal sini?” dia tanya.
+Aku belum baca semuanya.
 
-“Untuk sekarang. Awak?”
+Bukan sebab tak mahu. Aku cuma perlukan beberapa saat untuk menerima hakikat bahawa seorang lelaki yang datang ke pet hotel aku untuk menilai business, sekarang sedang menawarkan satu arrangement yang melibatkan perkahwinan.
 
-“Baru sampai beberapa minggu.”
+Macam mana kita boleh sampai ke sini?
 
-“Work?”
+Aku pandang pintu kaca. Di luar, seorang customer sedang berjalan ke kereta sambil membawa carrier kucing. Staff aku pula sedang kemas kawasan grooming.
 
-Dia angguk. “Something like that.”
+Semua benda nampak normal.
 
-Aku hampir ketawa. Jawapan dia masih sama. Kalau boleh jawab tiga perkataan, tak perlu guna lima.
+Kecuali phone di tangan aku.
 
-“Still macam dulu,” aku kata.
+Aku buka semula mesej dia.
 
-“Awak pun.”
+*Take your time to review it.*
 
-“That's not necessarily a compliment.”
+Senanglah cakap. Dia bukan orang yang baru dapat dokumen tawaran kahwin daripada seseorang yang baru dikenalinya.
 
-Kali ni dia betul-betul senyum.
+Aku mula menaip.
 
-Pelik. Aku ingat kalau jumpa dia lagi, semuanya akan terasa lebih berat. Rupanya aku masih boleh berdiri di depan dia, bercakap tentang benda biasa, dan bernafas macam manusia normal.
+*Can I ask you something?*
 
-Kami mula berjalan ke arah yang sama. Bukan sebab kami dah tahu apa akan jadi selepas ni. Cuma kaki masing-masing bergerak, dan buat masa ini, itu sudah cukup.
+Padam.
 
-Di hujung kaki lima, dia berhenti.
+Aku cuba lagi.
 
-“Coffee?”
+*Are you actually serious about this?*
 
-Aku pandang kedai di seberang jalan, kemudian pandang dia semula.
+Aku berhenti. Baca ayat itu. Kemudian tekan send.
 
-Dulu, soalan semudah itu mungkin datang dengan seribu maksud. Sekarang aku boleh pilih untuk anggap ia sebagai soalan tentang kopi sahaja.
+Tak sampai seminit, dua tick bertukar biru.
 
-“Okay. But I'm choosing the place.”
+Dia sedang online.
 
-“Of course.”
+Dan entah kenapa, itu buat aku lebih nervous daripada yang sepatutnya.
 
-Aku mula melangkah dulu.
+Balasan masuk.
 
-Kali ini, dia ikut.
+*Yes. I'm serious. You don't have to decide now.*
 
----
+Aku hembus nafas.
+
+Bagus. Sekurang-kurangnya dia masih ada common sense.
+
+Aku pandang semula dokumen itu. Ada satu perkara yang aku tahu dengan pasti: aku tak akan tandatangan apa-apa hanya kerana seseorang datang dengan proposal yang nampak tersusun.
+
+Aku ada business sendiri. Ada tanggungjawab sendiri. Dan aku bukan seseorang yang boleh dimasukkan ke dalam spreadsheet, kemudian dianggap selesai bila semua angka dah balance.
+
+Kalau dia betul-betul serius, dia kena bersedia untuk aku tanya banyak soalan.
+
+Banyak.
+
+Aku letak phone, tarik kerusi rapat ke meja, kemudian buka semula dokumen itu dari muka pertama.
+
+Okay.
+
+Mari kita tengok apa sebenarnya yang lelaki ni tawarkan.
 
 # CHAPTER 1 — Sebelum Dia Datang
 
@@ -244,7 +260,7 @@ Aku belum tahu lagi perbualan selepas ini akan pergi sejauh mana.
 
 **Stage:** Inciting Incident  
 **POV:** First person — FL  
-**Timeline:** Sambung selepas Prologue  
+**Timeline:** Selepas FL dan ML berbincang tentang tawaran; kronologi terperinci akan diselaraskan dalam chapter map  
 **Location:** Pet hotel FL  
 **Status:** D0.2 — PROPOSED PROSE
 
@@ -410,7 +426,7 @@ Tapi satu benda jelas. Hari ni baru sahaja jadi jauh lebih complicated.
 
 **Stage:** Inciting Incident  
 **POV:** First person — ML  
-**Timeline:** Selepas pertemuan di pet hotel  
+**Timeline:** Selepas pertemuan dan perbincangan tawaran di pet hotel; ML menyediakan proposal bertulis  
 **Location:** ML's car and home; exact location OPEN  
 **Status:** D0.2 — PROPOSED PROSE
 
@@ -613,14 +629,14 @@ Dan bukan selepas aku sedar bahawa mungkin, untuk sekali ini, aku perlu minta se
 | Niece's age and legal status | Not stated | Research before plot depends on it |
 | ML's mother / Nadia | Family pressure introduced | Develop knowledge map and independent motivations later |
 | Marriage arrangement | Offer only | Research legal and religious details before formal terms or ceremony |
-| Epilogue | Independent migration and unexpected reunion | Confirm chronology and private promise later |
+| Prologue | FL receives ML's marriage-arrangement proposal | Hook established; exact proposal terms remain open |
 
 ## 5. D0.2 self-check
 
-- All four sections use first-person POV.
+- Prologue and Chapters 1–3 use first-person POV.
 - FL and ML have distinct narrative rhythms and attention patterns.
 - Casual narration is conversational but remains prose, not a WhatsApp transcript.
 - No exact names, ages, figures, legal outcomes, cultural practices or destination are invented.
 - Story events remain provisional; this revision does not approve them as canon.
 - Chapter length remains below the intended 1,400–1,700-word target. Expand only where the scene needs more development.
-- **Approval state:** D0.2 — AUTHOR REVIEW REQUIRED — NOT CANON.
+- **Approval state:** D0.3 — AUTHOR REVIEW REQUIRED — NOT CANON.
