@@ -22,12 +22,12 @@
 - AUTHOR-SELECTED / PRE-CANON is not the same as APPROVED CANON.
 - Do not fill OPEN fields by inference or convenience.
 - Do not use old working-direction files as proof of canon; they are exploratory inputs.
-- APPROVED CANON (DEC-026): FL Alya Nadhirah binti Azlan (Alya); ML Irfan Hakimi bin Zulkifli (Irfan); niece Maya Qistina binti Faris (Maya); staff address FL as “Kak Alya” by default; all three dialogue-voice profiles are approved. Other forms of address in the M3 matrix remain provisional. Maya's age and full dossier remain OPEN.
+- APPROVED CANON (DEC-026): FL Alya Nadhirah binti Azlan (Alya); ML Irfan Hakimi bin Zulkifli (Irfan); niece Maya Qistina binti Faris (Maya); staff address FL as “Kak Alya” by default; all three dialogue-voice profiles are approved. Other forms of address in the M3 matrix remain provisional. Maya is in Darjah 2 during the current story timeline under DEC-028; her exact age, date of birth and full dossier remain OPEN.
 - DEC-027: Irfan hires a monthly babysitter for Maya. Assistant-selected name under explicit delegation: Nurul Izzati binti Rahman (Izzati). She develops feelings for Irfan; he treats her as a professional caregiver and does not reciprocate. This new character and her name remain PRE-CANON pending further author review; her age and biography remain OPEN.
 - When documents conflict, follow M0's source-of-truth hierarchy and record the conflict.
 - Any change to already approved canon must follow M12: intake, research where needed, impact analysis, proposal, author approval, scoped edit, regression and downstream revalidation.
 - “Proceed” authorises the current agreed workflow step only; it is not blanket approval of a canon proposal or unrelated chapter drafting.
-- Rolling Research-and-Drafting Mode is approved under CRR-2026-11-30-001. The author has specifically authorised Prologue and Chapters 1–3. D0.7 uses the author-approved first-person conversational voice and personality matrix, plus the author-requested scene-ending hook rule: FL POV endings use 3–5 natural scene-based questions; ML POV endings use a meaningful question or a short next-action monologue. The names, forms of address and dialogue voices for FL, ML and the niece are now APPROVED CANON under DEC-026 and recorded in the M3 Character Naming & Dialogue Voice Profile. The prose itself remains provisional and NOT CANON pending chapter-level approval.
+- Rolling Research-and-Drafting Mode is approved under CRR-2026-11-30-001. The author has specifically authorised Prologue and Chapters 1–3. D0.7 uses the author-approved first-person conversational voice and personality matrix, plus the author-requested scene-ending hook rule: FL POV endings use 3–5 natural scene-based questions; ML POV endings use a meaningful question or a short next-action monologue. The names, forms of address and dialogue voices for FL, ML and the niece are now APPROVED CANON under DEC-026 and recorded in the M3 Character Naming & Dialogue Voice Profile. The prose itself remains provisional and NOT CANON pending chapter-level approval. Apply the Romance & Emotional Execution Engine: emotional movement, show-don't-tell through specific actions, believable reactions, subtext, and separate tracking for attraction, respect, trust and intimacy.
 
 ## Rolling Research-and-Drafting Mode
 
@@ -36,7 +36,7 @@
 - Block only the scene / claim that materially depends on missing legal, religious, cultural, factual, consent, child-welfare or canon information.
 - Do not invent names, ages, figures, legal mechanisms, cultural practices or hidden motives. Use neutral placeholders or leave the scene open.
 - D0.x drafts are not canon or AUTHOR-APPROVED until the author explicitly approves them.
-- Current authorised scope: Prologue + Chapters 1–3; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH03_D0_5.md`. Proposed character names / address forms are recorded in the M3 Character Naming & Dialogue Voice Profile; they are NOT CANON pending author approval.
+- Current authorised scope: Prologue + Chapters 1–6; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D0_9.md`. Proposed character names / address forms are recorded in the M3 Character Naming & Dialogue Voice Profile; they are NOT CANON pending author approval.
 
 ## Current project facts
 
