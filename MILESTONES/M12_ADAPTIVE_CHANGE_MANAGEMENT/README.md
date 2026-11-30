@@ -35,14 +35,39 @@ INTAKE → CLARIFY → CLASSIFY → RESEARCH → IMPACT ANALYSIS → CHANGE PROP
 A request may carry multiple classes. Choose the highest-impact class for gate strength, not merely the smallest edit surface.
 
 ## Required artifacts
-- Change Request Record (CRR).
+- Change Request Record (CRR), preserving the author's wording.
 - Evidence / Research Log when applicable.
 - Dependency Impact Map.
-- Change Proposal and approval record.
+- Change Proposal and explicit author approval record.
 - Implementation Plan / file manifest.
 - Regression Test Report.
-- Updated canon / story memory only after explicit approval.
+- Updated Story Bible, Canon Register, Character Register, Open Questions, Author Decision Log and Story Memory, but only to the extent affected.
 - Change closure and rollback record.
+
+## Story source-of-truth integration
+
+For Janji Yang Tidak Jadi, use the root-level records:
+- `STORY_BIBLE.md` — story overview and safeguards.
+- `CANON_REGISTER.md` — item-level authority and status.
+- `CHARACTER_REGISTER.md` — character facts, knowledge and open fields.
+- `OPEN_QUESTIONS.md` — unresolved decisions and dependencies.
+- `AUTHOR_DECISION_LOG.md` — author choices, approvals and supersession history.
+- `STORY_MEMORY.md` — compact operational memory.
+- `STORY_CANON_SYSTEM_TESTS.md` — canon integrity checks.
+
+### Update sequence after an author decision
+1. Capture the exact request and classify its status. A choice made during exploration remains PRE-CANON unless explicitly approved as canon.
+2. Identify affected canon IDs and decision IDs.
+3. Research factual dependencies before recommending a change.
+4. Map affected milestones and dependent documents.
+5. Present the change proposal and consequences; wait for explicit approval when canon is affected.
+6. Update only approved scope, preserving the previous decision and its provenance.
+7. Update the Story Bible / Canon Register / Character Register / Open Questions / Decision Log / Story Memory as required.
+8. Run applicable story-canon tests and milestone regression tests.
+9. Revalidate downstream milestones in dependency order.
+10. Close with changed files, tests, remaining open questions and rollback reference.
+
+Never let an M2 working-direction file overwrite an approved canon item. If a source conflict appears, stop and resolve it through author decision rather than silently choosing the newest file.
 
 ## Dependency model
 M0 authority and constraints → M1 market assumptions → M2 premise / foundation → M3 character psychology → M4 cultural / factual context → M5 romance → M6 architecture → M7 chapter plan → M8 style → M9 production → M10 QC → M11 publishing / learning. M12 governs the change process across all of them.

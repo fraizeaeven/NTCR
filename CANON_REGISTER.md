@@ -1,0 +1,106 @@
+# Canon Register — Janji Yang Tidak Jadi
+
+**Version:** 0.1.0  
+**Status:** INITIAL RECONCILIATION — NO APPROVED STORY CANON PROMOTED  
+**Last reconciled:** 30 November 2026
+
+## 1. Purpose and status vocabulary
+
+This register tracks atomic story statements and their authority. A recorded author choice is not automatically approved story canon.
+
+| Status | Meaning |
+|---|---|
+| APPROVED CANON | Author explicitly approved this story fact as canon |
+| AUTHOR-CONFIRMED / PRE-CANON | Author directly confirmed the direction, but premise/story canon has not been formally approved |
+| AUTHOR-SELECTED / PRE-CANON | Author selected an option or recommendation during exploration; still pre-canon |
+| PROPOSED / NON-CANON | Assistant-generated or exploratory suggestion not approved by author |
+| OPEN | Unknown or undecided; do not fill by assumption |
+| REJECTED | Author explicitly rejected it; retain for history, never reuse as current direction |
+| DEFERRED | Author deliberately postponed decision |
+| SUPERSEDED | Replaced by a later author decision; retain provenance |
+| ESTABLISHED ON-PAGE | Approved fact has been revealed in an author-approved manuscript |
+
+**Current rule:** No story item in this initial register is marked APPROVED CANON. The story premise remains unapproved under M2. This is deliberate, not a missing-data error.
+
+## 2. Project-level constraints
+
+| ID | Statement | Status | Provenance / notes |
+|---|---|---|---|
+| PRJ-001 | Working title is Janji Yang Tidak Jadi | AUTHOR-CONFIRMED / PRE-CANON | Title is provisional |
+| PRJ-002 | Target readers are 18–29 | PROJECT CONSTRAINT | M0 / M1 |
+| PRJ-003 | Manuscript target is 40,000–55,000 words; chapters generally 1,400–1,700 words | PROJECT CONSTRAINT | M0 |
+| PRJ-004 | Use the exact eight-stage labels defined by M0 | PROJECT CONSTRAINT | M0 |
+| PRJ-005 | All characters in this story are Muslim | AUTHOR-CONFIRMED / PRE-CANON | Author instruction recorded in M2 working direction |
+| PRJ-006 | Threads is the sole social / audience-marketing channel | AUTHOR-CONFIRMED PROJECT DECISION | Publishing platform is separate and undecided |
+| PRJ-007 | No chapter drafting until explicit author authorisation and production gates | ENGINE CONSTRAINT | M0 and M9 |
+
+## 3. Story facts and author decisions
+
+| ID | Statement | Status | Source / decision |
+|---|---|---|---|
+| ST-001 | The story is being developed as a contract-marriage romance with a good-ending target | AUTHOR-CONFIRMED / PRE-CANON | DEC-001 |
+| ST-002 | The private promise is triggered by a genuine confession of love, followed by separation, migration and no meeting | AUTHOR-CONFIRMED / PRE-CANON | DEC-002; exact mechanism OPEN |
+| ST-003 | The leads later migrate independently to the same country and unexpectedly meet | AUTHOR-CONFIRMED / PRE-CANON | DEC-002; country and chronology OPEN |
+| ST-004 | ML pushes the arrangement more than FL; selected working ratio is 70% ML / 30% FL | AUTHOR-SELECTED / PRE-CANON | DEC-003; initiative does not remove FL agency |
+| ST-005 | FL initially appears to accept for money / seems reckless because she feels she has little to lose, while a deeper motive exists | AUTHOR-CONFIRMED / PRE-CANON | DEC-003; true motive OPEN |
+| ST-006 | ML initially appears dominant or overly pushy but has a hidden motivation | AUTHOR-CONFIRMED / PRE-CANON | DEC-003; exact motivation details OPEN |
+| ST-007 | ML's older sister secretly married against family wishes; ML alone knew of the marriage and daughter | AUTHOR-CONFIRMED / PRE-CANON | DEC-004 |
+| ST-008 | The sister and her husband died in an accident; their daughter survived with an accident scar | AUTHOR-CONFIRMED / PRE-CANON | DEC-004; details and chronology OPEN |
+| ST-009 | ML took responsibility for raising his niece and treats her as his own daughter | AUTHOR-CONFIRMED / PRE-CANON | DEC-004; legal status distinct and OPEN |
+| ST-010 | ML's mother / wider family do not know the child's existence and parentage | AUTHOR-CONFIRMED / PRE-CANON | DEC-004 |
+| ST-011 | ML fears rejection of the child and insults / insinuations about his late sister and niece | AUTHOR-CONFIRMED / PRE-CANON | DEC-004 |
+| ST-012 | ML's true motivation is to protect his niece's future | AUTHOR-CONFIRMED / PRE-CANON | DEC-004 |
+| ST-013 | ML's mother prefers a particular woman and has selected her for ML | AUTHOR-CONFIRMED / PRE-CANON | DEC-005 |
+| ST-014 | The selected woman genuinely loves ML | AUTHOR-SELECTED / PRE-CANON | DEC-005 |
+| ST-015 | The selected woman is a close friend of ML's late sister; ML's mother sees her as a bridge to restore / preserve family ties | AUTHOR-SELECTED / PRE-CANON | DEC-006; placeholder name Nadia is not fixed |
+| ST-016 | FL's life goal combines building an independent business/life, resuming a deferred dream or qualification, and proving she is not a burden | AUTHOR-SELECTED / PRE-CANON | DEC-007 |
+| ST-017 | FL's business ambition is a pet hotel and grooming operation | AUTHOR-SELECTED / PRE-CANON | DEC-008 |
+| ST-018 | FL's interest in animal care began in childhood | AUTHOR-SELECTED / PRE-CANON | DEC-009 |
+| ST-019 | FL befriended a stray cat in childhood and eventually kept it as a pet | AUTHOR-SELECTED / PRE-CANON | DEC-010; name “Oyen” is only a placeholder |
+| ST-020 | FL is the youngest of four children | AUTHOR-SELECTED / PRE-CANON | DEC-011 |
+| ST-021 | FL's family pressure combines financial strain, mother's health needs and emotional dependence on FL | AUTHOR-SELECTED / PRE-CANON | DEC-012; exact financial and medical facts OPEN |
+| ST-022 | FL's sacrifice pattern includes postponing education/training, using personal savings to help family, and losing/delaying a small-business opportunity | AUTHOR-SELECTED / PRE-CANON | DEC-013 |
+| ST-023 | FL's mother appreciates her sacrifices but has become unconsciously accustomed to FL's availability | AUTHOR-SELECTED / PRE-CANON | DEC-014 |
+| ST-024 | FL's family is lower-M40 | AUTHOR-SELECTED / PRE-CANON | DEC-015 |
+| ST-025 | FL is 4–5 years younger than ML | AUTHOR-SELECTED / PRE-CANON | DEC-016; exact ages OPEN |
+| ST-026 | ML's work direction combines corporate strategy / business advisory and investment activity | AUTHOR-SELECTED / PRE-CANON | DEC-017 |
+| ST-027 | ML acquires distressed businesses, rebuilds / stabilises them and exits or sells them | AUTHOR-SELECTED / PRE-CANON | DEC-017; operating details and capital structure OPEN |
+| ST-028 | ML learned this approach from a mentor met during his student years | AUTHOR-CONFIRMED / PRE-CANON | DEC-017; mentor identity and chronology OPEN |
+| ST-029 | Mentor concept follows a hands-on turnaround specialist with investor experience | AUTHOR-SELECTED / PRE-CANON | DEC-018; detailed profile remains proposal |
+| ST-030 | Negeri Sembilan is the selected state context for cultural/legal research | AUTHOR-SELECTED / PRE-CANON | DEC-019 |
+| ST-031 | Rembau is the selected maternal-family origin for researching the niece's Adat Perpatih connection | AUTHOR-SELECTED / PRE-CANON | DEC-020; not proof of suku, rights, practice or residence |
+| ST-032 | Seremban 2 and Kuala Lumpur are candidate modern-life settings; characters spend substantial time in KL | AUTHOR-CONFIRMED / PRE-CANON | DEC-021; primary residence OPEN |
+
+## 4. Assistant proposals — explicitly not canon
+
+| ID | Proposal | Status | Handling |
+|---|---|---|---|
+| PROP-001 | FL needs money to save the family home from auction due to father's debt | PROPOSED / NON-CANON | Do not use unless author selects |
+| PROP-002 | ML's immediate deadline is driven by a public family expectation or pressure from mother's preferred match | PROPOSED / NON-CANON | Exact external pressure OPEN |
+| PROP-003 | Nadia may hold a letter, photograph or message entrusted by the late sister | PROPOSED / NON-CANON | Do not assume such an object exists |
+| PROP-004 | Nadia may believe the child should later have the option to know her maternal family | PROPOSED / NON-CANON | Possible conflict philosophy only |
+| PROP-005 | FL's family roles, sibling personalities and individual blind spots | PROPOSED / NON-CANON | No sibling identity or behaviour is fixed |
+| PROP-006 | The pet business begins small and grows through credible operations | PROPOSED craft recommendation | Not a fixed plot event |
+
+## 5. Open / unresolved fields
+
+See OPEN_QUESTIONS.md for the complete working register. High-impact unresolved fields include:
+- The true immediate motives of both leads and the exact reason they choose each other.
+- Contract terms, confession definition, one-sided confession consequences, and legal marriage/divorce status.
+- The niece's age, wishes, maternal/paternal relatives, care documentation and legal status.
+- Nadia's knowledge, actions and independent goal.
+- FL's exact financial need, training, savings chronology, and family circumstances.
+- ML's exact role, company structure, mentor, deals and timeline.
+- Exact maternal genealogy, suku, adat practice, current residence and primary story locations.
+- Country of migration and credible independent reasons for both leads to go there.
+
+## 6. Promotion to canon
+
+An item can become APPROVED CANON only when:
+1. The author explicitly approves the exact statement or a clearly defined set of statements.
+2. Any required factual research and qualified review are completed or clearly marked as a remaining limitation accepted by the author.
+3. The decision is recorded in AUTHOR_DECISION_LOG.md with date and scope.
+4. The register is updated with approval evidence and affected documents.
+5. M12 change control is used if an already approved item is being changed.
+
+Never use “looks good”, “continue”, selection of one option for further development, or silence as blanket approval of unrelated details.

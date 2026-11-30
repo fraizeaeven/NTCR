@@ -1,0 +1,93 @@
+# Character Register — Janji Yang Tidak Jadi
+
+**Version:** 0.1.0  
+**Status:** DEVELOPMENT REGISTER — NO CHARACTER DOSSIER APPROVED  
+**Last reconciled:** 30 November 2026
+
+> Character roles and selected directions are recorded for continuity. They are not permission to invent names, ages, biographies, diagnoses, dialogue voices or additional secrets. All character entries remain PRE-CANON unless explicitly stated otherwise in the Canon Register.
+
+## 1. Core cast
+
+| ID | Role / working label | Author-confirmed or selected direction | Status |
+|---|---|---|---|
+| FL | Female lead | Appears to accept contract marriage for money; deeper motive not yet selected. Has independent ambition for a pet hotel / grooming business and a childhood stray-cat connection. Youngest of four; lower-M40 family; 4–5 years younger than ML. | AUTHOR-SELECTED / PRE-CANON |
+| ML | Male lead | Pushes the arrangement more than FL; raises his late older sister's daughter; seeks to protect her future. Career direction is corporate strategy / advisory with turnaround investing. | AUTHOR-CONFIRMED / PRE-CANON |
+| CHILD | ML's niece | Daughter of ML's late older sister and her husband; survived the accident and has a scar; raised by ML. | AUTHOR-CONFIRMED / PRE-CANON |
+| SISTER | ML's late older sister | Secretly married against family wishes; only ML knew she was married and had a daughter; died in an accident. | AUTHOR-CONFIRMED / PRE-CANON |
+| FATHER-CHILD | Niece's late father | Married the sister; died in the accident. Other details unknown. | AUTHOR-CONFIRMED / PRE-CANON |
+| MOTHER-ML | ML's mother | Prefers a particular woman for ML; does not know about the niece's parentage/existence under the current direction. | AUTHOR-CONFIRMED / PRE-CANON |
+| NADIA* | Placeholder for mother's preferred match | Genuinely loves ML; selected direction makes her a close friend of the late sister; mother sees her as a possible bridge to family repair. | AUTHOR-SELECTED / PRE-CANON |
+
+*Nadia is a placeholder only. No final name has been approved.
+
+## 2. Character agency and relationship safeguards
+
+### FL
+- The 30% / 70% ratio concerns who initiates the plot mechanism, not who controls the relationship.
+- FL must understand and negotiate the contract, retain the ability to refuse, set boundaries, make consequential choices and pursue goals beyond ML.
+- Her family pressures must not reduce her to a helpless victim or make every relative cruel.
+- The pet hotel is an ambition, not a guaranteed success or instant business.
+
+### ML
+- His protective motive does not excuse unilateral control, secrecy or decisions that erase the child's voice.
+- His professional success must be earned and supported by a credible team, not implausible solo expertise.
+- Marriage must not be presented as a legal shortcut to niece custody or guardianship.
+
+### CHILD
+- Age, preferences, grief, understanding of her parents' death, relationships and legal status remain OPEN.
+- Do not use the scar as shorthand for shame, ugliness or lesser worth.
+- FL does not instantly become her mother; trust develops at the child's pace.
+
+### SISTER and FATHER-CHILD
+- Do not imply their marriage was invalid merely because the family disapproved.
+- Validity, registration, chronology and legal consequences require fact-specific research.
+- Do not invent their motives, family history or the accident details.
+
+### MOTHER-ML
+- Her preferred match and lack of knowledge about the child are part of the current direction.
+- Her exact knowledge, past actions, emotional logic and accountability remain OPEN.
+- Avoid a one-note villain or a quick apology that erases consequences.
+
+### NADIA*
+- Genuine love does not entitle her to ML.
+- Her connection to the late sister must be treated with dignity, not merely as a rival device.
+- Exact knowledge of the secret marriage and child, her independent goal, flaw and decisions remain OPEN.
+- Do not assume she holds a letter, secret promise or other evidence.
+
+## 3. Supporting ensemble — not yet defined
+
+| Group | Known state | Must remain open |
+|---|---|---|
+| FL's parents | Family pressure includes financial strain and mother's unspecified health needs; father is part of the family structure | Names, ages, occupations, diagnosis, actual debt/expenses, views on pet business |
+| FL's three older siblings | FL is selected as youngest of four | Gender, names, age, work, marital status, location, contribution, individual dynamics |
+| ML's wider family | Wider family is unaware of niece and parentage | Exact members, knowledge map, relationships, reactions |
+| Maternal family in Rembau | Origin selected for adat research | Genealogy, suku, lineage, living relatives, actual practices, child's connection and wishes |
+| ML's mentor | Met during ML's student years; selected concept is a hands-on turnaround specialist with investor experience | Name, age, profession, relationship, timeline, deal history, boundaries |
+
+## 4. Knowledge-state protocol
+
+For each secret, track separately:
+- Whether the fact is true in the story.
+- Which characters know it, partly know it, misunderstand it or do not know it.
+- When each character learns it.
+- When the reader learns it.
+- Whether it has been revealed on-page in an approved chapter.
+
+Do not infer character knowledge from family relationship or physical proximity. Use the M2 relationship/secret map as a proposal map only; reconcile it after the author approves the premise.
+
+## 5. Required fields before a character is canon-locked
+
+- Name and age (or deliberate decision to withhold).
+- Family / relationship structure.
+- Independent goal, immediate want, need, fear and contradiction.
+- Values, boundaries, skills and limitations.
+- Backstory with provenance and chronology.
+- Knowledge / secret map.
+- Behaviour under pressure and accountability.
+- Character arc and earned change.
+- Cultural, religious, professional or legal facts requiring research.
+- Author approval reference.
+
+## 6. Current status
+
+No final character names, exact ages, complete dossiers, dialogue voices, or character arcs are approved in this register. M3 remains ACTIVE. Do not draft character scenes as if these fields were settled.

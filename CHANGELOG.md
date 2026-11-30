@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.21.0] — Story Bible & Canon Management System
+- Added root-level Story Bible, Canon Register, Character Register, Open Questions, Author Decision Log, and operational Story Memory for Janji Yang Tidak Jadi.
+- Added a 25-case manual integrity test suite; definitions are present but execution is explicitly NOT RUN.
+- Reconciled author-confirmed and author-selected directions as PRE-CANON because M2 premise approval is still outstanding.
+- Kept assistant proposals (including the family-home auction / debt idea and possible Nadia letter) explicitly NON-CANON.
+- Added provenance IDs for the recorded author decisions and cross-references between story records.
+- Integrated the source-of-truth update sequence into M12.
+- Updated root README with the required reading order and approval semantics.
+- No story fact promoted to APPROVED CANON; no premise approved; no chapters drafted.
+- Changes limited to engine-foundation; main untouched.
+
 ## [0.20.0] — Full Engine Audit M0–M12
 - Audited the 115-file repository tree, engine constitution, milestone READMEs / acceptance gates, available test suites, and key Janji Yang Tidak Jadi applications.
 - Corrected M0 folder README to match the author-approved constitution and acceptance record.
@@ -16,7 +27,7 @@
 - Added explicit proposal / author-approval / implementation / regression / revalidation lifecycle.
 - Added immutable baseline, decision, version, rollback, and supersession records.
 - Added conflict handling, scope control, emergency containment, and partial-approval rules.
-- Added provisional Janji Yang Tidak Jadi application without approving any new story canon.
+- Added provisional Janji Yang Tidak Jadi application without canon changes.
 - Added acceptance checklist and 40-test suite.
 - M12 remains ACTIVE pending end-to-end validation on a real author-approved change request.
 - Changes limited to engine-foundation; main untouched.
@@ -31,6 +42,5 @@
 - Added proposed Janji Yang Tidak Jadi application without canon changes or publication approval.
 - Added research log using current official NovelPlus, WebNovel, and Meta / Threads sources, with limitations.
 - M11 remains ACTIVE. No platform selected, no manuscript published, no chapter prose authorised.
-- Changes limited to engine-foundation; main untouched.
 
 All notable changes to the NTCR Malay Romance Novel Engine are recorded here.

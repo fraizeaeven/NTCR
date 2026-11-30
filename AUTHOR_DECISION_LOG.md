@@ -1,0 +1,72 @@
+# Author Decision Log — Janji Yang Tidak Jadi
+
+**Version:** 0.1.0  
+**Status:** INITIAL RECONCILIATION  
+**Last reconciled:** 30 November 2026
+
+> This log preserves author choices and their scope. It does not imply blanket approval of the entire premise. Where the original exact wording is not reproduced, the entry is a concise record of the selected direction, not a verbatim quotation.
+
+## Decision status vocabulary
+
+- **AUTHOR-CONFIRMED / PRE-CANON:** Explicit direction confirmed by author; story canon not formally approved.
+- **AUTHOR-SELECTED / PRE-CANON:** Author selected an option / recommendation during development; still pre-canon.
+- **APPROVED CANON:** Explicit author approval of the specified story canon.
+- **REJECTED:** Explicitly rejected by author.
+- **DEFERRED:** Decision deliberately postponed.
+- **SUPERSEDED:** Replaced by later author decision.
+- **PROPOSED:** Assistant suggestion awaiting author selection.
+
+## Recorded decisions
+
+| ID | Date | Decision / selected direction | Status | Scope / notes |
+|---|---|---|---|---|
+| DEC-001 | 2026-11-30 or earlier; exact turn date not separately recorded | Working title Janji Yang Tidak Jadi; contract-marriage romance; good ending desired | AUTHOR-CONFIRMED / PRE-CANON | Title remains provisional; premise not approved |
+| DEC-002 | 2026-11-30 or earlier; exact turn date not separately recorded | Private promise: genuine confession of love leads to separation, migration and no meeting; both later independently reach the same country | AUTHOR-CONFIRMED / PRE-CANON | Exact trigger, legal marriage status, country and chronology OPEN |
+| DEC-003 | 2026-11-30 or earlier; exact turn date not separately recorded | 30% FL / 70% ML initiative; FL appears money-motivated / reckless but has a deeper reason; ML appears pushy but has hidden motivation | AUTHOR-CONFIRMED / PRE-CANON | Initiative ratio does not remove FL's agency |
+| DEC-004 | 2026-11-30 or earlier; exact turn date not separately recorded | ML's older sister secretly married against family wishes; only ML knew of marriage and daughter; sister and husband died in accident; daughter survived with scar; ML raises her; wider family does not know; ML protects her future | AUTHOR-CONFIRMED / PRE-CANON | Legal care status, ages, chronology and relatives OPEN |
+| DEC-005 | 2026-11-30 or earlier; exact turn date not separately recorded | ML's mother has selected another woman for ML; the woman genuinely loves ML | AUTHOR-CONFIRMED / AUTHOR-SELECTED PRE-CANON | Name and detailed role OPEN |
+| DEC-006 | 2026-11-30 or earlier; exact turn date not separately recorded | Follow recommendation C: selected woman is close friend of late sister; mother sees her as someone who may restore / preserve family ties | AUTHOR-SELECTED / PRE-CANON | “Nadia” is placeholder; knowledge and actions OPEN |
+| DEC-007 | 2026-11-30 | FL's life goal combines building her own business/life, resuming deferred dream / qualification, and proving she is not a burden | AUTHOR-SELECTED / PRE-CANON | Selected A+B+D combination |
+| DEC-008 | 2026-11-30 | FL's business direction is pet hotel and grooming | AUTHOR-SELECTED / PRE-CANON | Selected A+D direction |
+| DEC-009 | 2026-11-30 | FL's interest in animal care began in childhood | AUTHOR-SELECTED / PRE-CANON | Selected A |
+| DEC-010 | 2026-11-30 | Childhood memory: FL befriended a stray cat and eventually kept it as a pet | AUTHOR-SELECTED / PRE-CANON | Selected A; “Oyen” remains placeholder |
+| DEC-011 | 2026-11-30 | FL is youngest of four children | AUTHOR-SELECTED / PRE-CANON | Family structure selected; sibling identities OPEN |
+| DEC-012 | 2026-11-30 | FL's family pressure combines financial strain, mother's health needs and emotional dependence on FL | AUTHOR-SELECTED / PRE-CANON | Selected A+B+D; diagnosis / actual finances OPEN |
+| DEC-013 | 2026-11-30 | FL's largest sacrifice is gradual combination of postponing training, using savings intended for her future to help family, and losing / delaying a small-business opportunity | AUTHOR-SELECTED / PRE-CANON | Selected E |
+| DEC-014 | 2026-11-30 | Mother appreciates FL's sacrifices but has become accustomed to FL's availability | AUTHOR-SELECTED / PRE-CANON | Selected E; A+C blend |
+| DEC-015 | 2026-11-30 | FL comes from a lower-M40 family | AUTHOR-SELECTED / PRE-CANON | No exact income or household data inferred |
+| DEC-016 | 2026-11-30 | FL is 4–5 years younger than ML | AUTHOR-SELECTED / PRE-CANON | Exact ages OPEN |
+| DEC-017 | 2026-11-30 | ML's career direction is corporate strategy / business advisory with venture-capital-related investment activity; he buys distressed businesses, rebuilds / stabilises them and sells / exits; learned approach from student-years mentor | AUTHOR-CONFIRMED / PRE-CANON | Preserve author's investment-world intent; specific buy-repair-resell model is more accurately described as turnaround investing / private equity / acquisition entrepreneurship than conventional VC |
+| DEC-018 | 2026-11-30 | Follow recommendation for mentor: hands-on turnaround specialist with investor experience | AUTHOR-SELECTED / PRE-CANON | Mentor details OPEN |
+| DEC-019 | 2026-11-30 | Negeri Sembilan selected as state context for cultural / legal research | AUTHOR-SELECTED / PRE-CANON | Does not settle exact residence or legal issue |
+| DEC-020 | 2026-11-30 | Rembau selected as maternal-family origin for researching niece's Adat Perpatih connection | AUTHOR-SELECTED / PRE-CANON | No suku, practice, property right or residence inferred |
+| DEC-021 | 2026-11-30 | Seremban 2 suggested as candidate setting, with characters' lives largely spent in Kuala Lumpur | AUTHOR-CONFIRMED / PRE-CANON | Exact residence / primary setting OPEN |
+
+## Assistant proposals not selected as decisions
+
+These remain PROPOSED / NON-CANON:
+- FL needs money to save the family home from auction because of father's debt.
+- ML's exact immediate deadline comes from a public family expectation.
+- Nadia has a letter, photograph or message entrusted by the late sister.
+- Nadia has a specific promise or hidden pact with the late sister.
+- Specific names, ages, occupations, diagnoses, financial amounts, legal documents, suku or adat obligations not selected by the author.
+
+## Future decision entry template
+
+Copy this block for each new decision:
+
+### DEC-XXX — [short label]
+- Date:
+- Author's exact wording:
+- Normalised decision:
+- Status:
+- Options considered:
+- Research / evidence:
+- What is explicitly included:
+- What remains open:
+- Affected canon IDs:
+- Affected files / milestones:
+- Approval scope:
+- Supersedes / rejected / deferred IDs:
+- M12 change request ID (if applicable):
+- Notes:

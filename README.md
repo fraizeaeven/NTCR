@@ -32,19 +32,32 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 
 Active branch: engine-foundation. Main is untouched.
 
-## Audit
-- [ENGINE_AUDIT_M0_M12_2026-11-30.md](ENGINE_AUDIT_M0_M12_2026-11-30.md) — full documentation, dependency, status, and test-readiness audit.
-- M0/M1 status contradictions corrected in the audit commit.
-- Open priority: create the approved Story Bible, canon register, character register, open-question register, and author decision log before premise approval.
-- Test suites are currently manual specifications; execution records and an automated harness are not yet present.
+## Story source of truth — Janji Yang Tidak Jadi
 
-## Janji Yang Tidak Jadi — current working directions
-- FL's family is lower M40; FL is 4–5 years younger than ML. Exact ages remain open.
-- ML's proposed career is corporate strategy / business advisory with turnaround investing.
-- The niece is the daughter of ML's late older sister. The author selected Rembau as the maternal-family origin to research for the niece's Adat Perpatih connection.
-- Exact maternal lineage, suku, local practice, participation, and any property rights remain unverified and open. Inherited maternal identity is not the same as being compelled to perform every custom.
-- Seremban 2 and Kuala Lumpur remain candidate modern-life locations; they will be chosen after plot and family-lineage needs are clearer.
+The story is still in M2 development. **No story premise or story fact has been promoted to APPROVED CANON by the initial source-of-truth reconciliation.** Author-confirmed and author-selected directions are preserved as PRE-CANON; assistant proposals remain NON-CANON.
+
+Read in this order:
+1. [STORY_BIBLE.md](STORY_BIBLE.md) — project story overview, safeguards and status.
+2. [CANON_REGISTER.md](CANON_REGISTER.md) — atomic facts, provenance and approval state.
+3. [AUTHOR_DECISION_LOG.md](AUTHOR_DECISION_LOG.md) — traceable record of author choices.
+4. [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) — unresolved decisions and dependencies.
+5. [CHARACTER_REGISTER.md](CHARACTER_REGISTER.md) — cast, relationships and open character fields.
+6. [STORY_MEMORY.md](STORY_MEMORY.md) — compact operational memory for AI sessions.
+7. [STORY_CANON_SYSTEM_TESTS.md](STORY_CANON_SYSTEM_TESTS.md) — manual integrity test definitions (not yet executed).
+
+**Important:** AUTHOR-SELECTED / PRE-CANON is not APPROVED CANON. “Proceed”, silence, or selecting an option for further development is not blanket approval of a premise or unrelated details. Changes to approved canon must follow M12.
+
+## Audit and governance
+- [ENGINE_AUDIT_M0_M12_2026-11-30.md](ENGINE_AUDIT_M0_M12_2026-11-30.md) — documentation, dependency, status and test-readiness audit.
+- M0/M1 status contradictions were corrected in the audit commit.
+- Test suites are currently manual specifications; execution records and an automated harness are not yet present.
+- M2–M12 remain ACTIVE under their existing gates.
+
+## Story direction boundaries
+- Rembau is the selected maternal-family origin for research into the niece's Adat Perpatih connection. It does not establish suku, active practice, property rights or residence.
+- Seremban 2 and Kuala Lumpur remain candidate modern-life locations; exact primary residence is open.
 - Threads is the sole social / audience-marketing channel. Publishing / reading platform remains undecided.
+- Legal, religious, adat, medical and professional facts that affect plot must be researched before being asserted.
 - No chapter drafting is authorised.
 
 ## M5–M12 delivery sequence

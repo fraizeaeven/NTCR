@@ -1,0 +1,62 @@
+# Story Memory — Janji Yang Tidak Jadi
+
+**Version:** 0.1.0  
+**Purpose:** Compact operational memory for AI-assisted work.  
+**Status:** PRE-CANON DEVELOPMENT; M2 ACTIVE  
+**Last reconciled:** 30 November 2026
+
+## Read these first
+
+1. ENGINE_CONSTITUTION.md — governing engine rules and source hierarchy.
+2. STORY_BIBLE.md — story overview and safeguards.
+3. CANON_REGISTER.md — authoritative item-by-item status.
+4. AUTHOR_DECISION_LOG.md — provenance of author choices.
+5. OPEN_QUESTIONS.md — unresolved decisions.
+6. CHARACTER_REGISTER.md — character boundaries and current knowledge.
+7. Relevant milestone application — only after checking its status.
+
+## Non-negotiable operational rules
+
+- The author is final authority.
+- No assistant proposal becomes canon without explicit author approval.
+- AUTHOR-SELECTED / PRE-CANON is not the same as APPROVED CANON.
+- Do not fill OPEN fields by inference or convenience.
+- Do not use old working-direction files as proof of canon; they are exploratory inputs.
+- When documents conflict, follow M0's source-of-truth hierarchy and record the conflict.
+- Any change to already approved canon must follow M12: intake, research where needed, impact analysis, proposal, author approval, scoped edit, regression and downstream revalidation.
+- “Proceed” authorises the current agreed workflow step only; it is not blanket approval of a canon proposal or chapter drafting.
+- No chapter drafting is currently authorised.
+
+## Current project facts
+
+- Working title: Janji Yang Tidak Jadi (provisional).
+- Malay-language romance for readers 18–29.
+- Target 40,000–55,000 words; chapters generally 1,400–1,700 words.
+- Required eight stages: Hook; Inciting Incident; First Point; Midpoint; Game Changing Point; Disaster Moment; Aha Moment; Resolution.
+- All characters Muslim.
+- Threads is sole social / audience-marketing channel; publishing platform undecided.
+- M0 and M1 approved / complete; M2–M12 active.
+
+## Current story direction — all pre-canon
+
+- Contract-marriage romance with good-ending target.
+- Private promise linked to genuine confession, separation, migration and no meeting; precise operation and legal status unresolved.
+- 70% ML / 30% FL plot initiative; FL must still have agency.
+- ML is raising the daughter of his late older sister after sister and husband died in an accident. Child survived with a scar. Wider family does not know her parentage / existence.
+- ML's mother prefers a woman who genuinely loves ML; selected direction makes her a close friend of late sister and a possible bridge to family repair. “Nadia” is placeholder only.
+- FL's ambition: pet hotel / grooming; childhood stray-cat bond. FL selected as youngest of four, lower-M40 family, 4–5 years younger than ML, with family pressure and gradual sacrifice pattern.
+- ML's career direction: corporate strategy / business advisory with turnaround investing; mentor met during student years.
+- Negeri Sembilan selected for research; Rembau selected as maternal-family origin to research niece's Adat Perpatih connection. Seremban 2 and KL are candidate settings.
+
+## Do not accidentally canonise
+
+- FL's supposed need to save the family home from auction / father's debt.
+- Exact names, ages, occupations, diagnoses, financial amounts or sibling genders.
+- Exact child's legal status, guardianship, custody, maternal genealogy, suku, adat obligations or property rights.
+- Nadia's knowledge, secret evidence, letter or promise.
+- Exact marriage / divorce legal mechanism, confession trigger, destination country or primary residence.
+- Any assistant-written premise, plot beat, scene, ending or chapter plan.
+
+## Next safe work
+
+Continue M2 premise development by resolving P0 questions in OPEN_QUESTIONS.md. Research legal / religious / adat / professional claims before presenting a recommendation. Do not approve the premise or create chapter prose until the author explicitly does so.
