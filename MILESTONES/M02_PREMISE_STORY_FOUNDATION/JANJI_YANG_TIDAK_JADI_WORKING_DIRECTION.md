@@ -58,12 +58,14 @@ Author-confirmed:
 - The author selected the direction that this woman genuinely loves ML.
 
 ### 2.6 The selected woman (working placeholder: Nadia)
-All details below beyond the author's explicit points are exploratory proposals:
+Author-selected working direction: use recommendation C — Nadia is a close friend of ML's late sister, and ML's mother sees her as someone who may help restore or preserve the family's fractured relationships. This is a chosen development direction, not approval of the full premise or every detail.
+
 - “Nadia” is only a placeholder; no name or age is canon.
 - She genuinely loves ML.
-- A possible connection is that she was close to ML's late sister and knew about the secret marriage and child.
-- She may know part of the late sister's wishes or hold an item/message entrusted to her.
-- Her apparent clinginess could come from unresolved love, guilt, loyalty, and fear of losing her place in ML's life, rather than simple villainy.
+- She was close to ML's late sister; the exact depth and history of the friendship remain open.
+- The mother may see Nadia as familiar, trustworthy, and able to reconnect the family after the rupture with the late sister.
+- Nadia may know about the secret marriage and child, but the exact extent of her knowledge must be decided.
+- Her apparent clinginess could come from unresolved love, grief, loyalty, and fear of losing her place in ML's life, rather than simple villainy.
 - She should have dignity, boundaries, her own goals, and flaws. Avoid turning her into a caricature or a disposable rival.
 - A possible moral flaw is withholding important information for too long because she believes she is protecting the child or ML. If used, that choice must have consequences.
 
@@ -106,7 +108,7 @@ This is only one possible route. Do not assume a letter or promise exists.
 
 ## 5. Open decisions before premise lock
 
-- Why does ML's mother insist on this particular woman?
+- What exactly does ML's mother believe Nadia can restore or preserve in the family, and what does she misunderstand about Nadia's connection to the late sister?
 - What is the exact leverage / deadline that makes ML feel he must act now rather than simply refuse?
 - Why does ML choose FL specifically, and what does FL gain besides money?
 - What is FL's deeper motive beneath the apparent financial greed?
@@ -118,4 +120,4 @@ This is only one possible route. Do not assume a letter or promise exists.
 - Which country do they migrate to, and why is it a credible destination for both independently?
 
 ## 6. Current status
-M2 remains ACTIVE. This is a consolidated direction record, not an approved premise. The next working deliverable is the Character Relationship & Secret Map v0, followed by a premise logic test and an eight-beat feasibility map.
+M2 remains ACTIVE. This is a consolidated direction record, not an approved premise. The next working deliverables are the FL Reader Affinity Blueprint and a premise logic test, followed by an eight-beat feasibility map.
