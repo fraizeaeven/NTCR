@@ -30,7 +30,7 @@ Serius. Bila nama dia muncul dekat notification phone, itu benda pertama yang te
 
 Mungkin dia dah tengok numbers yang aku bagi. Mungkin dia nak tanya pasal kos operasi. Atau mungkin dia nak minta dokumen tambahan yang aku belum sempat susun.
 
-Aku buka mesej itu sambil duduk di kaunter pet hotel.
+Aku buka mesej itu sambil duduk di kaunter cat hotel.
 
 *I've sent the proposal. Take your time to review it.*
 
@@ -56,7 +56,7 @@ Buka fail.
 
 Tengok tajuk sekali lagi.
 
-Bukan salah baca. Bukan typo. Bukan proposal untuk invest dalam pet hotel aku.
+Bukan salah baca. Bukan typo. Bukan proposal untuk invest dalam cat hotel aku.
 
 Dia betul-betul hantar proposal kahwin.
 
@@ -64,7 +64,7 @@ Aku scroll sedikit. Dokumen itu nampak kemas. Terlalu kemas, sebenarnya. Ada taj
 
 Aku belum baca semuanya.
 
-Bukan sebab tak mahu. Aku cuma perlukan beberapa saat untuk menerima hakikat bahawa seorang lelaki yang datang ke pet hotel aku untuk menilai business, sekarang sedang menawarkan satu arrangement yang melibatkan perkahwinan.
+Bukan sebab tak mahu. Aku cuma perlukan beberapa saat untuk menerima hakikat bahawa seorang lelaki yang datang ke cat hotel aku untuk menilai business, sekarang sedang menawarkan satu arrangement yang melibatkan perkahwinan.
 
 Macam mana kita boleh sampai ke sini?
 
@@ -125,7 +125,7 @@ Mari kita tengok apa sebenarnya yang lelaki ni tawarkan.
 **Stage:** Hook  
 **POV:** First person — FL for the full chapter  
 **Timeline:** Beberapa jam sebelum pertemuan dan proposal; hari yang sama  
-**Location:** Pet hotel FL; exact address OPEN  
+**Location:** cat hotel FL; exact address OPEN  
 **Status:** D0.3 — PROPOSED PROSE
 
 Pukul sebelas pagi, aku dah check jadual tempahan tiga kali.
@@ -176,7 +176,7 @@ Kalau fikir semua benda serentak, memang boleh pening. Jadi aku buat apa yang bo
 
 ***
 
-Aku memang tak suka datang meeting tanpa tahu apa yang aku nak tengok. Tapi hari ni, aku ada satu lawatan yang lebih kepada pemerhatian awal. Sebuah pet hotel kecil. Potential turnaround target, kata team.
+Aku memang tak suka datang meeting tanpa tahu apa yang aku nak tengok. Tapi hari ni, aku ada satu lawatan yang lebih kepada pemerhatian awal. Sebuah cat hotel kecil. Potential turnaround target, kata team.
 
 Aku tak buat keputusan berdasarkan spreadsheet semata-mata. Spreadsheet boleh nampak cantik walaupun operasi di belakangnya berterabur. Aku nak tengok sendiri bagaimana mereka urus customer, staff, tempahan dan kapasiti.
 
@@ -260,8 +260,8 @@ Aku belum tahu lagi perbualan selepas ini akan pergi sejauh mana.
 
 **Stage:** Inciting Incident  
 **POV:** First person — FL  
-**Timeline:** Sambungan lawatan dan perbualan FL–ML di pet hotel; selepas penilaian operasi awal dalam Bab 1  
-**Location:** Pet hotel FL  
+**Timeline:** Sambungan lawatan dan perbualan FL–ML di cat hotel; selepas penilaian operasi awal dalam Bab 1  
+**Location:** cat hotel FL  
 **Status:** D0.2 — PROPOSED PROSE
 
 “Marriage?”
@@ -352,7 +352,7 @@ Dia angkat kening sedikit.
 
 “Explain.”
 
-“Kalau awak nak invest dalam pet hotel ni, itu satu benda. Awak evaluate business, tengok numbers, buat offer kalau awak rasa sesuai. Tapi kalau awak nak bagi saya allowance sebab marriage arrangement, itu benda lain. Jangan campur dua-dua.”
+“Kalau awak nak invest dalam cat hotel ni, itu satu benda. Awak evaluate business, tengok numbers, buat offer kalau awak rasa sesuai. Tapi kalau awak nak bagi saya allowance sebab marriage arrangement, itu benda lain. Jangan campur dua-dua.”
 
 Aku cakap perlahan, tapi aku memang nak dia faham.
 
@@ -426,7 +426,7 @@ Tapi satu benda jelas. Hari ni baru sahaja jadi jauh lebih complicated.
 
 **Stage:** Inciting Incident  
 **POV:** First person — ML  
-**Timeline:** Selepas pertemuan dan perbincangan tawaran di pet hotel; ML menyediakan proposal bertulis  
+**Timeline:** Selepas pertemuan dan perbincangan tawaran di cat hotel; ML menyediakan proposal bertulis  
 **Location:** ML's car and home; exact location OPEN  
 **Status:** D0.2 — PROPOSED PROSE
 
@@ -598,7 +598,7 @@ Untuk beberapa minit, kami duduk dalam suasana yang selesa. Tak banyak bercakap.
 
 Selepas dia masuk bilik, aku buka semula phone.
 
-Aku cari nombor yang baru disimpan selepas pertemuan petang tadi. Belum ada nama. Hanya nombor telefon dan nota ringkas: *Pet hotel — owner.*
+Aku cari nombor yang baru disimpan selepas pertemuan petang tadi. Belum ada nama. Hanya nombor telefon dan nota ringkas: *cat hotel — owner.*
 
 Aku taip satu mesej.
 
