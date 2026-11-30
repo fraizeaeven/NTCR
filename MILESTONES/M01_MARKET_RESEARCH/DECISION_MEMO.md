@@ -1,6 +1,6 @@
 # M1 Decision Memo — Proposed Market Strategy for Author Approval
 
-**Status:** PROPOSED — not canon and not approved until the author decides.
+**Status:** APPROVED — author approval recorded 30 November 2026. The memo remains a strategic baseline, not story canon.
 
 ## 1. Target and positioning
 
@@ -93,3 +93,8 @@ Recommended approach:
 5. Confirm whether NovelPlus should remain a candidate platform only (recommended), rather than being selected now.
 
 **No premise, character, plot, trope combination, platform, or commercial forecast becomes canon or final policy through this memo.**
+
+
+## Approval record
+
+The author approved this market strategy on 30 November 2026. The approved strategy is for Malay-language romance targeting adults aged 18–29, with heroine agency and emotionally credible consequences as key creative differentiators. Threads is the sole social / audience-marketing channel by the author's subsequent direction. This does not select the novel's reading or publishing platform.
