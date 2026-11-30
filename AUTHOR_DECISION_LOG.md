@@ -1,6 +1,6 @@
 # Author Decision Log — Janji Yang Tidak Jadi
 
-**Version:** 0.3.0  
+**Version:** 0.4.0  
 **Status:** INITIAL RECONCILIATION  
 **Last reconciled:** 30 November 2026
 
@@ -100,3 +100,16 @@ Copy this block for each new decision:
 - **Not approved by this decision:** full premise, manuscript prose, exact ages, Maya's age / legal status / complete biography, other characters' names, additional family histories, or any unrelated plot details.
 - **Continuity instruction:** Use the approved names and voices consistently in future drafts and existing D0.5 prose. Keep the manuscript itself WORKING PROSE / NOT CANON until separately approved chapter by chapter.
 - **Affected files:** `CHARACTER_REGISTER.md`; `CANON_REGISTER.md`; `STORY_BIBLE.md`; `STORY_MEMORY.md`; `OPEN_QUESTIONS.md`; M3 naming-and-dialogue profile; D0.5 manuscript.
+
+
+### DEC-027 — Add a monthly babysitter for Maya and introduce one-sided romantic tension
+
+- **Date:** 2026-11-30
+- **Author direction:** Add a babysitter whom Irfan hires on a monthly basis to oversee Maya's care needs. She develops feelings for Irfan, while Irfan treats her as a service provider he hired. Add her to Chapter 3 when Irfan arrives home and she is finishing work. The author delegated the assistant to choose her name, calling name and supporting details.
+- **Assistant-selected name:** **Nurul Izzati binti Rahman**; calling name **Izzati**.
+- **Working role:** Regular, non-live-in babysitter / caregiver, paid monthly, responsible for Maya's day-to-day routine and needs during Irfan's working hours, according to an agreed schedule.
+- **Relationship direction:** Izzati develops feelings for Irfan; Irfan remains professional and does not reciprocate or encourage her. The tension should make readers uneasy through subtle behaviour and changing expectations, not an immediate melodramatic confrontation.
+- **Character safeguards:** Izzati is competent and genuinely cares for Maya. Do not make her a one-dimensional villain, have her neglect Maya, or use Maya as leverage. Irfan must not exploit the professional relationship.
+- **Status:** AUTHOR-DIRECTED ROLE / AUTHOR-CONFIRMED RELATIONSHIP DIRECTION; NAME ASSISTANT-SELECTED UNDER EXPLICIT DELEGATION — PRE-CANON. No blanket approval of her full biography or future actions.
+- **OPEN:** Age, education, family and financial background, exact work hours, length of employment, childcare scope and the way her feelings develop or affect the plot.
+- **Affected files:** Character Register; Canon Register; Story Memory; Story Bible; Open Questions; M3 Izzati profile; Prologue + Chapters 1–3 working manuscript (D0.7).
