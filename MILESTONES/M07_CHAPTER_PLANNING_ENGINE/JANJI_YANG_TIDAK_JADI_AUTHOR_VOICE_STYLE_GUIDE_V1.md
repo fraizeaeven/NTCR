@@ -71,6 +71,18 @@ Traits must be visible through scenes. Do not repeatedly tell readers that a cha
 - Preserve subtext. Characters do not need to say everything they think.
 - Do not make every interaction romantic or every serious scene funny.
 
+## 6A. Emotional execution and show-don't-tell
+
+Apply `JANJI_YANG_TIDAK_JADI_ROMANCE_EMOTIONAL_EXECUTION_ENGINE_V1.md` to every substantial romance scene and chapter QC.
+
+- Emotional reactions must be visible in specific, character-consistent behaviour, not only explained in narration.
+- Meaningful dialogue needs a believable response: action, pause, changed tone, evasion, interruption, silence or a counter-question where appropriate.
+- Let the reader infer emotion from the gap between what the character says and does. Do not immediately explain every gesture.
+- Track attraction, respect, trust / safety and emotional intimacy separately; a scene can increase one and challenge another.
+- Build an emotional rise and fall across adjacent chapters. Do not rely on calm negotiation scenes alone.
+- Do not force a romantic gesture, jealousy beat, misunderstanding or melodramatic argument just to create a roller coaster.
+- Keep each character emotionally capable but imperfect. Alya can be defensive or wrong; Irfan can misread feelings or hide behind practical solutions.
+
 ## 7. Plot-first and minimum sufficient motivation
 
 - Prioritise story momentum over explaining every instinct.
@@ -117,4 +129,4 @@ Before accepting a chapter, check:
 
 ## Approval and canon boundary
 
-The author has approved V2.1 as the writing direction for *Janji Yang Tidak Jadi*. The scene-ending hook rule is an author-requested writing constraint. First-person POV and the conversational style are now the default production voice. This approval changes writing style and POV only. It does not alter plot, relationship, setting, legal, cultural or character-fact canon.
+The author has approved V2.1 as the writing direction for *Janji Yang Tidak Jadi*. The scene-ending hook rule is an author-requested writing constraint. First-person POV and the conversational style are now the default production voice. This approval changes writing style and POV only. The additional emotional-execution protocol is an author-directed production rule and does not alter story canon. It does not alter plot, relationship, setting, legal, cultural or character-fact canon.
