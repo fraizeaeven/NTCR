@@ -10,8 +10,8 @@
 
 | ID | Role / working label | Author-confirmed or selected direction | Status |
 |---|---|---|---|
-| FL | Female lead | Has already opened and operates a pet hotel / grooming business using borrowed start-up capital. Business is underperforming and loan instalments remain due. ML's offer includes an allowance intended to sustain the business. Her deeper motive and precise financial need remain open. | AUTHOR-CONFIRMED / PRE-CANON |
-| ML | Male lead | Pushes the arrangement more than FL; raises his late older sister's daughter; seeks to protect her future. Career direction is corporate strategy / advisory with turnaround investing. Visits FL's pet hotel as a potential investment / turnaround target, then proposes contract marriage and offers a separate business-sustaining allowance. | AUTHOR-CONFIRMED / PRE-CANON |
+| FL | Female lead | Has already opened and operates a cat-only hotel / cat-grooming business using borrowed start-up capital. Business is underperforming and loan instalments remain due. ML's offer includes an allowance intended to sustain the business. Her deeper motive and precise financial need remain open. | AUTHOR-CONFIRMED / PRE-CANON |
+| ML | Male lead | Pushes the arrangement more than FL; raises his late older sister's daughter; seeks to protect her future. Career direction is corporate strategy / advisory with turnaround investing. Visits FL's cat hotel as a potential investment / turnaround target, then proposes contract marriage and offers a separate business-sustaining allowance. | AUTHOR-CONFIRMED / PRE-CANON |
 | CHILD | ML's niece | Daughter of ML's late older sister and her husband; survived the accident and has a scar; raised by ML. | AUTHOR-CONFIRMED / PRE-CANON |
 | SISTER | ML's late older sister | Secretly married against family wishes; only ML knew she was married and had a daughter; died in an accident. | AUTHOR-CONFIRMED / PRE-CANON |
 | FATHER-CHILD | Niece's late father | Married the sister; died in the accident. Other details unknown. | AUTHOR-CONFIRMED / PRE-CANON |
