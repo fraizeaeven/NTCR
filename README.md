@@ -39,14 +39,15 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 
 ## Status
 
-M0 — APPROVED (30 November 2026). M1 — PARTIAL / IN PROGRESS. M2 — FOUNDATION DRAFT IN DEVELOPMENT. Research findings remain provisional until validated against a wider sample of platform titles, reader reviews, and author case studies.
+M0 — APPROVED / COMPLETE. M1 — APPROVED / COMPLETE (30 November 2026), with exploratory evidence limitations retained. M2 — IN PROGRESS; the working direction is still exploratory and awaits premise approval. M3 — CHARACTER PSYCHOLOGY ENGINE foundation drafted; story-specific profiles remain proposed and await author review.
 
 
 ## Current project status (30 November 2026)
 
 - M0 Engine Constitution: APPROVED / COMPLETE.
 - M1 Market & Reader Research: APPROVED / COMPLETE; exploratory evidence limitations retained.
-- M2 Premise & Story Foundation: IN PROGRESS; four proposed premise directions await author selection.
+- M2 Premise & Story Foundation: IN PROGRESS; `Janji Yang Tidak Jadi` is the leading working direction, but no premise or character details are canon without explicit approval.
+- M3 Character Psychology Engine: ACTIVE; framework and reusable templates drafted; story-specific character profiles remain PROPOSED.
 - Marketing channel: Threads only. Novel reading / publishing platform remains undecided.
 
 Active development branch: `engine-foundation`.
