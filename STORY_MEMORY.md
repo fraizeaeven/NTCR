@@ -22,7 +22,7 @@
 - AUTHOR-SELECTED / PRE-CANON is not the same as APPROVED CANON.
 - Do not fill OPEN fields by inference or convenience.
 - Do not use old working-direction files as proof of canon; they are exploratory inputs.
-- APPROVED CANON (DEC-026): FL Alya Nadhirah binti Azlan (Alya); ML Irfan Hakimi bin Zulkifli (Irfan); niece Maya Qistina binti Faris (Maya); staff address FL as “Kak Alya” by default; all three dialogue-voice profiles and the address matrix in the M3 profile are approved. Maya's age and full dossier remain OPEN.
+- APPROVED CANON (DEC-026): FL Alya Nadhirah binti Azlan (Alya); ML Irfan Hakimi bin Zulkifli (Irfan); niece Maya Qistina binti Faris (Maya); staff address FL as “Kak Alya” by default; all three dialogue-voice profiles are approved. Other forms of address in the M3 matrix remain provisional. Maya's age and full dossier remain OPEN.
 - When documents conflict, follow M0's source-of-truth hierarchy and record the conflict.
 - Any change to already approved canon must follow M12: intake, research where needed, impact analysis, proposal, author approval, scoped edit, regression and downstream revalidation.
 - “Proceed” authorises the current agreed workflow step only; it is not blanket approval of a canon proposal or unrelated chapter drafting.
