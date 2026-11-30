@@ -134,6 +134,5 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | NAME-002 | ML's full name is **Irfan Hakimi bin Zulkifli**; calling name **Irfan** | APPROVED CANON | DEC-026; name only, no additional paternal biography inferred |
 | NAME-003 | ML's niece's full name is **Maya Qistina binti Faris**; calling name **Maya** | APPROVED CANON | DEC-026; Maya's age and full dossier remain OPEN |
 | NAME-004 | Staff address FL as **“Kak Alya”** by default in the cat-hotel workplace; “Boss” is not the default | APPROVED CANON | DEC-026; adapt only where an individual relationship/context warrants a different form |
-| NAME-005 | The three dialogue-voice profiles for Alya, Irfan and Maya are approved as specified in the M3 profile | APPROVED CANON | DEC-026; voice direction does not close age, biography, legal status or complete character dossiers |
-
+| NAME-005 | The three dialogue-voice profiles for Alya, Irfan and Maya are approved as specified in the M3 profile | APPROVED CANON | DEC-026; voice direction does not close age, biography, legal status or complete character dossiers | 
 | NAME-006 | Other speaker-to-listener forms in the M3 address matrix (e.g. “Encik Irfan”, “awak”, “Uncle”, “Aunty Alya”) | PROPOSED / NON-CANON | Not explicitly selected by DEC-026; treat as provisional scene guidance, not fixed canon |
