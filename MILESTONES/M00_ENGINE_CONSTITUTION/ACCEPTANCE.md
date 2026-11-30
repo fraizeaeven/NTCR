@@ -10,8 +10,8 @@
 | M0-06 | Research evidence and confidence policy defined | PASS | ENGINE_CONSTITUTION.md |
 | M0-07 | Cultural and religious safeguards defined | PASS | ENGINE_CONSTITUTION.md |
 | M0-08 | Chapter and milestone acceptance gates defined | PASS | ENGINE_CONSTITUTION.md |
-| M0-09 | Author reviewed and approved baseline | PENDING | Explicit author approval required |
+| M0-09 | Author reviewed and approved baseline | PASS | Explicit author approval recorded on 30 November 2026 |
 
-**Milestone result:** FOUNDATION DRAFTED — NOT YET COMPLETE.
+**Milestone result:** APPROVED — M0 COMPLETE (30 November 2026).
 
-No proposed story premise, character, or plot is approved by this milestone.
+M0 approval establishes the engine rules only. No story premise, character, or plot is approved by this milestone.
