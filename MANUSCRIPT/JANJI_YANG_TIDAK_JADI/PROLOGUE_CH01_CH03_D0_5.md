@@ -10,7 +10,7 @@
 
 ## Boundaries
 
-- Names remain [Nama FL] and [Nama ML].
+- Proposed names in this draft: Alya Nadhirah binti Azlan (FL), Irfan Hakimi bin Zulkifli (ML), and Maya Qistina binti Faris (niece). These remain PROPOSED / NON-CANON pending author approval.
 - Exact ages, child age, overseas country, legal marriage mechanism, custody / guardianship status and financial figures remain OPEN.
 - FL and ML's personality / POV matrix is author-approved as writing direction; complete character dossiers and unresolved facts remain open.
 - The opening is now a Prologue: FL receives ML's marriage-arrangement proposal. The overseas reunion is not used as the opening; the eventual ending remains to be drafted in its proper place.
@@ -134,7 +134,7 @@ Dan kalau aku baca sampai habis, adakah aku masih boleh anggap ini sekadar satu 
 **POV:** First person — FL for the full chapter  
 **Timeline:** Beberapa jam sebelum pertemuan dan proposal; hari yang sama  
 **Location:** hotel kucing FL; exact address OPEN  
-**Status:** D0.4 — PROPOSED PROSE
+**Status:** D0.5 — PROPOSED PROSE
 
 Pukul sebelas pagi, aku dah check jadual tempahan tiga kali.
 
