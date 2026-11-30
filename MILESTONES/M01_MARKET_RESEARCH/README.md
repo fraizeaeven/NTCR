@@ -1,6 +1,6 @@
 # M1 — Market & Reader Research
 
-**Status:** Expanded exploratory research package ready for author decision; not yet approved as COMPLETE.
+**Status:** COMPLETE — approved by author on 30 November 2026. Evidence limitations remain part of the permanent research record.
 
 ## Required outputs
 1. `RESEARCH_REPORT.md` — evidence baseline, reader observations, engine implications, and limitations.
