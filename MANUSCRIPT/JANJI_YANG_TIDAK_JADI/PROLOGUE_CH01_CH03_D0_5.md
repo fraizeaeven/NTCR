@@ -1,16 +1,16 @@
 # JANJI YANG TIDAK JADI — INITIAL PROSE DRAFT
 
-**Draft ID:** JYTJ-PROSE-D0.5  
+**Draft ID:** JYTJ-PROSE-D0.6  
 **Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
 **Branch:** `engine-foundation`  
 **Scope:** Prologue + Chapters 1–3  
-**Revision:** D0.5 applies proposed names and forms of address for FL, ML and the niece, plus distinct dialogue voices. Names and dialogue profile remain provisional pending author approval.  
-**Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1 + proposed M3 character voice profile)  
+**Revision:** D0.6 applies the author-approved names, forms of address and dialogue voices for FL, ML and the niece (DEC-026).  
+**Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1 + author-approved M3 character voice profile)  
 **Character voice proposal:** Section 8 of `CHARACTER_REGISTER.md`; full profile in M3 Character Naming & Dialogue Voice Profile
 
 ## Boundaries
 
-- Proposed names in this draft: Alya Nadhirah binti Azlan (FL), Irfan Hakimi bin Zulkifli (ML), and Maya Qistina binti Faris (niece). These remain PROPOSED / NON-CANON pending author approval.
+- Approved names in this draft: Alya Nadhirah binti Azlan (FL), Irfan Hakimi bin Zulkifli (ML), and Maya Qistina binti Faris (niece). Staff address FL as “Kak Alya” by default. All three dialogue-voice profiles are approved under DEC-026.
 - Exact ages, child age, overseas country, legal marriage mechanism, custody / guardianship status and financial figures remain OPEN.
 - FL and ML's personality / POV matrix is author-approved as writing direction; complete character dossiers and unresolved facts remain open.
 - The opening is now a Prologue: FL receives ML's marriage-arrangement proposal. The overseas reunion is not used as the opening; the eventual ending remains to be drafted in its proper place.
@@ -22,7 +22,7 @@
 
 **POV:** First person — FL  
 **Timeline:** Selepas Bab 1–3 dari segi kronologi; FL menerima proposal bertulis yang ML janjikan pada penghujung Bab 3  
-**Status:** D0.5 — PROPOSED PROSE
+**Status:** D0.6 — WORKING PROSE
 
 Aku ingat dia nak hantar proposal investment.
 
@@ -662,8 +662,8 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 - ML-led scene ending closes with a brief, practical next-action monologue.
 - FL and ML have distinct narrative rhythms and attention patterns.
 - Casual narration is conversational but remains prose, not a WhatsApp transcript.
-- Proposed names and forms of address are used consistently in this draft but remain NON-CANON until author approval.
+- Author-approved names, forms of address and dialogue voices are applied consistently in this draft. The manuscript events and prose remain provisional and NOT CANON until separately approved.
 - Child age, figures, legal outcomes, cultural practices and destination remain OPEN.
 - Story events remain provisional; this revision does not approve them as canon.
 - Chapter length remains below the intended 1,400–1,700-word target. Expand only where the scene needs more development.
-- **Approval state:** D0.5 — AUTHOR REVIEW REQUIRED — NOT CANON.
+- **Approval state:** D0.6 — AUTHOR REVIEW REQUIRED — NOT CANON. Character naming and dialogue-voice decisions are approved separately under DEC-026.
