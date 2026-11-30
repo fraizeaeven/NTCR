@@ -1,29 +1,40 @@
 # M9 — Chapter Production Engine
 
-Status: ACTIVE — reusable production workflow foundation. No Janji Yang Tidak Jadi chapter prose is authorised or drafted.
+Status: ACTIVE — reusable production workflow foundation. Rolling Research-and-Drafting Mode (RRD) added by CRR-2026-11-30-001. Janji Yang Tidak Jadi D0.1 prose exists and is awaiting author review.
 
 ## Purpose
 Turn an author-approved M7 chapter plan and M8 style profile into a controlled, repeatable chapter-production workflow. M9 defines how a chapter is prepared, drafted when explicitly authorised, checked, reviewed, revised, and approved.
 
 M9 is a workflow, not an autonomous licence to write. The author remains the decision-maker at every canon-sensitive point.
 
-## Required inputs
-- Approved M2 premise, story promise, external goal, stakes, and canon ledger.
-- Approved M3 character profiles, goals, beliefs, knowledge boundaries, and arcs.
-- M4 research ledger for all plot-critical religious, legal, adat, and real-world claims.
-- Approved M5 relationship-state progression.
-- Approved M6 eight-stage architecture.
-- Approved M7 chapter blueprint and scene cards for the target chapter.
-- Approved M8 style constitution, POV/tense, voice profiles, and language policy.
-- Current continuity ledger and preceding approved chapter state.
+## Production modes
 
-If any required input is missing, the chapter enters BLOCKED / NEEDS AUTHOR DECISION / RESEARCH REQUIRED. Do not invent missing facts to keep production moving.
+### Mode A — Complete-foundation production (default)
+Use the approved M2–M8 inputs below. This remains the preferred route for chapters whose story function depends on settled architecture, research or relationship progression.
+
+### Mode B — Rolling Research-and-Drafting (RRD)
+Use only when the author explicitly authorises a bounded chapter or scene scope before all upstream milestones are complete. Write what is sufficiently known, then research and validate as the story reaches each unresolved dependency.
+
+**Minimum viable chapter packet for RRD:**
+- Explicit author instruction identifying the chapter(s) or scene(s) to draft.
+- Current canon / pre-canon facts and prohibited assumptions.
+- Available chapter purpose and causal handoff (may be proposed, not falsely labelled approved).
+- POV and character knowledge at the scene's entry.
+- Approved style guide and language policy.
+- Immediate goal, pressure, choice or scene turn, and intended exit state.
+- Unresolved research / author decisions listed explicitly.
+- Consent, agency, child-welfare, and continuity checks relevant to the scene.
+
+**Complete-foundation inputs:** approved M2 premise and stakes; M3 character profiles; M4 research ledger; M5 relationship progression; M6 architecture; M7 blueprint and scene cards; M8 style constitution and POV / voice rules; current continuity state.
+
+A missing complete-foundation input does not automatically block the whole chapter in RRD. Mark the dependent scene or claim as BLOCKED / RESEARCH REQUIRED / NEEDS AUTHOR DECISION. Draft independent material only when doing so will not prejudge that dependency. Use neutral placeholders where practical. Never invent missing facts to keep prose moving.
 
 ## Production lifecycle
-1. **Preflight** — verify chapter brief, dependencies, canon, prior chapter state, POV, word budget, and unresolved questions.
-2. **Production brief** — freeze the intended chapter function, required beats, prohibited changes, and acceptance criteria.
-3. **Draft authorisation** — require an explicit user instruction to draft this chapter. "Proceed" through milestone setup alone is not drafting authorisation.
-4. **Draft** — produce only the authorised chapter and scope. Preserve the approved chapter job, scene causality, POV, and style.
+1. **Preflight** — verify chapter brief, available canon, character knowledge, prior chapter state, POV, word budget, and unresolved questions.
+2. **Mode selection** — choose complete-foundation production or RRD. RRD requires a bounded explicit author instruction.
+3. **Production brief** — record chapter function, known beats, provisional beats, prohibited assumptions, research holds, and acceptance criteria.
+4. **Draft authorisation** — require an explicit user instruction for the target chapter(s) or scene(s). "Proceed" through milestone setup alone is not drafting authorisation.
+5. **Draft** — produce only the authorised scope. Preserve the available chapter function, scene causality, POV, and style; label provisional material.
 5. **Self-check** — compare draft against brief, scene cards, M8 rules, continuity, and word budget. Report issues honestly.
 6. **Author review** — present the draft and a concise change / risk summary. Do not treat silence or an assistant score as approval.
 7. **Revision** — implement only requested or explicitly accepted changes. If feedback changes canon or architecture, route through the relevant milestone and M12 change process.
@@ -51,7 +62,7 @@ If any required input is missing, the chapter enters BLOCKED / NEEDS AUTHOR DECI
 - Do not mark a chapter AUTHOR-APPROVED because it passes automated checks.
 
 ## Drafting rules
-- Draft from the approved chapter packet, not from memory or an unapproved outline.
+- In complete-foundation mode, draft from the approved chapter packet. In RRD mode, draft from the minimum viable packet and label proposed / provisional beats; never present an unapproved outline as canon.
 - Respect M7's entry/exit state, scene order, POV, timeline, and chapter ending function.
 - Respect M8's language, register, character voices, and POV boundary.
 - Do not add new canon, new characters, new backstory, new legal outcomes, or new story threads without author approval.
@@ -73,7 +84,7 @@ Use separate passes, in order, and return to an earlier pass if a later pass exp
 Do not polish sentences before structural decisions are stable. This order is an efficiency rule, not a claim that every chapter requires the same number of passes.
 
 ## Chapter packet
-Before prose production, assemble:
+Before prose production, assemble the complete packet in Mode A or the minimum viable packet in Mode B. Record the mode and authorisation scope. For either mode:
 - Approved chapter blueprint and scene cards.
 - Chapter purpose, reader question, entry/exit state, and ending function.
 - POV / tense / timeline / location.
@@ -86,7 +97,7 @@ Before prose production, assemble:
 - Acceptance criteria and author-approved scope.
 
 ## Exit gate
-M9 framework may be accepted as a reusable process while story production remains blocked. A chapter may enter AUTHORISED only after the author explicitly requests its prose and the packet is ready. M9 completion does not authorise all chapters or bypass M10 QC.
+M9 framework may be accepted as a reusable process while story production remains chapter-scoped. A chapter may enter AUTHORISED only after the author explicitly requests its prose and the relevant packet is ready. In RRD, unresolved dependencies may remain open only when they do not materially determine the drafted scene; otherwise that scene is held. Drafts remain D0.x / IN REVIEW until explicit author approval. M9 completion does not authorise all chapters or bypass M10 QC.
 
 ## Cross-milestone layer — draft forward, explain selectively
 
