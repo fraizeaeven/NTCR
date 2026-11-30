@@ -5,7 +5,7 @@
 **Scope:** FL, ML and ML's niece only  
 **Purpose:** Give the three central characters distinct names, forms of address and dialogue behaviour before further chapter drafting.
 
-> Author approval recorded on 30 November 2026. The three full names, calling names, the “Kak Alya” staff address and all proposed dialogue-voice directions in this document are APPROVED CANON within this naming-and-voice scope. This does not approve the full premise, complete character dossiers, ages, legal status or any unrelated story details. Maya's age, biography and legal status remain OPEN.
+> Author approval recorded on 30 November 2026. The three full names, calling names, the “Kak Alya” staff address and all three dialogue-voice profiles are APPROVED CANON within this naming-and-voice scope. This does not approve the full premise, complete character dossiers, ages, legal status or any unrelated story details. Maya's age, biography and legal status remain OPEN.
 
 ## 1. Recommended names
 
@@ -35,6 +35,8 @@ Do not invent shortened nicknames such as “Yaya”, “Fan”, “Mimi” or �
 | Maya → Alya | **Aunty Alya** as an initial respectful form, if/when introduced | May become “Alya” only if the child naturally chooses it later. Do not force a mother substitute. |
 
 If a scene establishes that a staff member is older than Alya or has a different preferred form of address, adapt that individual relationship rather than mechanically applying “Kak Alya”.
+
+**Approval boundary for this section:** Only staff → Alya (“Kak Alya”) is approved from the address matrix. The other speaker-to-listener forms in the table (including “Encik Irfan”, “awak”, “Uncle”, “Aunty Alya” and later shifts) remain proposed working conventions, not fixed canon. Use them as provisional defaults where natural, but adjust to scene context and do not treat them as author-approved fixed forms unless separately confirmed.
 
 ## 3. Dialogue voice — Alya (FL)
 
