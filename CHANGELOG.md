@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.18.0] — M11 Publishing & Improvement Engine foundation
+- Added platform-selection and rights due-diligence framework; no publishing destination selected.
+- Added publishing readiness gate, release lifecycle, metadata packet, and archive protocol.
+- Added Threads-only marketing playbook, preserving the author's sole-channel decision.
+- Added reader-feedback protocol that separates evidence, preference, factual concerns, and canon authority.
+- Added funnel metrics, reading progression dashboard, revenue / payout ledger, and cash reconciliation controls.
+- Added evidence-led improvement cycle and experiment card.
+- Added proposed Janji Yang Tidak Jadi application without canon changes or publication approval.
+- Added research log using current official NovelPlus, WebNovel, and Meta / Threads sources, with limitations.
+- Added acceptance checklist and 34-test suite.
+- M11 remains ACTIVE. No platform selected, no manuscript published, no chapter prose authorised.
+- Changes limited to engine-foundation; main untouched.
+
 ## [0.17.0] — M10 Quality Control & Reader Retention Engine foundation
 - Added ten-layer QC workflow covering canon, architecture, continuity, character agency, romance, scene craft, POV/style, cultural/factual accuracy, reader experience, and publication readiness.
 - Added evidence-based severity model and QC report template.
@@ -9,8 +22,6 @@
 - Added acceptance checklist and 34-test suite.
 - M10 remains ACTIVE pending validation against approved chapter material. No chapter prose authorised.
 - Changes limited to engine-foundation; main untouched.
-
-# Changelog
 
 ## [0.16.0] — M9 Chapter Production Engine foundation
 - Added controlled chapter-production lifecycle from preflight and authorisation through drafting, review, revision, approval, and continuity handoff.
@@ -37,7 +48,7 @@
 - Added POV, entry/exit state, causal handoff, romance-state, subplot, timeline, continuity, pacing, and word-budget controls.
 - Added provisional Janji Yang Tidak Jadi M7 application while preserving all unapproved decisions as PROPOSED / NON-CANON.
 - Added research log, acceptance checklist, and 26-test suite.
-- M7 remains ACTIVE pending M2–M6 story approvals. No chapter prose authorised.
+- M7 remains ACTIVE pending M2–M6 story approvals. No chapter drafting authorised.
 - Changes limited to engine-foundation; main untouched.
 
 ## [0.13.0] — M6 Eight-Stage Story Architecture foundation
