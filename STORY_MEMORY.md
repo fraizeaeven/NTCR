@@ -53,7 +53,7 @@
 - 70% ML / 30% FL plot initiative; FL must still have agency.
 - ML is raising the daughter of his late older sister after sister and husband died in an accident. Child survived with a scar. Wider family does not know her parentage / existence.
 - ML's mother prefers a woman who genuinely loves ML; selected direction makes her a close friend of late sister and a possible bridge to family repair. “Nadia” is placeholder only.
-- FL already operates a pet hotel / grooming business established with borrowed start-up capital. It is underperforming and loan instalments remain due. ML visits as a potential turnaround / investment evaluator; after speaking with FL he proposes contract marriage and offers a separate allowance to help sustain the business. The exact financial figures, business causes, allowance terms, FL's deeper motive and why he chooses her remain OPEN. FL remains youngest of four, lower-M40 family, 4–5 years younger than ML, with family pressure and a gradual sacrifice pattern.
+- FL already operates a cat-only hotel / cat-grooming business established with borrowed start-up capital. It is underperforming and loan instalments remain due. ML visits the cat hotel as a potential turnaround / investment evaluator; after speaking with FL he proposes contract marriage and offers a separate allowance to help sustain the business. The exact financial figures, business causes, allowance terms, FL's deeper motive and why he chooses her remain OPEN. FL remains youngest of four, lower-M40 family, 4–5 years younger than ML, with family pressure and a gradual sacrifice pattern.
 - ML's career direction: corporate strategy / business advisory with turnaround investing; mentor met during student years.
 - Negeri Sembilan selected for research; Rembau selected as maternal-family origin to research niece's Adat Perpatih connection. Seremban 2 and KL are candidate settings.
 
@@ -64,7 +64,7 @@
 - Exact child's legal status, guardianship, custody, maternal genealogy, suku, adat obligations or property rights.
 - Nadia's knowledge, secret evidence, letter or promise.
 - Exact marriage / divorce legal mechanism, confession trigger, destination country or primary residence.
-- Do not confuse ML's evaluation of the pet hotel with a completed investment or acquisition. Keep the business allowance separate from equity, loan, salary or business revenue until terms are selected.
+- Do not confuse ML's evaluation of the cat hotel with a completed investment or acquisition. Keep the business allowance separate from equity, loan, salary or business revenue until terms are selected.
 - Any assistant-written premise, plot beat, scene, ending or chapter plan.
 
 ## Next safe work
