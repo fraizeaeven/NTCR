@@ -1,6 +1,6 @@
 # Open Questions — Janji Yang Tidak Jadi
 
-**Version:** 0.3.0  
+**Version:** 0.4.0  
 **Status:** ACTIVE REGISTER  
 **Last reconciled:** 30 November 2026
 
@@ -101,3 +101,12 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 4. Update the relevant canon-register item and character/story documents.
 5. If this changes already approved canon, use M12 and run regression.
 6. Keep the question OPEN if the author has not decided.
+
+
+## New supporting-character questions — DEC-027
+
+- **OQ-IZZ-01 (P2):** What are Izzati's age, background and prior experience as a caregiver? Keep OPEN until a scene depends on these details.
+- **OQ-IZZ-02 (P2):** What are the agreed monthly schedule, duties and boundaries of Izzati's work? Do not invent exact hours or payment figures.
+- **OQ-IZZ-03 (P2):** How long has Izzati worked for Irfan, and what specifically causes her feelings to develop? Build this through credible shared routines, not instant attraction.
+- **OQ-IZZ-04 (P1):** What does Izzati do when she realises Irfan's attention is not romantic? Preserve her agency and professional competence; do not default to sabotage or villainy.
+- **OQ-IZZ-05 (P1):** How does her attraction create pressure for Maya, Irfan or the household without turning Maya into a bargaining chip?
