@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.0] — M3 Character Psychology Engine foundation
+
+- Added M3 workflow, acceptance gates, character dossier template, behaviour-based arc worksheet, reciprocal ensemble matrix, and 15-test character psychology suite.
+- Added a research log using Self-Determination Theory as a limited motivation lens and character goal-pursuit research as support for visible, consequential goals; explicitly prohibited clinical diagnosis shortcuts.
+- Added a provisional FL application using the author's selected working directions; all story-specific details remain PROPOSED / NON-CANON.
+- Updated the root project status: M0 and M1 complete; M2 remains active; M3 framework is active and under development.
+- No canon was created, no chapters were drafted, and no changes were made to `main`.
+
 ## [0.8.0] — FL family dynamics and sacrifice pattern
 
 - Recorded the author's selection of family pressure combination A+B+D: financial strain, the mother's unspecified health needs, and emotional dependence on FL.
@@ -8,6 +16,7 @@
 - Added a proposed FL Family Dynamics Blueprint for a youngest-of-four family, preserving open questions about sibling identities, medical details, financial causes, and chronology.
 - Updated the working direction and M2 index. All new story details remain PROPOSED / NON-CANON; M2 remains active.
 - Began M3 Character Psychology Engine design as a separate milestone; this does not mark M2 complete or authorize chapter drafting.
+
 
 ## [0.7.0] — Nadia direction and FL reader-affinity design
 
