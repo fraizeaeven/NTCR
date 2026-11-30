@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.14.0] — M7 Chapter Planning Engine foundation
+- Added reusable chapter-planning framework converting M6 architecture into chapter and scene plans.
+- Added chapter blueprint, scene card, and chapter grid templates.
+- Added POV, entry/exit state, causal handoff, romance-state, subplot, timeline, continuity, pacing, and word-budget controls.
+- Added provisional Janji Yang Tidak Jadi M7 application while preserving all unapproved decisions as PROPOSED / NON-CANON.
+- Added research log, acceptance checklist, and 26-test suite.
+- M7 remains ACTIVE pending M2–M6 story approvals. No chapter prose authorised.
+- Changes limited to engine-foundation; main untouched.
+
 ## [0.13.0] — M6 Eight-Stage Story Architecture foundation
 - Added reusable architecture for the author's eight named story stages.
 - Added causal-chain, subplot-weaving, escalation, turning-point, and ending-payoff controls.
