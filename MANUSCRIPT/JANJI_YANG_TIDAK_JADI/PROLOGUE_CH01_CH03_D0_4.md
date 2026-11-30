@@ -1,11 +1,11 @@
 # JANJI YANG TIDAK JADI — INITIAL PROSE DRAFT
 
-**Draft ID:** JYTJ-PROSE-D0.4  
+**Draft ID:** JYTJ-PROSE-D0.5  
 **Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
 **Branch:** `engine-foundation`  
 **Scope:** Prologue + Chapters 1–3  
-**Revision:** D0.4 applies the author-requested scene-ending hook rule and repairs Chapter 1 to maintain FL first-person POV throughout. Story prose remains provisional pending chapter-level approval.  
-**Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1)  
+**Revision:** D0.5 applies proposed names and forms of address for FL, ML and the niece, plus distinct dialogue voices. Names and dialogue profile remain provisional pending author approval.  
+**Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1 + proposed M3 character voice profile)  
 **Character proposal:** Section 7 of `CHARACTER_REGISTER.md`
 
 ## Boundaries
@@ -22,7 +22,7 @@
 
 **POV:** First person — FL  
 **Timeline:** Selepas Bab 1–3 dari segi kronologi; FL menerima proposal bertulis yang ML janjikan pada penghujung Bab 3  
-**Status:** D0.4 — PROPOSED PROSE
+**Status:** D0.5 — PROPOSED PROSE
 
 Aku ingat dia nak hantar proposal investment.
 
@@ -170,7 +170,7 @@ Apa faedahnya aku tengok lima kali? Nombor tu takkan tiba-tiba bertambah sebab a
 
 Phone bergetar. Notifikasi bayaran masuk. Aku baca dari notification bar saja, kemudian letak phone terbalik atas kaunter.
 
-“[Nama FL], customer tadi dah confirm pickup pukul dua,” staff aku beritahu.
+“Kak Alya, customer tadi dah confirm pickup pukul dua,” staff aku beritahu.
 
 “Okay. Thank you. Before dia sampai, send gambar dekat owner.”
 
@@ -194,7 +194,7 @@ Dia perkenalkan diri secara ringkas. Aku sambut dia sambil masih pegang tablet.
 
 “That's right.”
 
-“Saya [Nama FL]. Sorry, agak busy sikit hari ni.”
+“Saya Alya. Sorry, agak busy sikit hari ni.”
 
 “It's fine. I can wait.”
 
@@ -380,7 +380,7 @@ Aku pandang dia.
 
 “Good. Keep it that way.”
 
-Dari bahagian belakang, anjing menyalak sekali sebelum senyap semula.
+Dari bahagian belakang, seekor kucing mengeow sebelum bunyi dryer menenggelamkannya semula.
 
 Lelaki itu susun dokumen di depannya.
 
@@ -484,7 +484,7 @@ Bila sampai rumah, suasana dah tenang.
 
 Aku letak kunci atas meja dan buka jam tangan. Dari ruang tengah, ada bunyi televisyen perlahan.
 
-Anak saudara aku duduk atas sofa.
+Maya, anak saudara aku, duduk atas sofa.
 
 “Dah balik?”
 
@@ -578,7 +578,7 @@ Ibu sambung, “Ma cuma rasa dia orang yang sesuai. Dia faham keluarga kita.”
 
 Aku pandang semula ke ruang tengah.
 
-Anak saudara aku tunduk, tekun mewarna satu bahagian kecil dalam buku.
+Maya tunduk, tekun mewarna satu bahagian kecil dalam buku.
 
 “Ma, nanti kita cakap.”
 
@@ -618,7 +618,7 @@ Untuk beberapa minit, kami duduk dalam suasana yang selesa. Tak banyak bercakap.
 
 Selepas dia masuk bilik, aku buka semula phone.
 
-Aku cari nombor yang baru disimpan selepas pertemuan petang tadi. Belum ada nama. Hanya nombor telefon dan nota ringkas: *cat hotel — owner.*
+Aku cari nombor yang baru disimpan selepas pertemuan petang tadi. Belum ada nama. Hanya nombor telefon dan nota ringkas: *Alya — cat hotel owner.*
 
 Aku taip satu mesej.
 
@@ -646,7 +646,7 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 
 | Item | Current treatment | Next action |
 |---|---|---|
-| FL / ML names and exact ages | Placeholders | Author decision before clean manuscript |
+| FL / ML / niece names | Proposed as Alya Nadhirah, Irfan Hakimi and Maya Qistina | Await author approval; exact ages remain OPEN |
 | Primary setting | General; Seremban / KL direction remains | Specify only when scene needs it |
 | Cat hotel operations | Cat-only scope; no invented figures | Research when a specific operating issue matters |
 | ML's investment role | Evaluation only | Keep separate from marriage allowance |
@@ -655,14 +655,15 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 | Marriage arrangement | Offer only | Research legal and religious details before formal terms or ceremony |
 | Prologue | FL receives ML's marriage-arrangement proposal | Hook established; exact proposal terms remain open |
 
-## 5. D0.3 self-check
+## 5. D0.5 self-check
 
 - Prologue and Chapters 1–3 use first-person POV; Chapter 1 has been repaired to keep FL as the narrator throughout.
 - FL-led scene endings now close with 3–5 natural questions grounded in the scene.
 - ML-led scene ending closes with a brief, practical next-action monologue.
 - FL and ML have distinct narrative rhythms and attention patterns.
 - Casual narration is conversational but remains prose, not a WhatsApp transcript.
-- No exact names, ages, figures, legal outcomes, cultural practices or destination are invented.
+- Proposed names and forms of address are used consistently in this draft but remain NON-CANON until author approval.
+- Child age, figures, legal outcomes, cultural practices and destination remain OPEN.
 - Story events remain provisional; this revision does not approve them as canon.
 - Chapter length remains below the intended 1,400–1,700-word target. Expand only where the scene needs more development.
-- **Approval state:** D0.4 — AUTHOR REVIEW REQUIRED — NOT CANON.
+- **Approval state:** D0.5 — AUTHOR REVIEW REQUIRED — NOT CANON.
