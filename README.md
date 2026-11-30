@@ -41,7 +41,6 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 
 M0 — APPROVED / COMPLETE. M1 — APPROVED / COMPLETE (30 November 2026), with exploratory evidence limitations retained. M2 — IN PROGRESS; the working direction is still exploratory and awaits premise approval. M3 — CHARACTER PSYCHOLOGY ENGINE foundation drafted; story-specific profiles remain proposed and await author review.
 
-
 ## Current project status (30 November 2026)
 
 - M0 Engine Constitution: APPROVED / COMPLETE.
@@ -51,3 +50,12 @@ M0 — APPROVED / COMPLETE. M1 — APPROVED / COMPLETE (30 November 2026), with 
 - Marketing channel: Threads only. Novel reading / publishing platform remains undecided.
 
 Active development branch: `engine-foundation`.
+
+## Latest M2 working direction (30 November 2026)
+
+- FL's family background: lower M40 (author-selected working direction; PROPOSED / NON-CANON).
+- FL is 4–5 years younger than ML; exact ages remain open.
+- ML's proposed career: corporate strategy / business advisory combined with turnaround investing—acquiring distressed businesses, rebuilding people and systems, stabilising operations, and exiting through a sale.
+- ML learned the approach from a mentor during his student years. The recommended mentor is a hands-on turnaround specialist with investor experience (C + B).
+- Detailed proposal: `MILESTONES/M02_PREMISE_STORY_FOUNDATION/ML_CAREER_MENTOR_BLUEPRINT_V0.md`.
+- All new story details remain PROPOSED / NON-CANON; M2 remains active. No chapters are authorised.
