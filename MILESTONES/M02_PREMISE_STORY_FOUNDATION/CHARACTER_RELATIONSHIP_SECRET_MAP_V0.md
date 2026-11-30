@@ -77,7 +77,9 @@ This table is intentionally incomplete. The author must decide who knows each fa
 ### MOTHER — ML's mother
 **Confirmed function:** She likes NADIA and chooses her as a prospective wife for ML.
 
-**Open questions:** Why does she favour NADIA? Is it affection, an old promise, social compatibility, shared history, perceived suitability, or something else? What does she know about the late sister's marriage? What responsibility does she bear for the family's earlier rejection?
+**Selected working reason:** She sees Nadia as a familiar, trusted woman who was close to the late sister and may help restore or preserve the family's fractured relationships.
+
+**Open questions:** What exactly does the mother believe Nadia can restore? Does she know Nadia's full connection to the late sister? What does she misunderstand about Nadia's feelings or knowledge? What responsibility does she bear for the family's earlier rejection?
 
 **Possible flaw:** Believes she is protecting her son / family by controlling his choice, while failing to see the cost to others.
 
@@ -86,7 +88,9 @@ This table is intentionally incomplete. The author must decide who knows each fa
 ### NADIA — mother's chosen woman (placeholder)
 **Confirmed:** The author wants her to genuinely love ML. Readers should initially see her as overly attached or desperate, while later discovering a deeper story.
 
-**Possible hidden connection:** She was close to the late sister and knew about the secret marriage and child. This remains a proposal.
+**Author-selected working direction:** Nadia is a close friend of the late sister. ML's mother sees her as someone who may help restore or preserve the family's fractured relationships. This is a selected development direction, not full story canon.
+
+**Possible hidden knowledge:** She may know about the secret marriage and child. The exact extent of her knowledge remains open.
 
 **What she wants:** To be chosen by ML, but she must also have a life and goal beyond him.
 
@@ -189,13 +193,6 @@ Do not use a generic statement such as “the uncle automatically gets custody�
 
 Ask one at a time. Recommended first question:
 
-**Why does ML's mother choose Nadia specifically?**
+**Next decision: what does the mother believe Nadia can repair?**
 
-Suggested directions to explore (not a form the author must fill):
-- She genuinely believes Nadia is the best match for her son.
-- Nadia's family has a long-standing relationship with ML's family.
-- There was a promise or emotional debt involving the late sister.
-- Mother sees Nadia as someone who can help preserve the family's reputation.
-- A different reason the author prefers.
-
-The answer will determine whether Nadia's hidden story is mainly emotional, familial, or tied to the late sister.
+The current selected direction is that Nadia's friendship with the late sister makes her seem like a bridge back to the family's past. The remaining question is whether the mother knows Nadia's full knowledge of the secret marriage and child, or whether she is choosing Nadia based on an incomplete understanding.
