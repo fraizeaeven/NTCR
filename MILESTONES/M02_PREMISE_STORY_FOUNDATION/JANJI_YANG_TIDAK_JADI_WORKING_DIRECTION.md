@@ -143,3 +143,31 @@ This is only one possible route. Do not assume a letter or promise exists.
 
 ## 6. Current status
 M2 remains ACTIVE. This is a consolidated direction record, not an approved premise. The FL Reader Affinity Blueprint and FL Family Dynamics Blueprint now provide proposed craft inputs. M2 still needs premise logic testing, research closure for plot-critical facts, an eight-beat feasibility map, and explicit author approval before it can exit.
+
+## 7. Latest author direction — FL's socioeconomic background and age gap
+
+Author-selected working directions (PROPOSED until explicit canon approval):
+- FL's family is **lower M40**: basic needs are generally met, but finances require care and there is limited room for major financial mistakes.
+- FL is **4–5 years younger than ML**.
+- No exact ages have been selected. Do not infer fixed ages from the age gap.
+- The class difference should be shown through financial flexibility, access to capital, risk tolerance, networks, and family obligations—not by portraying FL as helpless or ML as automatically superior.
+
+## 8. Latest author direction — ML's career and mentor
+
+Author-selected working direction (PROPOSED until explicit canon approval):
+- ML works in **corporate strategy / business advisory combined with venture-capital-related investment activity**.
+- His distinctive model is to acquire distressed or failing businesses, diagnose what is wrong, rebuild them, stabilise them, and eventually sell or exit.
+- The rebuilding work may include restructuring roles and rehiring where justified, improving accounting and financial reporting, installing business systems and SOPs, strengthening operations, and developing sales and business development.
+- ML learned this approach from a mentor he met during his student years.
+
+Assistant's adopted recommendation for the mentor proposal:
+- Mentor profile combines **C (hands-on turnaround specialist)** with **B (experienced investor)**.
+- The mentor has personally participated in buying, restructuring, stabilising, and exiting businesses.
+- He remains selectively active as a senior adviser / co-investor / sounding board, but does not operate ML's business or solve every problem for him.
+- ML must earn opportunities and credibility through his own work.
+
+Terminology guardrail:
+- The author's broad “venture capital” wording is retained as the intended investment-world context.
+- The specific buy–repair–resell model is more accurately described as turnaround investing, private equity, or entrepreneurship through acquisition than conventional venture capital. The story should use an investment holding / acquisition structure and credible co-investment or deal capital rather than imply ML personally pays for every acquisition.
+
+See `ML_CAREER_MENTOR_BLUEPRINT_V0.md` for the detailed proposed career model, operating cycle, mentor design, timeline scaffold, character strengths/flaws, FL connection, and open decisions. All specifics remain PROPOSED / NON-CANON.
