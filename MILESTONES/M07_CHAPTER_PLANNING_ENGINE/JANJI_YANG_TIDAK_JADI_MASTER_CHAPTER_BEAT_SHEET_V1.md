@@ -29,11 +29,11 @@ The 30-chapter count is a planning recommendation, not a locked requirement. Exp
 | Hook | Prologue + Chapter 1 | Open directly on ML's contract-marriage offer, then rewind a few hours to show FL and ML separately before their encounter. Keep the opening compact. |
 | Inciting Incident | Chapters 2–5 | Resume after the offer; reveal its immediate impact, the reason behind it and the leads' first responses. The encounter and proposal have already happened in the Prologue/Chapter 1 timeline. |
 | First Point | Chapters 6–9 | Develop FL's decision, negotiation, boundaries and the consequential commitment. |
-| Midpoint | Chapters 11–15 | Change the meaning of the arrangement and deepen emotional/family stakes through consequential events. |
-| Game Changing Point | Chapters 16–20 | Make the cost of the leads' existing strategies unavoidable; shift the balance of control or knowledge. |
-| Disaster Moment | Chapters 21–24 | Bring the arrangement and emerging feelings into direct conflict, causing a consequential rupture or crisis. |
-| Aha Moment | Chapters 25–27 | Show each lead recognising and acting against their old coping strategy. |
-| Resolution | Chapters 28–30 + Epilogue | Resolve practical obligations and allow a freely chosen romantic future; close supporting threads proportionately. |
+| Midpoint | Chapters 10–14 | Change the meaning of the arrangement and deepen emotional/family stakes through consequential events. |
+| Game Changing Point | Chapters 15–19 | Make the cost of the leads' existing strategies unavoidable; shift the balance of control or knowledge. |
+| Disaster Moment | Chapters 20–23 | Bring the arrangement and emerging feelings into direct conflict, causing a consequential rupture or crisis. |
+| Aha Moment | Chapters 24–26 | Show each lead recognising and acting against their old coping strategy. |
+| Resolution | Chapters 27–30 + Epilogue | Resolve practical obligations and allow a freely chosen romantic future; close supporting threads proportionately. |
 
 ## 4. Chapter-by-chapter planning slots
 
@@ -87,20 +87,20 @@ These are functional slots, not approved events. Populate them only after the ce
 - Complete the first major commitment or decision that moves the story into a new state.
 - Make the cost and limits of the arrangement legible without over-explaining every motive.
 
-### Midpoint — Chapters 11–15
-**Chapter 11**
+### Midpoint — Chapters 10–14
+**Chapter 10**
 - Begin the lived consequences of the arrangement.
 - Show how the leads behave together when practical routines replace proposal-stage assumptions.
 
-**Chapter 12**
+**Chapter 11**
 - Develop the niece as a person with age-appropriate preferences, needs and agency.
 - Do not make her an instrument for forcing romance.
 
-**Chapter 13**
+**Chapter 12**
 - Advance the FL business thread through a concrete operational or customer-facing challenge.
 - Keep business progress incremental and credible.
 
-**Chapter 14**
+**Chapter 13**
 - Develop trust, attraction or conflict through observable choices and shared experience.
 - Avoid a relationship step that has not been earned by prior behaviour.
 
@@ -109,20 +109,20 @@ These are functional slots, not approved events. Populate them only after the ce
 - It must force both leads to revise their approach, not merely add another secret.
 - Exact event remains OPEN.
 
-### Game Changing Point — Chapters 16–20
-**Chapter 16**
+### Game Changing Point — Chapters 15–19
+**Chapter 15**
 - Show the first consequences of the midpoint reversal.
 - Put pressure on an existing boundary, belief or practical arrangement.
 
-**Chapter 17**
+**Chapter 16**
 - Advance the late sister / maternal-family / Nadia thread only if it directly affects the causal story.
 - Do not assume the content of a letter, promise or secret not yet approved.
 
-**Chapter 18**
+**Chapter 17**
 - Force a meaningful choice between protection, honesty, autonomy or family loyalty.
 - The choice must belong to a character, not be caused solely by coincidence.
 
-**Chapter 19**
+**Chapter 18**
 - Make the cost of maintaining the old arrangement more visible.
 - Give FL's business and personal goals independent forward movement.
 
@@ -130,16 +130,16 @@ These are functional slots, not approved events. Populate them only after the ce
 - Deliver an irreversible or difficult-to-reverse shift that closes off an easy solution.
 - Exact event and consequences remain OPEN pending M2–M6 validation.
 
-### Disaster Moment — Chapters 21–24
-**Chapter 21**
+### Disaster Moment — Chapters 20–23
+**Chapter 20**
 - Begin the fallout from the game-changing event.
 - Show concrete consequences rather than relying only on internal distress.
 
-**Chapter 22**
+**Chapter 21**
 - Bring the relationship's central contradiction into the open.
 - If a breach of trust occurs, it must be consequential and proportionate, not a trivial misunderstanding.
 
-**Chapter 23**
+**Chapter 22**
 - Give both leads a meaningful response to the crisis.
 - Preserve the niece's welfare and voice; do not use her as a bargaining chip.
 
