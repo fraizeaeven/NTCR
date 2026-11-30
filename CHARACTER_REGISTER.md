@@ -104,8 +104,8 @@ No final character names, exact ages, complete dossiers, dialogue voices, or cha
 
 ## 7. Proposed personality and POV voice matrix — D0.2
 
-**Status:** PROPOSED FOR AUTHOR REVIEW — NOT CHARACTER CANON  
-**Purpose:** Make first-person narration and on-page behaviour recognisably different for FL and ML. These are working traits for the Epilogue and Chapters 1–3, not settled biography or diagnosis.
+**Status:** AUTHOR-APPROVED PERSONALITY / POV WRITING DIRECTION — NOT A COMPLETE CHARACTER DOSSIER  
+**Purpose:** Make first-person narration and on-page behaviour recognisably different for FL and ML. These are approved working traits for prose and POV characterisation. They do not establish new biography, diagnosis, backstory or plot facts.
 
 ### FL — working personality direction
 
@@ -137,4 +137,4 @@ No final character names, exact ages, complete dossiers, dialogue voices, or cha
 - Neither character is always right. FL can misread a situation; ML can over-plan or hide behind efficiency.
 - These traits are demonstrated through behaviour, not inserted as repeated labels.
 
-**Approval rule:** Do not promote this matrix to character canon until the author explicitly approves it.
+**Approval rule:** The author has approved this matrix as the personality and POV writing direction. It does not replace the still-open full character dossiers or independently canonise additional facts.
