@@ -188,11 +188,11 @@ Beberapa jam kemudian, lelaki yang datang untuk menilai business aku akhirnya sa
 
 Aku memang tak suka meeting tanpa tahu apa yang orang nak tengok. Tapi kali ini, aku cuma tahu dia datang untuk buat penilaian awal. Selebihnya, aku kena tengok sendiri cara dia bekerja.
 
-Dia perkenalkan diri secara ringkas. Aku sambut dia sambil masih pegang tablet.
+Dia perkenalkan diri sebagai Irfan. Aku sambut dia sambil masih pegang tablet.
 
 “Hi. You must be here for the business evaluation?”
 
-“That's right.”
+“That's right. Irfan.”
 
 “Saya Alya. Sorry, agak busy sikit hari ni.”
 
