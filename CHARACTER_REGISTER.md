@@ -1,6 +1,6 @@
 # Character Register — Janji Yang Tidak Jadi
 
-**Version:** 0.2.0  
+**Version:** 0.3.0  
 **Status:** DEVELOPMENT REGISTER — NO CHARACTER DOSSIER APPROVED  
 **Last reconciled:** 30 November 2026
 
@@ -10,9 +10,9 @@
 
 | ID | Role / working label | Author-confirmed or selected direction | Status |
 |---|---|---|---|
-| FL — Alya Nadhirah binti Azlan (proposed) | Female lead | Has already opened and operates a cat-only hotel / cat-grooming business using borrowed start-up capital. Business is underperforming and loan instalments remain due. ML's offer includes an allowance intended to sustain the business. Her deeper motive and precise financial need remain open. | AUTHOR-CONFIRMED / PRE-CANON |
-| ML — Irfan Hakimi bin Zulkifli (proposed) | Male lead | Pushes the arrangement more than FL; raises his late older sister's daughter; seeks to protect her future. Career direction is corporate strategy / advisory with turnaround investing. Visits FL's cat hotel as a potential investment / turnaround target, then proposes contract marriage and offers a separate business-sustaining allowance. | AUTHOR-CONFIRMED / PRE-CANON |
-| CHILD — Maya Qistina binti Faris (proposed) | ML's niece | Daughter of ML's late older sister and her husband; survived the accident and has a scar; raised by ML. | AUTHOR-CONFIRMED / PRE-CANON |
+| FL — Alya Nadhirah binti Azlan | Female lead | Has already opened and operates a cat-only hotel / cat-grooming business using borrowed start-up capital. Business is underperforming and loan instalments remain due. ML's offer includes an allowance intended to sustain the business. Her deeper motive and precise financial need remain open. | AUTHOR-CONFIRMED / PRE-CANON |
+| ML — Irfan Hakimi bin Zulkifli | Male lead | Pushes the arrangement more than FL; raises his late older sister's daughter; seeks to protect her future. Career direction is corporate strategy / advisory with turnaround investing. Visits FL's cat hotel as a potential investment / turnaround target, then proposes contract marriage and offers a separate business-sustaining allowance. | AUTHOR-CONFIRMED / PRE-CANON |
+| CHILD — Maya Qistina binti Faris | ML's niece | Daughter of ML's late older sister and her husband; survived the accident and has a scar; raised by ML. | AUTHOR-CONFIRMED / PRE-CANON |
 | SISTER | ML's late older sister | Secretly married against family wishes; only ML knew she was married and had a daughter; died in an accident. | AUTHOR-CONFIRMED / PRE-CANON |
 | FATHER-CHILD | Niece's late father | Married the sister; died in the accident. Other details unknown. | AUTHOR-CONFIRMED / PRE-CANON |
 | MOTHER-ML | ML's mother | Prefers a particular woman for ML; does not know about the niece's parentage/existence under the current direction. | AUTHOR-CONFIRMED / PRE-CANON |
@@ -99,7 +99,7 @@ Do not infer character knowledge from family relationship or physical proximity.
 
 ## 6. Current status
 
-Names and the three-character dialogue profile are proposed in `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_CHARACTER_NAMING_AND_DIALOGUE_VOICE_PROFILE_V1.md`; they remain PROPOSED / NON-CANON pending author approval. Exact ages, complete dossiers and character arcs remain OPEN. M3 remains ACTIVE.
+The author approved the three full names, calling names, address matrix (including staff → FL: “Kak Alya”) and all three dialogue-voice profiles on 30 November 2026. These are APPROVED CANON within the naming-and-voice scope. Exact ages, complete dossiers, biographies beyond established facts and character arcs remain OPEN. See the authoritative M3 profile.
 
 
 ## 7. Proposed personality and POV voice matrix — D0.2
@@ -140,13 +140,15 @@ Names and the three-character dialogue profile are proposed in `MILESTONES/M03_C
 **Approval rule:** The author has approved this matrix as the personality and POV writing direction. It does not replace the still-open full character dossiers or independently canonise additional facts.
 
 
-## 8. Proposed naming and dialogue profile — D0.1
+## 8. Approved naming and dialogue profile — D1.0
 
-**Status:** PROPOSED / NON-CANON — AUTHOR REVIEW REQUIRED  
+**Status:** APPROVED CANON within the naming-and-voice scope  
+**Author approval:** 30 November 2026  
 **Reference:** `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_CHARACTER_NAMING_AND_DIALOGUE_VOICE_PROFILE_V1.md`
 
-- FL: Alya Nadhirah binti Azlan; calling name Alya. Staff default: “Kak Alya”, not “Boss”.
-- ML: Irfan Hakimi bin Zulkifli; calling name Irfan.
-- ML's niece: Maya Qistina binti Faris; calling name Maya. Her age remains OPEN.
-- Dialogue voices are distinct: Alya is warm/direct with dry humour; Irfan is measured and concise; Maya is concrete, age-appropriate and observant without adult-like dialogue.
-- Full names, patronymic elements, address forms and dialogue traits are proposals only until author approval. Do not promote them to canon from manuscript use alone.
+- FL: **Alya Nadhirah binti Azlan**; calling name **Alya**.
+- ML: **Irfan Hakimi bin Zulkifli**; calling name **Irfan**.
+- ML's niece: **Maya Qistina binti Faris**; calling name **Maya**.
+- Staff address FL as **“Kak Alya”** by default in the cat-hotel workplace; “Boss” is not the default.
+- The author approved all proposed dialogue voices for Alya, Irfan and Maya, including their distinctions, vocabulary, rhythm, humour, behaviour under pressure and relationship-specific address rules as specified in the M3 profile.
+- Maya's age, complete biography, legal status and other unresolved dossier fields remain OPEN. No other family member's name or biography is inferred.
