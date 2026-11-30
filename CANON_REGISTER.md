@@ -1,6 +1,6 @@
 # Canon Register — Janji Yang Tidak Jadi
 
-**Version:** 0.3.0  
+**Version:** 0.4.0  
 **Status:** PARTIAL CANON — AUTHOR-APPROVED CHARACTER NAMING & DIALOGUE; PREMISE REMAINS UNAPPROVED  
 **Last reconciled:** 30 November 2026
 
@@ -136,3 +136,13 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | NAME-004 | Staff address FL as **“Kak Alya”** by default in the cat-hotel workplace; “Boss” is not the default | APPROVED CANON | DEC-026; adapt only where an individual relationship/context warrants a different form |
 | NAME-005 | The three dialogue-voice profiles for Alya, Irfan and Maya are approved as specified in the M3 profile | APPROVED CANON | DEC-026; voice direction does not close age, biography, legal status or complete character dossiers | 
 | NAME-006 | Other speaker-to-listener forms in the M3 address matrix (e.g. “Encik Irfan”, “awak”, “Uncle”, “Aunty Alya”) | PROPOSED / NON-CANON | Not explicitly selected by DEC-026; treat as provisional scene guidance, not fixed canon |
+
+
+## 9. Supporting character addition — DEC-027
+
+| ID | Statement | Status | Provenance / boundary |
+|---|---|---|---|
+| CHAR-001 | Irfan hires a regular babysitter on a monthly basis to oversee Maya's daily care needs and routine while he works | AUTHOR-CONFIRMED / PRE-CANON | DEC-027; exact schedule, duties and employment terms OPEN |
+| CHAR-002 | The babysitter develops feelings for Irfan; Irfan treats her as a professional caregiver and does not reciprocate | AUTHOR-CONFIRMED / PRE-CANON | DEC-027; progression and consequences OPEN |
+| NAME-007 | Babysitter's full name is **Nurul Izzati binti Rahman**; calling name **Izzati** | ASSISTANT-SELECTED UNDER AUTHOR DELEGATION / PRE-CANON | DEC-027; user delegated name selection; not yet separately promoted to APPROVED CANON |
+| ADDR-001 | Maya may address her as “Kak Izzati”; she may address Irfan as “Encik Irfan” | PROPOSED / NON-CANON | Natural working forms only; adjust to scene and age/context |
