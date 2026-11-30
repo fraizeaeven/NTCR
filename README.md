@@ -22,7 +22,7 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 - M3 Character Psychology Engine — ACTIVE
 - M4 Malay Romance & Cultural Engine — ACTIVE
 - M5 Romance Progression Engine — ACTIVE
-- M6 Eight-Stage Story Architecture — PLANNED
+- M6 Eight-Stage Story Architecture — ACTIVE
 - M7 Chapter Planning Engine — PLANNED
 - M8 Malay Writing Style Engine — PLANNED
 - M9 Chapter Production Engine — PLANNED

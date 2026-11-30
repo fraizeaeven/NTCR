@@ -1,13 +1,21 @@
 # Changelog
 
+## [0.13.0] — M6 Eight-Stage Story Architecture foundation
+- Added reusable architecture for the author's eight named story stages.
+- Added causal-chain, subplot-weaving, escalation, turning-point, and ending-payoff controls.
+- Added a provisional Janji Yang Tidak Jadi architecture that preserves unresolved story decisions as open questions.
+- Added stage blueprint, thread tracker, research log, acceptance checklist, and 24-test suite.
+- Added research references on narrative reversals, romance turning points, and scene/sequence causality.
+- M6 remains ACTIVE pending M2–M5 validation and author approval of story-specific architecture.
+- M7–M12 remain planned. No chapter drafting authorised. Changes limited to engine-foundation; main untouched.
+
 ## [0.12.0] — M5 Romance Progression Engine foundation
 - Added reusable reciprocal romance-progression framework, relationship-state model, scene card, research log, story application, acceptance checklist, and test suite.
 - Applied M5 provisionally to Janji Yang Tidak Jadi without locking unresolved relationship beats or contract-marriage mechanics.
 - Preserved the author's 30% FL / 70% ML plot-initiative direction while separating initiative from agency, consent, and decision power.
-- Added safeguards for the niece's welfare and agency, Nadia's dignity, reciprocal accountability, earned trust, and non-coercive romance.
+- Added safeguards for the niece's welfare and agency, Nadia's dignity, reciprocal accountability, and earned trust.
 - Recorded Rembau as the author-selected maternal-family origin for further Adat Perpatih research. Exact lineage, suku, and participation remain unverified.
-- Added the M5–M12 delivery roadmap. M6–M12 remain planned, not complete.
-- Changes limited to engine-foundation; main untouched. No chapter drafting authorised.
+- Added the M5–M12 delivery roadmap. M6–M12 remain planned. No chapter drafting authorised.
 
 ## [0.11.0] — M4 Malay Romance & Cultural Engine foundation
 - Added reusable context classification separating Islamic principles, state law, adat, family expectations, social norms, and individual values.
