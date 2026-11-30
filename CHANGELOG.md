@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.10.0] — ML turnaround-investor career and mentor direction
+
+- Recorded the author's proposed ML career: corporate strategy / business advisory combined with acquiring distressed businesses, rebuilding teams and business systems, stabilising operations, and exiting through a sale.
+- Added the recommended mentor direction: an experienced hands-on turnaround operator with investor experience (C + B), who introduces ML to real business turnarounds during his student years.
+- Added a detailed ML Career & Mentor Blueprint covering acquisition diligence, restructuring and rehiring safeguards, accounting and reporting systems, operations, business development, stabilisation, exits, career plausibility, and story opportunities.
+- Recorded the author's selection of FL's lower-M40 family background and a 4–5-year age gap between FL and ML.
+- Clarified that the buy–repair–resell model is closer to turnaround investing / private equity / entrepreneurship through acquisition than conventional venture capital; the narrative may retain VC as broad context but should use a credible investment structure.
+- All new story specifics remain PROPOSED / NON-CANON. M2 remains active; no premise or character canon was approved and no chapters were drafted.
+- Changes were pushed only to `engine-foundation`; `main` was not modified.
+
+# Changelog
+
 ## [0.9.0] — M3 Character Psychology Engine foundation
 
 - Added M3 workflow, acceptance gates, character dossier template, behaviour-based arc worksheet, reciprocal ensemble matrix, and 15-test character psychology suite.
