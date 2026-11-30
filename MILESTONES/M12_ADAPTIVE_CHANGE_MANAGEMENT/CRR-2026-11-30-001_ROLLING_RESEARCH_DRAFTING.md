@@ -137,3 +137,32 @@ The author reviewed D0.8 and identified that the romance felt dry, with insuffic
 - Current working manuscript copied to D0.9 to record the school-year fact and engine references.
 - D0.9 is not a full rewrite of Prologue–Chapter 6. A scene-by-scene romance revision remains a separate production pass.
 - No new legal, religious, financial or child-custody claims are introduced.
+
+
+---
+
+## CRR-2026-12-01-001 — D1.0 romance execution and allowance-scene direction
+
+**Date:** 1 December 2026  
+**Status:** Implemented as provisional working prose; author review required  
+**Scope:** Prologue + Chapters 1–6
+
+### Author direction
+
+- Proceed with D1.0 using the Romance Emotional Execution Engine.
+- Add a sentimental value to the personal-allowance discussion.
+- The proposal states RM3,000. When Alya asks Irfan why RM3,000, he casually offers RM4,000, then RM6,000. Alya is dumbfounded and clarifies that the amount is not her problem.
+- Preserve the distinction between asking why the figure was chosen and bargaining for a higher figure.
+
+### Implementation
+
+- Created `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D1_0.md`.
+- Prologue and Chapters 1–3 are carried forward from D0.9 to preserve the established opening sequence; Chapters 4–6 are substantively rewritten.
+- RM3,000 is presented as the initial proposal figure; RM4,000 and RM6,000 are spoken counteroffers only.
+- Sentimental meaning: Irfan explains that the allowance is intended to give Alya personal financial room without requiring her to ask him or justify ordinary spending. This is not framed as a price for marriage or proof of love.
+- Alya's line “itu bukan masalah saya” explicitly rejects the idea that she is negotiating for a higher amount; she is asking what the allowance means and what expectation comes with it.
+- No financial figure is promoted to canon. No marriage acceptance, business investment, legal mechanism or new child/family fact is created.
+
+### Review boundary
+
+D1.0 remains WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON. The author must explicitly approve or revise the prose and any proposed allowance amount before canon status can change.
