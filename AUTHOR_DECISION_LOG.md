@@ -1,6 +1,6 @@
 # Author Decision Log — Janji Yang Tidak Jadi
 
-**Version:** 0.2.0  
+**Version:** 0.3.0  
 **Status:** INITIAL RECONCILIATION  
 **Last reconciled:** 30 November 2026
 
@@ -82,9 +82,20 @@ Copy this block for each new decision:
 - Date: 2026-11-30
 - Author's exact wording: “next i found that, the character tone of speaking, we need to clarify this, first do for 3 character, FL, ML and ML anak buah, lets decide the name, full name, calling name, and others named that can reflex the character, and i see workers call FL as boss not appropiate as lady bos, lets do this and push into repo”
 - Normalised decision: Develop a naming, forms-of-address and dialogue voice profile for FL, ML and ML's niece; replace “Boss” as the default staff address for FL.
-- Status: AUTHOR-CONFIRMED REQUEST; assistant name / voice selections remain PROPOSED / NON-CANON pending author approval.
+- Historical status at entry: AUTHOR-CONFIRMED REQUEST; assistant name / voice selections were PROPOSED / NON-CANON pending author approval. This proposal state was superseded by DEC-026.
 - Proposed names: Alya Nadhirah binti Azlan (Alya); Irfan Hakimi bin Zulkifli (Irfan); Maya Qistina binti Faris (Maya).
 - Proposed workplace address: staff call FL “Kak Alya” in the familiar small-business setting; “Boss” is not the default.
 - Proposed voice direction: Alya — warm, direct, dry humour; Irfan — measured, concise, restrained; Maya — concrete, observant, age-appropriate, with age still OPEN.
 - What remains open: author approval / revisions to names, patronymic elements, address matrix and voice details; Maya's age; full dossiers and other family members' names.
 - Affected files: CHARACTER_REGISTER.md; STORY_MEMORY.md; STORY_BIBLE.md; CANON_REGISTER.md; OPEN_QUESTIONS.md; M3 Character Naming & Dialogue Voice Profile; D0.5 manuscript.
+
+
+### DEC-026 — Author approval of names, forms of address and dialogue voices
+
+- **Date:** 2026-11-30
+- **Author's exact decision:** “FL: Alya Nadhirah binti Azlan; ML: Irfan Hakimi bin Zulkifli; Anak saudara ML: Maya Qistina binti Faris; Panggilan staff: Kak Alya; Dialogue voice: Accept all proposed voices.”
+- **Status:** APPROVED CANON — LIMITED TO THE EXPLICIT NAMING AND DIALOGUE-VOICE SCOPE.
+- **Approved:** Alya Nadhirah binti Azlan (Alya); Irfan Hakimi bin Zulkifli (Irfan); Maya Qistina binti Faris (Maya); staff default address “Kak Alya”; all three dialogue-voice profiles and the proposed relationship-specific address matrix in the M3 profile.
+- **Not approved by this decision:** full premise, manuscript prose, exact ages, Maya's age / legal status / complete biography, other characters' names, additional family histories, or any unrelated plot details.
+- **Continuity instruction:** Use the approved names and voices consistently in future drafts and existing D0.5 prose. Keep the manuscript itself WORKING PROSE / NOT CANON until separately approved chapter by chapter.
+- **Affected files:** `CHARACTER_REGISTER.md`; `CANON_REGISTER.md`; `STORY_BIBLE.md`; `STORY_MEMORY.md`; `OPEN_QUESTIONS.md`; M3 naming-and-dialogue profile; D0.5 manuscript.
