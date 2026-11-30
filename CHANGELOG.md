@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.5.0] — M1 approval and M2 premise exploration
+
+- Recorded explicit author approval of the M1 Decision Memo on 30 November 2026; M1 is COMPLETE with evidence limitations retained.
+- Recorded Threads as the sole social / audience-marketing channel; publishing / reading platform remains undecided.
+- Added Threads-only market strategy, operating cadence, validation KPIs, and case-study evidence boundaries.
+- Added four exploratory romance premise candidates and a targeted research log for M2.
+- M2 is in progress; no premise, character bible, plot, or story canon has been approved.
+
+
+
 ## [0.4.0] — M1 research expansion and author decision gate
 
 - Refreshed NovelPlus public website, Help Centre, FAQ, and Terms of Use research.
