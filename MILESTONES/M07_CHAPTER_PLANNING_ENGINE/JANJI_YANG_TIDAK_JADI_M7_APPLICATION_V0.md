@@ -15,7 +15,7 @@ STATUS: PROPOSED / NON-CANON / INCOMPLETE. This is a planning scaffold, not an a
 - Manuscript target 40,000–55,000 words; typical chapter 1,400–1,700 words.
 - Eight exact M6 stage labels must remain unchanged.
 - FL lower-M40 family; FL 4–5 years younger than ML.
-- FL's goal direction combines independence, resuming a deferred dream, and not feeling like a burden; pet hotel and grooming business direction selected; childhood interest began with a stray cat her family allowed her to keep.
+- FL's goal direction combines independence, resuming a deferred dream, and not feeling like a burden; cat-only hotel and cat-grooming business direction selected; childhood interest began with a stray cat her family allowed her to keep.
 - ML works in turnaround investment / corporate strategy, known within a high-income business circle rather than mass-media famous; he was influenced by a mentor.
 - ML is raising his late older sister's daughter; the child survived the accident and has a scar. Child's age, legal status, knowledge, and wishes remain open.
 - ML's sister secretly married against family wishes; only ML knew of the marriage and daughter.
