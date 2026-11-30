@@ -71,7 +71,7 @@ This is a summary of AUTHOR-SELECTED / AUTHOR-CONFIRMED PRE-CANON directions, no
 - M2 Premise & Story Foundation: ACTIVE; premise not approved.
 - The full story premise remains unapproved under M2; the scoped naming-and-dialogue decisions DEC-026 are APPROVED CANON.
 - Unselected assistant proposals: remain PROPOSED / NON-CANON; do not generalise DEC-026 approval.
-- Chapter drafting: NOT AUTHORISED.
+- Chapter drafting: ROLLING RESEARCH-AND-DRAFTING MODE authorised only for Prologue + Chapters 1–3 under CRR-2026-11-30-001; no blanket authorisation for later chapters.
 - Publishing destination: NOT SELECTED.
 
 ## 6. Update protocol
