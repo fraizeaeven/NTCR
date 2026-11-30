@@ -2,7 +2,7 @@
 
 **Version:** 0.4.0  
 **Status:** PARTIAL CANON — AUTHOR-APPROVED CHARACTER NAMING & DIALOGUE; PREMISE REMAINS UNAPPROVED  
-**Last reconciled:** 30 November 2026
+**Last reconciled:** 1 December 2026
 
 ## 1. Purpose and status vocabulary
 
@@ -148,3 +148,15 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | CHAR-002 | The babysitter develops feelings for Irfan; Irfan treats her as a professional caregiver and does not reciprocate | AUTHOR-CONFIRMED / PRE-CANON | DEC-027; progression and consequences OPEN |
 | NAME-007 | Babysitter's full name is **Nurul Izzati binti Rahman**; calling name **Izzati** | ASSISTANT-SELECTED UNDER AUTHOR DELEGATION / PRE-CANON | DEC-027; user delegated name selection; not yet separately promoted to APPROVED CANON |
 | ADDR-001 | Maya may address her as “Kak Izzati”; she may address Irfan as “Encik Irfan” | PROPOSED / NON-CANON | Natural working forms only; adjust to scene and age/context |
+
+
+## 10. Approved manuscript canon — D1.0
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| MAN-001 | The complete Prologue + Chapters 1–6 in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D1_0.md` are approved as written, including on-page events, dialogue, character actions, scene endings and chapter continuity | APPROVED CANON | Author approval on 1 December 2026. Approval is limited to this manuscript scope; it does not approve the entire M2 premise or close unresolved fields |
+| FIN-001 | Irfan's proposal states an initial personal allowance of RM3,000; in the Chapter 6 conversation he casually offers RM4,000 and RM6,000 as alternatives | APPROVED CANON — ON-PAGE PROPOSAL EVENTS | D1.0 / MAN-001. Alya has not accepted any amount; final amount, duration, payment conditions and legal/accounting treatment remain OPEN |
+| REL-001 | At the end of Chapter 6, Alya has not accepted the marriage arrangement and requires further clarification before any decision | APPROVED CANON — CURRENT STORY STATE | D1.0 / MAN-001. Do not write her as having accepted or as committed to the arrangement |
+| CHAR-003 | The monthly caregiver is introduced on-page as Nurul Izzati binti Rahman, called Izzati | APPROVED CANON — ON-PAGE IDENTITY ONLY | D1.0 / MAN-001. Her full biography, exact employment terms, age and future actions remain OPEN unless separately approved |
+
+**Approval boundary:** D1.0 is now the authoritative opening manuscript. Do not silently rewrite its approved events. Later revisions must use M12 change control and preserve the approval history. The story premise as a whole remains under M2 and is not thereby blanket-approved.
