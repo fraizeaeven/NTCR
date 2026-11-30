@@ -29,8 +29,8 @@ The central emotional design currently includes:
 - ML drives more of the arrangement (the selected working ratio is 70% ML / 30% FL), while FL must retain meaningful agency and decision power.
 - ML is raising the daughter of his late older sister, whose secret marriage had been unknown to the wider family.
 - ML's mother prefers another woman for him; the selected woman genuinely loves ML and was a close friend of his late sister.
-- FL has already opened a pet hotel / grooming business using borrowed start-up capital. The business is underperforming and struggles to cover operating costs and loan instalments.
-- ML visits the operating pet hotel as a potential turnaround / investment target. After speaking with FL, he proposes a contract marriage and offers a separate allowance intended to help the business remain operational.
+- FL has already opened a cat-only hotel / cat-grooming business using borrowed start-up capital. The business is underperforming and struggles to cover operating costs and loan instalments.
+- ML visits the operating cat hotel as a potential turnaround / investment target. After speaking with FL, he proposes a contract marriage and offers a separate allowance intended to help the business remain operational.
 - FL's family pressure and ML's family history create different forms of responsibility, secrecy, care and belonging.
 
 The visit is an evaluation / investment opportunity, not proof that ML has completed an acquisition or equity investment. The allowance is distinct from any investment, equity, loan, salary or business purchase unless the author later decides otherwise.
