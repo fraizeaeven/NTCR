@@ -4,7 +4,7 @@
 **Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
 **Branch:** `engine-foundation`  
 **Scope:** Prologue + Chapters 1–6  
-**Revision:** D1.0 applies the Romance Emotional Execution Engine to the authorised opening arc. The Prologue and Chapters 1–3 are carried forward from D0.9 with continuity retained; Chapters 4–6 receive a substantive emotional and scene-level rewrite. The RM3,000 allowance is a proposal term introduced in this draft only, not canon. The RM4,000 and RM6,000 figures are in-scene counteroffers, not agreed terms.  
+**Revision:** D1.0 applies the Romance Emotional Execution Engine to the authorised opening arc. The Prologue and Chapters 1–3 are carried forward from D0.9 with continuity retained; Chapters 4–6 receive a substantive emotional and scene-level rewrite. This revision pass adds one distinctive, character-grounded micro-action to the Prologue and each chapter, designed to leave a small interpretive question without manufacturing a plot mystery. The RM3,000 allowance is a proposal term introduced in this draft only, not canon. The RM4,000 and RM6,000 figures are in-scene counteroffers, not agreed terms.  
 **Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (author-approved V2.1 + emotional execution rules)  
 **Character voice references:** Approved core-character profile in M3; Izzati's provisional profile in `MILESTONES/M03_CHARACTER_PSYCHOLOGY/JANJI_YANG_TIDAK_JADI_IZZATI_BABYSITTER_PROFILE_V1.md`.
 
@@ -116,6 +116,8 @@ Balasan masuk.
 
 Aku hembus nafas.
 
+Aku tekan lama pada mesej itu, pilih pin, kemudian lock phone. Bukan attachment yang aku pin. Mesej ringkas yang kata aku tak perlu decide now.
+
 Bagus. Sekurang-kurangnya dia masih ada common sense.
 
 Aku pandang semula dokumen itu. Ada satu perkara yang aku tahu dengan pasti: aku tak akan tandatangan apa-apa hanya kerana seseorang datang dengan proposal yang nampak tersusun.
@@ -211,6 +213,8 @@ Dia perkenalkan diri sebagai Irfan. Aku sambut dia sambil masih pegang tablet.
 “It's fine. I can wait.”
 
 Aku tunjuk tempat duduk di tepi kaunter. Dia belum duduk. Sebaliknya, dia tengok sekeliling dulu. Seorang staff sedang terima customer. Seorang lagi uruskan seekor kucing yang baru selesai grooming. Papan jadual dekat dinding penuh dengan tempahan.
+
+Sebuah carrier di hujung kaunter bergerak sedikit. Ada bunyi kuku menguis pintu dari dalam. Irfan tak tunduk atau cuba menyentuhnya. Dia cuma alihkan kerusi yang menghalang laluan, kemudian tunggu sampai staff bawa carrier itu ke belakang. Aku perasan dia tak cuba jadi hero dengan kucing yang dia tak kenal.
 
 “Busy day?” dia tanya.
 
@@ -432,6 +436,8 @@ Dia bangun dan ambil semula dokumen.
 
 Bila dia keluar, aku duduk semula.
 
+Seekor kucing dalam carrier di tepi ruang grooming mula menguis pintunya. Aku buka latch, tapi dia tak keluar. Jadi aku duduk mencangkung sedikit jauh, letak tangan di lantai dan tunggu. Dia ambil masa sebelum menghidu hujung jari aku. Phone bergetar sekali lagi. Aku biarkan sampai kucing itu sendiri berpatah balik ke dalam carrier.
+
 Aku pandang pintu kaca. Kemudian pandang tablet, jadual tempahan dan phone yang masih simpan notifikasi bayaran yang belum aku buka.
 
 Marriage.
@@ -591,6 +597,8 @@ Aku menoleh.
 Aku angguk.
 
 “Promise.”
+
+Aku buka calendar, masukkan satu reminder untuk waktu ambil Maya esok. Aku tak beritahu dia. Dia sudah kembali tunduk pada buku latihannya.
 
 Dia kembali sambung buku.
 
@@ -754,6 +762,8 @@ Allowance — untuk aku, bukan business.
 
 Marriage — belum ada keputusan.
 
+Aku gariskan perkataan *untuk aku* dua kali. Angka RM3,000 itu aku biarkan tanpa bulatan.
+
 Aku tambah satu lagi ayat di bawahnya.
 
 **Aku bukan sedang menjual diri.**
@@ -867,6 +877,8 @@ Aku datang dekat. Ada dua jawapan yang betul dan satu yang perlu dibetulkan.
 “Yang ni cuba baca soalan sekali lagi.”
 
 Maya mengerutkan dahi. Dia padam jawapan itu dengan gerakan kecil yang agak kasar sampai kertasnya hampir koyak.
+
+Aku tarik sekeping kertas kosong dari laci dan selitkan di bawah halaman itu. Aku tak ambil penselnya. Tak tunjuk jawapan.
 
 “Slowly,” aku kata.
 
@@ -1022,7 +1034,7 @@ Aku rasa macam ada orang baru tukar bahasa dalam bilik ini dan aku seorang saja 
 
 “Wait. Stop.”
 
-Dia berhenti.
+Dia berhenti. Jari telunjuknya yang tadi dekat hujung dokumen ditarik semula ke sisinya. Dia tak cuba menolak fail itu ke arah aku.
 
 Aku letak pen atas meja. Perlahan-lahan, sebab kalau aku pegang lama sangat, mungkin aku akan ketuk meja dengan benda itu.
 
@@ -1254,3 +1266,20 @@ Dan buat masa sekarang, itu jawapan yang paling jujur aku boleh beri.
 - Maya is Darjah 2; no exact age or new backstory is invented.
 - No legal, religious, custody, adat or financial mechanism beyond the bounded proposal conversation is asserted.
 - **Approval state:** D1.0 — AUTHOR REVIEW REQUIRED — NOT CANON.
+
+
+## 9. Chapter memory-action map — D1.0 revision pass
+
+Setiap bahagian pembukaan mempunyai satu micro-action yang boleh melekat dalam ingatan pembaca. Ia bukan teka-teki plot dan tidak perlu diterangkan serta-merta; ia memberi pembaca sesuatu untuk ditafsir melalui konteks dan tindakan seterusnya.
+
+| Section | Memorable action | Intended reader question / subtext |
+|---|---|---|
+| Prologue | Alya pins Irfan's short message saying she does not need to decide immediately | Why does she preserve that message rather than the proposal itself? |
+| Chapter 1 | Irfan moves a chair to clear a carrier's path and does not reach for an unfamiliar cat | Why does he make room instead of trying to handle the cat? |
+| Chapter 2 | Alya opens a carrier, waits without coaxing, and lets the cat choose when to approach | Why does she wait when she could simply reach in? The action echoes her own need not to be rushed |
+| Chapter 3 | Irfan quietly creates a calendar reminder for Maya's pickup after promising her | Why does he record a small promise without making a show of it? |
+| Chapter 4 | Alya underlines “untuk aku” twice but leaves RM3,000 unmarked | Why does the meaning of the allowance matter more to her than the amount? |
+| Chapter 5 | Irfan slides a blank sheet under Maya's nearly torn exercise-book page without taking over the answer | Why does he help without doing the work for her? |
+| Chapter 6 | Irfan withdraws his hand from the proposal when Alya says “stop” | Why does Alya notice this small retreat? It shows the boundary being respected in the moment |
+
+**QC:** The action must arise naturally from the scene, fit the POV character, and carry more than decorative value. Do not explain its meaning immediately. Do not add a mysterious gesture with no plausible motivation merely to make readers ask questions. The reader's question should concern emotional meaning, intention or relationship—not basic scene logic.
