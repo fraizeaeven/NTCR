@@ -47,7 +47,7 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 | OQ-019 | What savings did FL use, for what family needs, and how did that affect her business opportunity? | Financial and emotional causality | M2, M3 |
 | OQ-020 | What exactly is the family's financial strain and mother's health need? | Avoids generic hardship and invented diagnosis | M3, M4 |
 | OQ-021 | What are the three older siblings' identities, responsibilities and blind spots? | Prevents all family members becoming interchangeable or cruel | M3 |
-| OQ-022 | What is FL's exact pet hotel / grooming model, experience and realistic start-up path? | Independent goal needs credible operations | M2, M3, M4 |
+| OQ-022 | What is FL's exact cat-only hotel / cat-grooming model, experience and realistic start-up path? | Independent goal needs credible operations | M2, M3, M4 |
 | OQ-023 | Is the childhood cat “Oyen” still alive in the main timeline, and what is its actual identity? | Placeholder cannot become accidental canon | M3, M6 |
 | OQ-024 | What does ML's mother know about the late sister's life and what caused the rupture? | Determines accountability and family history | M3, M6 |
 | OQ-025 | What does Nadia know about the secret marriage and niece? What does she choose to do? | Determines moral conflict and reveal fairness | M3, M5, M6 |
@@ -71,7 +71,7 @@ A question is not resolved merely because an assistant proposes an answer. Updat
 
 | ID | Open question | Why it matters | Dependency |
 |---|---|---|---|
-| OQ-041 | What is the pet hotel's current operating model, scale, customer base, services, staffing and actual reason it is underperforming? | ML must have a credible basis for evaluating it as a turnaround target; FL's competence and agency must remain visible | M2, M3, M4 |
+| OQ-041 | What is the cat hotel's current operating model, scale, cat-owner customer base, cat-only services, staffing and actual reason it is underperforming? | ML must have a credible basis for evaluating it as a turnaround target; FL's competence and agency must remain visible | M2, M3, M4 |
 | OQ-042 | What are the source, amount, duration, recipient, conditions and accounting treatment of ML's allowance? | Prevents the allowance from being confused with business revenue, equity, a loan, salary or a purchase price | M2, M4, M5 |
 | OQ-043 | Does ML ultimately make a separate investment / acquisition offer for the pet hotel, or is his involvement limited to evaluating it and offering the contract-marriage allowance? | Determines ownership, control, conflict of interest and the business-romance causal link | M2, M3, M6 |
 
