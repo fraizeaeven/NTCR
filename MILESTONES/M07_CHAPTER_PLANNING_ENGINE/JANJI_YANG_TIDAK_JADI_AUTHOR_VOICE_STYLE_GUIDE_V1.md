@@ -83,6 +83,18 @@ Apply `JANJI_YANG_TIDAK_JADI_ROMANCE_EMOTIONAL_EXECUTION_ENGINE_V1.md` to every 
 - Do not force a romantic gesture, jealousy beat, misunderstanding or melodramatic argument just to create a roller coaster.
 - Keep each character emotionally capable but imperfect. Alya can be defensive or wrong; Irfan can misread feelings or hide behind practical solutions.
 
+## 6B. Chapter memory-action rule
+
+Every chapter and the Prologue must include at least one small, memorable action that makes the reader pause and wonder about its meaning.
+
+- Keep it grounded in the scene and character; it can be a gesture, a practical choice, a pause, an object handled differently, or an action deliberately not taken.
+- Let the action reveal more than the character says. The POV character may notice it without understanding it fully.
+- Do not explain the gesture immediately. Let context and later behaviour do the work.
+- The reader should ask an emotional question (“Why did that matter to them?”), not a continuity question (“Why is this happening?”).
+- Avoid random symbolism, repeated stock gestures and artificial mysteries. One precise action is enough.
+
+At chapter planning, note the action and the question it may leave in the reader's mind. At revision, check that it feels inevitable in retrospect, even if its meaning is not yet fully clear.
+
 ## 7. Plot-first and minimum sufficient motivation
 
 - Prioritise story momentum over explaining every instinct.
