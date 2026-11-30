@@ -173,11 +173,32 @@ Not every chapter needs all four. The emotional pattern across adjacent chapters
 
 Avoid a flat sequence of: question → reasonable answer → agreement → next question. Break it with action, interruption, competing needs, emotional misreading, an outside presence or a decision that costs something.
 
+## 11A. One memorable micro-action per chapter
+
+Every chapter (and the Prologue) must contain **at least one distinctive, character-grounded micro-action** that a reader can remember after finishing the section.
+
+A qualifying action:
+- is small enough to feel natural, but specific enough not to be interchangeable with any character in any story;
+- reveals a choice, hesitation, boundary, care, avoidance, habit or emotional contradiction without naming the feeling;
+- creates a quiet interpretive question such as “Why did they do that?” or “Why did the POV character notice that?”;
+- belongs to the scene's practical reality and the character's established behaviour;
+- may echo an earlier action or gain meaning later, but must not be explained immediately.
+
+**Do not** manufacture random gestures, symbolic props, unexplained secrets or artificial cliffhangers. The reader should be curious about emotional meaning, not confused about basic causality. One strong action is better than several decorative gestures. The action may be by the POV character or someone they observe, but the POV character's attention to it must be plausible.
+
+For each chapter, record in the planning/QC notes:
+1. What is the memorable action?
+2. Who performs it, and what does it cost or interrupt?
+3. What question might the reader ask?
+4. What later scene, if any, could echo or reframe it?
+
+The action is not required to be romantic. It can reveal professional care, family responsibility, restraint, humour, fear, grief or a boundary.
+
 ## 12. QC rubric — mandatory before chapter handoff
 
 Score each item 0–2 (0 absent / 1 partial / 2 clear and effective):
 - Emotional movement: the emotional state changes during the scene.
-- Specific action: at least one meaningful action reveals emotion without naming it.
+- Specific action: at least one meaningful action reveals emotion without naming it; the chapter also contains one memorable micro-action that creates interpretive curiosity without confusing the reader.
 - Reaction: important emotional stimuli receive a believable response.
 - Subtext: words and behaviour are not always identical.
 - POV fingerprint: reactions and inner voice belong to this narrator.
