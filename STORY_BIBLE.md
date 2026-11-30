@@ -94,3 +94,8 @@ The author approved Alya Nadhirah binti Azlan (Alya), Irfan Hakimi bin Zulkifli 
 ## 8. Supporting character — Izzati (DEC-027)
 
 Irfan employs a regular babysitter on a monthly basis to oversee Maya's daily needs and routine while he works. The assistant-selected working name is **Nurul Izzati binti Rahman (Izzati)**, selected under the author's explicit delegation. Izzati develops feelings for Irfan; he regards her as the caregiver he hired and does not reciprocate. Her name, detailed profile and future actions remain PRE-CANON pending author review. Keep her competent and caring toward Maya; build reader unease through subtle boundary and expectation shifts rather than making her a stock villain. See the M3 Izzati profile and DEC-027.
+
+
+## 9. Maya's school year — DEC-028
+
+Maya Qistina binti Faris is in **Darjah 2** during the current story timeline. This is an approved fact limited to her current school year. Her exact age, date of birth, school and academic profile remain OPEN. Her characterisation and interactions must remain plausible for a Year 2 pupil; she is not to be used as an adult emotional device or instant bridge between the leads.
