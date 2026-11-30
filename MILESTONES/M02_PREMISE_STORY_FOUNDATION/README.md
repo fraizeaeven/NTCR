@@ -1,7 +1,7 @@
 # M2 — Premise & Story Foundation
 
-**Version:** 0.1.0  
-**Status:** ACTIVE — M2 premise exploration in progress; no premise approved  
+**Version:** 0.2.0  
+**Status:** ACTIVE — premise exploration in progress; no premise approved  
 **Depends on:** M0 approved; M1 COMPLETE (author-approved 30 November 2026)  
 **Purpose:** Convert a broad romance direction or author-supplied idea into a small set of research-aware, testable premise candidates.
 
@@ -78,7 +78,7 @@ Present the shortlist with trade-offs. Ask the author to select, combine, revise
 ### M2.7 — Foundation handoff
 After author selection, produce a premise brief and unresolved-decision register for M3. Keep unapproved character specifics as PROPOSED. The selected premise becomes APPROVED CANON only after explicit author approval.
 
-## 4. Premise quality requirements
+## 5. Premise quality requirements
 
 A viable premise should:
 1. Be understandable in one or two sentences.
@@ -104,13 +104,13 @@ A viable premise should:
 - Give the male lead flaws and consequences; do not make him a prize awarded for endurance.
 - Preserve the possibility that the heroine chooses independence, separation, or a non-romantic resolution if that is what the story earns.
 
-## 6. Word-budget compatibility
+## 7. Word-budget compatibility
 
 The 40,000–55,000-word target and 1,400–1,700-word chapter target remain M0 constraints. Do not lock a chapter count in M2. M7 will calculate chapter allocation after the premise and macro-structure are approved.
 
 As a rough feasibility check only, 40,000 words at 1,500 words per chapter is about 27 chapters; 55,000 words is about 37 chapters. This is arithmetic, not a mandatory chapter range.
 
-## 7. Deliverables
+## 8. Deliverables
 
 - Completed premise intake.
 - Boundary analysis where relevant.
@@ -121,17 +121,18 @@ As a rough feasibility check only, 40,000 words at 1,500 words per chapter is ab
 - Approved premise brief, only after explicit approval.
 - Open questions and handoff notes for M3.
 
-## 8. M2 exit gate
+## 9. M2 exit gate
 
 M2 can be marked COMPLETE only when all mandatory acceptance items in `ACCEPTANCE.md` pass and the author has explicitly approved one premise or explicitly approved a defined hybrid. If the author is still exploring, M2 remains IN PROGRESS.
 
 **M2 does not authorize chapter drafting.** Chapter drafting remains blocked until later milestones and author approval of the story foundation and chapter plan.
 
-
-## Current M2 work
+## 10. Current M2 work
 
 - `THREADS_MARKET_STRATEGY.md`: author-directed Threads-only marketing plan.
 - `PREMISE_CANDIDATES_V0.md`: four exploratory premise directions, none canon.
 - `M2_RESEARCH_LOG.md`: targeted evidence log for selected premise.
+- `JANJI_YANG_TIDAK_JADI_WORKING_DIRECTION.md`: consolidated author direction and assistant proposals, all non-canon until approved.
+- `CHARACTER_RELATIONSHIP_SECRET_MAP_V0.md`: provisional relationship, knowledge, secret, reveal, and research map.
 
-The next gate is author selection / combination / rejection of premise candidates. Only then will the engine conduct deeper premise-specific research and prepare an eight-beat story feasibility map.
+The current leading working direction is **Janji Yang Tidak Jadi**, a contract-marriage romance with a good-ending target. Its emotional mechanism, character relationships, and legal/religious realism remain under development. The next decision is why ML's mother selects Nadia specifically. M2 remains active; no premise or character canon is approved.
