@@ -4,7 +4,7 @@
 **Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
 **Branch:** `engine-foundation`  
 **Scope:** Prologue + Chapters 1–3  
-**Revision:** D0.6 applies the author-approved names, forms of address and dialogue voices for FL, ML and the niece (DEC-026).  
+**Revision:** D0.6 applies the author-approved names, staff address “Kak Alya” and dialogue voices for FL, ML and the niece (DEC-026).  
 **Style guide:** `JANJI_YANG_TIDAK_JADI_AUTHOR_VOICE_STYLE_GUIDE_V1.md` (approved V2.1 + author-approved M3 character voice profile)  
 **Character voice proposal:** Section 8 of `CHARACTER_REGISTER.md`; full profile in M3 Character Naming & Dialogue Voice Profile
 
@@ -662,7 +662,7 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 - ML-led scene ending closes with a brief, practical next-action monologue.
 - FL and ML have distinct narrative rhythms and attention patterns.
 - Casual narration is conversational but remains prose, not a WhatsApp transcript.
-- Author-approved names, forms of address and dialogue voices are applied consistently in this draft. The manuscript events and prose remain provisional and NOT CANON until separately approved.
+- Author-approved names, the staff address “Kak Alya” and dialogue voices are applied consistently in this draft. The manuscript events and prose remain provisional and NOT CANON until separately approved.
 - Child age, figures, legal outcomes, cultural practices and destination remain OPEN.
 - Story events remain provisional; this revision does not approve them as canon.
 - Chapter length remains below the intended 1,400–1,700-word target. Expand only where the scene needs more development.
