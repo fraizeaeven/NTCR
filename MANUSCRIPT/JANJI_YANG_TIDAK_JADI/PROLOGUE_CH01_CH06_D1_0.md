@@ -1,7 +1,7 @@
 # JANJI YANG TIDAK JADI — INITIAL PROSE DRAFT
 
 **Draft ID:** JYTJ-PROSE-D1.0  
-**Status:** WORKING PROSE — AUTHOR REVIEW REQUIRED — NOT CANON  
+**Status:** APPROVED CANON — AUTHOR APPROVED 1 DECEMBER 2026  
 **Branch:** `engine-foundation`  
 **Scope:** Prologue + Chapters 1–6  
 **Revision:** D1.0 applies the Romance Emotional Execution Engine to the authorised opening arc. The Prologue and Chapters 1–3 are carried forward from D0.9 with continuity retained; Chapters 4–6 receive a substantive emotional and scene-level rewrite. This revision pass adds one distinctive, character-grounded micro-action to the Prologue and each chapter, designed to leave a small interpretive question without manufacturing a plot mystery. The RM3,000 allowance is a proposal term introduced in this draft only, not canon. The RM4,000 and RM6,000 figures are in-scene counteroffers, not agreed terms.  
@@ -728,7 +728,7 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 **POV:** First person — FL  
 **Timeline:** Hari selepas pertemuan pertama; selepas Irfan menghantar proposal  
 **Location:** Cat hotel Alya  
-**Status:** D1.0 — WORKING PROSE
+**Status:** D1.0 — APPROVED CANON
 
 Aku baca dokumen itu masa kedai belum buka.
 
@@ -834,7 +834,7 @@ Dan kalau aku menolak, aku nak tahu sama ada dia betul-betul boleh terima jawapa
 **POV:** First person — ML  
 **Timeline:** Hari Alya meminta pertemuan kedua  
 **Location:** Tempat kerja dan rumah Irfan  
-**Status:** D1.0 — WORKING PROSE
+**Status:** D1.0 — APPROVED CANON
 
 Alya mahu berbincang tentang allowance.
 
@@ -938,7 +938,7 @@ Aku boleh tawarkan sesuatu. Dia masih berhak kata tidak.
 **POV:** First person — FL  
 **Timeline:** Hari selepas Alya meminta pertemuan kedua  
 **Location:** Ruang admin cat hotel Alya  
-**Status:** D1.0 — WORKING PROSE
+**Status:** D1.0 — APPROVED CANON
 
 Aku dah susun semua soalan dalam buku nota.
 
@@ -1240,7 +1240,7 @@ Dan buat masa sekarang, itu jawapan yang paling jujur aku boleh beri.
 
 ---
 
-## 7. Continuity and research flags — D1.0
+## 7. Continuity and research flags — D1.0 (post-approval)
 
 | Item | Current treatment | Next action |
 |---|---|---|
@@ -1252,23 +1252,23 @@ Dan buat masa sekarang, itu jawapan yang paling jujur aku boleh beri.
 | Irfan's motivation | He wants Alya to retain personal financial space; this is an expressed intention, not proof of romantic love | Earn emotional trust through later consistent behaviour |
 | Maya | Darjah 2; ordinary child behaviour and schoolwork | Keep exact age and legal status open |
 | Izzati / Nadia | No new developments or canon changes | Maintain established guardrails |
-| Prose | FL and ML first-person POV; emotional execution and show-don't-tell applied | Author review required |
+| Prose | FL and ML first-person POV; emotional execution and show-don't-tell applied | Approved canon |
 
-## 8. D1.0 self-check
+## 8. D1.0 self-check (post-approval)
 
 - First-person POV is maintained in every chapter.
 - Prologue and Chapters 1–3 retain D0.9's established sequence and text; Chapters 4–6 are rewritten for emotional movement and character-specific reactions.
 - Alya's allowance question is not framed as bargaining. Her “itu bukan masalah saya” refers to the amount not being the issue.
-- RM3,000 is the proposal's initial figure; RM4,000 and RM6,000 are casual counteroffers by Irfan. None is accepted or canonised.
+- RM3,000 is the proposal's initial figure; RM4,000 and RM6,000 are casual counteroffers by Irfan. All three figures are canon as proposal/dialogue events; none is accepted or finalised as the eventual arrangement.
 - The sentimental value is expressed through Irfan's intention that Alya should have personal financial room without asking permission or justifying ordinary spending. It is not treated as a romantic confession.
 - Alya remains cautious; one considerate explanation does not make her accept the marriage proposal.
 - Business investment, personal allowance and marriage arrangement remain conceptually separate.
 - Maya is Darjah 2; no exact age or new backstory is invented.
 - No legal, religious, custody, adat or financial mechanism beyond the bounded proposal conversation is asserted.
-- **Approval state:** D1.0 — AUTHOR REVIEW REQUIRED — NOT CANON.
+- **Approval state:** D1.0 — APPROVED CANON — AUTHOR APPROVED 1 DECEMBER 2026.
 
 
-## 9. Chapter memory-action map — D1.0 revision pass
+## 9. Chapter memory-action map — D1.0 approved canon
 
 Setiap bahagian pembukaan mempunyai satu micro-action yang boleh melekat dalam ingatan pembaca. Ia bukan teka-teki plot dan tidak perlu diterangkan serta-merta; ia memberi pembaca sesuatu untuk ditafsir melalui konteks dan tindakan seterusnya.
 
@@ -1283,3 +1283,12 @@ Setiap bahagian pembukaan mempunyai satu micro-action yang boleh melekat dalam i
 | Chapter 6 | Irfan withdraws his hand from the proposal when Alya says “stop” | Why does Alya notice this small retreat? It shows the boundary being respected in the moment |
 
 **QC:** The action must arise naturally from the scene, fit the POV character, and carry more than decorative value. Do not explain its meaning immediately. Do not add a mysterious gesture with no plausible motivation merely to make readers ask questions. The reader's question should concern emotional meaning, intention or relationship—not basic scene logic.
+
+
+## 10. Author approval record
+
+**Approved:** 1 December 2026 — author instruction: “done review, approve to canon, start write”.
+
+**Approved scope:** The complete D1.0 Prologue + Chapters 1–6 manuscript, including scene events, dialogue, emotional actions, chapter hooks and the on-page proposal figures. This is chapter-level manuscript canon. It does not approve the entire unfinalised story premise or close any field explicitly marked OPEN.
+
+**Still unresolved:** Whether Alya accepts; the final allowance amount and payment structure; any business investment; the legal/religious marriage process and duration; custody/guardianship; external family pressure; and other open character/history details.
