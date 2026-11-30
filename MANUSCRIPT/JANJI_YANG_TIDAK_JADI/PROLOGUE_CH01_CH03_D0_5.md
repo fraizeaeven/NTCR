@@ -134,7 +134,7 @@ Dan kalau aku baca sampai habis, adakah aku masih boleh anggap ini sekadar satu 
 **POV:** First person — FL for the full chapter  
 **Timeline:** Beberapa jam sebelum pertemuan dan proposal; hari yang sama  
 **Location:** hotel kucing FL; exact address OPEN  
-**Status:** D0.5 — PROPOSED PROSE
+**Status:** D0.6 — WORKING PROSE
 
 Pukul sebelas pagi, aku dah check jadual tempahan tiga kali.
 
@@ -274,7 +274,7 @@ Dan kenapa aku rasa lawatan ini mungkin tak akan berhenti setakat penilaian busi
 **POV:** First person — FL  
 **Timeline:** Sambungan lawatan dan perbualan FL–ML di cat hotel; selepas penilaian operasi awal dalam Bab 1  
 **Location:** cat hotel FL  
-**Status:** D0.5 — PROPOSED PROSE
+**Status:** D0.6 — WORKING PROSE
 
 “Marriage?”
 
@@ -448,7 +448,7 @@ Dan bolehkah aku percaya dia akan hormat semua batas yang aku dah letakkan?
 **POV:** First person — ML  
 **Timeline:** Selepas pertemuan dan perbincangan tawaran di cat hotel; ML menyediakan proposal bertulis  
 **Location:** ML's car and home; exact location OPEN  
-**Status:** D0.5 — PROPOSED PROSE
+**Status:** D0.6 — WORKING PROSE
 
 Aku tak terus hidupkan enjin selepas masuk kereta.
 
@@ -655,7 +655,7 @@ Aku dah buat keputusan untuk bertanya. Sekarang giliran aku untuk tunggu jawapan
 | Marriage arrangement | Offer only | Research legal and religious details before formal terms or ceremony |
 | Prologue | FL receives ML's marriage-arrangement proposal | Hook established; exact proposal terms remain open |
 
-## 5. D0.5 self-check
+## 5. D0.6 self-check
 
 - Prologue and Chapters 1–3 use first-person POV; Chapter 1 has been repaired to keep FL as the narrator throughout.
 - FL-led scene endings now close with 3–5 natural questions grounded in the scene.
