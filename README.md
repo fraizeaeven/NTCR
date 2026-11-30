@@ -40,3 +40,13 @@ A research-led writing engine for Malay-language romance fiction targeting reade
 ## Status
 
 M0 — APPROVED (30 November 2026). M1 — PARTIAL / IN PROGRESS. M2 — FOUNDATION DRAFT IN DEVELOPMENT. Research findings remain provisional until validated against a wider sample of platform titles, reader reviews, and author case studies.
+
+
+## Current project status (30 November 2026)
+
+- M0 Engine Constitution: APPROVED / COMPLETE.
+- M1 Market & Reader Research: APPROVED / COMPLETE; exploratory evidence limitations retained.
+- M2 Premise & Story Foundation: IN PROGRESS; four proposed premise directions await author selection.
+- Marketing channel: Threads only. Novel reading / publishing platform remains undecided.
+
+Active development branch: `engine-foundation`.
