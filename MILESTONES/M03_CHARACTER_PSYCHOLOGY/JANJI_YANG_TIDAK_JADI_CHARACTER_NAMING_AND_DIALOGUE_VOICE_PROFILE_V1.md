@@ -103,13 +103,14 @@ These are tendencies, not dialogue templates. Never make all three characters us
 4. Keep Maya's age, school stage, legal status, trauma response and understanding of her parents OPEN.
 5. Do not add a nickname, pet name, honorific, family title or hidden relationship merely because it sounds affectionate.
 6. Run a dialogue-only pass: remove narration and check whether each speaker can still be identified by rhythm, vocabulary, directness and what they avoid saying.
-7. The approved names, address matrix and dialogue-voice directions are fixed within this scope. Any later change requires an explicit author decision and continuity update.
+7. The approved names, the staff address “Kak Alya” and dialogue-voice directions are fixed within this scope. Other forms of address remain provisional. Any later change to an approved item requires an explicit author decision and continuity update.
 
 ## 8. Approval checklist
 
 - [x] Author approved Alya Nadhirah binti Azlan.
 - [x] Author approved Irfan Hakimi bin Zulkifli.
 - [x] Author approved Maya Qistina binti Faris.
-- [x] Author approved the address matrix, including “Kak Alya”.
+- [x] Author approved the staff address “Kak Alya”.
+- [ ] Other forms of address in the matrix remain provisional and are not fixed canon.
 - [x] Author approved all three proposed dialogue voices.
 - [x] Child age remains a separate, unresolved decision; this profile does not set it.
