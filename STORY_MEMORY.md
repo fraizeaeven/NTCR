@@ -1,9 +1,9 @@
 # Story Memory — Janji Yang Tidak Jadi
 
-**Version:** 0.4.0  
+**Version:** 0.4.1  
 **Purpose:** Compact operational memory for AI-assisted work.  
 **Status:** PRE-CANON DEVELOPMENT; M2 ACTIVE  
-**Last reconciled:** 30 November 2026
+**Last reconciled:** 1 December 2026
 
 ## Read these first
 
@@ -36,7 +36,7 @@
 - Block only the scene / claim that materially depends on missing legal, religious, cultural, factual, consent, child-welfare or canon information.
 - Do not invent names, ages, figures, legal mechanisms, cultural practices or hidden motives. Use neutral placeholders or leave the scene open.
 - D0.x drafts are not canon or AUTHOR-APPROVED until the author explicitly approves them.
-- Current authorised scope: Prologue + Chapters 1–6; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D0_9.md`. Proposed character names / address forms are recorded in the M3 Character Naming & Dialogue Voice Profile; they are NOT CANON pending author approval.
+- Current authorised scope: Prologue + Chapters 1–6; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D1_0.md` (D1.0). D1.0 carries forward the Prologue and Chapters 1–3 from D0.9 and substantively rewrites Chapters 4–6 with the Romance Emotional Execution Engine. Proposed character names / address forms are recorded in the M3 Character Naming & Dialogue Voice Profile; they are NOT CANON pending author approval.
 
 ## Current project facts
 
@@ -55,7 +55,7 @@
 - 70% ML / 30% FL plot initiative; FL must still have agency.
 - ML is raising the daughter of his late older sister after sister and husband died in an accident. Child survived with a scar. Wider family does not know her parentage / existence.
 - ML's mother prefers a woman who genuinely loves ML; selected direction makes her a close friend of late sister and a possible bridge to family repair. “Nadia” is placeholder only.
-- FL already operates a cat-only hotel / cat-grooming business established with borrowed start-up capital. It is underperforming and loan instalments remain due. ML visits the cat hotel as a potential turnaround / investment evaluator; after speaking with FL he proposes contract marriage and offers a separate allowance to help sustain the business. The exact financial figures, business causes, allowance terms, FL's deeper motive and why he chooses her remain OPEN. FL remains youngest of four, lower-M40 family, 4–5 years younger than ML, with family pressure and a gradual sacrifice pattern.
+- FL already operates a cat-only hotel / cat-grooming business established with borrowed start-up capital. It is underperforming and loan instalments remain due. ML visits the cat hotel as a potential turnaround / investment evaluator; after speaking with FL he proposes contract marriage and offers a separate allowance to help sustain the business. The exact financial figures, business causes, allowance terms, FL's deeper motive and why he chooses her remain OPEN. D1.0 proposes RM3,000 as an initial personal allowance and includes RM4,000 / RM6,000 spoken counteroffers; these are draft-only, not canon. FL remains youngest of four, lower-M40 family, 4–5 years younger than ML, with family pressure and a gradual sacrifice pattern.
 - ML's career direction: corporate strategy / business advisory with turnaround investing; mentor met during student years.
 - Negeri Sembilan selected for research; Rembau selected as maternal-family origin to research niece's Adat Perpatih connection. Seremban 2 and KL are candidate settings.
 
