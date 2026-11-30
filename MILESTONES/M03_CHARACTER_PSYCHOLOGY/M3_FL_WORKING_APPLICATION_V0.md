@@ -7,7 +7,7 @@
 ### Author-selected working directions
 - FL is the youngest of four children.
 - Her adult goal combines building her own life/business, resuming a deferred dream or qualification, and proving she is not a burden.
-- The business direction is pet hotel and grooming.
+- The business direction is cat-only hotel and cat grooming.
 - Her interest in animals began in childhood.
 - The childhood memory direction is befriending a stray cat and eventually keeping it; "Oyen" is a placeholder only.
 - Family pressure combination: financial strain + mother's unspecified health needs + emotional dependence on FL (A+B+D).
@@ -35,7 +35,7 @@ These are hypotheses to test, not facts about her psychology.
 ## 3. SDT lens — optional interpretation
 
 - **Autonomy:** repeatedly frustrated when she cannot act on her own plans.
-- **Competence:** supported by her practical care skills and growing knowledge of animal care, but potentially undermined when she cannot start her own business.
+- **Competence:** supported by her practical care skills and growing knowledge of cat care, but potentially undermined when she cannot start her own business.
 - **Relatedness:** family belonging matters to her; she may fear that saying no threatens closeness.
 
 Do not reduce her to an SDT diagram. Her individual values, culture, family context, and choices matter.
