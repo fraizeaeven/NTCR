@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.0] — Janji Yang Tidak Jadi working direction and relationship map
+
+- Consolidated the author's latest contract-marriage direction, good-ending target, confession/separation promise, and overseas reunion into a dedicated non-canon working document.
+- Recorded the 30% FL / 70% ML plot-initiative balance while preserving FL agency and boundaries.
+- Recorded author-confirmed background for ML's late sister, her secret marriage, the surviving niece with an accident scar, and ML's caregiving role.
+- Recorded the mother's preferred match and the author's direction that the selected woman genuinely loves ML while carrying a deeper, initially hidden story.
+- Added a provisional character relationship, knowledge matrix, secret map, reveal ladder, logic tests, and legal/religious research queue.
+- Added explicit safeguards: a valid marriage cannot be portrayed as a temporary akad; moving abroad does not automatically cancel Malaysian legal obligations; caregiving, hadhanah, custody, and guardianship must not be conflated.
+- All new story details remain PROPOSED / NON-CANON. M2 remains active. No changes to M0/M1 approval or main branch.
+
 ## [0.5.0] — M1 approval and M2 premise exploration
 
 - Recorded explicit author approval of the M1 Decision Memo on 30 November 2026; M1 is COMPLETE with evidence limitations retained.
@@ -7,7 +17,6 @@
 - Added Threads-only market strategy, operating cadence, validation KPIs, and case-study evidence boundaries.
 - Added four exploratory romance premise candidates and a targeted research log for M2.
 - M2 is in progress; no premise, character bible, plot, or story canon has been approved.
-
 
 
 ## [0.4.0] — M1 research expansion and author decision gate
@@ -35,8 +44,8 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 
 - Added a 30-title exploratory sample across NovelPlus and Goodreads.
 - Added five public-source author case studies and one additional reference snapshot.
-- Added NovelPlus monetisation mechanics and unresolved commercial questions.
 - Added reader-response coding protocol with privacy and sampling safeguards.
+- Added NovelPlus monetisation mechanics and unresolved commercial questions.
 - Added M1 research progress summary and updated milestone status.
 - M0 approval was subsequently recorded in version 0.3.0.
 - M1 remains in progress; no story formula or premise is locked.
@@ -46,7 +55,7 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 - Initialized the separate Malay Romance Novel Engine project.
 - Added M0 constitution draft covering scope, canon states, research policy, cultural safeguards, and change control.
 - Added M0 acceptance checklist.
-- Added M1 initial market and reader research report with source limitations and case studies.
+- Added M1 initial market and reader research report with source limitations and author case studies.
 - Added M1 research workflow and reusable research log template.
 - Created working branch `engine-foundation`.
 - M0 and M1 remain drafts pending author review and further research validation.
