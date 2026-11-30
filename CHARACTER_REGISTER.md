@@ -26,7 +26,7 @@
 - The 30% / 70% ratio concerns who initiates the plot mechanism, not who controls the relationship.
 - FL must understand and negotiate the contract, retain the ability to refuse, set boundaries, make consequential choices and pursue goals beyond ML.
 - Her family pressures must not reduce her to a helpless victim or make every relative cruel.
-- The pet hotel is already operating but financially distressed; do not portray it as automatically bankrupt or beyond recovery.
+- The cat hotel is already operating but financially distressed; do not portray it as automatically bankrupt or beyond recovery.
 - FL retains ownership and operating decision rights unless a separate, explicitly negotiated investment transaction is later selected.
 - The allowance must not silently buy equity, control, unpaid labour or romantic consent.
 
