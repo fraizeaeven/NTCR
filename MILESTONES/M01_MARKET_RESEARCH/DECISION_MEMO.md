@@ -1,60 +1,95 @@
-# M1 Decision Memo — Provisional Market Strategy
+# M1 Decision Memo — Proposed Market Strategy for Author Approval
 
-## Purpose
+**Status:** PROPOSED — not canon and not approved until the author decides.
 
-Translate the exploratory market research into decisions that guide M2 without pretending the available sample proves a universal formula.
+## 1. Target and positioning
 
-## Provisional positioning
+- Primary language: Bahasa Melayu.
+- Target reader: adults aged 18–29.
+- Primary genre: romance.
+- Market context: Malaysian Malay-language fiction, with setting, dialect, family structure, and religious practice chosen specifically for each story.
 
-A Malay-language romance for adult readers aged 18–29, with emotionally intense and culturally grounded conflict, recognisable romance conventions, and a heroine whose decisions materially shape the story.
+The evidence supports investigating this audience and genre, but it does not establish a precise market size or a single winning formula.
 
-## Recommended story promise
+## 2. What the research actually supports
 
-**A woman makes a choice that violates an important family, social, or personal boundary; the consequences threaten the life she knows, while the relationship forces both leads to confront what they believe about love, loyalty, responsibility, and dignity.**
+Across the 30-title exploratory sample, platform positioning, academic work, author case studies, and small reader-review pilot, the following are reasonable working hypotheses:
 
-This is a broad creative direction, not a fixed premise or a rule that every story must begin with a taboo act.
+1. Familiar romance setups remain visible: arranged / contract / secret marriage, love after marriage, second chance, betrayal, family pressure, class difference, forbidden love, and hidden secrets.
+2. Romance gains narrative strength when it interacts with a meaningful external problem: family responsibility, debt, reputation, caregiving, grief, workplace power, class, or a consequential secret.
+3. Readers may enjoy familiar tropes, but execution matters: the heroine's actual choices must fulfil the promise made by the premise and synopsis.
+4. Emotional authenticity, relatable character behaviour, and accessible but distinctive prose are useful craft targets.
+5. Pacing should not rely on repeating the same argument. Conflict should evolve as characters make decisions and discover information.
+6. Digital platforms support reader interaction and creator discovery, but visible reads, ratings, followers, and reviews do not prove paid conversion or author income.
 
-## What to borrow from market conventions
+## 3. Proposed story promise
 
-- Recognisable relational setups: arranged marriage, contract marriage, secret marriage, second chance, workplace tension, family opposition.
-- Strong external pressure connected to the romance: family debt, caregiving, class conflict, public reputation, custody, grief, or betrayal.
-- Clear emotional stakes and a compelling question that keeps the reader moving.
-- A relationship that changes as a result of decisions and consequences.
+**A Malay romance where a woman's consequential choice collides with family, social, or personal expectations; the fallout forces both leads to confront love, loyalty, responsibility, and dignity — while she remains an active decision-maker rather than a passive victim awaiting rescue.**
 
-## What not to reproduce uncritically
+This is a creative direction, not a fixed premise. The story does not have to begin with a taboo act unless the author chooses that direction.
 
-- Coercion framed as proof of love.
-- Sexual violence or trauma used only as a device to make a heroine suffer.
-- A heroine whose only role is to endure humiliation until a man changes.
-- Forgiveness treated as an obligation.
-- Religious language used to silence a character or shortcut moral complexity.
-- Endless misunderstandings that could be resolved by one ordinary conversation.
+## 4. Recommended creative differentiator
 
-## Recommended differentiator
+### Heroine
+- Has an independent goal beyond winning the male lead.
+- Makes a consequential choice for a comprehensible reason.
+- Has agency before, during, and after the central conflict.
+- Faces proportionate consequences without being reduced to punishment.
+- Can refuse, leave, forgive, reconcile, or choose independence.
+- Her growth remains meaningful even if the romance does not succeed.
 
-The female lead must have:
-1. A goal independent of the male lead.
-2. A reason for the controversial / forbidden choice.
-3. A personal cost or consequence.
-4. The ability to make decisions that alter the plot.
-5. A path of growth that does not depend solely on being chosen by a man.
+### Male lead
+- Has an independent goal and a real flaw.
+- Is not rewarded for controlling or humiliating the heroine.
+- Must take responsibility for his own actions.
+- Demonstrates change through behaviour, not only declarations.
+- Respects boundaries and consent.
 
-The male lead must also have flaws, agency, responsibility, and an earned transformation. He is not a reward for the heroine's suffering.
+### Relationship
+- Develops through trust, friction, vulnerability, choice, and changed behaviour.
+- Does not use coercion as proof of love.
+- Does not make forgiveness an obligation.
+- Changes alongside the external conflict rather than replacing it.
 
-## Commercial and production guardrails
+## 5. Tone and trope strategy
 
-- The manuscript target remains 40,000–55,000 words.
-- Chapter target remains 1,400–1,700 words, with the total chapter count calculated from the final word budget.
-- Platform monetisation is a separate business decision. Public platform mechanics do not establish likely earnings.
-- Build a complete story and a realistic chapter buffer before committing to a platform's serial schedule.
-- Do not claim a $/month target or expected income without verified contract terms and actual performance data.
+Do not lock one trope yet. Use a recognisable entry point with a distinctive moral, emotional, or practical dilemma. Possible entry points include:
+- arranged / contract marriage;
+- second chance after betrayal;
+- family opposition;
+- hidden identity or consequential secret;
+- workplace or class-power tension;
+- forbidden relationship or contested family boundary.
 
-## Open author decisions for M1
+Select only the trope that best supports the characters and conflict. Do not stack tropes just to look commercial.
 
-- Which platform should be the primary launch candidate?
-- Should the default romance promise be happy-ever-after, happy-for-now, or story-specific?
-- How intense should the taboo / forbidden premise be?
-- Should the novel use one POV or dual POV by default?
-- Which level of religious and cultural research/review is required for each project?
+## 6. Platform and business strategy
 
-No story premise is approved by this memo.
+NovelPlus is a candidate platform, not yet the selected platform.
+
+Public documentation describes free/locked reading, nCoin gifts, and a gift redemption mechanism. It does not provide enough information to forecast locked-chapter earnings or typical author income. Public FAQ statements about ownership must be checked against any actual agreement offered to the author.
+
+Recommended approach:
+- Finish a strong complete manuscript and chapter buffer.
+- Compare NovelPlus, Wattpad, publisher submission, and self-publishing in M11.
+- Obtain written contract terms before accepting exclusivity.
+- Track reads, followers, comments, gifts, unlocks, and net payouts separately.
+- Do not set income forecasts until actual contract and performance data exist.
+
+## 7. Evidence limitations the author is accepting
+
+- 30 titles form a purposive exploratory sample, not a representative market survey.
+- Reader-response pilot contains 11 publicly surfaced review excerpts across 8 titles, not 300 comments and not a representative sample.
+- Author cases are public interviews / creator statements, not direct interviews conducted for NTCR.
+- Platform public terms do not replace a signed author contract.
+- No typical income, paid-conversion rate, or guaranteed success formula is established.
+
+## 8. Author decisions required
+
+1. Approve / revise the target audience (18–29) and Malay-language romance positioning.
+2. Approve / revise the proposed story promise and heroine-agency differentiator.
+3. Decide whether a taboo / forbidden act should be a preferred premise direction or merely one option among several.
+4. Approve / revise the evidence limitations and exploratory nature of the market findings.
+5. Confirm whether NovelPlus should remain a candidate platform only (recommended), rather than being selected now.
+
+**No premise, character, plot, trope combination, platform, or commercial forecast becomes canon or final policy through this memo.**
