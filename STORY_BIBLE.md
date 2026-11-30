@@ -3,7 +3,7 @@
 **Version:** 0.4.0  
 **Status:** WORKING SOURCE-OF-TRUTH INDEX — NOT AN APPROVED STORY BIBLE  
 **Project state:** M2 ACTIVE; premise not approved  
-**Last reconciled:** 30 November 2026
+**Last reconciled:** 1 December 2026
 
 > **Canon warning:** This file is the controlled entry point for story information. It does not make every recorded direction canon. Items marked AUTHOR-SELECTED / PRE-CANON preserve the author's decisions during development but remain outside APPROVED CANON until the author explicitly approves the story foundation or the individual item.
 
@@ -71,7 +71,8 @@ This is a summary of AUTHOR-SELECTED / AUTHOR-CONFIRMED PRE-CANON directions, no
 - M2 Premise & Story Foundation: ACTIVE; premise not approved.
 - The full story premise remains unapproved under M2; the scoped naming-and-dialogue decisions DEC-026 are APPROVED CANON.
 - Unselected assistant proposals: remain PROPOSED / NON-CANON; do not generalise DEC-026 approval.
-- Chapter drafting: ROLLING RESEARCH-AND-DRAFTING MODE authorised only for Prologue + Chapters 1–3 under CRR-2026-11-30-001; no blanket authorisation for later chapters.
+- Manuscript canon: Prologue + Chapters 1–6 in D1.0 are APPROVED CANON under DEC-029; the full M2 premise remains unapproved.
+- Chapter drafting: RRD mode is now authorised for Chapters 7–9 under DEC-029; these new chapters remain provisional until separately approved.
 - Publishing destination: NOT SELECTED.
 
 ## 6. Update protocol
@@ -99,3 +100,10 @@ Irfan employs a regular babysitter on a monthly basis to oversee Maya's daily ne
 ## 9. Maya's school year — DEC-028
 
 Maya Qistina binti Faris is in **Darjah 2** during the current story timeline. This is an approved fact limited to her current school year. Her exact age, date of birth, school and academic profile remain OPEN. Her characterisation and interactions must remain plausible for a Year 2 pupil; she is not to be used as an adult emotional device or instant bridge between the leads.
+
+
+## 10. Approved opening manuscript and next drafting scope
+
+Under DEC-029, the complete Prologue + Chapters 1–6 D1.0 manuscript is APPROVED CANON. The RM3,000 initial proposal figure and RM4,000 / RM6,000 spoken alternatives are established as on-page events, but no allowance amount has been accepted or finalised. Alya has not accepted the marriage arrangement. Izzati's on-page introduction and name are approved; details beyond the approved scenes remain open.
+
+The author has authorised the next bounded RRD writing scope: Chapters 7–9. These chapters are working prose only until the author reviews and approves them. This chapter-level approval does not approve the entire story premise under M2.
