@@ -54,8 +54,8 @@ This register tracks atomic story statements and their authority. A recorded aut
 | ST-014 | The selected woman genuinely loves ML | AUTHOR-SELECTED / PRE-CANON | DEC-005 |
 | ST-015 | The selected woman is a close friend of ML's late sister; ML's mother sees her as a bridge to restore / preserve family ties | AUTHOR-SELECTED / PRE-CANON | DEC-006; placeholder name Nadia is not fixed |
 | ST-016 | FL's life goal combines building an independent business/life, resuming a deferred dream or qualification, and proving she is not a burden | AUTHOR-SELECTED / PRE-CANON | DEC-007 |
-| ST-017 | FL's business ambition is a pet hotel and grooming operation | AUTHOR-SELECTED / PRE-CANON | DEC-008 |
-| ST-018 | FL's interest in animal care began in childhood | AUTHOR-SELECTED / PRE-CANON | DEC-009 |
+| ST-017 | FL's business is a cat-only hotel and cat-grooming operation | AUTHOR-SELECTED / PRE-CANON | DEC-008, superseded in scope by DEC-024 |
+| ST-018 | FL's interest in cat care began in childhood | AUTHOR-SELECTED / PRE-CANON | DEC-009; clarified by DEC-024 |
 | ST-019 | FL befriended a stray cat in childhood and eventually kept it as a pet | AUTHOR-SELECTED / PRE-CANON | DEC-010; name “Oyen” is only a placeholder |
 | ST-020 | FL is the youngest of four children | AUTHOR-SELECTED / PRE-CANON | DEC-011 |
 | ST-021 | FL's family pressure combines financial strain, mother's health needs and emotional dependence on FL | AUTHOR-SELECTED / PRE-CANON | DEC-012; exact financial and medical facts OPEN |
@@ -70,12 +70,12 @@ This register tracks atomic story statements and their authority. A recorded aut
 | ST-030 | Negeri Sembilan is the selected state context for cultural/legal research | AUTHOR-SELECTED / PRE-CANON | DEC-019 |
 | ST-031 | Rembau is the selected maternal-family origin for researching the niece's Adat Perpatih connection | AUTHOR-SELECTED / PRE-CANON | DEC-020; not proof of suku, rights, practice or residence |
 | ST-032 | Seremban 2 and Kuala Lumpur are candidate modern-life settings; characters spend substantial time in KL | AUTHOR-CONFIRMED / PRE-CANON | DEC-021; primary residence OPEN |
-| ST-033 | FL has already opened and is operating a pet hotel / grooming business | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; exact opening date, premises, scale, services and staffing OPEN |
+| ST-033 | FL has already opened and is operating a cat-only hotel / cat-grooming business | AUTHOR-CONFIRMED / PRE-CANON | DEC-022, narrowed by DEC-024; exact opening date, premises, scale, services and staffing OPEN |
 | ST-034 | FL used borrowed start-up capital / a business loan to establish the pet hotel; repayments remain due | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; lender, facility type, principal, guarantor, security, instalment and arrears status OPEN |
 | ST-035 | The pet hotel is underperforming and its current business income is insufficiently reliable to comfortably cover operating needs and loan instalments | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; exact causes, figures, cash runway and severity OPEN |
-| ST-036 | ML visits FL's operating pet hotel because it is being considered as a potential investment / turnaround target within his work | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; visit is evaluation, not a completed investment or acquisition |
+| ST-036 | ML visits FL's operating cat hotel because it is being considered as a potential investment / turnaround target within his work | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; visit is evaluation, not a completed investment or acquisition |
 | ST-037 | After speaking with FL during the visit, ML decides to propose a contract marriage | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; precise trigger in conversation and why he chooses FL specifically remain OPEN |
-| ST-038 | ML's contract-marriage offer includes a separate allowance intended to help FL sustain the pet hotel | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; amount, duration, payment conditions and whether paid to FL personally or the business remain OPEN |
+| ST-038 | ML's contract-marriage offer includes a separate allowance intended to help FL sustain the cat hotel | AUTHOR-CONFIRMED / PRE-CANON | DEC-022; amount, duration, payment conditions and whether paid to FL personally or the business remain OPEN |
 | ST-039 | The proposed allowance is conceptually separate from any equity investment, acquisition consideration, business loan, salary or operating contract | AUTHOR-SELECTED / PRE-CANON | DEC-023; separate legal/accounting treatment and final terms remain OPEN; do not assume ML has already invested in the business |
 
 ## 4. Assistant proposals — explicitly not canon
