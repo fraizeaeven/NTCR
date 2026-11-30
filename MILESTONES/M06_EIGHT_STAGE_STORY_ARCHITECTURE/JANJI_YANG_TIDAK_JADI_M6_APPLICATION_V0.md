@@ -13,7 +13,7 @@ Not final until M2 is approved.
 ## Current constraints
 - FL's family is lower M40; FL is 4–5 years younger than ML. Exact ages remain open.
 - FL's selected life-goal direction combines independence, resuming a deferred dream, and proving she is not a burden.
-- FL's business direction is pet hotel and grooming; childhood interest began with a stray cat her family eventually allowed her to keep. Exact cat details remain open.
+- FL's business direction is a cat-only hotel and cat grooming; her childhood interest began with a stray cat her family eventually allowed her to keep. Exact cat details remain open.
 - ML is a successful but not publicly famous turnaround-investment / corporate strategy professional, influenced by a mentor.
 - ML is raising his late older sister's daughter; the child survived the accident and has a scar. Her age, legal care status, knowledge, and wishes remain open.
 - ML's sister secretly married against family wishes; only ML knew about the marriage and child.
