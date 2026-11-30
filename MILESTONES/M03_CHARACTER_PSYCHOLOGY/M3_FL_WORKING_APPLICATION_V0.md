@@ -56,7 +56,7 @@ Beginning: FL can care for others and handle practical problems, but habitually 
 
 Pressure: a contract-marriage offer appears to provide a financial route back to a future she has delayed. She must decide whether the terms are acceptable, not merely take money.
 
-Middle: her competence in animal care and her independent ambition become visible; she confronts the cost of always saying yes.
+Middle: her competence in cat care and her independent ambition become visible; she confronts the cost of always saying yes.
 
 Crisis: a relationship or family decision tests whether she will again abandon her own boundary to keep others comfortable.
 
