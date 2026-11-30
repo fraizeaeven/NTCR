@@ -2,6 +2,14 @@
 
 All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 
+## [0.3.0] — M0 approval and M2 foundation
+
+- Recorded explicit author approval of M0 on 30 November 2026; M0 is now COMPLETE.
+- Updated the M0 constitution, acceptance record, and project status.
+- Added M2 premise intake, premise evaluation framework, cultural/ethical screening, candidate scorecard, and acceptance gates.
+- M2 deliverables remain draft proposals; no premise or story canon is approved.
+- M1 remains partial with open evidence and validation tasks.
+
 ## [0.2.0] — M1 research expansion
 
 - Added a 30-title exploratory sample across NovelPlus and Goodreads.
@@ -9,7 +17,7 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 - Added NovelPlus monetisation mechanics and unresolved commercial questions.
 - Added reader-response coding protocol with privacy and sampling safeguards.
 - Added M1 research progress summary and updated milestone status.
-- M0 remains a draft pending author approval.
+- M0 approval was subsequently recorded in version 0.3.0.
 - M1 remains in progress; no story formula or premise is locked.
 
 ## [0.1.0] — Initial foundation
