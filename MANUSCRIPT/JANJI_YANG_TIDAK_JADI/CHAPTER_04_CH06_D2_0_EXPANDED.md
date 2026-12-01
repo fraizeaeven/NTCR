@@ -204,6 +204,10 @@ Aku pandang semula buku nota. Tiga tajuk yang aku tulis pagi tadi masih ada di s
 
 Aku tak tulis jawapan. Belum ada.
 
+Aku susun semula halaman yang sudah aku tandakan. Ada beberapa soalan yang mungkin nampak terlalu teliti, tetapi aku lebih rela bertanya sekarang daripada menyesal kemudian.
+
+Aku tak mahu menjadi orang yang mengangguk kerana malu bertanya. Kalau aku tak faham satu ayat, aku akan minta dia jelaskan. Kalau aku tak setuju, aku akan cakap. Itu lebih adil untuk kami berdua.
+
 Kalau aku teruskan perbualan ini, aku perlu tahu apa yang aku sedang pilih. Bukan sekadar apa yang dia sanggup bayar.
 
 Dan kalau aku menolak, aku nak tahu sama ada dia betul-betul boleh terima jawapan itu.
