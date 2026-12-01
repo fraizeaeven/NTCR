@@ -60,7 +60,11 @@ Bila selesai, aku tutup fail itu dan simpan bersama dokumen operasi. Proposal ar
 
 Ringkas, jelas, dan tak ada satu pun ayat yang cuba menjual harapan. Dia senaraikan perkara yang berjalan baik, perkara yang perlukan rekod lebih teratur, dan beberapa soalan yang perlu disemak sebelum apa-apa keputusan business dibuat.
 
-Aku baca sampai habis.
+Aku baca ringkasan itu sekali lagi, kali ini dengan pen dan kertas di sebelah. Ada perkara yang dia tandakan sebagai kekuatan operasi. Ada juga perkara yang dia letakkan di bawah bahagian yang memerlukan rekod lebih teratur.
+
+Aku tak terus menerima semua catatan itu sebagai keputusan. Aku tulis apa yang aku setuju, apa yang perlu disemak dan apa yang mungkin memerlukan maklumat tambahan. Aku mahu perbincangan seterusnya berdasarkan perkara yang boleh dibuktikan, bukan sekadar tanggapan.
+
+Bila aku selesai, aku susun kertas itu mengikut tiga bahagian. Aku tak mahu datang ke pertemuan nanti dengan semua soalan bercampur. Kalau ada perkara yang perlu aku jelaskan, aku akan tanya satu demi satu.
 
 Ada perkara yang aku setuju. Ada juga perkara yang aku perlu semak sendiri sebelum menganggapnya betul. Aku letak telefon di sebelah buku rekod dan kembali pada jadual.
 
