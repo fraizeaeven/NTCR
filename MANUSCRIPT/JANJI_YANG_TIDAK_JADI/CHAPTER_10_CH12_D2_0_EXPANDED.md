@@ -526,6 +526,8 @@ Aku tutup lampu meja.
 
 Esok, masih ada kerja sekolah yang perlu disiapkan. Masih ada perkara yang perlu aku bincangkan dengan Alya. Dan buat masa ini, dua perkara itu tak perlu dicampurkan.
 
+Aku tutup pintu bilik dan biarkan Maya tidur tanpa perlu memikirkan apa-apa yang belum pasti.
+
 ---
 
 # CHAPTER 12 — Kahwin Bukan Cinta
