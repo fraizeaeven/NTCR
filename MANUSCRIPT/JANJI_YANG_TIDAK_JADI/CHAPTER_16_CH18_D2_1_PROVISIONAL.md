@@ -638,9 +638,23 @@ Alya mengangkat muka.
 
 Aku ketawa kecil. “Saya tanya saja.”
 
-“Kalau saya perlukan, saya minta. Sekarang saya nak tengok template ni dulu.”
+Aku melihat semula template itu. “Kalau ruang catatan dipendekkan, staff mungkin boleh isi lebih cepat.”
 
-“Baik.”
+“Kalau terlalu pendek, mereka tak boleh tulis apa yang sebenarnya berlaku. Contohnya, pelanggan minta update selepas kucing makan ubat. Saya nak staff catat masa dan apa yang sudah dimaklumkan. Bukan sekadar tanda ‘selesai’.”
+
+Aku membaca semula ruang tersebut. Pada pandangan pertama, aku nampak peluang untuk mempercepat proses. Aku tidak mengambil kira maklumat yang perlu kekal selepas itu.
+
+“Betul. Kalau begitu, jangan pendekkan bahagian itu.”
+
+Alya mengangkat kening. “Awak setuju?”
+
+“Saya ubah cadangan.”
+
+“Bagus. Tak semua benda perlu dioptimumkan sampai hilang fungsi.”
+
+Aku mengangguk. “Saya patut tanya dulu apa yang staff perlukan.”
+
+“Sekarang awak dah faham.”
 
 Dia senyum sedikit. “Nampak? Awak boleh belajar.”
 
