@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.25.0] — Chapters 8–9 Canon Approval and Chapters 10–15 Draft
+- Recorded explicit author approval of Chapters 8–9 as canon (DEC-031); Chapters 1–9 are now approved canon.
+- Recorded that Chapter 9 ends after the separate business walkthrough; Alya has not yet accepted the marriage arrangement.
+- Drafted Chapters 10–15 as D0.1 provisional working prose under the author's instruction (DEC-032).
+- Chapter 10 contains Alya's decision to proceed to the next stage; no retroactive change to Chapter 9.
+- Preserved the distinction between the marriage arrangement, personal allowance and any possible business investment.
+- Did not invent a legal/religious marriage mechanism, formal marriage event, cohabitation status, or exact financial terms.
+- Added provisional titles for Chapters 13–15; no future chapter beyond 15 drafted.
+- Changes limited to engine-foundation; main untouched.
+
+
 ## [0.24.0] — Rolling Research-and-Drafting Mode
 - Added author-approved RRD workflow under CRR-2026-11-30-001, allowing bounded chapter drafting before all upstream research / milestones are complete.
 - Preserved complete-foundation production as the default; added minimum viable chapter packet, scene-level research holds, neutral placeholders and explicit author-scope requirements.
