@@ -27,23 +27,23 @@
 ## Chapter 25 — Alya / Irfan
 - **Alya:** Negotiates work time, private space and her own routine; accepts small acts of care without treating them as ownership.
 - **Irfan:** Keeps Maya's primary care responsibility and communicates schedule changes.
-- **Relationship:** Everyday domestic familiarity and small emotional residue increase. No confession yet.
+- **Relationship:** Everyday domestic familiarity and small emotional residue increase. Their conversation about ordinary preferences is not required by the arrangement; the borrowed umbrella and follow-up message become a quiet attachment cue. No confession yet.
 - **Micro-action:** Alya keeps the borrowed umbrella and notices she is beginning to anticipate Irfan's messages.
 
 ## Chapter 26 — Irfan
 - **Irfan:** Receives a more concrete overseas turnaround offer; evaluates conditions and makes sure Maya's needs can be responsibly arranged before accepting.
 - **Alya:** Independently signals a professional development opportunity; does not promise to wait or follow Irfan.
-- **Relationship:** Both begin imagining different futures; they remain honest about uncertainty.
+- **Relationship:** Irfan begins to want Alya's presence in ordinary parts of his life and wants to share small updates with her. He has not consciously named this as love yet; the prose must not claim that he knowingly violates the no-love promise before Alya triggers the exit.
 - **Exit:** Irfan accepts the offer after clarification. Exact destination remains unnamed.
 
 ## Chapter 27 — Alya
-- **Alya:** Recognises that she has fallen in love through accumulated ordinary choices and Irfan's demonstrated respect.
+- **Alya:** Recognises that she has fallen in love through accumulated ordinary choices and Irfan's demonstrated respect. Specific callbacks include the rescheduled meeting / practical help (Ch13), Irfan revising his recommendation after hearing her operational reasoning (Ch18), Maya's unforced visit (Ch24), and the umbrella / ordinary conversation (Ch25).
 - **Conflict:** She fears losing autonomy and the life she has built; fear makes her avoid the confession.
 - **Exit:** She has not yet told Irfan. The no-love promise is emotionally breached internally but not yet invoked openly.
 
 ## Chapter 28 — Alya / Irfan
 - **Alya:** Leaves the shared environment and tells Irfan she has fallen in love; declares the contract over and says she will go her own way.
-- **Irfan:** Acknowledges the decision, does not pressure her, and respects her request for space.
+- **Irfan:** Acknowledges the decision, does not pressure her, and respects her request for space. He has not yet named his own feelings to Alya.
 - **Relationship:** The contract ends. No long-distance continuation of the old arrangement.
 - **Exit:** Both are emotionally affected but separate.
 
@@ -51,7 +51,7 @@
 - **Irfan:** Accepts the overseas project and moves after arranging Maya's practical care and routine responsibly.
 - **Maya:** Experiences a new place and school / routine with age-appropriate uncertainty; keeps her own memories and objects.
 - **Alya:** Independently pursues her own overseas professional opportunity, separate from Irfan.
-- **Relationship:** They live separate lives; no contact or secret plan to reunite.
+- **Relationship:** After reading Alya's message, Irfan recognises that he also loves her. This recognition occurs after she has already ended the contract; he does not use it to pressure her or ask her to return. They live separate lives; no contact or secret plan to reunite.
 - **Exit:** Both are established overseas in the same broad city / country context, but exact location remains deliberately unnamed.
 
 ## Chapter 30 — Alya / Irfan
