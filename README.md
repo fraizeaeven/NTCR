@@ -34,7 +34,7 @@ Active branch: engine-foundation. Main is untouched.
 
 ## Story source of truth — Janji Yang Tidak Jadi
 
-The story is still in M2 development. **No story premise or story fact has been promoted to APPROVED CANON by the initial source-of-truth reconciliation.** Author-confirmed and author-selected directions are preserved as PRE-CANON; assistant proposals remain NON-CANON.
+The story is in active manuscript development. Current canon and provisional status are governed by `CANON_REGISTER.md`, `STORY_MEMORY.md`, and the approved decision log. Drafting or rewriting does not itself promote material to canon; explicit author approval is required.
 
 Read in this order:
 1. [STORY_BIBLE.md](STORY_BIBLE.md) — project story overview, safeguards and status.
@@ -58,7 +58,7 @@ Read in this order:
 - Seremban 2 and Kuala Lumpur remain candidate modern-life locations; exact primary residence is open.
 - Threads is the sole social / audience-marketing channel. Publishing / reading platform remains undecided.
 - Legal, religious, adat, medical and professional facts that affect plot must be researched before being asserted.
-- No chapter drafting is authorised.
+- Chapter drafting and revision are authorised only within the current manuscript scope, author decisions, and canon safeguards.
 
 ## M5–M12 delivery sequence
 M5 designs the reciprocal romance arc; M6 integrates it with the whole-story eight-stage architecture; M7 converts it into chapter-level cause and effect; M8 defines the Malay narrative voice; M9 defines controlled chapter production and author-approved revisions; M10 supplies continuity, craft, cultural, and retention QC; M11 handles platform evaluation, publishing operations, Threads-only marketing, reader feedback, financial measurement, and evidence-led iteration; M12 governs author-requested changes through impact analysis, research, versioning, regression tests, approval gates, and revalidation.
@@ -77,3 +77,10 @@ Frameworks may be built before the story is canon. Story applications remain pro
 - [Manual test suite](ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM_TESTS.md) — 18 test definitions; not yet executed.
 
 This layer is applied across M2, M3, M5, M6, M7, M8, M9 and M10. It does not replace factual research, author approval, consent safeguards or canon continuity.
+
+
+## Manuscript workspace — Janji Yang Tidak Jadi
+
+Active manuscript files are maintained in [MANUSCRIPT/JANJI_YANG_TIDAK_JADI](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/). For the current D2.0 rewrite of Chapters 1–12, use [D2.0 Rewrite Tracker](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/D2_0_REWRITE_TRACKER_CH01_CH12.md) as the active file index. The four `*_D2_0_EXPANDED.md` chapter batches and matching expanded PCSE sheets are the latest D2.0 review drafts; they remain PROVISIONAL / NOT CANON pending author review.
+
+Superseded manuscript and PCSE versions are retained under [ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI](ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/). Do not use archived drafts as active writing sources. Archive placement does not change canon status. The archive README documents the policy.
