@@ -1,5 +1,11 @@
 # Janji Yang Tidak Jadi — Manuscript Index
 
+## Complete manuscript — single ordered folder
+
+**For reading the story from beginning to end, open this folder:** [COMPLETE_MANUSCRIPT](COMPLETE_MANUSCRIPT/README.md).
+
+It contains Prologue, individual files for Chapters 1–30, and Epilogue, all numbered in reading order. This is the easiest place to read the full draft. The batch files and PCSE/support documents below remain available for revision history and continuity work.
+
 > **Reading map:** use this page instead of browsing filenames one by one.
 
 ## Current status
