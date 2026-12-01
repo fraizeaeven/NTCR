@@ -1,3 +1,13 @@
+## [0.29.0] — Rewrite Chapters 12–15 with PCSE-01
+- Rewrote Chapters 12–15 from scratch as D0.2 in `CHAPTER_12_CH15_D0_2.md`.
+- Created `PROGRESSIVE_CHARACTER_STATE_CH12_CH15.md` with chapter entry/exit states, knowledge provenance, event schedule, contact ladder and regression checklist.
+- Preserved approved Chapter 11 D0.2: Maya has heard about Alya (K1) but they have not met.
+- Scheduled first Maya–Alya meeting for Chapter 14 only. Chapter 13 obtains separate consent; Chapter 14 records first meeting and interaction (K4), without assuming trust or attachment.
+- Chapter 15 preserves family secrecy around Maya and avoids villainising Nadia.
+- Marked former Chapters 12–15 D0.1 in combined file as superseded. Chapter 10 baseline unchanged.
+- Chapters 12–15 D0.2 remain provisional / NOT CANON pending author review.
+- Changes limited to engine-foundation; main untouched.
+
 ## [0.28.0] — Chapter 11 D0.2 Canon Approval
 - Recorded DEC-033: author approved Chapter 11 “Baik Belum Tentu Cinta” D0.2 as canon.
 - Promoted the standalone D0.2 manuscript and added MAN-004 / REL-004 / REL-005 to the Canon Register.
