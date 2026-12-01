@@ -182,6 +182,68 @@ Dan aku akan terus menghormatinya, walaupun ada bahagian dalam diri aku yang mas
 
 ---
 
+Hari pertama di tempat baharu, aku bangun sebelum jam loceng berbunyi. Aku memeriksa beg Maya, memastikan dokumen yang diperlukan ada dan menyediakan sarapan. Dia masih kelihatan mengantuk, tetapi dia tidak merungut.
+
+“Uncle, hari ni saya kena kenal cikgu baru?”
+
+“Ya. Kalau ada yang awak tak faham, tanya.”
+
+“Kalau saya malu?”
+
+“Tak apa kalau malu. Awak boleh ambil masa.”
+
+Dia mengangguk.
+
+Aku menghantarnya ke tempat yang sudah diatur untuk rutin hariannya. Aku tidak akan menyebut butiran peribadi atau urusan penjagaan yang tidak perlu kepada orang lain. Yang penting, keperluannya dipenuhi dan dia mempunyai orang dewasa yang boleh dihubungi.
+
+Selepas itu, aku ke pejabat projek. Hari pertama bukan tentang membuat perubahan besar. Aku mendengar pasukan, melihat proses sedia ada dan mencatat perkara yang perlu diperiksa. Aku tidak mahu datang sebagai orang luar yang terus menganggap semua orang sebelum aku melakukan kesilapan.
+
+Pada waktu makan tengah hari, aku berjalan di sekitar blok pejabat. Ada kedai kecil yang menjual makanan tempatan. Aku membeli sesuatu yang mudah dan duduk di bangku luar.
+
+Telefon aku menunjukkan satu notifikasi daripada aplikasi berita industri. Aku menutupnya tanpa membaca. Aku tidak mahu setiap waktu kosong dipenuhi kerja.
+
+Aku membuka galeri gambar. Ada gambar Maya dengan buku lukisan, gambar dokumen projek dan satu gambar lama dari cat hotel Alya yang pernah aku simpan. Aku tidak membukanya. Aku hanya memadam skrin.
+
+***
+
+Malam itu, Maya menunjukkan buku lukisan baharunya. Dia sudah melukis tingkap bilik dan sebatang pokok di luar.
+
+“Cantik.”
+
+“Ini tempat baru.”
+
+Aku duduk di sebelahnya.
+
+“Awak suka?”
+
+“Belum tahu.”
+
+Aku tersenyum. “Tak apa. Kita baru sampai.”
+
+Dia menambah satu kucing kecil di tepi tingkap.
+
+Aku tidak bertanya kenapa dia melukis kucing. Aku tidak mahu menghubungkan setiap pilihannya dengan kenangan lama.
+
+Selepas dia tidur, aku membuka komputer dan menyemak kerja untuk esok. Ada beberapa perkara yang perlu aku susun. Aku menyelesaikannya satu demi satu, kemudian menutup komputer sebelum terlalu lewat.
+
+Aku mahu hidup di tempat baharu ini dengan betul. Bukan sekadar bekerja sehingga lupa bahawa aku juga perlu hadir dalam kehidupan Maya.
+
+***
+
+Beberapa bulan kemudian, aku mula mengenali bandar itu tanpa perlu melihat peta setiap kali keluar. Maya juga sudah mempunyai rutin sendiri. Dia masih bertanya banyak soalan, tetapi kini dia lebih berani mencuba sesuatu sebelum meminta bantuan.
+
+Aku menerima satu mesej daripada rakan sekerja yang berkongsi maklumat acara komuniti haiwan peliharaan. Aku hampir menutupnya, tetapi satu nama organisasi menarik perhatian aku. Mereka bekerjasama dengan beberapa pusat penjagaan haiwan.
+
+Aku membaca maklumat acara itu. Aku tidak tahu sama ada Alya terlibat. Aku tidak mencari namanya. Aku hanya menyimpan pautan untuk dilihat kemudian.
+
+Malam itu, aku duduk di balkoni kecil. Aku teringat janjinya untuk membawa haluan sendiri. Aku tidak tahu sama ada dia sudah menemui kehidupan yang dia mahu. Aku harap dia berjaya.
+
+Aku tidak mahu menafikan bahawa aku masih mencintainya. Tetapi aku juga tidak mahu menggunakan perasaan itu untuk menuntut tempat dalam hidupnya.
+
+Jika kami bertemu semula, aku mahu dia bebas memilih sama ada mahu bercakap atau tidak.
+
+Buat masa ini, aku hanya perlu terus menjalani hidup yang aku pilih.
+
 # CHAPTER 30 — Kontrak Baru?
 
 **Stage:** Reunion / final emotional payoff  
@@ -546,6 +608,66 @@ Cuma satu pertemuan yang tidak dirancang, dua orang yang akhirnya berhenti berse
 Kali ini, aku tidak lari.
 
 ---
+
+Aku tidak terus menjawab apabila Irfan berkata dia mencari aku. Aku mahu tahu sama ada dia datang kerana rasa bersalah, kerana mahu mengulang hubungan lama atau kerana benar-benar mahu bercakap sebagai dua orang yang sudah berubah.
+
+Dia menjawab tanpa berputar.
+
+“Saya tak datang untuk minta awak sambung kontrak lama. Saya datang sebab saya masih ada perasaan dan saya nak tahu sama ada kita boleh bercakap tentangnya dengan jujur.”
+
+Aku mengangguk perlahan.
+
+“Awak tahu saya yang batalkan kontrak.”
+
+“Saya tahu.”
+
+“Awak tak marah?”
+
+“Saya terluka. Tapi saya tak boleh marah awak kerana memegang janji yang kita buat bersama. Saya cuma harap awak tak perlu lari untuk beritahu saya.”
+
+Aku menunduk.
+
+“Saya minta maaf sebab pergi macam tu.”
+
+“Saya terima. Tapi saya tak nak kita buat seolah-olah tak ada apa-apa yang berlaku.”
+
+Aku memandangnya. “Saya pun tak nak.”
+
+Kami bercakap tentang masa yang sudah berlalu. Bukan untuk menyenaraikan siapa lebih bersalah, tetapi untuk memahami apa yang berubah. Aku bercerita tentang kerja dan latihan yang aku ambil. Dia bercerita tentang projek dan bagaimana Maya menyesuaikan diri.
+
+Ada beberapa perkara yang kami tidak sentuh. Aku tidak bertanya tentang setiap bulan yang dia lalui selepas aku pergi. Dia juga tidak meminta aku menerangkan setiap keputusan yang aku buat. Kami tidak perlu menyelesaikan seluruh masa lalu dalam satu petang.
+
+***
+
+Apabila dia menyebut kontrak baru, aku ketawa kerana itulah cara kami dahulu menyembunyikan perkara yang sukar disebut. Kali ini, gurauan itu tidak lagi menjadi dinding. Ia menjadi cara untuk mengakui bahawa kami pernah cuba mengawal sesuatu yang tidak boleh dikawal.
+
+Aku memandangnya ketika dia berkata dia masih sayangkan aku. Aku tidak melihat lelaki yang menawarkan RM3,000 sebulan atau seseorang yang mahu menyusun hidup aku. Aku melihat lelaki yang akhirnya belajar bertanya sebelum membuat keputusan untuk orang lain.
+
+Aku juga bukan lagi perempuan yang hanya mahu memastikan semua perkara mempunyai jalan keluar. Aku masih mahu kebebasan dan business aku. Aku masih mahu ruang untuk membuat keputusan sendiri. Tetapi aku tidak lagi menganggap mencintai seseorang bermaksud menyerahkan semua itu.
+
+Aku boleh memilih dia tanpa kehilangan diri sendiri.
+
+***
+
+Sebelum kami berpisah malam itu, Irfan bertanya sama ada aku mahu berjumpa lagi. Aku tidak memberi jawapan yang kabur.
+
+“Ya. Kita boleh makan malam minggu ni.”
+
+Dia tersenyum.
+
+Aku tahu satu pertemuan tidak menjamin semuanya akan mudah. Kami masih perlu belajar cara hidup yang tidak dibina atas kontrak lama. Kami perlu berbincang tentang Maya dengan berhati-hati, tentang masa, kerja dan apa yang masing-masing perlukan.
+
+Tetapi kali ini, semua perkara itu boleh dibincangkan sebagai pilihan. Bukan sebagai syarat untuk menahan perasaan.
+
+Aku berjalan pulang dengan telefon di tangan. Ada mesej daripada staff tentang jadual esok. Aku membalas dan menyimpan telefon.
+
+Di hujung jalan, aku berhenti seketika dan melihat lampu bandar.
+
+Aku tidak tahu apa nama hubungan kami selepas ini. Aku tidak mahu tergesa-gesa menamakannya.
+
+Buat pertama kali, aku tidak memerlukan kontrak untuk membenarkan aku memilih seseorang.
+
+Dan aku tidak perlu melarikan diri daripada pilihan itu.
 
 ## D2.1 development and continuity audit
 
