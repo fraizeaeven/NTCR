@@ -1,3 +1,10 @@
+## [0.40.0] — Prologue–Chapter 12 M13 first-pass review
+- Started the manuscript review from the Prologue through Chapters 1–12 using the approved M13 framework.
+- Added a first-pass review report covering continuity, character knowledge, psychology, writing variety, reader experience, duplicate prose and future-payoff opportunities.
+- Flagged Prologue source-path / status metadata inconsistency and an unresolved provenance question for Alya's knowledge of Maya by Chapter 10.
+- Recorded repeated passages in Chapters 4, 5, 7, 10 and 11, plus age-level dialogue and motif-reuse notes.
+- No manuscript prose or story canon changed. D2.0 Expanded Chapters 1–12 remain PROVISIONAL / NOT CANON; sentence-level evidence ledgers remain pending.
+
 ## [0.39.0] — M13 framework approval and manuscript review restart
 - Recorded explicit author approval of M13 on 1 December 2026; promoted framework status from PROPOSED to APPROVED.
 - Updated M13 acceptance gates for the approved evidence classes, confidence grades, sentence-level sidecar ledger, below-C95 handling, Future Payoff Register, character-driven unpredictability and optional writing-variety techniques.
