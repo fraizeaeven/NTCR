@@ -565,7 +565,10 @@ Aku panggil staff untuk semak semula arahan percubaan itu. Kami baca satu demi s
 
 Staff itu mengangguk. Aku minta dia letakkan salinan jadual di tempat yang mudah dilihat.
 
-Aku tahu percubaan kecil ini mungkin nampak terlalu biasa untuk dipanggil perubahan. Tapi aku lebih suka menguji satu proses yang boleh dikawal daripada melancarkan sesuatu yang nampak menarik tetapi menyusahkan operasi.
+Aku tahu percubaan kecil ini mungkin nampak terlalu biasa untuk dipanggil perubahan. Tetapi aku mahu staff faham bahawa percubaan ini bukan alasan untuk menerima semua permintaan. Kita masih perlu menjaga kapasiti dan keadaan setiap kucing.
+
+Aku tak mahu mereka fikir jadual baharu itu bermaksud semua pelanggan boleh meminta dua servis pada masa yang sama. Kalau slot tak sesuai, kita perlu berani beritahu pelanggan. Aku lebih rela kehilangan satu tempahan daripada menerima sesuatu yang akhirnya menjejaskan penjagaan.
+ Tapi aku lebih suka menguji satu proses yang boleh dikawal daripada melancarkan sesuatu yang nampak menarik tetapi menyusahkan operasi.
 
 Aku semak semula rekod yang sudah ditanda. Ada beberapa pelanggan yang boleh dihubungi untuk bertanya sama ada mereka masih berminat. Aku belum menghantar apa-apa tawaran. Aku cuma menyediakan senarai untuk semakan, supaya tiada siapa menerima janji yang belum boleh kami tunaikan.
 
