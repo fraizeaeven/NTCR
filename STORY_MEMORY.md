@@ -155,3 +155,12 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - All 12 chapter rewrites are now DRAFT COMPLETE but PROVISIONAL / NOT CANON pending chapter-level author review.
 - Existing source status remains unchanged until the author approves replacements: Chapters 1–9 approved canon; Chapter 11 D0.2 approved canon; Chapters 10 and 12 provisional. No D2.0 prose is promoted automatically.
 - Key continuity preserved: Alya has not accepted a completed marriage arrangement; Maya hears about Alya only in Chapter 11 (K1); they have not met by the end of Chapter 12; Irfan does not use Maya as a bridge; Alya's business trial remains self-directed and unproven.
+
+
+## D2.0 first-pass length audit — Chapters 1–12
+
+- The first-pass D2.0 voice rewrite exists for all Chapters 1–12, but it is not yet final-length production copy.
+- Current approximate chapter word counts: Ch1 848; Ch2 683; Ch3 981; Ch4 561; Ch5 557; Ch6 1,308; Ch7 789; Ch8 760; Ch9 918; Ch10 609; Ch11 711; Ch12 613.
+- Project target remains generally 1,400–1,700 words per chapter. All current drafts are below target; Ch6 is closest.
+- Next pass should expand organically through meaningful scene development, interaction, character action and emotional consequence. Do not pad, invent plot events, alter approved beats or regress PCSE states merely to hit a word count.
+- Keep all D2.0 prose provisional until author approval. Existing approved source chapters remain authoritative.
