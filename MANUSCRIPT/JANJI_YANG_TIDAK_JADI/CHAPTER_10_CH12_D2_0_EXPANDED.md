@@ -386,6 +386,13 @@ Maya memusingkan pensel di antara jari.
 
 Dia mengangguk sekali lagi. Kali ini dia tak bertanya apa-apa.
 
+Maya menolak buku latihan sedikit ke tepi apabila selesai. Dia tak terus meminta aku melihat lukisannya. Dia hanya menyusun pensel yang berselerak dan mengutip satu yang jatuh ke lantai.
+
+Aku biarkan dia mengemas sendiri. Bila dia perlukan bantuan, dia akan panggil. Aku tak perlu menjadikan setiap diam sebagai tanda ada sesuatu yang tidak kena.
+
+Mungkin itu juga yang aku perlu ingat apabila berurusan dengan Alya. Tidak semua ruang kosong perlu aku isi dengan penjelasan. Kadang-kadang orang cuma perlukan masa untuk memikirkan perkara sendiri.
+
+
 Aku sambung menyemak latihan matematiknya. Dalam kepala, aku sedar betapa mudahnya aku boleh menjawab lebih daripada yang dia tanya. Aku boleh bercerita tentang arrangement itu, tentang apa yang sedang aku pertimbangkan, tentang perkara yang belum selesai.
 
 Tetapi Maya cuma bertanya siapa Alya.
