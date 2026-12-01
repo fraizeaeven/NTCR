@@ -449,7 +449,11 @@ Senarai dokumen untuk penilaian itu masih belum lengkap. Aku tulis semula skopny
 
 Ada perbezaan antara membuat penilaian dan mengambil alih.
 
-Aku tutup dokumen selepas menyimpannya.
+Aku tutup dokumen selepas menyimpannya. Aku semak sekali lagi bahawa semua yang diperlukan untuk penilaian sudah berada dalam folder yang betul. Aku tak mahu menghantar maklumat yang tidak berkaitan hanya kerana mahu nampak bersedia.
+
+Aku letak buku nota di atas meja dan matikan lampu ruang kerja. Esok aku masih perlu menjalankan tugas seperti biasa. Butang beg Maya sudah dijahit. Dokumen business sudah disusun. Proposal pula masih belum ada jawapan.
+
+Tiga perkara itu tidak boleh diselesaikan dengan cara yang sama.
 
 Kemudian aku pandang kotak jahit yang masih berada di hujung meja. Aku hampir terlupa menyimpannya semula. Aku bangun, masukkan ke dalam laci dan pastikan jarum tidak tertinggal di atas meja.
 
