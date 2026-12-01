@@ -429,7 +429,7 @@ Aku tahu keputusan itu mungkin mengecewakan aku. Tetapi kecewa bukan alasan untu
 
 Aku boleh tawarkan sesuatu.
 
-Dia masih berhak kata tidak.
+Dia masih berhak kata tidak. Aku perlu ingat itu apabila dia datang esok, dan juga apabila jawapannya bukan seperti yang aku harapkan.
 
 ---
 
