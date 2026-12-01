@@ -100,3 +100,6 @@ M13 returns one of: TRACEABLE, TRACEABLE WITH LOW-RISK INFERENCE, INTENTIONAL OP
 M13 does not approve a chapter, override approved canon, or replace author review. The 22/22 manual test result validates the defined behaviours in controlled scenarios; it is not automated proof or a statistical guarantee. Operational validation continues through full-chapter audits, anchor regeneration, re-audit and workload review.
 
 See `EVIDENCE_LEDGER_SCHEMA.md`, `CHAPTER_EVIDENCE_LEDGER_TEMPLATE.md`, `M13_TEST_SUITE.md` and `ACCEPTANCE.md`.
+
+
+<!-- information-asymmetry-extension-marker -->
