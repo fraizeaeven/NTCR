@@ -20,7 +20,13 @@ Aku membaca mesej Alya sekali lagi walaupun aku sudah menghafalnya.
 
 Aku tidak membalas dengan soalan sama ada dia masih mencintai aku. Dia sudah menyebut apa yang perlu disebut. Aku tidak mahu menjadikan pengakuan itu satu pintu untuk memujuknya kembali.
 
-Kami sudah berjanji.
+Aku membaca ayat itu sekali lagi. Dia sudah menamakan perasaannya. Aku pula masih cuba mencari nama yang sesuai untuk apa yang tertinggal dalam diri aku. Aku teringat cara dia menolak pujian yang belum layak diterima, cara dia mempertahankan ruang staffnya, dan cara dia boleh ketawa tentang perkara kecil selepas hari yang panjang.
+
+Aku bukan sekadar kehilangan arrangement. Aku kehilangan orang yang sudah menjadi sebahagian daripada perkara yang mahu aku ceritakan selepas sesuatu berlaku. Aku mahu berkongsi keputusan kerja dengannya, mahu mendengar pendapatnya, mahu tahu sama ada dia sudah makan. Perkara-perkara biasa yang tidak pernah dimasukkan dalam mana-mana syarat.
+
+Aku akhirnya mengaku kepada diri sendiri: aku juga mencintai Alya.
+
+Kami sudah berjanji. Dan dia sudah menamatkan kontrak itu kerana memegang janji tersebut.
 
 Aku juga tidak mahu berpura-pura bahawa aku tidak terluka.
 
