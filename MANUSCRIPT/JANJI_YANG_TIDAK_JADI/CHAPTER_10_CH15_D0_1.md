@@ -1,7 +1,7 @@
 # JANJI YANG TIDAK JADI — CHAPTERS 10–15
 
 **Draft ID:** JYTJ-PROSE-D0.1-CH10-15  
-**Status:** MIXED — CHAPTER 10 AND CHAPTERS 12–15 PROVISIONAL / NOT CANON; EMBEDDED CHAPTER 11 D0.1 SUPERSEDED BY APPROVED D0.2  
+**Status:** HISTORICAL D0.1 — CHAPTER 11 D0.1 SUPERSEDED BY APPROVED D0.2; CHAPTERS 12–15 SUPERSEDED BY REWRITTEN D0.2  
 **Branch:** `engine-foundation`  
 **Continuity anchor:** Approved canon manuscript Prologue + Chapters 1–9  
 **Scope:** Chapters 10–15  
@@ -12,7 +12,7 @@
 
 - The Chapter 11 D0.1 text embedded below is **SUPERSEDED / HISTORICAL ONLY**. It is not current manuscript text and must not be used for continuity or future drafting.
 - The authoritative Chapter 11 is `CHAPTER_11_D0_2.md`, APPROVED CANON under DEC-033.
-- Chapter 10 and Chapters 12–15 in this combined file remain provisional / NOT CANON.
+- Chapter 10 remains the current provisional working baseline (author feedback: “okay”). Chapters 12–15 in this combined file are SUPERSEDED by `CHAPTER_12_CH15_D0_2.md` and must not be used for current drafting.
 
 ## Drafting boundaries
 
