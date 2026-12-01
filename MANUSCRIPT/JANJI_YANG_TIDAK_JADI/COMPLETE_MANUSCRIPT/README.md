@@ -49,6 +49,7 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 - [CEMS-01 — Character Emotional Meter System](../../../ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md)
 - [CEMS-01 — Reusable scene meter template](../../../ENGINE_LAYERS/CEMS_SCENE_METER_TEMPLATE.md)
 - [CEMS-01 — Scene-by-scene manuscript audit D0.1](CEMS_01_SCENE_BY_SCENE_AUDIT_D0_1.md)
+- [CEMS-01 — Pilot plan: Chapters 25, 27 & 28 D0.1](CEMS_01_PILOT_CH25_CH27_CH28_D0_1.md)
 
 ## Source and maintenance
 - Chapter files were split from the D2.1 batch drafts in the parent folder.
