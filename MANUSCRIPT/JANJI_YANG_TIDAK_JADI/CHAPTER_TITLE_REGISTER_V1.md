@@ -29,7 +29,7 @@
 
 ## Provisional title directions — Chapters 10–12
 
-Chapters 10–15 now have provisional D0.1 prose. These titles are provisional and must be reviewed against the final approved chapter content; their existence does not make the prose canon.
+Chapters 10–15 were first drafted as D0.1; Chapter 11 now has a revised standalone D0.2 candidate. These titles are provisional and must be reviewed against the final approved chapter content; their existence does not make the prose canon.
 
 | Chapter | Provisional title | Intended belief challenge |
 |---|---|---|
