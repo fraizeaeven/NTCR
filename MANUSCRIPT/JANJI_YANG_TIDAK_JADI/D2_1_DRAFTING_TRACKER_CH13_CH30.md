@@ -148,3 +148,17 @@ Counts exclude chapter title, stage / POV / timeline / location metadata and dev
 ## Approval ledger
 
 All Chapters 13–30 D2.1 drafts remain PROVISIONAL / NOT CANON. The author's direction in DEC-038 authorises the story direction and drafting, not canon promotion. Author review and explicit approval are required chapter by chapter or by clearly identified batch.
+
+## Epilogue D1.0 — happy ending extension
+
+- Output: `EPILOGUE_D1_0_PROVISIONAL.md`
+- Status: PROVISIONAL / NOT CANON — author review required.
+- POV: Alya, first person.
+- Timeline: approximately one year after Chapter 30.
+- Purpose: give the romance a fuller HEA payoff without changing the Chapter 30 reunion or inventing a wedding/legal event.
+- Emotional payoffs: Alya and Irfan have chosen each other consistently after the reunion; Maya voluntarily invites Alya into an ordinary school event; Irfan proposes marriage as a choice rather than a contract; Alya accepts; their future is framed as a shared decision while preserving her work and agency.
+- Maya's bond remains gradual. She does not instantly call Alya her mother, and no formal parental status is asserted.
+- No marriage ceremony or legal status is depicted. The engagement / intention to marry is a story event, not a claim about legal procedure.
+- Overseas location remains unnamed.
+- Prose word count: 1779 (chapter body only; excludes title and metadata).
+- This addition does not promote Chapters 13–30 or the epilogue to canon. Full manuscript review remains pending.
