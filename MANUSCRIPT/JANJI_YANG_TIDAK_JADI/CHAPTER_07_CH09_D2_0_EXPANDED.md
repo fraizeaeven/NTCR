@@ -748,6 +748,13 @@ Kemudian aku tambah:
 
 Aku baca semula dua ayat itu. Entah kenapa aku rasa ayat kedua lebih penting.
 
+Aku letak buku nota ke dalam laci. Ada satu lagi rekod yang perlu aku kemas kini sebelum pulang, tetapi aku tak mahu tergesa-gesa. Aku semak nombor tempahan dan pastikan tiada maklumat pelanggan tertinggal.
+
+Bila semuanya selesai, aku tutup komputer. Lawatan Irfan tadi sudah tamat. Yang tinggal cuma catatan tentang apa yang perlu disemak selepas ini.
+
+Aku tak tulis apa-apa tentang dia dalam buku operasi. Itu bukan tempatnya.
+
+
 Aku tutup buku.
 
 Adakah aku mula menghormati Irfan kerana dia benar-benar mendengar, atau kerana aku sudah terlalu biasa berhadapan dengan orang yang tidak mendengar?
