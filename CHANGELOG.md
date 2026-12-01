@@ -129,3 +129,13 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 - Removed the dog-grooming/boarding example from Chapter 1; other species are not part of FL's business.
 - Left capacity, exact services, staffing, premises, customer profile, finances and underperformance causes OPEN; no veterinary qualification or veterinary service has been implied.
 - No marriage, family, relationship or other story direction changed.
+
+
+## [0.30.0] — Approve and integrate Author Voice D2.0
+- Recorded DEC-034: Natural Intimate Romance — Author Voice D2.0 approved canon for Malay-market balanced romance.
+- Added `ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md` with the complete house-voice specification, character-specific voices, dialogue and emotional execution rules, scene rhythm, rubric and rewrite protocol.
+- Recorded Cik Tet, Anjell, Melur Jelita and broader Wattpad romance as technique case studies only; no stylistic imitation permitted.
+- Updated the Canon Register and Story Memory with voice approval and scope boundaries.
+- Authorised a voice-only rewrite of Chapters 1–12 in bounded batches. Prologue excluded.
+- All rewrite prose remains provisional until chapter-level author approval; existing approved text remains authoritative until replaced by explicit approval.
+- Changes limited to engine-foundation; main untouched.
