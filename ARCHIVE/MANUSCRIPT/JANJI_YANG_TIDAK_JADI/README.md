@@ -23,3 +23,8 @@ This folder contains superseded manuscript and Progressive Character State Sheet
 - The prior first-draft QC report is preserved beside the superseded draft. The active QC report is maintained in MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/.
 
 Earlier Prologue drafts remain archived for historical comparison. No archived manuscript is deleted as part of this revision.
+
+- **Chapters 1–3 D2.0 expanded:** Superseded and preserved unchanged in `CHAPTER_01_CH03_D2_0_EXPANDED_PRE_D2_1_2026-12-01.md`; active refinement is `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_1_REFINED.md`.
+- **Chapters 4–6 D2.0 expanded:** Superseded and preserved unchanged in `CHAPTER_04_CH06_D2_0_EXPANDED_PRE_D2_1_2026-12-01.md`; active refinement is `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_04_CH06_D2_1_REFINED.md`.
+- **Chapters 7–9 D2.0 expanded:** Superseded and preserved unchanged in `CHAPTER_07_CH09_D2_0_EXPANDED_PRE_D2_1_2026-12-01.md`; active refinement is `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D2_1_REFINED.md`.
+- **Chapters 10–12 D2.0 expanded:** Superseded and preserved unchanged in `CHAPTER_10_CH12_D2_0_EXPANDED_PRE_D2_1_2026-12-01.md`; active refinement is `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_10_CH12_D2_1_REFINED.md`.
