@@ -5,7 +5,7 @@
 **Timeline:** Beberapa hari selepas Chapter 10  
 **Location:** Rumah Irfan  
 **Version:** D0.2 — Revised  
-**Status:** PROVISIONAL / NOT CANON
+**Status:** APPROVED CANON — AUTHOR APPROVAL DEC-033 (1 DECEMBER 2026)
 
 Maya sedang mewarna apabila aku sampai di ruang makan.
 
