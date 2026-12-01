@@ -14,6 +14,9 @@
 | Need | Open this |
 |---|---|
 | Read current draft batches | [Manuscript Index](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/README.md) |
+| Complete manuscript in reading order | [Complete Manuscript](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/README.md) |
+| Character Emotional Meter System | [CEMS-01 Framework](ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md) |
+| Scene-by-scene emotional audit | [CEMS-01 Manuscript Audit D0.1](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/CEMS_01_SCENE_BY_SCENE_AUDIT_D0_1.md) |
 | Romance development, Chapters 13–30 | [Romance Evidence Ledger D2.2](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/ROMANCE_ARC_EVIDENCE_LEDGER_CH13_CH30_D2_2.md) |
 | Proposed happy ending | [Epilogue D1.0 — PROVISIONAL](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/EPILOGUE_D1_0_PROVISIONAL.md) |
 | Chapters 13–30 tracker | [Drafting Tracker](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/D2_1_DRAFTING_TRACKER_CH13_CH30.md) |
@@ -24,6 +27,7 @@
 - **Canon and approved decisions:** root story registers and DECISIONS/.
 - **Current manuscript wording:** latest draft listed in the Manuscript Index, subject to its approval status.
 - **Character knowledge and continuity:** latest applicable PCSE sheet, checked against canon and chapter evidence.
+- **Scene emotion and behaviour:** CEMS-01, used alongside PCSE; proposed scores remain non-canon until approved.
 - **Craft / production rules:** ENGINE_CONSTITUTION.md, ENGINE_LAYERS/ and the relevant milestone.
 - **Historical drafts:** ARCHIVE/ only. Never use archived text as the current source unless explicitly requested.
 
