@@ -191,6 +191,24 @@ Aku hampir menjawab tidak. Tetapi jawapan itu tidak benar.
 
 “Sebahagian daripada saya berharap dia pujuk. Sebahagian lagi takut kalau dia pujuk, saya akan tinggal.”
 
+Kakak memandang gelas di tangan aku. “Kau dah fikir apa yang akan jadi lepas ni?”
+
+“Belum. Saya cuma tahu saya perlu keluar daripada arrangement itu.”
+
+“Kerja? Cat hotel?”
+
+“Saya akan urus. Staff boleh jalankan operasi harian, tapi saya tetap kena semak semuanya. Saya tak nak keputusan peribadi saya menyusahkan mereka.”
+
+Kakak mengangguk. “Bagus. Satu-satu. Kau tak perlu selesaikan semua benda malam ni.”
+
+Aku memusingkan gelas perlahan-lahan. Selama ini aku fikir keputusan yang betul akan datang bersama rasa yakin. Rupanya aku masih boleh takut walaupun sudah tahu apa yang perlu dibuat.
+
+“Kalau saya rindu dia?”
+
+“Rindu bukan arahan untuk patah balik,” katanya. “Kau boleh rindu dan tetap pegang keputusan kau. Esok, kalau kau fikir semula, fikir sebab apa. Jangan buat keputusan semata-mata nak hilangkan sedih malam ni.”
+
+Aku mengangguk. Nasihat itu tidak membuatkan dada aku terus lapang, tetapi sekurang-kurangnya ia tidak meminta aku menafikan apa yang aku rasa.
+
 Kakak tidak terus memberi nasihat. Dia menolak gelas air sedikit dekat dengan aku.
 
 “Kalau dia pujuk pun, kau tetap kena pilih sendiri. Jangan jadikan dia bertanggungjawab atas keputusan yang kau dah buat.”
@@ -224,6 +242,14 @@ Seorang staff datang membawa senarai stok.
 “Kak, yang ni perlu order minggu depan.”
 
 Aku mengambil senarai itu. “Okay. Masukkan dalam rekod. Saya semak petang nanti.”
+
+Aku memeriksa satu lagi helaian yang diletakkan di tepi komputer. Ada dua tempahan yang memerlukan pengesahan waktu pengambilan. Aku menyemak nama pelanggan, memastikan nota makanan khas masih jelas, kemudian meminta staff menghubungi owner sebelum menukar apa-apa dalam jadual.
+
+“Kak, yang ni saya boleh uruskan,” staff itu berkata.
+
+“Boleh. Kalau owner minta perubahan, update dalam sistem dan beritahu saya kalau ada perkara yang tak jelas.”
+
+Dia mengangguk. Aku sedar aku masih melakukan perkara yang sama seperti semalam. Memeriksa, menyusun dan memastikan orang lain tahu apa yang perlu dibuat. Bezanya, hari ini aku tidak menggunakan kerja untuk berpura-pura tiada apa-apa berlaku. Aku cuma menjalankan tanggungjawab yang memang masih ada.
 
 Kerja tetap berjalan. Kucing tetap perlu makan. Pelanggan tetap perlukan update. Staff tetap perlukan keputusan. Aku tak boleh membiarkan semua itu tergantung hanya kerana aku sedang belajar menerima satu kehilangan.
 
