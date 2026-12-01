@@ -60,7 +60,7 @@ Bila selesai, aku tutup fail itu dan simpan bersama dokumen operasi. Proposal ar
 
 Ringkas, jelas, dan tak ada satu pun ayat yang cuba menjual harapan. Dia senaraikan perkara yang berjalan baik, perkara yang perlukan rekod lebih teratur, dan beberapa soalan yang perlu disemak sebelum apa-apa keputusan business dibuat.
 
-Aku baca ringkasan itu sekali lagi, kali ini dengan pen dan kertas di sebelah. Ada perkara yang dia tandakan sebagai kekuatan operasi. Ada juga perkara yang dia letakkan di bawah bahagian yang memerlukan rekod lebih teratur.
+
 
 Aku tak terus menerima semua catatan itu sebagai keputusan. Aku tulis apa yang aku setuju, apa yang perlu disemak dan apa yang mungkin memerlukan maklumat tambahan. Aku mahu perbincangan seterusnya berdasarkan perkara yang boleh dibuktikan, bukan sekadar tanggapan.
 
@@ -417,7 +417,7 @@ Aku biarkan dia mengemas sendiri. Bila dia perlukan bantuan, dia akan panggil. A
 Mungkin itu juga yang aku perlu ingat apabila berurusan dengan Alya. Tidak semua ruang kosong perlu aku isi dengan penjelasan. Kadang-kadang orang cuma perlukan masa untuk memikirkan perkara sendiri.
 
 
-Maya menolak buku latihan sedikit ke tepi apabila selesai. Dia tak terus meminta aku melihat lukisannya. Dia hanya menyusun pensel yang berselerak dan mengutip satu yang jatuh ke lantai.
+
 
 Aku biarkan dia mengemas sendiri. Bila dia perlukan bantuan, dia akan panggil. Aku tak perlu menjadikan setiap diam sebagai tanda ada sesuatu yang tidak kena.
 
