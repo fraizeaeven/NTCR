@@ -31,7 +31,7 @@ If any input is unresolved, preserve it as OPEN / NEEDS AUTHOR DECISION / RESEAR
 - Plan word ranges as flexible budgets. Do not pad or truncate a natural unit merely to hit a number.
 
 ## Word and chapter range
-Author target: 40,000–55,000 words; usual chapter target 1,400–1,700 words.
+Author target: 40,000–55,000 words; every chapter and the Prologue must be 1,400–2,000 prose words inclusive (hard minimum 1,400; hard maximum 2,000). A below-minimum chapter is incomplete, not a flexible short chapter. The Epilogue follows the same range unless the author explicitly directs otherwise.Author target: 40,000–55,000 words; usual chapter target 1,400–1,700 words.
 Mathematical planning envelope: roughly 24–39 chapters. The actual count is decided after M6 approval and chapter-grid testing. The average chapter length is a planning aid, not a hard rule.
 
 ## Workflow
