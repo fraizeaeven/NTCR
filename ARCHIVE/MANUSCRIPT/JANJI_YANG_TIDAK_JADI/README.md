@@ -17,7 +17,9 @@ This folder contains superseded manuscript and Progressive Character State Sheet
 ## Prologue version history
 - **D1.0:** Preserved, unchanged, in PROLOGUE_CH01_CH06_D1_0.md. This combined file remains the approved D1.0 source under DEC-029. Its internal Prologue subheading still says D0.7 — WORKING PROSE; this is a known metadata inconsistency and has not been silently rewritten.
 - **D2.0 — first draft:** Preserved unchanged in PROLOGUE_D2_0_PRE_WATTPAD_REWRITE_2026-12-01.md. This is the superseded first D2.0 draft, not canon.
-- **D2.0 — Wattpad composite voice revision:** The active provisional author-review draft is MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_D2_0.md. It remains NOT CANON until the author explicitly approves it.
+- **D2.0 — Wattpad composite voice revision:** Superseded and preserved unchanged in PROLOGUE_D2_0_WATTPAD_VOICE_PRE_ALLOWANCE_FOCUS_2026-12-01.md.
+- **D2.0 — compact allowance-focused revision:** The active provisional author-review draft is MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_D2_0.md. It is 467 words and focuses on the proposed RM3,000/month personal allowance. It remains NOT CANON until the author explicitly approves it.
+- The earlier long-form D2.0 beat sheet is preserved unchanged in PROLOGUE_BEAT_SHEET_D2_0_PRE_COMPACT_2026-12-01.md. The active beat sheet is the compact allowance-focused plan.
 - The prior first-draft QC report is preserved beside the superseded draft. The active QC report is maintained in MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/.
 
 Earlier Prologue drafts remain archived for historical comparison. No archived manuscript is deleted as part of this revision.
