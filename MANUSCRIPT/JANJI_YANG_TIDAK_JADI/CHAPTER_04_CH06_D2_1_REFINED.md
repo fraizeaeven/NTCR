@@ -734,6 +734,8 @@ Aku tunggu sampai pintu tertutup sebelum duduk semula. Buku nota masih terbuka. 
 
 Aku baca semula ayat yang aku tulis.
 
+Aku tak mahu nota itu menjadi satu perjanjian yang aku sendiri belum setuju. Ia cuma rekod tentang apa yang sudah dijelaskan dalam perbualan tadi. Kalau ada perkara yang berubah atau tidak sama seperti yang dia maksudkan, aku masih perlu bertanya. Aku tak akan anggap satu jawapan menyelesaikan semua perkara.
+
 **No spending approval. No link to business.**
 
 Entah kenapa, aku teringat cara dia berhenti apabila aku kata “stop”. Dia tak cuba meyakinkan aku dengan angka lain. Dia dengar.
