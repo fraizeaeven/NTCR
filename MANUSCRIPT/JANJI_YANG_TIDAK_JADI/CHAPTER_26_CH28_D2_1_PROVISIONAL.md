@@ -756,67 +756,53 @@ Itulah sebabnya aku pergi.
 
 ---
 
-Kakak aku duduk di hujung katil ketika aku memasukkan pakaian ke dalam beg.
+Selepas mesej itu dihantar, aku duduk lama di hujung katil. Kakak masuk membawa segelas air. Dia melihat telefon di tangan aku, kemudian duduk tanpa bertanya dahulu.
 
-“Kau bergaduh dengan dia?”
-
-Aku berhenti melipat baju.
-
-“Tak.”
-
-“Jadi kenapa balik macam orang lari?”
-
-Aku tersenyum hambar. “Saya cuma perlukan masa.”
-
-Kakak memandang aku lama. “Kalau kau perlukan masa, cakap. Jangan buat orang tertanya-tanya sama ada kau selamat.”
-
-Aku mengangguk. Aku tahu dia betul. Aku sudah memberitahu Irfan bahawa aku selamat, tetapi aku masih belum menjelaskan perkara yang paling penting.
-
-“Dia ada buat apa-apa?” kakak bertanya.
-
-“Tak. Itu masalahnya.”
-
-Kakak mengerutkan dahi.
-
-“Saya yang dah jatuh cinta.”
-
-Dia tidak terus memberi nasihat. Dia hanya duduk di sebelah aku.
-
-“Dan kau takut?”
+“Dah cakap dengan dia?”
 
 Aku mengangguk.
 
-“Takut kalau saya beritahu, kontrak itu tamat. Takut kalau saya tak beritahu, saya tipu dia. Takut kalau dia rasa sama, saya tak tahu apa yang patut dibuat.”
+“Cakap apa?”
 
-Kakak menarik nafas perlahan.
+“Saya dah jatuh cinta. Kontrak tamat. Saya akan bawa haluan sendiri.”
 
-“Kalau kau dah janji, kau kena jujur. Tapi jangan buat keputusan hanya sebab takut dia akan jawab sesuatu yang kau tak suka.”
+Kakak memandang aku. “Itu yang kau nak?”
 
-Aku memandang beg yang belum penuh.
+Aku diam agak lama.
 
-“Saya tak tahu macam mana nak tinggal dalam arrangement itu kalau saya dah sayang.”
+“Saya tak tahu apa yang saya nak selepas ini. Tapi saya tahu saya tak boleh teruskan arrangement itu sambil berpura-pura tak ada perasaan.”
 
-“Kalau begitu, kau memang kena berhenti. Tapi berhenti dengan cara yang kau boleh pertanggungjawabkan.”
+“Jadi kau dah buat keputusan yang kau mampu buat sekarang.”
 
-Aku diam.
+Aku mengangguk.
 
-Kakak tidak menyuruh aku kembali. Dia juga tidak menyuruh aku pergi. Dia membiarkan keputusan itu kekal milik aku.
+“Dia marah?”
+
+“Tak. Dia kata dia tak akan paksa saya kembali.”
+
+Kakak menghela nafas. “Kau sedih sebab dia tak pujuk?”
+
+Aku hampir menjawab tidak. Tetapi jawapan itu tidak benar.
+
+“Sebahagian daripada saya berharap dia pujuk. Sebahagian lagi takut kalau dia pujuk, saya akan tinggal.”
+
+Kakak tidak terus memberi nasihat. Dia hanya menolak gelas air sedikit dekat dengan aku.
+
+“Kalau dia pujuk pun, kau tetap kena pilih sendiri. Jangan jadikan dia bertanggungjawab atas keputusan yang kau dah buat.”
+
+Aku mengambil gelas itu.
+
+“Saya tahu.”
+
+“Dan jangan hukum diri sendiri sebab kau sayang seseorang.”
+
+Aku menunduk. Air mata yang tadi sudah reda datang semula, tetapi kali ini aku tidak cuba menahannya.
+
+Malam itu aku tidur dengan telefon di atas meja, bukan di bawah bantal. Aku tidak mahu menunggu mesej. Aku juga tidak mahu memeriksa sama ada Irfan masih online. Aku sudah menyampaikan perkara yang perlu disampaikan. Selebihnya bukan sesuatu yang boleh aku kawal.
 
 ***
 
-Malam itu, aku membuka mesej Irfan. Aku menaip pengakuan itu dan menghantarnya. Selepas itu, aku meletakkan telefon jauh daripada tangan.
-
-Aku tidak mahu memeriksa setiap minit sama ada dia sudah membaca. Aku tidak mahu mengukur kasih sayang melalui kelajuan balasan.
-
-Apabila mesejnya masuk, aku membacanya sekali. Dia tidak marah. Dia tidak memujuk. Dia hanya menerima bahawa kontrak sudah tamat dan berharap suatu hari nanti kami boleh bercakap tanpa bersembunyi.
-
-Aku menangis bukan kerana dia menolak aku. Dia tidak menolak.
-
-Aku menangis kerana dia menghormati keputusan yang aku sendiri minta kami hormati.
-
-***
-
-Pagi berikutnya, aku kembali ke cat hotel untuk menyelesaikan perkara yang tertangguh. Staff aku terkejut melihat aku datang awal.
+Keesokan pagi, aku kembali ke cat hotel untuk menyelesaikan perkara yang tertangguh. Staff aku terkejut melihat aku datang awal.
 
 “Kak okay?”
 
@@ -824,21 +810,36 @@ Aku mengangguk. “Okay. Banyak kerja.”
 
 Aku menyemak jadual dan memastikan semua pelanggan mendapat maklumat yang betul. Aku tidak mahu kesedihan peribadi membuat staff menanggung kekeliruan.
 
-Di hujung hari, aku pulang dengan rasa letih yang berbeza. Aku sudah membuat keputusan, tetapi belum tahu apa yang akan datang selepas ini. Aku akan terus mengurus business. Aku akan menilai peluang kerja yang pernah aku pertimbangkan. Aku akan membina hidup tanpa menjadikan Irfan pusat kepada semua rancangan.
+Di belakang kaunter, aku ternampak payung Irfan yang masih berada di dalam kereta semalam. Aku membawanya masuk dan meletakkannya di tepi laci.
 
-Aku tidak tahu sama ada aku akan berjaya.
+Aku tidak tahu bila aku akan pulangkan. Aku juga tidak tahu sama ada akan ada peluang yang sesuai untuk berjumpa dengannya lagi.
 
-Tetapi kali ini, aku tidak akan berpura-pura bahawa aku pergi kerana tidak mencintainya.
+Seorang staff datang membawa senarai stok.
 
-Sebelum tidur, aku membuka kalendar dan melihat minggu yang akan datang. Ada janji temu pelanggan, satu perbincangan dengan supplier dan beberapa urusan yang perlu aku selesaikan sendiri. Aku menandakan semuanya seperti biasa. Aku tidak mahu meninggalkan kerja tanpa persediaan, walaupun aku sedang memikirkan untuk pergi.
+“Kak, yang ni perlu order minggu depan.”
 
-Aku juga memeriksa mesej kakak. Dia bertanya sama ada aku mahu sarapan bersama esok. Aku menjawab ya. Aku tidak mahu menjadikan keputusan ini sebagai alasan untuk memutuskan hubungan dengan orang yang masih ada di sekeliling aku.
+Aku mengambil senarai itu. “Okay. Masukkan dalam rekod. Saya semak petang nanti.”
 
-Telefon aku menyala sekali lagi. Tiada mesej baharu daripada Irfan. Aku tidak tahu sama ada dia sedang bekerja atau sengaja memberi ruang. Aku tidak akan meneka.
+Kerja tetap berjalan. Kucing tetap perlu makan. Pelanggan tetap perlukan update. Staff tetap perlukan keputusan. Aku tidak boleh membiarkan semua itu tergantung hanya kerana aku sedang belajar menerima satu kehilangan.
 
-Aku meletakkan telefon di atas meja, kemudian menutup lampu. Esok aku masih perlu bangun, bekerja dan menjawab soalan orang. Aku tidak mahu menghilang daripada seluruh hidup aku. Aku cuma perlu berhenti daripada arrangement yang tidak lagi boleh aku jalani dengan jujur.
+Pada hujung hari, aku pulang ke rumah kakak. Aku membuka komputer riba dan menyemak peluang latihan yang pernah aku simpan. Ada satu program yang boleh membantu aku mengembangkan kemahiran business dan membuka ruang kerja baharu. Aku belum tahu sama ada aku akan diterima. Tetapi kali ini aku mahu menilainya kerana ia sesuai dengan arah yang aku mahu, bukan kerana aku perlu melarikan diri daripada seseorang.
 
-Aku akan pergi. Tetapi aku tidak akan berpura-pura bahawa keputusan itu mudah.
+Aku membuka kalendar dan menandakan tarikh permohonan.
+
+Telefon aku menyala. Tiada mesej baharu daripada Irfan.
+
+Aku tidak meneka apa maksud diam itu.
+
+Aku meletakkan telefon di atas meja, kemudian menutup komputer.
+
+Aku masih mencintai Irfan. Aku juga masih mahu hidup yang aku bina sendiri. Kedua-dua perkara itu benar pada masa yang sama.
+
+Aku tidak tahu sama ada keputusan ini paling berani yang pernah aku buat atau paling pengecut. Mungkin kedua-duanya. Tetapi aku tidak akan berpura-pura bahawa aku pergi kerana tidak mencintainya.
+
+Aku tahu apa yang aku rasa.
+
+Itulah sebabnya aku pergi.
+
 
 ## D2.1 development and continuity audit
 
