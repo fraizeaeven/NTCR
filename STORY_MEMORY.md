@@ -164,3 +164,17 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - Project target remains generally 1,400–1,700 words per chapter. All current drafts are below target; Ch6 is closest.
 - Next pass should expand organically through meaningful scene development, interaction, character action and emotional consequence. Do not pad, invent plot events, alter approved beats or regress PCSE states merely to hit a word count.
 - Keep all D2.0 prose provisional until author approval. Existing approved source chapters remain authoritative.
+
+
+## D2.0 organic expansion — Chapters 1–12 (1 December 2026)
+
+- Completed a second, organic scene-expansion pass for all 12 D2.0 chapter rewrites. The expanded manuscripts are stored separately from the first-pass files:
+  - `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_0_EXPANDED.md`
+  - `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_04_CH06_D2_0_EXPANDED.md`
+  - `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D2_0_EXPANDED.md`
+  - `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_10_CH12_D2_0_EXPANDED.md`
+- Created corresponding expanded PCSE sheets for all four batches. They confirm that no character state, knowledge provenance, relationship level or contact-ladder status changed during expansion.
+- Approximate chapter word counts: Ch1 1,495; Ch2 1,430; Ch3 1,406; Ch4 1,404; Ch5 1,408; Ch6 1,471; Ch7 1,440; Ch8 1,411; Ch9 1,451; Ch10 1,408; Ch11 1,402; Ch12 1,413.
+- Expansion was limited to existing scenes, business operations, domestic routine, dialogue space, character reflection and emotional consequences. No new major plot event, marriage status, allowance acceptance, investment, child contact, family disclosure or relationship progression was introduced.
+- Existing approved source chapters remain canon. Expanded D2.0 manuscripts remain provisional / NOT CANON pending author review and explicit approval.
+- Tracker: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/D2_0_REWRITE_TRACKER_CH01_CH12.md`.
