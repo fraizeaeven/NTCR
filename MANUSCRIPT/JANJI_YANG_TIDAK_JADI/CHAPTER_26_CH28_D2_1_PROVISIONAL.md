@@ -32,6 +32,12 @@ Alya.
 
 Aku tidak boleh meletakkan kedua-duanya dalam satu kategori tanggungjawab. Maya ialah anak yang berada di bawah jagaan aku. Alya ialah orang dewasa yang berhak memilih kehidupannya sendiri.
 
+Namun, aku mula sedar ada perkara tentang Alya yang aku fikirkan walaupun tiada keputusan praktikal perlu dibuat. Aku mahu berkongsi berita kecil dengannya. Aku mahu tahu bagaimana percubaan template di cat hotel berjalan, bukan kerana aku perlu menilai hasilnya, tetapi kerana aku tahu dia akan bercerita dengan cara yang jujur. Aku mahu mendengar dia membetulkan aku apabila aku terlalu cepat membuat kesimpulan.
+
+Aku tidak boleh menjadikan keinginan itu satu jangkaan terhadapnya. Dia tidak pernah berjanji untuk mengikut ke mana-mana. Dia juga tidak perlu menyusun masa depannya berdasarkan peluang kerja aku.
+
+Aku masih menganggap perasaan itu sebagai sesuatu yang boleh aku urus selagi aku tidak menuntut apa-apa daripadanya. Tetapi semakin lama aku memikirkannya, semakin sukar untuk berpura-pura bahawa Alya hanya sebahagian daripada arrangement yang sedang kami bincangkan.
+
 Aku membuka kalendar. Ada pertemuan dengan Alya pada malam itu. Kami sudah bersetuju untuk berbincang apabila ada perkembangan yang benar-benar memberi kesan kepada arrangement.
 
 Aku menghantar mesej.
