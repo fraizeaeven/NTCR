@@ -39,6 +39,17 @@
 | Scene / emotional function | Supported truth to convey | Chosen form | Why this form suits POV / character | What must remain unstated |
 |---|---|---|---|---|
 
+## 7. Information Asymmetry Register (only where useful)
+| ID / status | Hidden question / confirmed truth | Alya knowledge | Irfan knowledge | Other-character knowledge | Reader knowledge / cue | Source / provenance | POV access | Why defer | Seed / reveal window | Payoff / evidence threshold | Continuity risks |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| IA-CH01-01 |  |  |  |  |  |  |  |  |  |  |  |
+
+- Reader-only information does not update PCSE.
+- Character knowledge changes only after a traceable information event.
+- Mark KNOWS / SUSPECTS / HEARD / DOES NOT KNOW / UNKNOWN distinctly.
+- Check for premature knowledge leakage, false narration and unauthorised POV access.
+
+
 ## 7. Unresolved / blocked lines
 | Anchor / scene | Missing or conflicting information | Risk | Required action | Owner |
 |---|---|---|---|---|
