@@ -160,3 +160,13 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | CHAR-003 | The monthly caregiver is introduced on-page as Nurul Izzati binti Rahman, called Izzati | APPROVED CANON — ON-PAGE IDENTITY ONLY | D1.0 / MAN-001. Her full biography, exact employment terms, age and future actions remain OPEN unless separately approved |
 
 **Approval boundary:** D1.0 is now the authoritative opening manuscript. Do not silently rewrite its approved events. Later revisions must use M12 change control and preserve the approval history. The story premise as a whole remains under M2 and is not thereby blanket-approved.
+
+
+## 11. Approved manuscript canon — Chapter 7
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| MAN-002 | Chapter 7, **“Batas Bukan Penolakan”**, in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md` is approved exactly as written | APPROVED CANON | Author approval on 1 December 2026. Scope is Chapter 7 only; Chapters 8–9 in the same file remain provisional and are not canon |
+| REL-002 | At the end of Chapter 7, Alya has not accepted the marriage arrangement; she keeps the business evaluation and marriage proposal separate and continues to seek clear boundaries | APPROVED CANON — CURRENT STORY STATE | Chapter 7 / MAN-002. No acceptance, allowance agreement or business investment is implied |
+
+**Approval boundary:** This approval does not promote Chapters 8–9, approve any future beat, or close any unresolved legal, religious, financial or relationship detail. Chapter 7 must not be silently rewritten; later changes require M12 change control.
