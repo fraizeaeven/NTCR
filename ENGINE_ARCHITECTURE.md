@@ -36,14 +36,14 @@ Never collapse these layers. A proposed beat sheet is not canon; a character tra
 | M10 | QC, defect classification, regression and reader-experience review | Silent upstream repair |
 | M11 | Publishing, release and evidence-led improvement | Creative control over canon |
 | M12 | Change request, impact, approval, implementation and revalidation | Unapproved change |
-| M13 (proposed) | Sentence-level source traceability and confidence audit | Replacing author judgement or making fiction mathematically certain |
+| M13 | Sentence-level source traceability and confidence audit | Replacing author judgement or making fiction mathematically certain |
 
 ## 3. Cross-cutting layers
 
 - **PCSE-01:** chapter-specific character state, knowledge provenance, contact, relationship and carry-forward rules.
 - **CINM-01:** Minimum Sufficient Motivation; allows instinct and ambiguity when action is legible and consequential.
 - **Author Voice D2.0:** project-specific prose and dialogue execution where approved.
-- **Evidence Traceability (M13 proposal):** maps each sentence to canon, psychology, plan, research, inference or declared creative function.
+- **Evidence Traceability (M13):** maps each sentence to canon, psychology, plan, research, inference or declared creative function.
 
 Cross-cutting layers are invoked by the milestone that needs them. They do not form a second milestone sequence.
 
