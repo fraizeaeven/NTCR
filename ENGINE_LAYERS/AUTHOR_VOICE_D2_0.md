@@ -20,6 +20,10 @@ The voice is intimate without being over-poetic; emotionally engaging without be
 
 The reader should feel close to the viewpoint character, understand what is happening, notice what is left unsaid, and want to continue because the scene has changed something.
 
+**Default application from the author's reaffirmation on 1 December 2026:** This studied Wattpad / Malay-market composite is the default voice for all future and revised prose in this novel, including the Prologue, chapters and Epilogue. Apply the techniques as one coherent original house voice: Cik Tet's warmth and accessible flow; Anjell's relationship momentum and dialogue-led scene movement; Melur Jelita's grounded context and controlled detail; and Wattpad serial craft's hooks, chemistry, anticipation and reader pull. Do not imitate any author's distinctive voice.
+
+For each scene, prioritise a clear immediate situation, a character-specific reaction, natural interaction or friction, a meaningful emotional / relational shift, and a forward pull. This is a flexible craft guide, not a fixed beat quota. Keep the prose readable and emotionally close; avoid padding, repetitive inner commentary, forced cliffhangers and over-polished dialogue.
+
 ## 2. Inspiration policy — technique, never imitation
 
 The author approved a composite direction informed by the following Malay-market / Wattpad romance case-study references:
