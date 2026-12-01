@@ -61,6 +61,23 @@ Aku tutup buku nota.
 
 “Memang tengah kira.”
 
+Aku semak jadual boarding sekali lagi. Ada beberapa tempahan yang bertindih dari segi waktu check-in, tetapi bukan dari segi ruang. Aku minta staff susun waktu ketibaan supaya urusan penerimaan tidak berlaku serentak.
+
+“Kalau dua customer sampai sekali?” staff tanya.
+
+“Kita minta seorang tunggu sekejap. Jangan tergesa-gesa sampai tersalah semak maklumat.”
+
+“Kalau dia tak boleh tunggu?”
+
+“Kita jelaskan awal-awal. Kalau memang tak boleh, kita cari waktu lain. Jangan janji sesuatu yang kita tak mampu buat.”
+
+Staff itu mengangguk dan kembali kepada jadual.
+
+Aku tahu mungkin ada pelanggan yang tak suka menunggu. Tetapi aku lebih rela menerangkan had operasi daripada berpura-pura semua perkara boleh diselesaikan. Aku tak mahu business ini nampak sempurna pada kertas, tetapi kelam-kabut bila orang datang.
+
+Aku kembali ke meja dan nampak buku nota masih terbuka pada tiga angka tadi. Aku tutup buku itu. Aku tak mahu setiap perkara dalam hidup aku berpusing pada angka yang sama.
+
+
 Dia senyum kecil, mungkin ingat aku bergurau.
 
 Aku pun senyum. “Pergi check booking tu dulu.”
@@ -271,6 +288,25 @@ Kuat.
 “Dah.”
 
 Maya ambil begnya dan periksa butang itu.
+
+Maya mengangkat beg itu semula dan menyentuh butang yang baru aku jahit. Dia tarik perlahan, kemudian lepaskan.
+
+“Kalau tercabut lagi?”
+
+“Beritahu Uncle.”
+
+“Kalau Uncle kerja?”
+
+“Letak beg dekat sini. Nanti Uncle tengok.”
+
+Dia mengangguk, seolah-olah jawapan itu sudah cukup untuk menyelesaikan masalahnya. Kemudian dia bawa beg ke bilik.
+
+Aku pandang pintu yang tertutup selepas dia masuk. Aku boleh membayar orang untuk membantu urusan rumah. Aku boleh pastikan makanan tersedia dan jadual sekolah tidak terlepas. Tetapi ada perkara kecil yang tetap perlu aku sendiri hadir untuknya.
+
+Bukan kerana orang lain tidak boleh menjahit butang. Izzati pun boleh. Cuma Maya datang kepada aku malam itu, dan aku mahu dia tahu dia boleh meminta bantuan tanpa perlu menjelaskan kenapa.
+
+Aku kembali kepada laptop. Senarai penilaian business masih terbuka. Aku semak sekali lagi supaya permintaan dokumen nanti tidak terlalu luas. Aku tak mahu Alya rasa dia perlu menyerahkan seluruh urusan business hanya kerana aku datang untuk menilai.
+
 
 “Senget.”
 
@@ -490,6 +526,23 @@ Aku pandang dia.
 Dia angkat muka. Aku tak tahu sama ada dia sedang menilai jawapan aku atau sekadar mencatat.
 
 “Faham.”
+
+
+
+Aku juga tunjukkan kepada Irfan bagaimana staff menyemak maklumat yang ditinggalkan pemilik. Ada perkara yang nampak kecil, seperti arahan makanan atau waktu update, tetapi kalau tersalah catat, staff yang bertugas mungkin menerima maklumat yang berbeza.
+
+“Awak semak semua rekod sendiri?” dia tanya.
+
+“Tak semua. Saya semak proses dan perkara yang perlukan perhatian. Kalau saya kena baca setiap baris setiap masa, staff tak akan belajar uruskan kerja sendiri.”
+
+“Jadi awak cuba pastikan sistem boleh berjalan tanpa awak periksa setiap perkara?”
+
+“Ya. Tapi bukan bermaksud saya tak bertanggungjawab. Saya tetap kena tahu apa yang berlaku.”
+
+Dia mengangguk dan menulis sesuatu.
+
+Aku sedar ada bahagian dalam operasi yang masih bergantung pada ingatan aku. Itu memang perlu diperbaiki. Tapi aku tak mahu menganggap semua yang belum sempurna sebagai kegagalan. Ada sistem yang sedang dibina, dan ada perkara yang hanya boleh diperbaiki selepas aku nampak masalah sebenar.
+
 
 Kami bergerak ke bahagian boarding. Aku terangkan susunan ruang, rutin pemeriksaan dan bagaimana staff mengenal pasti keperluan setiap kucing berdasarkan maklumat yang diberikan pemilik.
 
