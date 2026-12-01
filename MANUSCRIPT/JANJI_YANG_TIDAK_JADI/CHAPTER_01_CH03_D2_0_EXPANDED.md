@@ -492,6 +492,27 @@ Aku masih mahu tahu sebab sebenar dia memilih aku. Aku juga mahu tahu apa yang a
 
 “Saya tak akan.”
 
+
+
+Staff aku muncul semula di pintu ruang admin.
+
+“Kak Alya, yang tadi dah okay. Dia dah keluar sendiri.”
+
+Aku angguk. “Good. Biar dia settle dulu sebelum kita sambung.”
+
+Aku minta diri sekejap untuk periksa keadaan kucing itu. Bila aku kembali, Irfan masih duduk di tempat yang sama. Dia tak bertanya kenapa aku tinggalkan perbualan atau cuba mengambil peluang untuk menyambung tawaran tadi.
+
+“Sorry,” aku kata.
+
+“Tak apa.”
+
+Aku tarik kerusi semula. “Saya kena uruskan benda macam ni. Walaupun tengah bincang perkara penting.”
+
+“Saya faham. Ini tempat kerja awak.”
+
+Jawapan itu ringkas. Aku tak tahu sama ada dia benar-benar faham atau sekadar mahu bersikap sopan. Tapi sekurang-kurangnya dia tak buat aku rasa bersalah kerana perlu kembali kepada kerja sendiri.
+
+
 Dia bangun dan mengambil semula dokumen.
 
 “Saya akan tunggu jawapan awak.”
@@ -816,6 +837,13 @@ Maya menutup buku latihan dan mengumpulkan pensel warnanya. Satu pensel hijau be
 Dia masukkan pensel itu ke dalam bekas, kemudian bawa buku ke bilik.
 
 Selepas Maya masuk, aku duduk semula di meja kerja.
+
+
+
+Aku kembali melihat buku latihan Maya. Ada satu pemadam kecil di tepi halaman. Aku letakkan semula ke dalam bekas pensel supaya dia tak perlu mencarinya esok pagi.
+
+Benda seperti itu nampak remeh. Tetapi rutin kecil membantu aku memastikan hari berikutnya tidak bermula dengan kekalutan yang boleh dielakkan.
+
 
 Aku buka telefon dan cari nombor yang baru disimpan selepas pertemuan petang tadi. Belum ada nama. Hanya nombor telefon dan nota ringkas: *Alya — cat hotel owner.*
 
