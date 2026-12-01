@@ -464,6 +464,8 @@ Adakah Alya melihat tawaran aku sebagai ruang, atau sebagai satu lagi tanggungja
 
 Dan kalau dia memilih untuk tidak masuk ke dalam hidup kami, adakah aku benar-benar bersedia menerima keputusan itu tanpa cuba mencari jalan lain?
 
+Aku tak mahu jawapan itu datang daripada rasa takut kehilangan sesuatu yang belum pernah menjadi milik aku.
+
 ---
 
 # CHAPTER 9 — Bukan Semua Perlu Dibaiki
