@@ -220,3 +220,16 @@ Copy this block for each new decision:
 - **Consent boundary:** Reading / knowing the proposal terms is not acceptance. Alya's Chapter 10 decision remains conditional permission to continue to the next discussion stage only. She has not accepted a final two-year arrangement, marriage, caregiving role, legal parenthood, custody or guardianship.
 - **Term boundary:** Two years is the proposed duration. Start date, precise endpoint, legal / religious mechanism, enforceability, exit process, financial details and practical division of care remain unresolved unless separately approved.
 - **Affected files:** CANON_REGISTER.md; STORY_MEMORY.md; OPEN_QUESTIONS.md; Chapter 10–12 PCSE; M13 review report; Changelog.
+
+
+### DEC-036 — Approve compact Prologue D2.0 as canon
+
+- **Date:** 2026-12-01
+- **Author's exact instruction:** “approved for canon, all okay so far the step you using to create the prologue, can proceed from ch1 to ch12”
+- **Decision:** Approve the compact Prologue D2.0, **“Tiga Ribu Sebulan”**, exactly as written in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_D2_0.md`.
+- **Approved scope:** Prologue only, including its 467-word prose, Alya's first-person narration, the written marriage proposal reveal, the RM3,000/month personal allowance presentation, her questions about its meaning, Irfan's existing reassurance message, and Alya's decision to read the proposal carefully.
+- **Current state:** RM3,000/month remains a proposed personal allowance, not accepted or finalised. Business investment remains separate. Alya has not accepted marriage, the two-year partnership, or the caregiving expectation.
+- **Length exception:** The author's below-800-word instruction applies only to this Prologue. Chapters 1–12 retain the 1,400–2,000-word inclusive requirement.
+- **Canon boundary:** This does not approve any other chapter, new proposal clause, financial mechanism, legal/religious arrangement, relationship progression or character knowledge beyond the approved Prologue.
+- **Next authorised work:** Proceed with the existing Chapters 1–12 rewrite scope using the same staged method: source/beat preservation, canon and PCSE checks, prose revision in the Natural Intimate Romance / Wattpad composite house voice, length check, M10 and M13 QC, and separate author approval for each replacement chapter.
+- **Affected files:** Prologue manuscript status; Canon Register; Story Memory; Prologue QC; Changelog; Chapters 1–12 rewrite tracker.
