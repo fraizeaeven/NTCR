@@ -224,6 +224,17 @@ Score each dimension from 0–5, then convert to the weighted score.
 
 **Hard-fail gates:** any material canon breach, POV breach, progressive-character-state regression, implausible child behaviour, coercive romantic framing, or confusing physical continuity blocks approval regardless of numerical score.
 
+## 17. Chapter and Prologue length standard — author direction 1 December 2026
+
+- Every chapter must contain **1,400–2,000 words inclusive**. The Prologue follows the same range. Apply the same standard to the Epilogue unless the author explicitly directs otherwise.
+- **1,400 words is a hard minimum**, not an approximate target. A chapter below 1,400 words is incomplete and must not be marked production-ready or submitted as a completed chapter.
+- **2,000 words is the hard maximum** under the current specification. A chapter above 2,000 words must be revised for focus or receive an explicit author-approved exception.
+- Count manuscript prose only. Exclude chapter title, metadata, planning notes, author notes and QC tables. Use one consistent word-count method for every chapter in a batch.
+- Recommended planning target may sit within the range (for example, 1,500–1,700 words), but it never replaces the 1,400 minimum or permits exceeding 2,000.
+- Meet the range through meaningful scene development, character action, dialogue, emotional consequence, causal movement and necessary context. Never pad with repeated thoughts, redundant dialogue, unnecessary description or invented plot facts.
+- If a chapter's established beats cannot support 1,400 words without padding or canon invention, flag the planning problem and ask the author before drafting or splitting the chapter.
+- M10 QC must record the actual prose word count and mark length compliance PASS / FAIL.
+
 ## 16. Rewrite protocol for existing chapters
 
 When applying D2.0 to an existing chapter:
