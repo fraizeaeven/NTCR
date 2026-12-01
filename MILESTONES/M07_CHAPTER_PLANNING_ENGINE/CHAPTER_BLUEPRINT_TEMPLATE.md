@@ -8,6 +8,9 @@ STATUS: DRAFT PLAN / PROPOSED / APPROVED (select one)
 - Sequence:
 - Timeline position:
 - Planned POV:
+- Required word range: 1,400–2,000 words inclusive (hard minimum 1,400; hard maximum 2,000):
+- Planned word range / target within required range:
+- Prose word-count method: manuscript prose only; exclude title, metadata, planning notes and QC tables:
 - Planned word range:
 - Estimated scene count:
 
