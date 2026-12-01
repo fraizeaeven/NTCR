@@ -128,3 +128,24 @@ Map every meaningful sentence. Repeated low-risk description may share one sourc
 - **HOLD FOR RESEARCH:** one or more factual claims need external verification.
 - **HOLD FOR AUTHOR DECISION:** a new canon / motivation / relationship / event choice is required.
 - **FAIL — SOURCE CONFLICT:** source records contradict one another or draft contradicts authority.
+
+
+## 10. Information asymmetry and narrative access
+
+When a chapter deliberately distributes information unevenly, add an Information Asymmetry Register entry using the companion standard. Distinguish:
+- what each character factually knows and the source event that supplied it;
+- what the character merely suspects, misreads or intends;
+- what the reader has been shown or allowed to infer;
+- what remains withheld and why;
+- the planned reveal and the earlier material it should recontextualise.
+
+A reader reveal does not change PCSE. A character reveal changes PCSE only after an on-page or otherwise approved information event. Do not write suspicion as knowledge or intention as a guaranteed outcome. If the hidden truth itself is not established, keep it OPEN; do not disguise an unresolved canon gap as a secret. Follow approved POV architecture. First-person narration may use selective focus and meaningful omission, but must not falsely deny a fact the narrator knows simply to mislead the reader.
+
+### Four configurations
+
+1. **Alya knows; reader does not:** controlled omission, double-meaning monologue or meaningful reaction, with a fair cue.
+2. **Reader knows; Alya and Irfan do not:** authorised other-character POV / scene; preserve the leads' PCSE until a credible information event.
+3. **Irfan knows; Alya and reader do not:** track provenance and withholding rationale; no false denial in Irfan's first-person narration.
+4. **No one has the whole picture:** keep confirmed facts, suspicion, hearsay and inference separate; the reveal must account for earlier clues without rewriting canon.
+
+See `INFORMATION_ASYMMETRY_CONTROLLED_DISCLOSURE.md` for register fields, reveal design, fairness and drafting checklist.
