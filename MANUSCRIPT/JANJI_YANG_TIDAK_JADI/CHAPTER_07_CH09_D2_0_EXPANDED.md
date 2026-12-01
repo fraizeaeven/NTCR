@@ -438,7 +438,7 @@ Perkara kecil.
 
 Tetapi kalau aku tak buat, esok Maya mungkin tersentuh jarum itu ketika mencari pensel.
 
-Aku tutup laci.
+Aku tutup laci. Aku pastikan ruang kerja kemas sebelum meninggalkannya. Esok, aku mahu semua urusan berjalan seperti biasa, tanpa menjadikan perkara yang belum pasti sebagai beban kepada Maya.
 
 ***
 
