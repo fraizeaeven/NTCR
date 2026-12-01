@@ -167,3 +167,14 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 - Added PCSE-01 state record for Chapters 7–9 and updated the D2.0 rewrite tracker.
 - Rewrites remain provisional / NOT CANON pending author review; approved source chapters remain authoritative.
 - Changes limited to engine-foundation; main untouched.
+
+
+## [0.34.0] — Complete D2.0 rewrite scope for Chapters 1–12
+- Created `CHAPTER_10_CH12_D2_0.md` applying Author Voice D2.0 to Chapters 10–12.
+- Preserved Chapter 10's conditional decision to proceed to the next stage only; no formal marriage or final acceptance.
+- Preserved approved Chapter 11 D0.2's continuity: Maya overhears the phone call, asks who Alya is, learns only that Alya is someone Irfan is getting to know, and remains K1; Irfan does not tell Alya or use Maya as a bridge.
+- Preserved Chapter 12's limited self-directed business trial without claiming results.
+- Added PCSE-01 state sheet for Chapters 10–12.
+- Updated the D2.0 rewrite tracker and Story Memory. Chapters 1–12 are now DRAFT COMPLETE in four batches; all rewrite prose remains provisional / NOT CANON pending author review.
+- Existing approved manuscript text remains authoritative until the author approves each replacement chapter.
+- Changes limited to engine-foundation; main untouched.
