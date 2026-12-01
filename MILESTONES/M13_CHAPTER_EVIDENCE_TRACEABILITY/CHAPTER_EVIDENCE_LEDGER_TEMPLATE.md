@@ -23,30 +23,41 @@
 - Permitted low-stakes creative space:
 
 ## 3. Sentence ledger
-| Anchor | Text cue | Class | Source IDs | Why supported | Confidence | Risk | Action |
-|---|---|---|---|---|---|---|---|
-| CH01-P01-S01 |  |  |  |  |  |  |  |
+| Anchor | Text cue | Class | Source IDs | Why supported | Confidence | Risk | Treatment | Future payoff ID |
+|---|---|---|---|---|---|---|---|---|
+| CH01-P01-S01 |  |  |  |  |  |  |  |  |
 
-## 4. Instinct trace
-| Character / action | Trait / belief / coping source | Trigger | Perception | Pressure / need | Impulse | Chosen action | Consequence | Fit |
+## 4. Instinct / human-behaviour trace
+| Character / action | Specific trait, belief, coping or contradiction + source | Trigger | Perception / possible misread | Pressure / competing needs | Impulse | Chosen action | Consequence | Fit / confidence |
 |---|---|---|---|---|---|---|---|---|
 
-## 5. Unresolved / blocked lines
+## 5. Future Payoff Register
+| ID / status | Open question | Known vs unknown | Character / psychology basis | Why defer | Seed opportunity | Development / chapter window | Evidence threshold | Payoff options | Continuity risks | Review checkpoint |
+|---|---|---|---|---|---|---|---|---|---|---|
+
+## 6. Writing variety plan (only where useful)
+| Scene / emotional function | Supported truth to convey | Chosen form | Why this form suits POV / character | What must remain unstated |
+|---|---|---|---|---|
+
+## 7. Unresolved / blocked lines
 | Anchor / scene | Missing or conflicting information | Risk | Required action | Owner |
 |---|---|---|---|---|
 
-## 6. Audit summary
+## 8. Audit summary
 - Meaningful sentences:
 - C95:
 - C90:
 - C70:
 - C0:
 - CREATIVE:
+- Intentional open threads:
+- Future payoff entries created / advanced / resolved / retired:
 - Lines held / removed / neutralised:
 - Knowledge / contact gate:
 - Psychology / instinct gate:
 - Research gate:
 - Canon / continuity gate:
+- Style / expression variety check:
 - Draft verdict:
 - Reviewer:
 - Author decision:
