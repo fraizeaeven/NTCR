@@ -213,3 +213,15 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - D2.1 manuscripts remain provisional / NOT CANON pending explicit author approval. Previously approved source chapters remain authoritative until replacements are approved.
 - Continuity safeguards: DEC-035 terms visible to reader in Ch4; Alya's knowledge bounded; Ch6 has no invented exit process; Ch11 preserves Maya at K1 with no meeting and no bridge; Ch12's operational trial remains unproven.
 - Full sentence-level M13 Evidence Ledgers and final weighted voice scoring remain pending.
+
+
+## DEC-037 — Author authorisation: Chapters 13–30 D2.1 drafting (1 December 2026)
+
+- The author has authorised proceeding with Chapters 13–30 while reviewing the D2.1 Chapters 1–12 batches.
+- Apply the same staged workflow used for Chapters 1–12: source and beat preservation, D2.0 house voice, scene refinement / organic expansion, chapter-specific PCSE, 1,400–2,000 prose-word validation, and M10/M13 QC.
+- Chapters 13–15 use the existing CHAPTER_12_CH15_D0_2.md prose as the provisional scene baseline. Preserve the planned first Maya–Alya meeting in Chapter 14 only; Chapter 13 remains the consent / preparation stage and Chapter 15 remains the family-dinner visibility stage.
+- Chapters 16–30 use JANJI_YANG_TIDAK_JADI_MASTER_CHAPTER_BEAT_SHEET_V1.md (file content identifies itself as Master Chapter Beat Sheet V2) only as a NON-CANON planning scaffold. It is not author-approved canon and must not silently close any OPEN question.
+- All new Chapters 13–30 D2.1 prose is PROVISIONAL / NOT CANON until explicit author approval. No replacement chapter is promoted automatically.
+- Keep unresolved dependencies open: exact Chapter 19 turning event; exact private promise / exit condition; marriage / dissolution legal and religious mechanism; exact migration destination, timing and immigration / work rationale; any unapproved family-history, adat or child-care facts.
+- Draft around unresolved details where possible. Block only the scene or claim that materially depends on them; do not invent legal status, promises, dates, destinations or family secrets to complete a chapter.
+- Existing canon and prior chapter state remain authoritative. In particular, Maya and Alya's first meeting remains Chapter 14 as currently planned in the D0.2 working sequence; Chapter 14 establishes only a first direct interaction, not trust or attachment.
