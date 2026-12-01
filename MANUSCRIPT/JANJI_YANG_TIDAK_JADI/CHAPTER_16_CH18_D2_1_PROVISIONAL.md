@@ -246,7 +246,7 @@ Dia mengangguk. Tiada butiran lain yang dia tambah. Aku tidak meminta.
 
 Aku tahu masih ada bahagian cerita yang belum aku dengar. Tetapi untuk kali pertama, dia tidak menutup perbualan dengan jawapan bahawa semuanya rumit.
 
-Itu sudah cukup untuk hari itu. Aku tidak perlukan seluruh sejarahnya untuk menghormati bahagian hidup yang belum mampu dia ceritakan.
+Itu sudah cukup untuk hari itu. Aku tidak perlukan seluruh sejarahnya untuk menghormati bahagian hidup yang belum mampu dia ceritakan. Aku cuma perlukan kejujuran tentang perkara yang memberi kesan kepada kami.
 
 Sebelum dia bangun, aku bertanya satu perkara lagi.
 
@@ -520,6 +520,14 @@ Barulah aku menghubungi pelanggan dan mengesahkan masa baharu.
 Aku menulis perubahan itu pada jadual, kemudian memandang bulatan yang aku lukis tadi. Pukul tiga masih kosong untuk semakan Irfan, tetapi aku tidak perlu mengorbankan urusan lain untuk mengisinya.
 
 Mungkin itulah yang aku cuba jelaskan kepadanya. Setiap keputusan ada orang lain yang akan menanggung kesannya. Kalau aku mahu mereka diberi pilihan, aku perlu buat perkara yang sama kepada mereka.
+
+Aku mengambil gambar jadual itu untuk simpanan sendiri, kemudian memadam gambar lama yang menunjukkan masa semakan yang belum dipersetujui. Aku tidak mahu staff tersalah ikut versi yang salah.
+
+Sebelum menutup buku, aku tulis satu nota: **Jangan sahkan masa sebelum semua pihak setuju.**
+
+Aku baca ayat itu dan tersenyum sendiri. Nampak macam perkara asas, tetapi kadang-kadang perkara asas yang paling mudah kita langgar apabila terlalu yakin kita sedang membantu.
+
+Aku tutup buku nota. Esok masih ada kerja lain, pelanggan lain dan keputusan lain yang perlu dibuat. Aku tak boleh mengawal semuanya. Aku cuma boleh pastikan aku tidak mengambil hak orang lain untuk memilih.
 
 ***
 
