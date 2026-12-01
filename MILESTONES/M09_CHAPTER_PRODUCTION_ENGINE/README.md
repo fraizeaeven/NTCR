@@ -29,6 +29,10 @@ Use only when the author explicitly authorises a bounded chapter or scene scope 
 
 A missing complete-foundation input does not automatically block the whole chapter in RRD. Mark the dependent scene or claim as BLOCKED / RESEARCH REQUIRED / NEEDS AUTHOR DECISION. Draft independent material only when doing so will not prejudge that dependency. Use neutral placeholders where practical. Never invent missing facts to keep prose moving.
 
+## Mandatory progressive-state preflight and handoff
+
+Before drafting or revising any chapter, load the latest `PROGRESSIVE_CHARACTER_STATE` sheet. Verify every character's entry knowledge, contact history, location, commitments, boundaries and relationship state. The chapter packet must state planned state changes and prohibited assumptions. After drafting, update actual exit states from what is present in the draft—not from intended beats—and generate the next chapter's handoff. A draft that assumes an unrecorded meeting, disclosure, promise or emotional upgrade is QC HOLD until corrected. Apply `ENGINE_LAYERS/PROGRESSIVE_CHARACTER_STATE_ENGINE.md` and its template.
+
 ## Production lifecycle
 1. **Preflight** — verify chapter brief, available canon, character knowledge, prior chapter state, POV, word budget, and unresolved questions.
 2. **Mode selection** — choose complete-foundation production or RRD. RRD requires a bounded explicit author instruction.
