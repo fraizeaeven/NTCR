@@ -116,3 +116,14 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - First Maya–Alya meeting remains UNPLANNED.
 - Chapter 11 D0.2 supersedes the Chapter 11 D0.1 text in the combined Chapters 10–15 file. That embedded version is historical and must not be used as current story text.
 - Chapter 10 and Chapters 12–15 remain provisional / not canon. Chapter 12 must inherit Maya and Alya as not yet met.
+
+
+## Latest drafting update — Chapters 12–15 D0.2 (1 December 2026)
+
+- Rewrote Chapters 12–15 from scratch under PCSE-01 in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_12_CH15_D0_2.md`.
+- The approved Chapter 11 D0.2 exit state is preserved: Maya has only heard about Alya (K1); they have not met.
+- First meeting is explicitly planned for Chapter 14. Chapter 12 has no contact; Chapter 13 contains separate, non-coercive consent conversations with Maya and Alya; Chapter 14 contains the first on-page face-to-face meeting and direct interaction (K4 only); Chapter 15 does not imply further bonding.
+- Maya's interest is child-level curiosity about the cat hotel. No acceptance, attachment, trust, maternal expectation or promise is inferred.
+- Irfan's wider family still does not know Maya exists or her parentage. Nadia is not villainised.
+- Chapter 10 remains the current working baseline and is unchanged. Chapter 11 D0.2 remains approved canon and is unchanged.
+- The former Chapters 12–15 D0.1 prose is superseded. New Chapters 12–15 D0.2 remain provisional / NOT CANON pending author review.
