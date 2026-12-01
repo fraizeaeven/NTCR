@@ -47,12 +47,55 @@
 9. Migration country, timing, visa / work rationale and reunion logistics remain OPEN. Do not invent them as established facts.
 10. The overseas separation-and-reunion direction is a broad ending intention only; its exact implementation remains open.
 
-## Active author decision gate before Chapter 23
+## Resolved author decision — DEC-038 (1 December 2026)
 
-- M7's Chapter 23 beat sheet recommends a private promise / exit condition, but explicitly marks the mechanism as requiring author approval. No such promise is currently canon.
-- Do not write it as an existing agreement or build Chapters 23–30 around an invented promise. Before drafting Chapter 23, obtain the author's exact choice: what was promised, by whom, when, and whether it is a binding condition or simply a mutual intention.
-- Other unresolved dependencies remain open: exact legal / religious status and resolution, professional project outcome, migration destination / timing / rationale, and reunion logistics.
+The author explicitly approved the no-love promise and ending direction. See `DECISIONS/DEC_038_NO_LOVE_PROMISE_AND_ENDING.md`.
+
+- Alya and Irfan mutually promise that neither will allow love to grow within the arrangement.
+- If either genuinely falls in love, the contract ends and they go their separate ways.
+- Alya is the party who triggers the exit because she recognises she has fallen in love. She leaves rather than facing the confession immediately, then clearly tells Irfan the contract is over.
+- Irfan respects her decision and does not use Maya or pressure to make her return.
+- Both independently move overseas and establish separate lives. They meet again there.
+- The reunion includes teasing about needing a new contract. They both acknowledge love; the old no-love clause is not renewed.
+- Exact overseas country / city remains intentionally unspecified in this draft.
+- Legal status / dissolution mechanics, Maya's formal care arrangements and migration requirements remain research-dependent. The prose must not invent specific legal facts.
+
+## Batch register — updated
+
+| Batch | Chapters | D2.1 output | Beat map / PCSE | QC | Status |
+|---|---|---|---|---|---|
+| 5 | 13–15 | CHAPTER_13_CH15_D2_1_REFINED.md | Existing batch 5 support files | CH13_CH15_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
+| 6 | 16–18 | CHAPTER_16_CH18_D2_1_PROVISIONAL.md | Existing batch 6 support files | CH16_CH18_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
+| 7 | 19–21 | CHAPTER_19_CH21_D2_1_PROVISIONAL.md | Existing batch 7 support files | CH19_CH21_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
+| 8 | 22–25 | CHAPTER_22_D2_1_PROVISIONAL.md; CHAPTER_23_D2_1_PROVISIONAL.md; CHAPTER_24_CH25_D2_1_PROVISIONAL.md | CH22 support + CH23–30 consolidated support | CH22_D2_1_QC_REPORT_2026-12-01.md; CH23_CH30_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
+| 9 | 26–28 | CHAPTER_26_CH28_D2_1_PROVISIONAL.md | CH23–30 consolidated support | CH23_CH30_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
+| 10 | 29–30 | CHAPTER_29_CH30_D2_1_PROVISIONAL.md | CH23–30 consolidated support | CH23_CH30_D2_1_QC_REPORT_2026-12-01.md | Ending draft complete; author review pending |
+
+## Chapters 23–30 word-count verification
+
+Prose counts are calculated from the chapter bodies, excluding chapter title, stage / POV metadata and development audit.
+
+| Chapter | Title | Prose words | Length gate |
+|---|---|---:|---|
+| 23 | Jangan Jatuh Cinta | 1,459 | PASS |
+| 24 | Bukan Pengganti | 1,557 | PASS |
+| 25 | Ruang Yang Ditinggalkan | 1,777 | PASS |
+| 26 | Masa Depan Orang Lain | 1,423 | PASS |
+| 27 | Yang Tidak Boleh Diukur | 1,518 | PASS |
+| 28 | Kontrak Itu Tamat | 1,461 | PASS |
+| 29 | Haluan Masing-Masing | 1,444 | PASS |
+| 30 | Kontrak Baru? | 1,747 | PASS |
+
+## Remaining quality gates
+
+1. Chapters 13–30 remain PROVISIONAL / NOT CANON until explicit author approval.
+2. Word-count gate for Chapters 23–30 passes at the current saved revision. Earlier chapters 13–22 retain their recorded counts and statuses in their batch QC reports.
+3. First-pass structure / continuity review is not the same as final M13 validation.
+4. Full sentence-level M13 Evidence Ledgers and final weighted voice scoring remain pending for Chapters 13–30.
+5. The overseas destination is not named. Author may later choose the country / city; do not silently add one.
+6. The formal legal / religious status of the arrangement, its dissolution, and Maya's formal care arrangements require research and author decisions before any specific legal claims are added.
+7. Do not treat the ending draft as approval of all intervening story beats or as retroactive canon promotion.
 
 ## Approval ledger
 
-All Chapters 13–30: D2.1 status PROVISIONAL / NOT CANON. Author review and explicit approval required chapter by chapter or by clearly identified batch. No canon promotion is implied by the drafting authorisation.
+All Chapters 13–30 D2.1 drafts remain PROVISIONAL / NOT CANON. The author's direction in DEC-038 authorises the story direction and drafting, not canon promotion. Author review and explicit approval are required chapter by chapter or by clearly identified batch.
