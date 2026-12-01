@@ -190,3 +190,20 @@ Copy this block for each new decision:
 - **Not approved:** Chapter 10, Chapter 12–15, any content in the superseded Chapter 11 D0.1, the full story premise, unshown future events, marriage mechanism, final allowance terms or unresolved character details.
 - **Supersession:** Chapter 11 D0.2 supersedes the Chapter 11 D0.1 version embedded in `CHAPTER_10_CH15_D0_1.md`. The combined D0.1 file remains only as a historical source for its other provisional chapters; its Chapter 11 text is not authoritative.
 - **Affected files:** Standalone Chapter 11 D0.2; Canon Register; Story Memory; progressive character-state application; combined Chapters 10–15 D0.1 status note; Changelog.
+
+
+### DEC-034 — Approve Author Voice D2.0 for Malay-market balanced romance
+
+- **Date:** 2026-12-01
+- **Author's exact instruction:** “approve canon, push into repo” in response to the proposed Author Voice D2.0; the author selected Malay market and Balanced emotional tone.
+- **Normalised decision:** Approve **Natural Intimate Romance — Author Voice D2.0** as the canonical house voice for *Janji Yang Tidak Jadi*.
+- **Status:** APPROVED CANON — LIMITED TO AUTHOR VOICE / PROSE EXECUTION.
+- **Market:** Malay-language Wattpad / Malaysian romance readers.
+- **Emotional balance:** Balanced — romantic, funny, emotional and natural.
+- **Approved scope:** Contemporary Malaysian Malay register; first-person POV discipline; distinct Alya / Irfan / Maya voices; dialogue naturalness; emotional execution; romance and chemistry; scene rhythm; show-don't-tell balance; memorable micro-actions; chapter endings; avoidance rules; weighted evaluation rubric; and rewrite protocol.
+- **Composite inspiration policy:** Cik Tet, Anjell, Melur Jelita and broader Wattpad romance are technique case studies only. No imitation of distinctive wording, signature style, scenes, character constructions or plot devices. The house voice remains original to this novel.
+- **Rewrite authorisation:** Chapters 1–12 are authorised for a D2.0 prose rewrite in bounded batches. Preserve approved story events, dialogue facts, character knowledge, relationship states, scene order and continuity unless a separate M12 change request is explicitly approved.
+- **Canon boundary:** This decision does not approve any new story premise, character fact, plot event, relationship progression, financial term, legal/religious mechanism or manuscript rewrite. Existing approved text remains the authority until each replacement chapter is explicitly approved. All D2.0 rewrite prose is PROVISIONAL / NOT CANON pending chapter-level review.
+- **Prologue:** Outside the current rewrite scope.
+- **Affected files / layers:** `ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md`; M08 Malay Writing Style Engine; M09 production workflow; Story Memory; Canon Register; manuscript rewrite packet for Chapters 1–12.
+- **M12 change scope:** CRR-2026-12-01-034 — voice-only revision of Chapters 1–12 with canon and PCSE preservation.
