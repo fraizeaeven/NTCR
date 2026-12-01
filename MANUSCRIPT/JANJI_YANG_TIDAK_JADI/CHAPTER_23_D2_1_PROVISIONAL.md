@@ -300,6 +300,20 @@ Dan sekarang, aku sudah berjanji.
 
 ---
 
+Selepas beberapa minit, aku membuka semula laci dan mengeluarkan buku nota itu. Aku membaca ayat yang kami tulis sekali lagi. Ia nampak terlalu mudah untuk sesuatu yang boleh mengubah seluruh hidup kami. Satu ayat, satu sempadan, satu jalan keluar.
+
+Aku terfikir sama ada kami sedang cuba mengawal sesuatu yang memang tidak boleh dikawal. Perasaan bukan suis yang boleh ditutup apabila seseorang masuk ke rumah atau dibuka apabila kontrak tamat. Tetapi mungkin janji itu bukan untuk mengawal hati. Mungkin ia untuk memastikan kami tidak menggunakan perjanjian sebagai alasan untuk mengambil sesuatu yang tidak pernah diberikan.
+
+Aku menutup buku nota dan menyimpannya semula. Aku tidak mahu menguji janji itu dengan sengaja. Aku mahu percaya kami boleh menjalankan arrangement dengan jujur, tanpa menjadikan seorang lagi bertanggungjawab atas perkara yang tidak pernah dipersetujui.
+
+Sebelum tidur, aku menghantar satu mesej kepada Irfan.
+
+**Aku:** Saya dah simpan nota tu. Kalau ada apa-apa yang perlu diubah dari segi urusan praktikal, kita bincang kemudian.
+
+**Irfan:** Baik. Terima kasih sebab jelas.
+
+Aku meletakkan telefon. Malam itu, aku tidak membaca semula mesej tersebut. Aku mahu berhenti memeriksa sama ada setiap ayat membawa makna tersembunyi. Buat masa ini, kami sudah menyebut apa yang perlu disebut.
+
 ## D2.1 development and continuity audit
 
 - DEC-038 is implemented as a mutual private promise: if either party genuinely falls in love, the arrangement ends and both go their separate ways.
