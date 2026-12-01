@@ -348,6 +348,10 @@ Aku kembali kepada laptop. Senarai penilaian business masih terbuka. Aku semak s
 
 Aku boleh urus perkara begini. Makan, sekolah, jadual, kerja rumah, pakaian. Aku tahu apa yang perlu dibuat dan bila ia perlu dibuat. Kalau ada masalah, aku cari jalan.
 
+Ada hari aku perlu mengubah jadual kerja supaya urusan Maya tidak tertinggal. Ada hari aku perlu semak semula beg sekolahnya kerana dia sendiri belum biasa memastikan semua barang berada di tempat yang betul. Perkara itu bukan beban yang aku mahu orang lain ambil alih. Ia sebahagian daripada kehidupan kami sekarang.
+
+Izzati membantu memastikan rutin berjalan ketika aku bekerja. Aku hargai itu. Tetapi dia tetap pengasuh yang datang mengikut jadual. Aku masih perlu hadir sebagai orang yang Maya cari apabila dia mahu bertanya sesuatu atau perlukan bantuan.
+
 Tapi ada perkara yang tidak boleh diselesaikan hanya dengan memastikan semuanya berjalan.
 
 Aku tahu itu sejak lama.
