@@ -54,3 +54,15 @@ M8 cannot be marked COMPLETE until the author approves the manuscript style cons
 ## Cross-milestone layer — subtext and restraint
 
 Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`. Use selective interiority, gesture, dialogue, silence, pacing and subtext to make a feeling legible without naming or explaining it repeatedly. Do not add internal reasoning when the action already carries the emotional information. Preserve ambiguity when intentional; preserve clarity about what physically and relationally happens.
+
+
+## Canonical project voice — Author Voice D2.0
+
+The project-specific house voice for *Janji Yang Tidak Jadi* is now **Natural Intimate Romance — Author Voice D2.0** (DEC-034).
+
+- Market: Malay-language Wattpad / Malaysian romance readers.
+- Tone: Balanced — romantic, funny, emotional and natural.
+- Full specification: [`ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md`](../../ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md).
+- The named writers and Wattpad references are technique case studies only; never imitate distinctive wording or signature style.
+- Apply this voice alongside the existing character voice bible and dialogue/register matrix. D2.0 does not override canon, POV, PCSE-01, cultural safeguards or M12.
+- The D2.0 rewrite of Chapters 1–12 is authorised in bounded batches. New prose remains provisional until each chapter is explicitly approved.
