@@ -320,7 +320,7 @@ Hari ini aku perlu menjawab beberapa soalan kerja. Aku juga perlu memberi Alya r
 
 Buat masa ini, dua perkara itu tidak bercanggah.
 
-Aku cuma perlu berhenti menganggap semua soalan memerlukan jawapan yang aku pilih sendiri. Kadang-kadang jawapan paling jujur ialah belum tahu, kemudian memberi ruang kepada orang lain untuk menentukan langkah mereka.
+Aku cuma perlu berhenti menganggap semua soalan memerlukan jawapan yang aku pilih sendiri. Kadang-kadang jawapan paling jujur ialah belum tahu, kemudian memberi ruang kepada orang lain untuk menentukan langkah mereka sendiri tanpa rasa bersalah.
 
 ---
 
