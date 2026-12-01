@@ -128,6 +128,28 @@ Dia menyerahkan helaian ringkasan tanpa nama dan nombor telefon. Aku semak masa 
 
 Aku mengangguk. Dia sudah memikirkan batas itu sebelum aku perlu mengingatkannya.
 
+Aku tunjuk satu baris pada ringkasan itu. “Kalau ada pelanggan yang minta semua data, awak akan bagi?”
+
+“Tak. Saya bagi yang berkaitan dengan soalan saja. Kalau nak analisis tempahan, nama dan nombor telefon tak membantu.”
+
+“Betul.”
+
+“Awak nampak macam nak puji.”
+
+“Saya cuma setuju.”
+
+“Lebih kurang sama.”
+
+Aku tutup buku nota. “Awak selalu buat macam ni?”
+
+“Macam mana?”
+
+“Pastikan orang faham apa yang boleh dan tak boleh mereka ambil daripada business awak.”
+
+Alya menyusun helaian di atas kaunter. “Kalau saya tak jaga benda kecil, nanti orang lain buat keputusan untuk saya. Saya dah cukup banyak benda nak fikir.”
+
+Aku tidak bertanya apa yang dia maksudkan dengan benda lain. Dia sudah memberi jawapan yang dia mahu beri.
+
 ***
 
 Hujan semakin kuat. Tiba-tiba lampu di ruang belakang berkelip dan beberapa saat kemudian, sebahagian kawasan menjadi gelap.
@@ -419,6 +441,28 @@ Aku tersenyum.
 
 Dia memandang berus itu lagi sebelum meletakkannya semula di tempat asal.
 
+Seorang staff memanggil aku dari kaunter. Ada pelanggan yang mahu mengambil kucing lebih awal daripada masa yang dijadualkan. Aku minta maaf kepada Maya dan beritahu dia aku perlu semak sebentar.
+
+“Tak apa,” katanya.
+
+Aku bergerak ke kaunter dan semak rekod. Pelanggan itu sudah sampai, tetapi kucingnya masih dalam proses pemeriksaan ringkas sebelum diserahkan. Aku terangkan bahawa dia perlu tunggu beberapa minit lagi. Dia kelihatan tidak puas hati, tetapi akhirnya bersetuju.
+
+Apabila aku kembali, Maya sedang berdiri di tempat yang sama. Dia tidak cuba menyentuh barang di rak.
+
+“Dah selesai?” Irfan bertanya.
+
+“Sekejap lagi. Saya cuma perlu pastikan semua okay sebelum serahkan kucing.”
+
+Maya memandang pintu ruang boarding. “Kucing tu nak balik?”
+
+“Ya. Owner dia dah datang.”
+
+“Dia tahu?”
+
+Aku tersenyum. “Kucing tu mungkin tahu orang dia dah sampai. Tapi kita tak boleh tahu apa yang dia fikir.”
+
+Maya mengangguk. Dia tidak bertanya lagi.
+
 Aku tak tahu sama ada dia fikir tentang kucing atau tentang perkara lain. Aku tak bertanya.
 
 Irfan datang mendekat.
@@ -639,6 +683,34 @@ Aku tidak meninggikan suara. Aku juga tidak menyebut bahawa Nadia tidak ada pelu
 Seorang saudara yang duduk di hujung meja bertanya, “Jadi, kamu dengan perempuan itu memang serius?”
 
 Aku memandangnya. “Kami sedang mengenali satu sama lain.”
+
+“Kerja dia apa sebenarnya?” soalnya lagi.
+
+“Dia uruskan cat hotel.”
+
+“Cat hotel?”
+
+“Tempat penjagaan dan boarding kucing.”
+
+Saudara itu mengangguk, tetapi aku dapat melihat dia sedang menyusun tanggapan sendiri. Ibu pula mengambil peluang untuk menyambung.
+
+“Dia ada business sendiri. Tapi mak tak pasti macam mana nanti kalau kamu berdua betul-betul bersama. Irfan selalu sibuk.”
+
+Aku meletakkan sudu.
+
+“Itu perkara yang kami perlu bincang sendiri. Jangan buat keputusan tentang hidup dia sebelum kenal dia.”
+
+Ibu mengetap bibir. “Mak cuma bertanya.”
+
+“Saya tahu. Saya cuma tak mahu jawapan orang lain menggantikan jawapan dia.”
+
+Nadia mengangkat gelasnya dan minum. Dia tidak menyampuk atau cuba mengubah arah perbualan.
+
+Aku sedar nada aku mungkin kedengaran tegas. Tetapi kalau aku terus membiarkan soalan itu bergerak, akhirnya Alya akan menjadi satu senarai andaian: business kecil, jadual kerja, keluarga, kesesuaian. Sedangkan dia belum pun duduk di meja ini.
+
+“Belum ada apa-apa yang perlu diumumkan,” aku tambah.
+
+
 
 “Kalau dah sampai keluarga tanya, mestilah ada sesuatu.”
 
