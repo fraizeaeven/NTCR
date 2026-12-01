@@ -18,10 +18,10 @@
 
 | Batch | Chapters | Source baseline | D2.0 output | Status |
 |---|---|---|---|---|
-| 1 | 1–3 | D1.0 opening manuscript | `CHAPTER_01_CH03_D2_0.md` | VOICE FIRST PASS COMPLETE — PROVISIONAL; EXPANSION PENDING |
-| 2 | 4–6 | D1.0 opening manuscript | `CHAPTER_04_CH06_D2_0.md` | VOICE FIRST PASS COMPLETE — PROVISIONAL; EXPANSION PENDING |
-| 3 | 7–9 | Approved Chapters 7–9 in `CHAPTER_07_CH09_D0_1.md` | `CHAPTER_07_CH09_D2_0.md` | VOICE FIRST PASS COMPLETE — PROVISIONAL; EXPANSION PENDING |
-| 4 | 10–12 | Chapter 10 D0.1; approved Chapter 11 D0.2; Chapter 12 D0.2 | `CHAPTER_10_CH12_D2_0.md` | VOICE FIRST PASS COMPLETE — PROVISIONAL; EXPANSION PENDING |
+| 1 | 1–3 | D1.0 opening manuscript | `CHAPTER_01_CH03_D2_0.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
+| 2 | 4–6 | D1.0 opening manuscript | `CHAPTER_04_CH06_D2_0.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
+| 3 | 7–9 | Approved Chapters 7–9 in `CHAPTER_07_CH09_D0_1.md` | `CHAPTER_07_CH09_D2_0.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
+| 4 | 10–12 | Chapter 10 D0.1; approved Chapter 11 D0.2; Chapter 12 D0.2 | `CHAPTER_10_CH12_D2_0.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
 
 ## Source authority and status before rewrite
 
@@ -81,3 +81,43 @@ The current D2.0 prose pass is shorter than the project's general chapter target
 | 12 | 613 | Below target |
 
 **Current deliverable:** D2.0 voice first pass for all 12 chapters. **Not yet final-length production copy.** Expansion and author review are still pending.
+
+
+## D2.0 organic expansion register
+
+| Batch | Expanded manuscript | Expanded PCSE state sheet | Status |
+|---|---|---|---|
+| 1 | `CHAPTER_01_CH03_D2_0_EXPANDED.md` | `PROGRESSIVE_CHARACTER_STATE_CH01_CH03_D2_0_EXPANDED.md` | Complete — provisional |
+| 2 | `CHAPTER_04_CH06_D2_0_EXPANDED.md` | `PROGRESSIVE_CHARACTER_STATE_CH04_CH06_D2_0_EXPANDED.md` | Complete — provisional |
+| 3 | `CHAPTER_07_CH09_D2_0_EXPANDED.md` | `PROGRESSIVE_CHARACTER_STATE_CH07_CH09_D2_0_EXPANDED.md` | Complete — provisional |
+| 4 | `CHAPTER_10_CH12_D2_0_EXPANDED.md` | `PROGRESSIVE_CHARACTER_STATE_CH10_CH12_D2_0_EXPANDED.md` | Complete — provisional |
+
+### Expanded chapter word-count audit
+
+| Chapter | Approx. words | Length check |
+|---|---:|---|
+| 1 | 1,495 | Within 1,400–1,700 |
+| 2 | 1,430 | Within 1,400–1,700 |
+| 3 | 1,406 | Within 1,400–1,700 |
+| 4 | 1,404 | Within 1,400–1,700 |
+| 5 | 1,408 | Within 1,400–1,700 |
+| 6 | 1,471 | Within 1,400–1,700 |
+| 7 | 1,440 | Within 1,400–1,700 |
+| 8 | 1,411 | Within 1,400–1,700 |
+| 9 | 1,451 | Within 1,400–1,700 |
+| 10 | 1,408 | Within 1,400–1,700 |
+| 11 | 1,402 | Within 1,400–1,700 |
+| 12 | 1,413 | Within 1,400–1,700 |
+
+**Counting note:** Approximate prose word counts exclude chapter metadata, headings and the batch audit section. Hyphenated and English/Malay code-switched terms are counted as words by the automated check.
+
+### Expansion pass acceptance gates
+
+- [x] All 12 chapters expanded to the project's general 1,400–1,700-word target.
+- [x] Expansion uses existing scenes, tasks, interactions and emotional consequences; no new major plot event added.
+- [x] Chapter order, POV assignment, title and existing ending consequence preserved.
+- [x] PCSE entry / exit state and knowledge provenance remain unchanged from the first D2.0 pass.
+- [x] Duplicate long paragraphs checked and removed where detected.
+- [x] Four expanded PCSE state sheets created.
+- [ ] Full author review and D2.0 weighted scoring pending.
+- [ ] Author approval and canon promotion pending; no D2.0 expanded chapter is canon yet.
