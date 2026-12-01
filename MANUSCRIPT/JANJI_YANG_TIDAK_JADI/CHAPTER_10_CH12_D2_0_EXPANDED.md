@@ -47,7 +47,9 @@ Telefon bergetar.
 
 Aku buka lampiran itu.
 
-Aku baca ringkasan itu sekali lagi, kali ini dengan pen dan kertas di sebelah. Ada perkara yang dia tandakan sebagai kekuatan operasi. Ada juga perkara yang dia letakkan di bawah bahagian yang memerlukan rekod lebih teratur.
+Aku baca ringkasan itu sekali lagi, kali ini dengan pen dan kertas di sebelah. Aku mahu pastikan aku memahami setiap catatan sebelum membawanya ke pertemuan seterusnya. Kalau ada perkara yang aku tak setuju, aku akan tanya. Kalau ada perkara yang aku belum tahu, aku akan semak.
+
+ Ada perkara yang dia tandakan sebagai kekuatan operasi. Ada juga perkara yang dia letakkan di bawah bahagian yang memerlukan rekod lebih teratur.
 
 Aku tak terasa hati dengan catatan itu. Aku sendiri tahu ada bahagian yang belum kemas. Cuma aku mahu pastikan setiap cadangan datang daripada keadaan sebenar, bukan andaian bahawa semua business patut berjalan dengan cara yang sama.
 
