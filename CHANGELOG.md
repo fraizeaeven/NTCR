@@ -1,3 +1,12 @@
+## [0.46.0] — Compact Prologue focused on RM3,000 monthly allowance
+
+- Rewrote active Prologue D2.0 as a compact 467-word scene, below the author-directed 800-word limit.
+- Shifted the dramatic focus from the general marriage-proposal reveal to Alya's reaction to the proposed RM3,000/month personal allowance: what it means, what it covers and whether it carries expectations.
+- Preserved the established sequence, Alya's agency, Irfan's short reassurance, and the micro-action of pinning “You don't have to decide now.”
+- Kept RM3,000/month as a proposed, unaccepted amount and separate from business investment. No marriage, financial or caregiving agreement is made.
+- Updated the beat sheet and structural QC. Archived the superseded Wattpad-voice draft and long-form beat sheet unchanged. The approved D1.0 source remains unchanged.
+- Prologue remains PROVISIONAL / NOT CANON pending author review. The below-800-word limit is a Prologue-only exception; other chapter length rules are unchanged.
+
 ## [0.45.0] — Prologue D2.0 revised to the studied Wattpad composite voice
 
 - Rewrote the active Prologue D2.0 using the approved Natural Intimate Romance composite: Cik Tet's warmth / accessibility; Anjell's dialogue-led relationship momentum; Melur Jelita's grounded context / detail control; and Wattpad serial hooks / anticipation. This uses techniques only and does not imitate any author's distinctive voice.
