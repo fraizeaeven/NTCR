@@ -407,7 +407,17 @@ Aku tutup pintu perlahan-lahan.
 
 Di ruang kerja, proposal masih terbuka. Aku kembali ke meja dan tutup fail itu.
 
-Ada perkara yang aku boleh sediakan. Ada perkara yang aku boleh tawarkan. Tetapi aku tak boleh menentukan apa yang orang lain patut rasa apabila menerimanya.
+Aku teringat cara Maya memadam jawapan tadi. Dia hampir mengoyakkan kertas kerana mahu membetulkannya dengan cepat. Aku boleh saja mengambil pensel dan menunjukkan jawapan yang betul. Lebih cepat. Kurang risiko kertas rosak.
+
+Tapi kalau aku buat begitu setiap kali, dia akan menunggu aku menyelesaikan semuanya.
+
+Aku perlu tahu bila hendak membantu dan bila hendak membiarkan dia mencuba sendiri. Itu bukan perkara yang boleh diselesaikan dengan wang atau jadual. Ia memerlukan masa, perhatian dan kesabaran yang kadang-kadang aku sendiri tak cukup.
+
+Aku tak mahu seorang wanita yang belum mengenali Maya dipaksa masuk ke dalam ruang itu hanya kerana aku mahu hidup aku lebih mudah diuruskan.
+
+Kalau Alya bersetuju, dia perlu masuk kerana dia sendiri memilihnya. Bukan kerana aku sudah menyediakan semua perkara dan menganggap selebihnya akan berlaku dengan sendiri.
+
+
 
 Aku boleh tawarkan sesuatu.
 
