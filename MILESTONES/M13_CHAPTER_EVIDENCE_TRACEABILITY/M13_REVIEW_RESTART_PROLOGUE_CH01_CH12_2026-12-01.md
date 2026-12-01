@@ -50,6 +50,7 @@
 
 ### Chapter 4 — “Isteri Ada Harga?”
 - **Strength:** Alya's caution is grounded in the proposal; RM3,000 remains an unaccepted proposed allowance.
+- **Reader-facing clarity gap (DEC-035):** the chapter says the proposal contains responsibilities, privacy and duration, but does not clearly surface the confirmed two-year term or the clause naming Maya and requesting mother-like care. The author has confirmed these are in the document and Alya has read them, so this is not a canon / knowledge-provenance gap anymore. It is a presentation gap: readers should be shown enough of those clauses when Alya reviews the proposal, so her Chapter 10 questions and boundaries feel earned rather than newly introduced.
 - **Defect:** the passage beginning “Aku susun semula halaman yang sudah aku tandakan” and its explanation of why she wants to ask questions recur in substantially the same form. Remove the duplicate once.
 - **Improve:** choose one precise example of ambiguous terms (privacy, duration or exit conditions) rather than re-explaining that general wording can mean different things.
 
@@ -128,7 +129,7 @@ This is a review aid only. It does not approve a new plot motive or seed.
 ## 6. Recommended correction order
 
 1. Resolve Prologue source path / status metadata without changing approved prose.
-2. Keep DEC-035 knowledge boundaries intact in later chapters; do not infer Alya knows Maya's parentage or has met her.
+2. In a later authorised revision, make the two-year term and Maya-care clause visible in Chapter 4 when Alya reads the proposal; retain the distinction between proposal knowledge and family-history knowledge. Do not infer Alya knows Maya's parentage or has met her.
 3. Remove exact duplicate passages in Chapters 4, 5, 7, 10 and 11.
 4. Reduce idea-level repetition in Chapters 1–3, 6, 8 and 12.
 5. Adjust Maya's Chapter 11 dialogue to sound like a Darjah 2 child.
