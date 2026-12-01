@@ -138,3 +138,29 @@ The figures below record the original voice-first-pass drafts before the organic
 - **Batch 1 — Chapters 1–3:** D2.1 focused refinement created at `CHAPTER_01_CH03_D2_1_REFINED.md`. Word counts: Ch1 1,476; Ch2 1,430; Ch3 1,491. Supporting beat map, D2.1 PCSE and QC report created. D2.0 expanded source archived unchanged.
 - Batch 1 status: **D2.1 REFINED — PROVISIONAL / NOT CANON — AUTHOR REVIEW REQUIRED**.
 - Batches 2–4 (Chapters 4–12) remain to be processed under the same gates. Existing canon status remains unchanged until chapter-level approval.
+
+
+## D2.1 focused refinement — Chapters 1–12 (1 December 2026)
+
+**Authorisation:** DEC-036.  
+**Status:** All replacement chapters are PROVISIONAL / NOT CANON pending explicit chapter-level author approval. The existing approved versions remain authoritative.
+
+| Batch | Chapters | Active D2.1 draft | Prose word counts | Status |
+|---|---|---|---|---|
+| 1 | 1–3 | `CHAPTER_01_CH03_D2_1_REFINED.md` | 1,478 / 1,431 / 1,415 | Complete — provisional |
+| 2 | 4–6 | `CHAPTER_04_CH06_D2_1_REFINED.md` | 1,489 / 1,419 / 1,422 | Complete — provisional |
+| 3 | 7–9 | `CHAPTER_07_CH09_D2_1_REFINED.md` | 1,492 / 1,413 / 1,459 | Complete — provisional |
+| 4 | 10–12 | `CHAPTER_10_CH12_D2_1_REFINED.md` | 1,413 / 1,410 / 1,495 | Complete — provisional |
+
+### Supporting artifacts
+- Beat-preservation maps: `CHAPTER_01_CH03_BEAT_PRESERVATION_D2_1.md`, `CHAPTER_04_CH06_BEAT_PRESERVATION_D2_1.md`, `CHAPTER_07_CH09_BEAT_PRESERVATION_D2_1.md`, `CHAPTER_10_CH12_BEAT_PRESERVATION_D2_1.md`.
+- D2.1 PCSE sheets: `PROGRESSIVE_CHARACTER_STATE_CH01_CH03_D2_1_REFINED.md`, `PROGRESSIVE_CHARACTER_STATE_CH04_CH06_D2_1_REFINED.md`, `PROGRESSIVE_CHARACTER_STATE_CH07_CH09_D2_1_REFINED.md`, `PROGRESSIVE_CHARACTER_STATE_CH10_CH12_D2_1_REFINED.md`.
+- QC reports: `CH01_CH03_D2_1_QC_REPORT_2026-12-01.md`, `CH04_CH06_D2_1_QC_REPORT_2026-12-01.md`, `CH07_CH09_D2_1_QC_REPORT_2026-12-01.md`, `CH10_CH12_D2_1_QC_REPORT_2026-12-01.md`.
+
+### Important continuity corrections / safeguards
+- Chapter 4 visibly presents the two already-approved DEC-035 proposal objectives (two-year partnership; mother-like care request for Maya) when Alya reads the proposal. Alya still does not know Maya's parentage or family secret.
+- Chapter 6 removes the unsupported additional exit-process dialogue; no termination mechanism is established.
+- Chapter 11 uses the approved D0.2 source, simplifies Maya's dialogue to child-level questions, keeps her at K1 (heard about Alya), preserves the independent Cendol drawing, and keeps Irfan's deleted message / non-bridge choice.
+- Chapter 12's booking / grooming coordination remains a reversible trial with no measured outcome or commercial success.
+- All 12 D2.1 chapters meet the hard 1,400–2,000-word range. The below-800 exception applies only to the approved Prologue.
+- Full sentence-level M13 Evidence Ledgers and final weighted D2.0 voice scoring remain pending. Structural / first-pass QC is not represented as a completed sentence-level audit.
