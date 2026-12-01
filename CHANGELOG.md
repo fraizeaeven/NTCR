@@ -1,3 +1,11 @@
+## [0.47.0] — Prologue canon approval and Chapters 1–3 D2.1 refinement
+
+- Recorded DEC-036: author approved the compact 467-word Prologue “Tiga Ribu Sebulan” as canon. The below-800-word instruction is a Prologue-only exception; Chapters 1–12 retain the 1,400–2,000-word range.
+- Updated Canon Register, Author Decision Log, Story Memory and Prologue QC to reflect the approval boundary: RM3,000/month remains proposed and unaccepted; no marriage or caregiving agreement is implied.
+- Began the authorised Chapters 1–12 workflow using source/beat preservation, PCSE continuity, Natural Intimate Romance / Wattpad composite voice, length validation and M10/M13 QC.
+- Created D2.1 focused refinement for Chapters 1–3: 1,476 / 1,430 / 1,491 words. Created beat-preservation map, PCSE state sheet and QC report. Archived the previous D2.0 expanded batch unchanged.
+- Chapters 1–3 D2.1 remain provisional / not canon pending author review. Chapters 4–12 remain in progress.
+
 ## [0.46.0] — Compact Prologue focused on RM3,000 monthly allowance
 
 - Rewrote active Prologue D2.0 as a compact 467-word scene, below the author-directed 800-word limit.
