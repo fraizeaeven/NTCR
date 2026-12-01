@@ -1,3 +1,11 @@
+## [0.37.0] — Engine architecture, M13 traceability proposal and main integration
+- Added a single Engine Index and Engine Architecture to separate engine rules, story authority, planning, manuscript and evidence layers.
+- Added milestone and cross-cutting-layer maps; clarified framework status versus story-specific approval.
+- Added proposed M13 Chapter Evidence Traceability with sentence anchors, evidence classes, confidence grades, instinct trace, ledger template, tests and acceptance gates. M13 remains PROPOSED; tests NOT RUN.
+- Integrated optional M13 evidence-ledger use into M9 chapter packets / handoffs and M10 QC guidance without making it a canon or author-approval mechanism.
+- Refreshed root README and corrected stale M9 / M10 descriptions.
+- Merged `engine-foundation` into `main` through PR #1 (merge commit recorded on GitHub). No story canon was promoted; expanded D2.0 chapters remain provisional.
+
 ## [0.29.0] — Rewrite Chapters 12–15 with PCSE-01
 - Rewrote Chapters 12–15 from scratch as D0.2 in `CHAPTER_12_CH15_D0_2.md`.
 - Created `PROGRESSIVE_CHARACTER_STATE_CH12_CH15.md` with chapter entry/exit states, knowledge provenance, event schedule, contact ladder and regression checklist.
