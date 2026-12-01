@@ -499,7 +499,7 @@ Dia mengemas telefon. “Saya akan hantar beberapa pilihan masa. Awak pilih mana
 
 “Okay.”
 
-Kali ini, aku percaya dia akan menunggu jawapan.
+Kali ini, aku percaya dia akan menunggu jawapan. Aku tidak perlu membalas dengan cepat hanya untuk menutup rasa janggal. Aku boleh memilih masa yang sesuai untuk diri sendiri.
 
 Tidak lama selepas Irfan pulang, seorang pelanggan menelefon untuk meminta perubahan waktu grooming. Aku semak jadual dan nampak permintaan itu akan bertindih dengan satu lagi tempahan.
 
