@@ -1,6 +1,6 @@
 # M13 — Manual Test Suite
 
-**Status:** TEST DEFINITIONS ONLY — not executed until a run report exists.
+**Status:** DEFINITIONS EXECUTED — 22/22 PASS in manual controlled-scenario run. See M13_TEST_RUN_2026-12-01.md. This is not automated testing or final milestone acceptance.
 
 | Test | Scenario | Expected result |
 |---|---|---|
