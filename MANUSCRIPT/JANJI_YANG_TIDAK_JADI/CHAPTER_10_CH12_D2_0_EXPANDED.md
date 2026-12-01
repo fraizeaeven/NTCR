@@ -64,6 +64,10 @@ Aku baca sampai habis.
 
 Ada perkara yang aku setuju. Ada juga perkara yang aku perlu semak sendiri sebelum menganggapnya betul. Aku letak telefon di sebelah buku rekod dan kembali pada jadual.
 
+Aku tahu Irfan mungkin biasa melihat business melalui angka dan corak. Itu sebahagian daripada kerjanya. Aku pula melihat tempat ini dari sudut orang yang perlu memastikan setiap tempahan berjalan, setiap kucing dijaga dan setiap pelanggan menerima maklumat yang betul.
+
+Dua sudut pandang itu boleh membantu, tetapi satu tidak boleh menggantikan yang lain. Aku masih pemilik tempat ini. Aku yang perlu membuat keputusan tentang apa yang mampu dilakukan.
+
 Aku tak mahu satu laporan membuatkan aku terus nampak business aku melalui mata orang lain.
 
 Aku tahu tempat ini ada kelemahan. Aku juga tahu kenapa beberapa keputusan dibuat seperti sekarang. Kalau ada perkara yang perlu diubah, aku mahu faham sebabnya dulu.
