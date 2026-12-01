@@ -188,3 +188,14 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - Alya has not met Maya. Knowledge from a written proposal is not personal contact, familiarity, trust or attachment.
 - The two-year period is a proposed term, not a final accepted agreement. Alya's Chapter 10 decision remains conditional permission to continue discussions only. She has not accepted marriage, the two-year arrangement, the caregiving role, legal parenthood, custody or guardianship.
 - Start date, exact endpoint, legal / religious mechanism, enforceability, exit process, financial terms and practical care arrangements remain open.
+
+
+## Latest author decision — DEC-036: Prologue D2.0 approved as canon (1 December 2026)
+
+- **Approved Prologue:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_D2_0.md` — “Tiga Ribu Sebulan”, compact allowance-focused revision, 467 prose words.
+- Alya receives the written marriage-arrangement proposal and focuses on the proposed **RM3,000/month personal allowance**. She questions what the amount means and what expectations may accompany it.
+- She pins Irfan's reassurance that she does not have to decide now, not the proposal document, then chooses to read the terms carefully.
+- **Current consent state:** No acceptance of marriage, allowance, two-year partnership or caregiving expectation. RM3,000/month remains proposed and unaccepted; business investment remains separate.
+- **Length exception:** Below 800 words is a Prologue-only author exception. Chapters 1–12 retain the 1,400–2,000-word inclusive standard.
+- The previous long Wattpad-voice D2.0 draft remains archived. The approved D1.0 source remains preserved as historical canon; the compact D2.0 Prologue is now the current approved Prologue.
+- DEC-036 authorises proceeding with Chapters 1–12 using source/beat preservation, PCSE continuity, D2.0 Wattpad composite voice, length validation and M10/M13 QC. Each replacement chapter remains provisional until explicitly approved.
