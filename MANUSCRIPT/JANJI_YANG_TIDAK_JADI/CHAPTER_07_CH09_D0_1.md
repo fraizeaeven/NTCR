@@ -1,7 +1,7 @@
 # JANJI YANG TIDAK JADI — CHAPTERS 7–9
 
 **Draft ID:** JYTJ-PROSE-D0.1-CH07-09  
-**Status:** MIXED — CHAPTER 7 APPROVED CANON; CHAPTERS 8–9 PROVISIONAL WORKING PROSE — NOT CANON  
+**Status:** APPROVED CANON — CHAPTERS 7–9 — AUTHOR APPROVAL 1 DECEMBER 2026  
 **Branch:** `engine-foundation`  
 **Continuity anchor:** Approved canon manuscript D1.0, Prologue + Chapters 1–6  
 **Scope:** Chapters 7–9  
@@ -191,7 +191,7 @@ Atau mungkin aku cuma belum percaya kepada keadaan yang sedang terbentuk.
 **POV:** First person — ML  
 **Timeline:** Malam yang sama selepas mesej Alya  
 **Location:** Rumah Irfan  
-**Status:** PROVISIONAL WORKING PROSE
+**Status:** APPROVED CANON — AUTHOR APPROVAL 1 DECEMBER 2026
 
 Aku baca mesej Alya dua kali.
 
@@ -570,4 +570,4 @@ Dan kenapa aku mula tertanya-tanya tentang perkara itu, sedangkan aku masih belu
 - **POV:** Ch7 Alya; Ch8 Irfan; Ch9 Alya. First-person throughout.
 - **Emotional execution:** Each chapter contains a change in perception or relationship temperature; no instant acceptance or love claim.
 - **Micro-actions:** One grounded, distinct action per chapter, recorded above.
-- **Approval state:** Chapter 7 is APPROVED CANON by explicit author approval on 1 December 2026. Chapters 8–9 remain PROVISIONAL WORKING PROSE — NOT CANON. The approval is limited to Chapter 7 exactly as written; it does not approve future events or unresolved details.
+- **Approval state:** Chapters 7–9 are APPROVED CANON by explicit author approval on 1 December 2026, exactly as written. This does not approve future events or unresolved details.
