@@ -30,7 +30,7 @@
 | 5 | 13–15 | CHAPTER_13_CH15_D2_1_REFINED.md | CHAPTER_13_CH15_BEAT_PRESERVATION_D2_1.md | PROGRESSIVE_CHARACTER_STATE_CH13_CH15_D2_1_REFINED.md | CH13_CH15_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
 | 6 | 16–18 | CHAPTER_16_CH18_D2_1_PROVISIONAL.md | CHAPTER_16_CH18_BEAT_PRESERVATION_D2_1.md | PROGRESSIVE_CHARACTER_STATE_CH16_CH18_D2_1.md | CH16_CH18_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
 | 7 | 19–21 | CHAPTER_19_CH21_D2_1_PROVISIONAL.md | CHAPTER_19_CH21_BEAT_PRESERVATION_D2_1.md | PROGRESSIVE_CHARACTER_STATE_CH19_CH21_D2_1.md | CH19_CH21_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
-| 8 | 22–24 | Pending | Pending | Pending | Pending | Dependency review required |
+| 8 | 22–24 | CHAPTER_22_D2_1_PROVISIONAL.md (Ch22 complete; Ch23–24 pending) | CHAPTER_22_BEAT_PRESERVATION_D2_1.md | PROGRESSIVE_CHARACTER_STATE_CH22_D2_1.md | CH22_D2_1_QC_REPORT_2026-12-01.md | Ch22 draft complete; Ch23–24 blocked by author decision on private promise / exit condition |
 | 9 | 25–27 | Pending | Pending | Pending | Pending | Dependency review required |
 | 10 | 28–30 | Pending | Pending | Pending | Pending | Dependency review required |
 
@@ -46,6 +46,12 @@
 8. The private promise / exit condition described as a recommended direction in the M7 beat sheet is NOT canon. Do not write it as an existing agreement until the author selects it.
 9. Migration country, timing, visa / work rationale and reunion logistics remain OPEN. Do not invent them as established facts.
 10. The overseas separation-and-reunion direction is a broad ending intention only; its exact implementation remains open.
+
+## Active author decision gate before Chapter 23
+
+- M7's Chapter 23 beat sheet recommends a private promise / exit condition, but explicitly marks the mechanism as requiring author approval. No such promise is currently canon.
+- Do not write it as an existing agreement or build Chapters 23–30 around an invented promise. Before drafting Chapter 23, obtain the author's exact choice: what was promised, by whom, when, and whether it is a binding condition or simply a mutual intention.
+- Other unresolved dependencies remain open: exact legal / religious status and resolution, professional project outcome, migration destination / timing / rationale, and reunion logistics.
 
 ## Approval ledger
 
