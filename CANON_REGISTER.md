@@ -166,10 +166,10 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 
 | ID | Approved statement | Status | Provenance / boundary |
 |---|---|---|---|
-| MAN-002 | Chapter 7, **“Batas Bukan Penolakan”**, in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md` is approved exactly as written | APPROVED CANON | Author approval on 1 December 2026. Scope is Chapter 7 only; Chapters 8–9 in the same file remain provisional and are not canon |
+| MAN-002 | Chapter 7, **“Batas Bukan Penolakan”**, in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md` is approved exactly as written | APPROVED CANON | Author approval on 1 December 2026. Scope is Chapter 7 only; Chapters 8–9 were separately approved under MAN-003 |
 | REL-002 | At the end of Chapter 7, Alya has not accepted the marriage arrangement; she keeps the business evaluation and marriage proposal separate and continues to seek clear boundaries | APPROVED CANON — CURRENT STORY STATE | Chapter 7 / MAN-002. No acceptance, allowance agreement or business investment is implied |
 
-**Approval boundary:** This approval does not promote Chapters 8–9, approve any future beat, or close any unresolved legal, religious, financial or relationship detail. Chapter 7 must not be silently rewritten; later changes require M12 change control.
+**Approval boundary:** This approval does not approve future beats or close any unresolved legal, religious, financial or relationship detail. Chapter 7 must not be silently rewritten; later changes require M12 change control.
 
 
 ## 12. Approved manuscript canon — Chapters 8–9
