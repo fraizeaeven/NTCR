@@ -45,6 +45,10 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 - [30 — Chapter 30](30_CHAPTER_30.md)
 - [31 — Epilogue](31_EPILOGUE.md)
 
+## Emotional development review
+- [CEMS-01 — Character Emotional Meter System](../../../ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md)
+- [CEMS-01 — Scene-by-scene manuscript audit D0.1](CEMS_01_SCENE_BY_SCENE_AUDIT_D0_1.md)
+
 ## Source and maintenance
 - Chapter files were split from the D2.1 batch drafts in the parent folder.
 - The original batch files and support materials remain available as source/reference documents.
