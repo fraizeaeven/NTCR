@@ -264,6 +264,24 @@ Dan itu sudah cukup.
 
 ---
 
+Malam itu, selepas Maya tidur, aku duduk di meja makan dengan senarai perkara yang perlu disusun sebelum apa-apa keputusan dibuat. Aku menulis tiga tajuk: rutin Maya, ruang Alya, dan tanggungjawab aku sendiri. Aku berhenti pada tajuk kedua. Aku tidak mahu menjadikan Alya orang yang perlu menyesuaikan diri dengan rumah ini semata-mata kerana aku yang mengajaknya masuk ke dalam kehidupan kami.
+
+Aku membuka semula nota perbincangan. Ada satu perkara yang belum aku tanya: jika Alya tidak selesa dengan sesuatu yang Maya perlukan, bagaimana kami mahu bercakap tentangnya tanpa membuat Maya rasa dia menjadi masalah? Aku menulis bahawa sebarang perubahan rutin perlu dibincang antara orang dewasa terlebih dahulu, bukan di hadapan Maya. Aku juga perlu memastikan dia tidak mendengar perbualan yang boleh membuatnya menyangka kasih sayang perlu diperoleh dengan menjadi anak yang mudah dijaga.
+
+Keesokan paginya, aku bertanya kepada Maya sama ada dia selesa jika Alya datang sekali-sekala. Aku tidak menyebut perkahwinan atau kontrak. Aku cuma bertanya tentang lawatan biasa.
+
+“Kalau Kak Alya datang, saya boleh tunjuk buku saya?”
+
+“Boleh. Tapi kalau dia sibuk atau tak sempat, awak tak perlu terasa. Orang dewasa pun ada kerja.”
+
+Maya mengangguk. “Saya pun ada kerja sekolah.”
+
+Aku tersenyum. “Betul.”
+
+Jawapan itu membuat aku sedar bahawa perkara paling penting bukan memastikan semua orang cepat mesra. Aku perlu memastikan tiada seorang pun rasa mereka wajib menunjukkan reaksi tertentu untuk menggembirakan aku. Jika hubungan ini mahu berkembang, ia perlu berlaku tanpa tugasan yang aku tetapkan untuk mereka.
+
+Aku menyimpan nota itu bersama dokumen lain. Ada banyak perkara yang masih belum selesai, tetapi sekurang-kurangnya aku tahu apa yang tidak boleh aku lakukan: aku tidak boleh menjadikan niat baik sebagai alasan untuk mengawal cara orang lain menerima perubahan.
+
 # CHAPTER 25 — Ruang Yang Ditinggalkan
 
 **Stage:** Domestic closeness begins; emotional boundary tested  
@@ -558,6 +576,34 @@ Aku cuma semakin biasa dengan kehadirannya.
 Dan aku tidak pasti sama ada itu lebih selamat.
 
 ---
+
+Dalam perjalanan pulang selepas hujan reda, aku singgah di sebuah kedai serbaneka untuk membeli beberapa barang. Aku ternampak payung kecil yang hampir sama dengan payung Irfan pinjamkan. Aku mengambilnya, memeriksa harga, kemudian meletakkannya semula. Aku masih ada payung yang dia beri untuk dipulangkan. Tidak ada sebab untuk membeli satu lagi.
+
+Aku berhenti sekejap di lorong minuman. Telefon aku menyala dengan mesej daripada staff tentang jadual esok. Aku membalas dan menyimpan telefon. Hidup aku masih penuh dengan perkara yang perlu dibuat, dan aku tidak mahu setiap ruang kosong menjadi tempat untuk memikirkan Irfan.
+
+Tetapi apabila aku sampai di kereta, aku melihat payung itu di tempat duduk sebelah. Aku teringat dia berdiri di bawah bumbung sehingga aku masuk ke kereta. Dia tidak cuba memanjangkan malam atau meminta aku tinggal. Dia cuma memastikan aku tidak perlu berjalan dalam hujan.
+
+Aku tahu perbuatan itu boleh jadi sekadar sopan. Aku tidak mahu memberi makna lebih daripada yang ada. Namun, aku juga tidak mahu menipu diri sendiri bahawa aku langsung tidak menyukainya.
+
+Di rumah, aku meletakkan payung itu dekat pintu supaya mudah dibawa semula. Kemudian aku membuka nota kerja dan menyemak tempahan esok. Aku sengaja menumpukan perhatian pada perkara yang boleh aku selesaikan.
+
+Beberapa minit kemudian, telefon berbunyi.
+
+**Irfan:** Hujan dah reda?
+
+**Aku:** Dah. Saya sampai rumah.
+
+**Irfan:** Bagus. Terima kasih sebab pulangkan payung nanti.
+
+Aku tersenyum kecil.
+
+**Aku:** Saya belum pulangkan lagi.
+
+**Irfan:** Saya tahu. Saya cuma nak pastikan awak selamat sampai.
+
+Aku meletakkan telefon tanpa membalas. Aku tidak mahu perbualan kecil itu menjadi sesuatu yang perlu aku tafsir. Tetapi malam itu, sebelum tidur, aku teringat bahawa aku sudah mula menantikan mesej yang tidak penting pun.
+
+Itu yang membuat aku lebih berhati-hati.
 
 ## D2.1 development and continuity audit
 
