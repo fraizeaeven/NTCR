@@ -822,6 +822,16 @@ Aku tidak tahu sama ada aku akan berjaya.
 
 Tetapi kali ini, aku tidak akan berpura-pura bahawa aku pergi kerana tidak mencintainya.
 
+Sebelum tidur, aku membuka kalendar dan melihat minggu yang akan datang. Ada janji temu pelanggan, satu perbincangan dengan supplier dan beberapa urusan yang perlu aku selesaikan sendiri. Aku menandakan semuanya seperti biasa. Aku tidak mahu meninggalkan kerja tanpa persediaan, walaupun aku sedang memikirkan untuk pergi.
+
+Aku juga memeriksa mesej kakak. Dia bertanya sama ada aku mahu sarapan bersama esok. Aku menjawab ya. Aku tidak mahu menjadikan keputusan ini sebagai alasan untuk memutuskan hubungan dengan orang yang masih ada di sekeliling aku.
+
+Telefon aku menyala sekali lagi. Tiada mesej baharu daripada Irfan. Aku tidak tahu sama ada dia sedang bekerja atau sengaja memberi ruang. Aku tidak akan meneka.
+
+Aku meletakkan telefon di atas meja, kemudian menutup lampu. Esok aku masih perlu bangun, bekerja dan menjawab soalan orang. Aku tidak mahu menghilang daripada seluruh hidup aku. Aku cuma perlu berhenti daripada arrangement yang tidak lagi boleh aku jalani dengan jujur.
+
+Aku akan pergi. Tetapi aku tidak akan berpura-pura bahawa keputusan itu mudah.
+
 ## D2.1 development and continuity audit
 
 - Chapter 26 establishes a concrete but not yet accepted overseas turnaround opportunity for Irfan. Exact destination remains deliberately unnamed in the prose.
