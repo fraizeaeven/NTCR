@@ -347,6 +347,34 @@ Dia menolak dokumen itu sedikit ke arah aku. “Saya tak perlu baca semua ni. Sa
 
 Aku mengambil semula dokumen tersebut. Dia tidak meminta maklumat sulit atau mahu menilai projek itu bagi pihak aku. Dia cuma mahu tahu perkara yang relevan.
 
+“Awak ada tarikh untuk beri jawapan kepada mereka?” Alya bertanya.
+
+“Mereka belum tetapkan tarikh akhir. Tapi saya perlu jawab sama ada saya mahu teruskan perbincangan.”
+
+“Dan awak nak?”
+
+“Saya nak tahu lebih lanjut.”
+
+“Jadi itulah jawapan awak sekarang.”
+
+Aku memandangnya.
+
+“Awak tak perlu jadikan jawapan sementara itu sebagai keputusan akhir,” katanya. “Cuma jangan panggil ia sesuatu yang lain.”
+
+Aku mengangguk.
+
+Dia menutup buku nota. “Saya pun belum tahu apa yang saya nak daripada semua ini. Saya masih menilai. Tapi saya tak mahu kita buat seolah-olah salah seorang sudah setuju dengan sesuatu yang belum dibincangkan.”
+
+Aku mengangguk lagi.
+
+“Saya tak pernah anggap awak dah setuju.”
+
+“Bagus. Sebab saya pun belum.”
+
+Aku tahu dia merujuk kepada arrangement, bukan projek. Perkara itu sepatutnya jelas dari awal. Tetapi aku sudah terlalu biasa menganggap perbincangan yang berterusan sebagai tanda sesuatu sedang bergerak ke arah yang aku jangka.
+
+Kali ini aku tidak cuba menafsirkan diamnya sebagai persetujuan.
+
 “Awak betul,” kataku.
 
 Alya menyusun pen di atas meja. “Saya bukan nak masuk campur kerja awak. Saya cuma tak mahu awak tentukan sendiri apa yang saya patut tahu.”
