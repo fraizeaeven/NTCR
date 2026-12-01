@@ -112,7 +112,7 @@
 
 **Remaining defects / holds**
 1. Prologue source path and status metadata conflict.
-2. Alya's knowledge provenance for Maya by Chapter 10 is unresolved.
+2. Reader-facing presentation of the two-year term and Maya-care clause in Chapter 4 needs improvement; knowledge provenance itself is resolved by DEC-035.
 3. Duplicate prose is present in Chapters 4, 5, 7, 10 and 11; idea-level repetition also affects Chapters 1–3, 6, 8 and 12.
 4. Maya's Chapter 11 dialogue needs age-level adjustment.
 5. Cat/carrier interactions risk feeling reused unless managed as a deliberate developing motif.
