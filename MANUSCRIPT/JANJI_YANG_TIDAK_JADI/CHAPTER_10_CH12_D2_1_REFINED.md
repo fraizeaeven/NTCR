@@ -62,7 +62,7 @@ Bila selesai, aku tutup fail itu dan simpan bersama dokumen operasi. Proposal ar
 
 Aku susun catatan itu mengikut tiga bahagian: perkara yang aku setuju, perkara yang perlu disemak, dan maklumat yang masih belum cukup. Aku tak mahu perbincangan seterusnya berdasarkan tanggapan. Kalau ada perkara yang aku belum tahu, aku akan biarkan kosong sehingga dapat disahkan.
 
-Aku letak telefon di sebelah buku rekod dan kembali pada jadual.
+Aku letak telefon di sebelah buku rekod dan kembali pada jadual. Aku semak satu tempahan yang belum lengkap, pastikan staff tahu maklumat mana yang masih perlu diminta, kemudian tandakan ruang itu supaya tiada siapa menganggapnya sudah disahkan. Aku mahu laporan Irfan membantu aku melihat perkara yang terlepas, bukan menggantikan pemeriksaan yang masih perlu aku buat sendiri.
 
 Aku tahu Irfan mungkin biasa melihat business melalui angka dan corak. Itu sebahagian daripada kerjanya. Aku pula melihat tempat ini dari sudut orang yang perlu memastikan setiap tempahan berjalan, setiap kucing dijaga dan setiap pelanggan menerima maklumat yang betul.
 
