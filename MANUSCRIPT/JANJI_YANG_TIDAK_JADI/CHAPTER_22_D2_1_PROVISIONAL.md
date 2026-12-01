@@ -298,7 +298,7 @@ Aku terfikir tentang jadual minggu ini. Ada beberapa perkara yang aku boleh pind
 
 Aku tidak boleh menjadikan Maya alasan untuk mengelakkan perbualan dengan Alya. Aku juga tidak boleh menjadikan kerja alasan untuk tidak hadir dalam rutin Maya.
 
-Dua tanggungjawab itu berbeza, tetapi kedua-duanya memerlukan aku hadir dengan jujur.
+Dua tanggungjawab itu berbeza, tetapi kedua-duanya memerlukan aku hadir dengan jujur. Aku tidak boleh menyelesaikan satu dengan mengabaikan yang lain. Aku juga tidak boleh mengharapkan Maya memahami perkara yang belum sesuai untuk dia tahu. Tugas aku ialah memastikan dia tetap mempunyai rutin, ruang untuk bertanya dan orang dewasa yang boleh dia harapkan.
 
 “Uncle akan cuba letak phone bila kita tengah bercakap,” tambahku.
 
