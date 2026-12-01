@@ -129,3 +129,12 @@ The figures below record the original voice-first-pass drafts before the organic
 - Superseded first-pass drafts, older manuscript versions and earlier PCSE sheets have been moved to `ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/`.
 - The archive preserves historical drafts unchanged; archive files are not active writing sources and do not override canon.
 - `CHAPTER_11_D0_2.md`, `CHAPTER_12_CH15_D0_2.md`, `PROGRESSIVE_CHARACTER_STATE_CH12_CH15.md`, and the title register remain in the active manuscript directory because they are still needed for canon reference or ongoing work.
+
+
+## DEC-036 — Prologue approval and D2.1 chapter refinement run (1 December 2026)
+
+- Prologue D2.0 “Tiga Ribu Sebulan” is approved canon under DEC-036. Its 467-word limit is a Prologue-only exception.
+- The author authorised proceeding through Chapters 1–12 using the same staged creation / review workflow: preserve beats and source authority, maintain PCSE, refine scene focus and voice, validate 1,400–2,000 words, run M10/M13 checks, archive superseded drafts, and keep each replacement provisional pending explicit approval.
+- **Batch 1 — Chapters 1–3:** D2.1 focused refinement created at `CHAPTER_01_CH03_D2_1_REFINED.md`. Word counts: Ch1 1,476; Ch2 1,430; Ch3 1,491. Supporting beat map, D2.1 PCSE and QC report created. D2.0 expanded source archived unchanged.
+- Batch 1 status: **D2.1 REFINED — PROVISIONAL / NOT CANON — AUTHOR REVIEW REQUIRED**.
+- Batches 2–4 (Chapters 4–12) remain to be processed under the same gates. Existing canon status remains unchanged until chapter-level approval.
