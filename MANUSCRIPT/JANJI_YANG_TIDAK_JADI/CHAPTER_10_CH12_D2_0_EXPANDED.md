@@ -595,6 +595,15 @@ Aku bandingkan beberapa tempahan yang boleh dikenal pasti. Ada yang menggunakan 
 
 Aku senyum sendiri. Entah kenapa, aku suka dia tak cuba memaksa satu jawapan keluar daripada data yang memang tak cukup.
 
+Aku juga semak semula kapasiti untuk hari-hari yang sudah ditempah. Aku tak mahu percubaan ini mengganggu tempahan sedia ada. Kalau jadual asal pun sudah padat, tiada sebab untuk menambah satu lagi lapisan kerja.
+
+Aku tulis satu peringatan untuk staff: **Jangan ubah booking yang sudah disahkan tanpa semak dengan aku.**
+
+Bukan kerana aku mahu mengawal setiap perkara. Aku cuma mahu perubahan dibuat dengan maklumat yang cukup.
+
+Aku letak kertas itu bersama jadual percubaan. Esok staff boleh rujuk sebelum menerima permintaan baru.
+
+
 Aku sambung menyemak. Aku asingkan rekod yang jelas daripada rekod yang masih memerlukan pengesahan. Bukan kerja yang paling menarik, tapi kalau aku nak uji sesuatu, aku kena tahu apa yang aku sedang bandingkan.
 
 ***
