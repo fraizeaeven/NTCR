@@ -50,14 +50,14 @@ Scores below are working hypotheses, not objective measurements or canon. Recali
 
 | Scene | Emotion and proposed movement | Trigger / appraisal | Behaviour to aim for |
 |---|---|---|---|
-| 25.1 Cat-hotel work + Irfan's schedule message | TRUST[Irfan] 48 → 53; AFFECTION[Irfan] 43 → 46 | He gives notice before changing plans; Alya reads it as consideration, not proof of love | She notices the change, then returns to work. Avoid a long explanation of why the message matters |
+| 25.1 Cat-hotel work + Irfan's schedule message | TRUST[Irfan] 48 → 53; ATTRACTION[Irfan] 43 → 46; LOVE[Irfan] remains about 40 | He gives notice before changing plans; Alya reads it as consideration, not proof of love | She notices the change, then returns to work. Avoid a long explanation of why the message matters |
 | 25.2 Home discussion: work, privacy, Maya | TRUST 53 → 57; FEAR[loss of autonomy] 52 → 58 | Irfan accepts boundaries and keeps Maya's care as his responsibility | Alya becomes more willing to discuss practical arrangements, but asks precise questions and retains her own conditions |
 | 25.3 Maya asks for maths help | WARMTH/MAYA 50 → 55; no automatic maternal attachment | Maya asks one practical question and returns to her work | Alya helps without taking over; the emotional shift is small and grounded |
-| 25.4 Tea and ordinary conversation | AFFECTION 46 → 52; CURIOSITY[Irfan] 50 → 56 | Conversation moves beyond contract logistics; they learn a small ordinary preference | A spontaneous smile or teasing response, followed by Alya naturally redirecting herself—not a dramatic romantic beat |
-| 25.5 Rain and borrowed umbrella | AFFECTION 52 → 58; FEAR[loss of autonomy] 58 → 61 | Irfan helps without prolonging the moment or demanding closeness | Alya notices the care, accepts the umbrella, and resists assigning it a bigger meaning |
-| 25.6 Shop / home / follow-up message | ANTICIPATION[Irfan's message] 50 → 58; AFFECTION 58 → 60 | She remembers his action and notices she is beginning to expect contact | Keep one clear emotional residue. Avoid explaining the umbrella's meaning repeatedly |
+| 25.4 Tea and ordinary conversation | ATTRACTION 46 → 52; LOVE remains below 50; CURIOSITY[Irfan] 50 → 56 | Conversation moves beyond contract logistics; they learn a small ordinary preference | A spontaneous smile or teasing response, followed by Alya naturally redirecting herself—not a dramatic romantic beat |
+| 25.5 Rain and borrowed umbrella | ATTRACTION 52 → 58; LOVE[Irfan] 42 → 45; FEAR[loss of autonomy] 58 → 61 | Irfan helps without prolonging the moment or demanding closeness | Alya notices the care, accepts the umbrella, and resists assigning it a bigger meaning |
+| 25.6 Shop / home / follow-up message | ANTICIPATION[Irfan's message] 50 → 58; ATTRACTION 58 → 60; LOVE remains below 50 | She remembers his action and notices she is beginning to expect contact | Keep one clear emotional residue. Avoid explaining the umbrella's meaning repeatedly |
 
-**Revision focus:** Preserve the chapter's ordinary domestic warmth. The strongest emotional beat is not the umbrella itself; it is Alya noticing that she has begun to remember and anticipate small things. Reduce repeated interpretations of the same gesture. Keep business life active around the romance.
+**Revision focus:** Preserve the chapter's ordinary domestic warmth. Track early attraction separately from deeper love: attraction can rise through comfort and attention while LOVE remains below 50. The strongest emotional beat is not the umbrella itself; it is Alya noticing that she has begun to remember and anticipate small things. Reduce repeated interpretations of the same gesture. Keep business life active around the romance.
 
 ### Chapter 27 — Yang Tidak Boleh Diukur
 
@@ -65,13 +65,13 @@ Scores below are working hypotheses, not objective measurements or canon. Recali
 
 | Scene | Emotion and proposed movement | Trigger / appraisal | Behaviour to aim for |
 |---|---|---|---|
-| 27.1 Reordering files at work | LOVE/AFFECTION[Irfan] entry estimate 58–65; FEAR[loss of autonomy] 60–65 | She is avoiding a thought by over-organising | Show the avoidance through one or two specific actions; do not explain it several times |
-| 27.2 Observing Irfan with Maya | LOVE 65 → 73; RESPECT 65 → 72; WARMTH 55 → 62 | Irfan attends to Maya's routine without performing for Alya or making Alya responsible | Alya notices a concrete caregiving detail. Her realisation should arise from the accumulated pattern, not from Maya as a romance trigger |
+| 27.1 Reordering files at work | LOVE[Irfan] entry estimate 58–65 (including carry-over from Chapter 26); ATTRACTION[Irfan] 65–72; FEAR[loss of autonomy] 60–65 | She is avoiding a thought by over-organising | Show the avoidance through one or two specific actions; do not explain it several times |
+| 27.2 Observing Irfan with Maya | LOVE 65 → 74; RESPECT 65 → 72; WARMTH 55 → 62 | Irfan attends to Maya's routine without performing for Alya or making Alya responsible | Alya notices a concrete caregiving detail. Her realisation should arise from the accumulated pattern, not from Maya as a romance trigger |
 | 27.3 Leaving earlier than expected | FEAR 65 → 75; AVOIDANCE expressed through urgency | Naming the feeling internally makes the situation real | Let her make a practical excuse and leave. Keep the action believable and not theatrically abrupt |
-| 27.4 Car / remembered promise | LOVE 73 → 76; FEAR 75 → 82 | The promise turns private feeling into a real consequence | Use the physical pause and one precise thought; avoid restating the promise in multiple near-identical forms |
+| 27.4 Car / remembered promise | LOVE 74 → 76; FEAR 75 → 82 | The promise turns private feeling into a real consequence | Use the physical pause and one precise thought; avoid restating the promise in multiple near-identical forms |
 | 27.5 Night / notebook | GUILT 45 → 55; FEAR 82 → 86; LOVE remains high | She knows honesty is required but fears losing comfort, routine and autonomy | Distinguish fear of losing Irfan from fear of losing herself. Avoid making her blame the promise |
 | 27.6 Phone call about the project | FEAR 86 → 88; HOPE / SUPPORT for Irfan 50 → 58; CONFLICT | She supports his opportunity while evading the conversation about her feelings | Her “ambil peluang itu” should reveal both care and avoidance through what she does not say |
-| 27.7 Business day / accumulated memories / message to meet | LOVE 76 → 80; FEAR remains 82–88; COURAGE 35 → 48 | Work continues; memories show that love grew through many choices, and she finally asks to talk | Compress repeated retrospective examples. End on the action of requesting a meeting, giving the reader forward pull |
+| 27.7 Business day / accumulated memories / message to meet | LOVE remains high at 76–80; FEAR remains 82–88; COURAGE 35 → 48 | Work continues; memories show that love grew through many choices, and she finally asks to talk | Compress repeated retrospective examples. End on the action of requesting a meeting, giving the reader forward pull |
 
 **Revision focus:** The current draft states the same realisation and fear in several places. Keep the strongest evidence: Irfan's respect for Alya's reasoning, his changed behaviour, his care for Maya, the umbrella / ordinary conversation, and her desire to share ordinary parts of life. Let these details carry the conclusion. Do not add a new grand gesture or make Maya the reason Alya falls in love.
 
