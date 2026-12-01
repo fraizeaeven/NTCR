@@ -47,6 +47,17 @@ Telefon bergetar.
 
 Aku buka lampiran itu.
 
+Aku baca ringkasan itu sekali lagi, kali ini dengan pen dan kertas di sebelah. Ada perkara yang dia tandakan sebagai kekuatan operasi. Ada juga perkara yang dia letakkan di bawah bahagian yang memerlukan rekod lebih teratur.
+
+Aku tak terasa hati dengan catatan itu. Aku sendiri tahu ada bahagian yang belum kemas. Cuma aku mahu pastikan setiap cadangan datang daripada keadaan sebenar, bukan andaian bahawa semua business patut berjalan dengan cara yang sama.
+
+Aku tulis dua lajur kecil: **Saya setuju** dan **Perlu semak**. Aku pindahkan setiap pemerhatian ke tempat yang sesuai. Ada satu perkara yang aku belum boleh sahkan kerana rekod lama tak lengkap. Aku biarkan kosong.
+
+Aku tak mahu mengisi ruang kosong hanya supaya dokumen nampak sempurna.
+
+Bila selesai, aku tutup fail itu dan simpan bersama dokumen operasi. Proposal arrangement aku biarkan di tempat lain. Dua perkara itu mungkin melibatkan orang yang sama, tetapi bukan keputusan yang sama.
+
+
 Ringkas, jelas, dan tak ada satu pun ayat yang cuba menjual harapan. Dia senaraikan perkara yang berjalan baik, perkara yang perlukan rekod lebih teratur, dan beberapa soalan yang perlu disemak sebelum apa-apa keputusan business dibuat.
 
 Aku baca sampai habis.
@@ -261,6 +272,27 @@ Dia tarik muka. Aku duduk di sebelahnya lalu menolak pemadam ke arahnya.
 Maya mengeluh panjang, seolah-olah aku baru membatalkan cuti sekolahnya.
 
 Aku tak komen. Aku cuma semak jawapan yang sudah dibuat.
+
+Aku alihkan buku latihan sedikit supaya Maya ada ruang untuk menulis. Dia menggerakkan pensel perlahan-lahan, berhenti pada satu nombor, kemudian melihat semula soalan.
+
+“Uncle, kalau jawapan ni salah, kena padam semua?”
+
+“Tak. Betulkan bahagian yang salah saja.”
+
+“Kalau tak tahu?”
+
+“Tanya. Atau cuba baca soalan sekali lagi.”
+
+Dia tunduk dan mula mengira. Aku tunggu tanpa menyebut jawapan. Beberapa saat kemudian, dia menulis nombor yang baharu.
+
+“Macam ni?”
+
+Aku semak. “Ya.”
+
+Dia kembali kepada warna. Aku biarkan dia memilih warna sendiri, walaupun gabungan yang dibuatnya agak pelik. Kucing dalam lukisannya ada warna yang mungkin tak pernah wujud pada kucing sebenar.
+
+Aku tak perlu membetulkan semua perkara yang tidak mengikut cara aku. Ada ruang yang memang patut menjadi milik dia.
+
 
 Ada beberapa nombor yang ditulis dengan kemas. Satu jawapan pula terlalu rapat dengan tepi kotak. Aku tunjuk bahagian itu.
 
@@ -499,7 +531,26 @@ Aku semak jadual.
 
 Staff itu mengangguk.
 
-Aku mula susun percubaan kecil untuk beberapa pelanggan tetap yang memang pernah bertanya tentang kedua-dua servis. Bukan pakej baharu. Bukan promosi besar-besaran. Cuma cara untuk menyelaras dua tempahan tanpa memaksa staff buat dua kerja pada masa yang sama.
+Aku mula susun percubaan kecil untuk beberapa pelanggan tetap yang memang pernah bertanya tentang kedua-dua servis.
+
+Aku panggil staff untuk semak semula arahan percubaan itu. Kami baca satu demi satu, bukan untuk mengubah apa-apa yang besar, cuma memastikan tiada langkah yang boleh disalah faham.
+
+“Kalau pelanggan setuju untuk dua servis, kita terus masukkan kedua-duanya?” staff tanya.
+
+“Masukkan permintaan dulu. Lepas kita semak slot dan kesesuaian kucing, baru confirm.”
+
+“Kalau grooming tak sempat pada hari yang sama?”
+
+“Kita bincang pilihan lain dengan owner. Jangan janji dua servis sekali kalau jadual tak boleh tampung.”
+
+Staff itu mengangguk. Aku minta dia letakkan salinan jadual di tempat yang mudah dilihat.
+
+Aku tahu percubaan kecil ini mungkin nampak terlalu biasa untuk dipanggil perubahan. Tapi aku lebih suka menguji satu proses yang boleh dikawal daripada melancarkan sesuatu yang nampak menarik tetapi menyusahkan operasi.
+
+Aku semak semula rekod yang sudah ditanda. Ada beberapa pelanggan yang boleh dihubungi untuk bertanya sama ada mereka masih berminat. Aku belum menghantar apa-apa tawaran. Aku cuma menyediakan senarai untuk semakan, supaya tiada siapa menerima janji yang belum boleh kami tunaikan.
+
+Aku letak pen di atas kertas. Setakat ini, itu sahaja yang perlu dibuat.
+ Bukan pakej baharu. Bukan promosi besar-besaran. Cuma cara untuk menyelaras dua tempahan tanpa memaksa staff buat dua kerja pada masa yang sama.
 
 Aku tak mahu panggil benda itu strategi besar. Buat masa ini, ia cuma percubaan.
 
