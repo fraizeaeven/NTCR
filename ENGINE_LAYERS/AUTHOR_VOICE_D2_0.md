@@ -37,6 +37,19 @@ These are technique references, not templates. Do not imitate distinctive wordin
 
 If later research supplies stronger primary evidence or the author changes the reference set, update this layer through M12 rather than silently changing the voice.
 
+## 2.1 Exclusive style-reference lock — author reaffirmation 2 December 2026
+
+For all CEMS-01 pilot work and subsequent prose revisions in this novel, **AUTHOR VOICE D2.0 is the sole governing writing-style reference**. Use the approved Wattpad / Malay-market composite described in this document as one coherent original house voice.
+
+- Do not introduce another genre voice, platform voice, commercial-fiction style guide or newly researched author as an additional style reference unless the author explicitly changes this rule through M12.
+- The named case-study writers in §2 remain technique references only, within the exact functions already recorded; they are not separate voices to imitate or rotate between.
+- Do not copy distinctive phrasing, signature metaphors, sentence rhythms, scenes, dialogue patterns or character constructions from any reference writer.
+- CEMS changes emotional causality and behaviour, not the house voice. Meter values must never appear in the prose; translate them into character-specific choices, dialogue, subtext, pacing and emotional residue.
+- The Wattpad reader-pull requirement must remain organic: hook, chemistry, anticipation and forward movement arise from the scene's real conflict and emotional shift. Do not force cliffhangers, melodrama or artificial romantic tension.
+- If a proposed CEMS improvement makes prose sound generic, overly literary, stiff, overly chatty or unlike Alya / Irfan, reject or rewrite that improvement to fit D2.0.
+
+This lock does not authorise imitation and does not change story canon, plot beats, POV, word-count requirements or chapter approval status.
+
 ## 3. Language and register
 
 - Primary language: natural contemporary Bahasa Melayu Malaysia.
