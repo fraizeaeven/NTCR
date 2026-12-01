@@ -1,3 +1,13 @@
+## [0.48.0] — Chapters 1–12 D2.1 focused refinement complete
+
+- Completed D2.1 focused scene refinement for Chapters 1–12 in four bounded batches. Every chapter meets the 1,400–2,000-word inclusive requirement; exact prose counts and QC are recorded in the tracker.
+- Created beat-preservation maps, D2.1 PCSE sheets and M10/M13 first-pass QC reports for all four batches. Previous D2.0 expanded batch files were copied unchanged into ARCHIVE before the new D2.1 files were created.
+- Chapter 4 now visibly presents the two approved DEC-035 proposal objectives (two-year partnership and the requested mother-like care role for Maya), while preserving Alya's limited knowledge of Maya.
+- Chapter 6's unsupported added exit-process Q&A was removed; no termination mechanism is created.
+- Chapter 11 is anchored to approved D0.2, with Maya's dialogue simplified and her K1 / no-meeting status preserved. Irfan does not use Maya as a bridge; Cendol remains independent.
+- Chapter 12 remains a reversible operational trial with no measured success or commercial result.
+- All Chapters 1–12 D2.1 drafts remain PROVISIONAL / NOT CANON pending explicit author approval. Existing approved source chapters remain authoritative. Full sentence-level M13 Evidence Ledgers and final weighted voice scoring remain pending.
+
 ## [0.47.0] — Prologue canon approval and Chapters 1–3 D2.1 refinement
 
 - Recorded DEC-036: author approved the compact 467-word Prologue “Tiga Ribu Sebulan” as canon. The below-800-word instruction is a Prologue-only exception; Chapters 1–12 retain the 1,400–2,000-word range.
