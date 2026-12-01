@@ -27,7 +27,7 @@
 
 | Batch | Chapters | D2.1 output | Beat map | PCSE | QC | Status |
 |---|---|---|---|---|---|---|
-| 5 | 13–15 | Pending | Pending | Pending | Pending | Not started |
+| 5 | 13–15 | CHAPTER_13_CH15_D2_1_REFINED.md | CHAPTER_13_CH15_BEAT_PRESERVATION_D2_1.md | PROGRESSIVE_CHARACTER_STATE_CH13_CH15_D2_1_REFINED.md | CH13_CH15_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
 | 6 | 16–18 | Pending | Pending | Pending | Pending | Not started |
 | 7 | 19–21 | Pending | Pending | Pending | Pending | Dependency review required |
 | 8 | 22–24 | Pending | Pending | Pending | Pending | Dependency review required |
