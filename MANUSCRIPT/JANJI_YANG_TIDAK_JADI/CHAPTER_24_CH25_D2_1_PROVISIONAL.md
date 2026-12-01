@@ -489,7 +489,21 @@ Aku memandang cawan. “Awak pun patut ada masa sendiri. Jangan anggap semua mal
 
 “Baik.”
 
-Aku tidak tahu kenapa perbincangan tentang ruang peribadi terasa lebih intim daripada perbualan tentang hal-hal besar. Mungkin kerana kami sedang bercakap tentang kehidupan sebenar, bukan idea tentang bagaimana pasangan sepatutnya berkelakuan.
+“Awak biasanya buat apa kalau hujan macam ni?” Irfan bertanya.
+
+“Kalau dekat cat hotel, saya tunggu reda. Kalau dekat rumah, saya order makanan dan tak keluar.”
+
+“Tak masak?”
+
+“Kalau rajin. Kalau tak, roti pun boleh jadi dinner.”
+
+Dia tersenyum. “Saya ingat awak jenis yang akan susun menu seminggu.”
+
+“Saya susun jadual kucing. Bukan semua benda dalam hidup saya perlu ada spreadsheet.”
+
+Dia ketawa. Aku turut tersenyum sebelum cepat-cepat memandang telefon.
+
+Perbualan itu tidak penting. Tetapi aku suka dia bertanya sesuatu yang tidak berkaitan dengan kontrak, dan aku suka jawapan aku tidak perlu membawa apa-apa keputusan.
 
 Irfan mengambil satu helaian kertas.
 
