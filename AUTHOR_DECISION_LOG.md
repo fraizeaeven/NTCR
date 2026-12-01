@@ -151,3 +151,15 @@ Copy this block for each new decision:
 - **Continuity state:** At the end of Chapter 7, Alya has not accepted the marriage arrangement. She keeps the business evaluation separate from the marriage proposal and seeks clear boundaries.
 - **Not approved by this decision:** Chapters 8–9, future plot events, final allowance terms, business investment, legal/religious marriage mechanism, or any unresolved character/background detail.
 - **Affected files:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md`; `CANON_REGISTER.md`; `AUTHOR_DECISION_LOG.md`.
+
+
+### DEC-031 — Approve Chapters 8–9 as canon
+
+- **Date:** 2026-12-01
+- **Author's exact instruction:** “approve for canon ch 8-9, then start ch10-ch15, push into repo”
+- **Decision:** Explicit approval of Chapters 8 and 9 exactly as written in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md`.
+- **Approved scope:** Chapter 8, **“Mampu Bukan Bermakna Mudah”**, and Chapter 9, **“Bukan Semua Perlu Dibaiki”**. Together with DEC-029 and DEC-030, Chapters 1–9 are now approved canon.
+- **Continuity state at end of Chapter 9:** Alya and Irfan have completed a separate business walkthrough. Alya has not accepted the marriage arrangement. No business investment, final allowance agreement, or marriage mechanism is established.
+- **Not approved:** Any future plot events, the decision/acceptance not shown in Chapter 9, legal/religious marriage mechanism, final allowance terms, business investment, or unresolved character facts.
+- **Next authorised scope:** Draft Chapters 10–15 as provisional working prose, preserving the canon continuity above.
+- **Affected files:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md`; `CANON_REGISTER.md`; `AUTHOR_DECISION_LOG.md`; new Chapters 10–15 manuscript.
