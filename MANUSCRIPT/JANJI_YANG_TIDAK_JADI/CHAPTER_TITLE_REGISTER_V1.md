@@ -46,3 +46,14 @@ Chapters 10–15 were first drafted as D0.1; Chapter 11 now has a revised standa
 - Chapters 10–15: provisional titles attached to D0.1 working prose; revise after author review and any chapter revision.
 - Prologue title remains **Proposal Yang Tak Pernah Aku Minta**.
 - No manuscript prose, chapter order, character action, relationship beat, financial term or story canon was changed by this title pass.
+
+
+## D0.2 rewritten title check — Chapters 12–15
+
+The titles remain provisional and are retained because they still match the rewritten chapter events:
+- Chapter 12 — **Kahwin Bukan Cinta**
+- Chapter 13 — **Bukan Dalam Rancangan**
+- Chapter 14 — **Bukan Sekadar Sementara**
+- Chapter 15 — **Harga Dilihat Orang**
+
+Reassess after author review; no title is promoted to canon by this note.
