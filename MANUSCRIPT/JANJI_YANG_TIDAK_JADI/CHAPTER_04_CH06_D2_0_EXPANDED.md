@@ -206,7 +206,7 @@ Aku tak tulis jawapan. Belum ada.
 
 Aku susun semula halaman yang sudah aku tandakan. Ada beberapa soalan yang mungkin nampak terlalu teliti, tetapi aku lebih rela bertanya sekarang daripada menyesal kemudian.
 
-Aku tak mahu menjadi orang yang mengangguk kerana malu bertanya. Kalau aku tak faham satu ayat, aku akan minta dia jelaskan. Kalau aku tak setuju, aku akan cakap. Itu lebih adil untuk kami berdua.
+
 
 Kalau aku teruskan perbualan ini, aku perlu tahu apa yang aku sedang pilih. Bukan sekadar apa yang dia sanggup bayar.
 
@@ -413,11 +413,11 @@ Aku tutup pintu perlahan-lahan.
 
 Di ruang kerja, proposal masih terbuka. Aku kembali ke meja dan tutup fail itu.
 
-Aku teringat cara Maya memadam jawapan tadi. Dia hampir mengoyakkan kertas kerana mahu membetulkannya dengan cepat. Aku boleh saja mengambil pensel dan menunjukkan jawapan yang betul. Lebih cepat. Kurang risiko kertas rosak.
+
 
 Tapi kalau aku buat begitu setiap kali, dia akan menunggu aku menyelesaikan semuanya.
 
-Aku perlu tahu bila hendak membantu dan bila hendak membiarkan dia mencuba sendiri. Itu bukan perkara yang boleh diselesaikan dengan wang atau jadual. Ia memerlukan masa, perhatian dan kesabaran yang kadang-kadang aku sendiri tak cukup.
+
 
 Aku tak mahu seorang wanita yang belum mengenali Maya dipaksa masuk ke dalam ruang itu hanya kerana aku mahu hidup aku lebih mudah diuruskan.
 
