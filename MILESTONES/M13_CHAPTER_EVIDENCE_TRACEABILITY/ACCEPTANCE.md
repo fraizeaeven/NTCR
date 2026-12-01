@@ -2,7 +2,7 @@
 
 **Status:** PROPOSED — NOT APPROVED.  
 **Framework design:** Drafted 1 December 2026; expanded with future-payoff and human-behaviour protocol.  
-**Tests:** Definitions written; NOT RUN.  
+**Tests:** T01–T22 manually executed; 22/22 PASS. See M13_TEST_RUN_2026-12-01.md. This does not constitute automated testing or final milestone acceptance.  
 **Story application:** Not yet validated on a chapter.
 
 ## Acceptance gates
@@ -11,7 +11,7 @@
 - [ ] Author approves the below-C95 handling and Future Payoff Register.
 - [ ] Author approves the character-driven unpredictability / trait-fit standard.
 - [ ] Author approves the writing-variety options and confirms they are not mandatory formulas.
-- [ ] Run M13 tests T01–T22 against a controlled sample chapter.
+- [x] Run M13 tests T01–T22 against a controlled sample chapter — 22/22 PASS in manual scenario execution; see M13_TEST_RUN_2026-12-01.md.
 - [ ] Verify a revised paragraph triggers anchor regeneration and re-audit.
 - [ ] Verify instinctive action trace can preserve subtext without forced exposition.
 - [ ] Verify future-payoff seeds do not reveal answers or advance character knowledge/contact prematurely.
