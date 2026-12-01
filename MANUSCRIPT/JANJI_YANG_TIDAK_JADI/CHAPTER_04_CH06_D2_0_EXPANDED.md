@@ -105,6 +105,26 @@ Aku tak mahu membuat kesimpulan hanya daripada satu angka.
 
 ***
 
+
+
+Aku kembali kepada halaman yang menyenaraikan tanggungjawab. Ada beberapa perkara yang ditulis dalam bentuk umum. Aku faham dokumen itu cadangan awal, bukan perjanjian yang sudah dimuktamadkan. Tetapi perkataan umum boleh membawa maksud yang berbeza kepada dua orang.
+
+Contohnya, perkataan *privacy*. Privasi siapa? Apa yang boleh dikongsi? Dengan siapa? Kalau aku mahu terus bekerja seperti biasa, adakah itu dianggap sebahagian daripada privasi yang perlu dihormati atau perkara yang perlu dibincangkan?
+
+Aku tulis soalan itu di tepi halaman.
+
+Kemudian aku baca bahagian tempoh arrangement. Aku tak mahu membuat andaian tentang perkara yang belum dijelaskan. Kalau ada tempoh, aku perlu tahu bagaimana ia ditentukan. Kalau ada pilihan untuk menamatkan, aku perlu tahu bagaimana pilihan itu berfungsi. Aku tak mahu menandatangani sesuatu yang nampak kemas tetapi meninggalkan ruang untuk orang lain mentafsir sesuka hati.
+
+Aku berhenti sekejap dan pandang semula angka allowance.
+
+RM3,000 sebulan.
+
+Aku tak pernah meletakkan nilai pada diri sendiri dalam bentuk angka. Aku juga tak mahu mula melakukannya sekarang. Angka itu mungkin satu bentuk bantuan yang dia fikir boleh memberi ruang. Tetapi kalau aku menerimanya, aku perlu faham apa yang datang bersama-sama dengannya.
+
+Aku tulis satu lagi nota: **Jangan setuju kerana rasa terhutang budi.**
+
+Aku tutup pen. Itu lebih penting daripada berapa banyak angka yang tertera dalam dokumen.
+
 Menjelang tengah hari, operasi mula sibuk. Seorang pelanggan datang untuk menghantar kucingnya bagi grooming. Aku sambut, semak maklumat tempahan dan pastikan arahan pemilik dicatat.
 
 “Dia agak takut kalau orang baru pegang,” pelanggan itu beritahu.
@@ -195,6 +215,17 @@ Dalam dokumen, angka itu cuma angka. Dia tak tahu apa yang aku fikir ketika mele
 Aku boleh jelaskan esok.
 
 Aku tutup fail dan sambung kerja.
+
+Di antara satu tugasan dengan tugasan lain, aku semak semula beberapa nota penilaian yang masih terbuka. Kerja aku selalunya memerlukan aku membezakan masalah yang nampak besar dengan masalah yang benar-benar menghalang operasi. Ada business yang perlukan modal. Ada yang perlukan proses lebih jelas. Ada juga yang sebenarnya perlukan pemilik berhenti membuat semua keputusan seorang diri.
+
+Aku tak mahu membuat kesimpulan tentang Alya hanya berdasarkan lawatan pertama. Aku nampak dia tahu operasi cat hotel itu dengan dekat. Aku juga nampak beberapa rekod yang masih belum tersusun. Kedua-duanya boleh wujud serentak. Seseorang boleh menjalankan business dengan baik dan pada masa yang sama masih mempunyai ruang untuk memperbaiki sistem.
+
+Aku tulis satu nota untuk diri sendiri: **Jangan anggap kekurangan rekod sebagai kekurangan usaha.**
+
+Kemudian aku tutup fail itu. Aku tak perlukan nota itu untuk membuat keputusan tentang arrangement. Ia hanya peringatan supaya penilaian business kekal pada tempatnya.
+
+Aku semak waktu pertemuan esok dan pastikan tiada perkara yang akan menyebabkan aku tergesa-gesa. Kalau Alya mahu bertanya, aku perlu memberi perhatian. Bukan menjawab sambil melihat jam atau memikirkan tugasan seterusnya.
+
 
 ***
 
