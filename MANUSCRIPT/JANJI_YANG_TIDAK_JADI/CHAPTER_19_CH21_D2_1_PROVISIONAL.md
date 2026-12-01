@@ -813,6 +813,8 @@ Aku bangun dan mematikan lampu ruang tamu. Esok aku masih perlu bekerja, menjawa
 
 Tetapi sekurang-kurangnya aku tahu satu perkara yang tidak patut aku ulang: membuat keputusan untuk Alya, kemudian memanggilnya perlindungan. Niat baik tidak membatalkan kesan keputusan yang dibuat tanpa persetujuan.
 
+
+Aku membuka ruang mesej sekali lagi, kemudian menutupnya tanpa menaip. Alya sudah meminta masa. Menghormati permintaan itu bermaksud aku perlu menahan keinginan untuk menjelaskan diri sekali lagi. Aku tidak mahu permohonan maaf menjadi cara lain untuk meminta dia menenangkan aku.
 ---
 
 ## D2.1 development and continuity audit
