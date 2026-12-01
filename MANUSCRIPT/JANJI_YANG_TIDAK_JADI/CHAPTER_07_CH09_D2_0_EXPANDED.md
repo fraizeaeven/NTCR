@@ -222,6 +222,11 @@ Aku buka semula chat Irfan. Jari aku berhenti di ruang menaip.
 
 Aku boleh tanya satu soalan lagi. Boleh juga minta dia jelaskan kenapa dia pilih aku. Tapi kalau aku tanya sekarang, adakah aku benar-benar bersedia mendengar jawapannya?
 
+Aku letak telefon di atas meja dan tarik nafas perlahan. Aku tak mahu menghabiskan petang dengan membaca semula mesej yang sama, seolah-olah ada maksud tersembunyi yang akan muncul kalau aku ulang cukup banyak kali.
+
+Aku sudah bertanya apa yang perlu aku tanya. Sekarang aku perlu memberi ruang kepada diri sendiri untuk menilai jawapannya. Kalau aku terus mencari kepastian daripada setiap perkataan Irfan, aku mungkin akan melihat apa yang aku mahu lihat, bukan apa yang sebenarnya berlaku.
+
+
 Aku tutup chat.
 
 Belum.
