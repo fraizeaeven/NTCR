@@ -245,6 +245,10 @@ Mungkin aku belum percaya kepadanya.
 
 Atau mungkin aku cuma belum percaya kepada keadaan yang sedang terbentuk.
 
+Aku simpan telefon dan periksa pintu ruang boarding sebelum menutup lampu. Esok aku masih perlu datang bekerja, menyemak tempahan dan memastikan staff tahu apa yang perlu dibuat. Hidup aku belum berubah hanya kerana satu perbualan.
+
+Tapi sekarang, ada satu lagi perkara yang perlu aku fikirkan apabila tempat ini sudah sunyi.
+
 ---
 
 # CHAPTER 8 — Mampu Bukan Bermakna Mudah
