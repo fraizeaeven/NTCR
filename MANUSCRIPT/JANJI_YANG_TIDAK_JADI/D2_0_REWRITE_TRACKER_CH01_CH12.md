@@ -19,7 +19,7 @@
 | Batch | Chapters | Source baseline | D2.0 output | Status |
 |---|---|---|---|---|
 | 1 | 1–3 | D1.0 opening manuscript | `CHAPTER_01_CH03_D2_0.md` | DRAFT COMPLETE — PROVISIONAL / NOT CANON |
-| 2 | 4–6 | D1.0 opening manuscript | Pending | NOT STARTED |
+| 2 | 4–6 | D1.0 opening manuscript | `CHAPTER_04_CH06_D2_0.md` | DRAFT COMPLETE — PROVISIONAL / NOT CANON |
 | 3 | 7–9 | Approved Chapters 7–9 in `CHAPTER_07_CH09_D0_1.md` | Pending | NOT STARTED |
 | 4 | 10–12 | Chapter 10 working baseline; approved Chapter 11 D0.2; Chapter 12 current D0.2 | Pending | NOT STARTED |
 
