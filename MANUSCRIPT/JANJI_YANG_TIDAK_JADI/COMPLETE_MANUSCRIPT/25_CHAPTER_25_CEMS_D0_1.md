@@ -77,6 +77,16 @@ Aku membuka helaian pertama. “Saya tulis beberapa perkara yang saya nak jelas.
 
 “Setuju.”
 
+“Kalau booking hujung minggu bertindih dengan rancangan keluarga, saya tetap kena urus pelanggan dulu. Saya tak boleh janji akan sentiasa ada pada waktu yang sama.”
+
+“Saya tak minta awak kosongkan jadual setiap kali ada rancangan.”
+
+“Bagus. Sebab saya tak nak staff terpaksa menanggung perubahan saat akhir.”
+
+“Saya faham. Kita bincang lebih awal kalau ada perkara yang bertembung.”
+
+Aku menulis satu nota kecil di tepi kertas. Bukan semua perkara boleh diselesaikan sekarang, tetapi sekurang-kurangnya kami tahu apa yang perlu dibincangkan sebelum membuat keputusan.
+
 “Kedua, saya perlukan ruang untuk kerja. Kalau saya tengah buat grooming atau semak akaun, saya tak mahu semua orang anggap saya boleh berhenti bila-bila masa.”
 
 “Kita boleh tetapkan ruang kerja dan waktu yang sesuai.”
