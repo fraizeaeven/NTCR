@@ -139,3 +139,15 @@ Copy this block for each new decision:
 - **Not approved by this decision:** The entire story premise, any unshown future event, final allowance agreement, business investment, legal/religious marriage mechanism, custody/guardianship, or any unresolved field not established in D1.0.
 - **Next authorised scope:** Begin drafting Chapters 7–9 in Rolling Research-and-Drafting Mode. New prose remains provisional until separately reviewed and approved.
 - **Affected files:** D1.0 manuscript; CANON_REGISTER.md; STORY_MEMORY.md; STORY_BIBLE.md; OPEN_QUESTIONS.md (only if a status is directly affected); RRD workflow record.
+
+
+### DEC-030 — Approve Chapter 7 as canon
+
+- **Date:** 2026-12-01
+- **Author's exact instruction:** “approve ch1-7 approve canon”
+- **Decision:** Explicit approval of Chapters 1–7 as canon. Chapters 1–6 were already approved under DEC-029; this decision newly promotes Chapter 7 only.
+- **Approved scope:** Chapter 7, **“Batas Bukan Penolakan”**, exactly as written in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md`.
+- **Status of remaining chapters in the same file:** Chapters 8–9 remain PROVISIONAL WORKING PROSE — NOT CANON.
+- **Continuity state:** At the end of Chapter 7, Alya has not accepted the marriage arrangement. She keeps the business evaluation separate from the marriage proposal and seeks clear boundaries.
+- **Not approved by this decision:** Chapters 8–9, future plot events, final allowance terms, business investment, legal/religious marriage mechanism, or any unresolved character/background detail.
+- **Affected files:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md`; `CANON_REGISTER.md`; `AUTHOR_DECISION_LOG.md`.
