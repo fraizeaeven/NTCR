@@ -3,7 +3,7 @@
 **POV:** First person — Alya  
 **Timeline:** Selepas Bab 1–3 dari segi kronologi  
 **Version:** D2.0 — Compact Allowance-Focused Revision  
-**Status:** PROVISIONAL — AUTHOR REVIEW / NOT CANON  
+**Status:** APPROVED CANON — AUTHOR APPROVED 1 DECEMBER 2026  
 **Prose word count:** 467 words (title and metadata excluded)
 
 Aku ingat Irfan nak hantar proposal investment.
