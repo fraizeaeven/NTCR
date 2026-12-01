@@ -148,3 +148,13 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 - Chapter 1–3 D2.0 prose is provisional / NOT CANON pending author review. Existing D1.0 canon remains authoritative.
 - Chapters 4–12 remain in the authorised rewrite scope and are not yet rewritten.
 - Changes limited to engine-foundation; main untouched.
+
+
+## [0.32.0] — Complete D2.0 rewrite batch for Chapters 4–6
+- Rewrote Chapters 4–6 in `CHAPTER_04_CH06_D2_0.md` using Author Voice D2.0.
+- Preserved the approved D1.0 proposal figures and the distinction between personal allowance, business investment and marriage arrangement.
+- Preserved Alya's concern about meaning / obligation rather than bargaining for a higher allowance.
+- Preserved Irfan's home interaction with Maya and his supportive homework action.
+- Added PCSE-01 state record for Chapters 4–6.
+- Updated the D2.0 rewrite tracker. Chapters 1–6 now have provisional D2.0 rewrites; original approved canon remains authoritative pending author review.
+- Changes limited to engine-foundation; main untouched.
