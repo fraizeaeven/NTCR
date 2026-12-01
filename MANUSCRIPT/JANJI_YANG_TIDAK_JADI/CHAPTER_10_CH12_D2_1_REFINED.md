@@ -457,7 +457,7 @@ Aku pandang kucing hijau itu.
 
 “Kalau warna merah, nama dia sirap?”
 
-Maya ketawa. Dia mengambil pensel hijau dan menulis nama Cendol di bawah lukisan itu. Hurufnya senget sedikit, tetapi dia nampak puas hati.
+Maya ketawa. Dia mengambil pensel hijau dan menulis nama Cendol di bawah lukisan itu. Hurufnya senget sedikit, tetapi dia nampak puas hati. Dia gerakkan buku itu sedikit ke arah aku supaya aku boleh nampak nama yang ditulisnya. Kemudian dia betulkan kedudukan pensel dan tutup penutupnya sebelum meletakkannya semula di atas meja. Aku tak membetulkan ejaan atau bentuk hurufnya. Dia tahu apa yang dia tulis, dan itu sudah cukup untuk malam ini.
 
 “Cantik,” aku kata.
 
