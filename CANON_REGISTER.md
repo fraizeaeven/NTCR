@@ -200,3 +200,16 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | VOICE-003 | Cik Tet, Anjell, Melur Jelita and broader Wattpad romance are technique case studies only; no stylistic imitation is permitted | APPROVED CANON | DEC-034. Composite voice must remain original to this novel. |
 | VOICE-004 | D2.0 governs first-person narrative voice, character-specific prose, dialogue, emotional execution, romance, scene rhythm, show-don't-tell balance, micro-actions, chapter endings and evaluation | APPROVED CANON | Full specification: `ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md`. |
 | VOICE-005 | Chapters 1–12 are authorised for a D2.0 prose rewrite in bounded batches while preserving canon events and PCSE states | APPROVED WORKFLOW SCOPE | DEC-034 / CRR-2026-12-01-034. Rewrites remain PROVISIONAL / NOT CANON until each chapter is explicitly approved; existing approved text remains authoritative until then. Prologue excluded. |
+
+
+## 14. Proposal terms and Alya's knowledge — DEC-035
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| PROP-001 | The written proposal sets out a two-year partnership between Alya and Irfan as one of its central objectives | APPROVED CANON — PROPOSAL CONTENT | DEC-035, author confirmation on 1 December 2026. Two years is proposed duration only; it is not yet accepted or legally defined |
+| PROP-002 | The written proposal asks Alya to care for a child named Maya as her own mother; the proposal explicitly names Maya | APPROVED CANON — PROPOSAL CONTENT | DEC-035. This is a proposed caregiving expectation, not legal parenthood, custody, guardianship or an accepted obligation |
+| KNOW-001 | By the Chapter 10 discussion, Alya has read and knows the two proposal objectives, including Maya's name and the requested mother-like caregiving role | APPROVED CANON — CHARACTER KNOWLEDGE | DEC-035. This resolves the apparent knowledge-provenance gap in the D2.0 Expanded Chapter 10 |
+| KNOW-002 | Alya does not thereby know Maya's parentage, that Maya is Irfan's niece, the late sister's secret marriage or the wider family's lack of knowledge; Alya has not met Maya | APPROVED CANON — KNOWLEDGE BOUNDARY | DEC-035. Written knowledge of the proposal is not personal contact or full family-history knowledge |
+| CONSENT-001 | Alya's Chapter 10 decision is only conditional permission to proceed to the next discussion stage; she has not accepted the proposed two-year partnership or caregiving role | APPROVED CANON — CURRENT CONSENT STATE | DEC-035 read with the Chapter 10 D2.0 working baseline. Marriage mechanism, final terms and legal status remain open |
+
+**Scope boundary:** DEC-035 confirms the proposal's contents and Alya's knowledge only. It does not approve a completed arrangement, marriage, legal / religious mechanism, financial terms, legal parenthood, custody, guardianship, or any Maya–Alya meeting / relationship progression.
