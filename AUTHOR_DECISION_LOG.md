@@ -207,3 +207,16 @@ Copy this block for each new decision:
 - **Prologue:** Outside the current rewrite scope.
 - **Affected files / layers:** `ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md`; M08 Malay Writing Style Engine; M09 production workflow; Story Memory; Canon Register; manuscript rewrite packet for Chapters 1–12.
 - **M12 change scope:** CRR-2026-12-01-034 — voice-only revision of Chapters 1–12 with canon and PCSE preservation.
+
+
+### DEC-035 — Confirm proposal's two-year partnership and Maya-care objectives
+
+- **Date:** 2026-12-01
+- **Author's confirmation:** The author confirmed that the written proposal has two central objectives: (1) Alya and Irfan become partners for a defined period of **two years**; and (2) Alya is asked to care for a child named **Maya as her own mother**. The proposal explicitly names Maya.
+- **Decision:** Treat both items as established contents of the proposal and as information Alya has read by the Chapter 10 discussion.
+- **Status:** APPROVED CANON — LIMITED TO PROPOSAL CONTENT AND ALYA'S KNOWLEDGE PROVENANCE.
+- **Alya's knowledge by Chapter 10:** She knows the proposal asks for a two-year partnership and includes a caregiving expectation concerning a child named Maya. She knows Maya's name and that the proposal expects her to care for Maya in a mother-like role.
+- **Knowledge boundary:** This does NOT establish that Alya knows Maya is Irfan's niece, knows Maya's parentage, knows the late sister's secret marriage or the wider family's lack of knowledge, has met Maya, or understands the full family history.
+- **Consent boundary:** Reading / knowing the proposal terms is not acceptance. Alya's Chapter 10 decision remains conditional permission to continue to the next discussion stage only. She has not accepted a final two-year arrangement, marriage, caregiving role, legal parenthood, custody or guardianship.
+- **Term boundary:** Two years is the proposed duration. Start date, precise endpoint, legal / religious mechanism, enforceability, exit process, financial details and practical division of care remain unresolved unless separately approved.
+- **Affected files:** CANON_REGISTER.md; STORY_MEMORY.md; OPEN_QUESTIONS.md; Chapter 10–12 PCSE; M13 review report; Changelog.
