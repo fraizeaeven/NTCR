@@ -194,6 +194,80 @@ Dan dia berhak melakukan perkara yang sama.
 
 ---
 
+Sebelum membuat keputusan, aku meminta satu lagi pertemuan dengan pasukan projek. Aku mahu tahu bagaimana mereka mengukur kejayaan, siapa yang mempunyai kuasa membuat keputusan dan apa yang akan berlaku jika keadaan operasi berubah. Aku tidak mahu menerima peranan besar dengan jangkaan yang kabur.
+
+Mereka menjawab satu demi satu. Ada perkara yang masih tertakluk kepada rundingan, tetapi struktur pasukan sudah lebih jelas. Aku meminta masa untuk meneliti dokumen akhir dan memastikan tanggungjawab di rumah boleh disusun. Mereka bersetuju.
+
+Selepas pertemuan itu, aku menelefon Alya. Aku tidak mahu dia mengetahui keputusan melalui perubahan jadual atau mesej ringkas.
+
+“Saya mungkin akan terima,” kataku.
+
+“Awak dah fikir masak-masak?”
+
+“Ya. Saya masih perlu selesaikan beberapa urusan, terutama Maya. Tapi dari segi kerja, ini peluang yang saya mahu.”
+
+Alya diam seketika.
+
+“Kalau itu yang awak mahu, saya harap ia berjalan baik.”
+
+“Terima kasih.”
+
+Aku mahu bertanya tentang peluang yang dia sebut sebelum ini, tetapi aku tidak mahu menjadikan panggilan itu satu cara untuk mendapatkan maklumat yang dia belum bersedia kongsi.
+
+“Awak pula?” tanyaku akhirnya.
+
+“Saya masih menilai. Ada program latihan dan peluang kerja yang mungkin sesuai. Saya belum buat keputusan.”
+
+“Kalau awak perlukan saya semak sesuatu, beritahu.”
+
+“Saya boleh uruskan. Tapi terima kasih.”
+
+Aku mengangguk walaupun dia tidak nampak. Ada sedikit rasa kehilangan dalam jawapan itu, tetapi aku perlu menerima bahawa Alya tidak memerlukan aku untuk mengesahkan setiap langkahnya.
+
+***
+
+Beberapa hari kemudian, aku menerima mesej daripada Alya tentang satu urusan business yang sudah selesai. Dia berkongsi bahawa staffnya boleh mengendalikan sebahagian proses tanpa dia perlu memeriksa setiap perkara. Aku membalas tahniah.
+
+**Irfan:** Nampaknya sistem yang awak cuba mula membantu.
+
+**Alya:** Baru satu bahagian. Jangan overclaim.
+
+Aku ketawa kecil.
+
+**Irfan:** Baik. Saya tarik balik perkataan mula membantu.
+
+**Alya:** Boleh guna “ada perkembangan”.
+
+Aku membaca mesej itu dengan senyuman yang tidak aku sedari.
+
+Aku suka cara dia tidak membenarkan aku membesar-besarkan sesuatu yang masih kecil. Dia mahu hasil yang boleh diukur, bukan pujian yang sedap didengar.
+
+Aku menyimpan telefon dan kembali kepada dokumen tawaran. Aku sedar kami sedang bergerak ke arah keputusan yang berbeza. Tetapi buat masa ini, kami masih boleh bercakap dengan jujur tanpa meminta satu sama lain mengubah arah.
+
+***
+
+Malam sebelum aku memberikan jawapan akhir, aku duduk bersama Maya dan menyemak jadual mingguannya. Aku menerangkan bahawa mungkin ada perubahan tempat tinggal dan rutin, tetapi belum ada tarikh yang perlu dia hafal. Aku bertanya apa yang paling dia risaukan.
+
+“Kalau saya tak kenal orang dekat tempat baru?”
+
+“Kita akan ambil masa. Uncle akan bantu.”
+
+“Kalau saya rindu kawan?”
+
+“Kita boleh cari cara untuk terus berhubung, kalau sesuai.”
+
+Dia memikirkan jawapan itu sebelum bertanya, “Buku lukisan boleh bawa?”
+
+“Boleh.”
+
+Aku tidak menjanjikan bahawa dia tidak akan sedih. Aku cuma mahu dia tahu bahawa dia boleh bercakap apabila sesuatu terasa susah.
+
+Selepas dia tidur, aku meneliti dokumen sekali lagi. Aku menandatangani penerimaan tawaran pada keesokan pagi, selepas semua syarat utama disahkan. Aku tidak menghantar berita itu kepada Alya untuk meminta reaksinya. Aku hanya memberitahu bahawa keputusan sudah dibuat, seperti yang aku janjikan.
+
+Dia membalas ringkas: **Semoga dipermudahkan.**
+
+Aku membaca ayat itu lama sedikit sebelum menyimpan telefon.
+
 # CHAPTER 27 — Yang Tidak Boleh Diukur
 
 **Stage:** Alya recognises her feelings  
@@ -421,6 +495,50 @@ Dan semakin lama aku menunggu, semakin besar jarak antara apa yang aku tahu deng
 
 ---
 
+Aku cuba kembali kepada kerja, tetapi perasaan itu tidak hilang. Aku menyemak senarai booking, membuat panggilan kepada supplier dan mengurus satu aduan pelanggan. Semua perkara itu berjalan seperti biasa. Aku masih tahu bagaimana hendak bekerja. Cuma ada satu bahagian dalam diri aku yang tidak lagi dapat berpura-pura.
+
+Petang itu, seorang pelanggan datang mengambil kucingnya. Dia mengucapkan terima kasih kerana staff kami menghantar update dengan lebih teratur. Aku tersenyum dan menerangkan bahawa kami masih menguji sistem tersebut. Selepas pelanggan pergi, staff aku berkata, “Kak, nampaknya customer suka.”
+
+“Bagus. Tapi kita tengok dulu untuk beberapa minggu. Jangan terus anggap semua orang suka.”
+
+Staff itu ketawa. “Kak Alya memang tak boleh celebrate awal.”
+
+Aku turut ketawa, tetapi selepas dia pergi, aku duduk seketika di belakang kaunter. Aku sedar aku sudah membina sesuatu yang aku mahu kekalkan. Aku tidak mahu kehilangan kebebasan itu. Aku tidak mahu hidup aku ditentukan oleh jadual orang lain.
+
+Namun, aku juga mula membayangkan Irfan berada dalam hari-hari biasa aku. Bukan sebagai orang yang membayar sesuatu. Bukan sebagai seseorang yang menyelesaikan masalah business. Hanya sebagai orang yang aku mahu ceritakan perkara kecil selepas hari panjang.
+
+Itulah yang menakutkan.
+
+***
+
+Malam itu, aku membuka semula mesej lama kami. Ada satu perbualan tentang pelanggan yang membatalkan booking pada saat akhir. Irfan bertanya bagaimana aku menguruskan keadaan itu. Aku menjawab dengan panjang, kemudian dia bertanya soalan yang membuat aku fikir semula tentang polisi pembatalan.
+
+Aku membaca perbualan itu dan tersenyum.
+
+Aku tidak jatuh cinta pada satu peristiwa. Aku jatuh cinta melalui banyak perbualan yang tidak kelihatan penting ketika ia berlaku. Melalui cara dia mendengar, cara dia membetulkan kesilapan sendiri dan cara dia tidak lagi menganggap diam aku sebagai persetujuan.
+
+Aku menutup telefon.
+
+Aku boleh terus menafikan, tetapi itu tidak akan mengubah apa yang aku rasa.
+
+***
+
+Keesokan harinya, aku cuba menulis satu mesej kepada Irfan. Aku mahu memberitahu bahawa aku perlu bercakap. Aku menulis, memadam dan menulis semula.
+
+Akhirnya aku menghantar:
+
+**Aku:** Bila awak lapang, saya nak bincang sesuatu. Bukan pasal projek.
+
+Balasannya datang tidak lama kemudian.
+
+**Irfan:** Saya boleh jumpa malam ni. Awak pilih tempat.
+
+Aku memandang skrin. Aku hampir membalas bahawa aku tidak jadi. Tetapi aku tahu jika aku terus menangguh, aku hanya akan membina alasan baharu.
+
+**Aku:** Saya beritahu nanti.
+
+Aku meletakkan telefon. Aku belum bersedia untuk bercakap, tetapi sekurang-kurangnya aku sudah berhenti berpura-pura bahawa tiada apa-apa yang perlu disebut.
+
 # CHAPTER 28 — Kontrak Itu Tamat
 
 **Stage:** Alya triggers the exit  
@@ -613,6 +731,80 @@ Aku tahu.
 Itulah sebabnya aku pergi.
 
 ---
+
+Kakak aku duduk di hujung katil ketika aku memasukkan pakaian ke dalam beg.
+
+“Kau bergaduh dengan dia?”
+
+Aku berhenti melipat baju.
+
+“Tak.”
+
+“Jadi kenapa balik macam orang lari?”
+
+Aku tersenyum hambar. “Saya cuma perlukan masa.”
+
+Kakak memandang aku lama. “Kalau kau perlukan masa, cakap. Jangan buat orang tertanya-tanya sama ada kau selamat.”
+
+Aku mengangguk. Aku tahu dia betul. Aku sudah memberitahu Irfan bahawa aku selamat, tetapi aku masih belum menjelaskan perkara yang paling penting.
+
+“Dia ada buat apa-apa?” kakak bertanya.
+
+“Tak. Itu masalahnya.”
+
+Kakak mengerutkan dahi.
+
+“Saya yang dah jatuh cinta.”
+
+Dia tidak terus memberi nasihat. Dia hanya duduk di sebelah aku.
+
+“Dan kau takut?”
+
+Aku mengangguk.
+
+“Takut kalau saya beritahu, kontrak itu tamat. Takut kalau saya tak beritahu, saya tipu dia. Takut kalau dia rasa sama, saya tak tahu apa yang patut dibuat.”
+
+Kakak menarik nafas perlahan.
+
+“Kalau kau dah janji, kau kena jujur. Tapi jangan buat keputusan hanya sebab takut dia akan jawab sesuatu yang kau tak suka.”
+
+Aku memandang beg yang belum penuh.
+
+“Saya tak tahu macam mana nak tinggal dalam arrangement itu kalau saya dah sayang.”
+
+“Kalau begitu, kau memang kena berhenti. Tapi berhenti dengan cara yang kau boleh pertanggungjawabkan.”
+
+Aku diam.
+
+Kakak tidak menyuruh aku kembali. Dia juga tidak menyuruh aku pergi. Dia membiarkan keputusan itu kekal milik aku.
+
+***
+
+Malam itu, aku membuka mesej Irfan. Aku menaip pengakuan itu dan menghantarnya. Selepas itu, aku meletakkan telefon jauh daripada tangan.
+
+Aku tidak mahu memeriksa setiap minit sama ada dia sudah membaca. Aku tidak mahu mengukur kasih sayang melalui kelajuan balasan.
+
+Apabila mesejnya masuk, aku membacanya sekali. Dia tidak marah. Dia tidak memujuk. Dia hanya menerima bahawa kontrak sudah tamat dan berharap suatu hari nanti kami boleh bercakap tanpa bersembunyi.
+
+Aku menangis bukan kerana dia menolak aku. Dia tidak menolak.
+
+Aku menangis kerana dia menghormati keputusan yang aku sendiri minta kami hormati.
+
+***
+
+Pagi berikutnya, aku kembali ke cat hotel untuk menyelesaikan perkara yang tertangguh. Staff aku terkejut melihat aku datang awal.
+
+“Kak okay?”
+
+Aku mengangguk. “Okay. Banyak kerja.”
+
+Aku menyemak jadual dan memastikan semua pelanggan mendapat maklumat yang betul. Aku tidak mahu kesedihan peribadi membuat staff menanggung kekeliruan.
+
+Di hujung hari, aku pulang dengan rasa letih yang berbeza. Aku sudah membuat keputusan, tetapi belum tahu apa yang akan datang selepas ini. Aku akan terus mengurus business. Aku akan menilai peluang kerja yang pernah aku pertimbangkan. Aku akan membina hidup tanpa menjadikan Irfan pusat kepada semua rancangan.
+
+Aku tidak tahu sama ada aku akan berjaya.
+
+Tetapi kali ini, aku tidak akan berpura-pura bahawa aku pergi kerana tidak mencintainya.
 
 ## D2.1 development and continuity audit
 
