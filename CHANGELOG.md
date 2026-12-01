@@ -1,3 +1,12 @@
+## [0.42.0] — M13 information asymmetry and controlled disclosure
+- Added the author-directed Information Asymmetry & Controlled Disclosure framework for four configurations: Alya knows / reader does not; reader knows / Alya and Irfan do not; Irfan knows / Alya and reader do not; and no participant has the whole picture.
+- Added the Information Asymmetry Register to track confirmed truth, character knowledge, reader-facing cues, provenance, narrative access, withholding rationale, seed, reveal window, payoff and continuity risks.
+- Added POV and fairness safeguards: reader-only reveals do not update PCSE; character knowledge changes require a traceable event; first-person narration cannot falsely deny known facts; intentions are not guaranteed outcomes; unresolved canon gaps cannot be disguised as secrets.
+- Added suspense-device variation guidance and fair recontextualisation rules; no fixed quota of twists or secrets is imposed.
+- Updated M13 README, Evidence Ledger Schema, chapter ledger template, test suite, acceptance record and Engine Architecture.
+- Added M13-T23–T30 and manually executed all eight controlled scenarios: 8/8 PASS. Combined coverage is 30/30 manual controlled-scenario PASS; not automated, statistical or reader-response proof. Operational validation remains in progress.
+- No manuscript prose, character knowledge, POV architecture or story canon changed.
+
 ## [0.41.0] — Confirm proposal objectives and resolve Alya–Maya knowledge provenance
 - Added DEC-035: the written proposal's two objectives are a two-year partnership and Alya caring for the explicitly named child Maya as her own mother.
 - Recorded that Alya has read these terms by the Chapter 10 discussion; this resolves the M13 knowledge-provenance hold at C95 for the limited facts.
