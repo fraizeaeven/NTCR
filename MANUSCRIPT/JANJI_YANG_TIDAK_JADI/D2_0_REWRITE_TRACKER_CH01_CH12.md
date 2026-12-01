@@ -20,7 +20,7 @@
 |---|---|---|---|---|
 | 1 | 1–3 | D1.0 opening manuscript | `CHAPTER_01_CH03_D2_0.md` | DRAFT COMPLETE — PROVISIONAL / NOT CANON |
 | 2 | 4–6 | D1.0 opening manuscript | `CHAPTER_04_CH06_D2_0.md` | DRAFT COMPLETE — PROVISIONAL / NOT CANON |
-| 3 | 7–9 | Approved Chapters 7–9 in `CHAPTER_07_CH09_D0_1.md` | Pending | NOT STARTED |
+| 3 | 7–9 | Approved Chapters 7–9 in `CHAPTER_07_CH09_D0_1.md` | `CHAPTER_07_CH09_D2_0.md` | DRAFT COMPLETE — PROVISIONAL / NOT CANON |
 | 4 | 10–12 | Chapter 10 working baseline; approved Chapter 11 D0.2; Chapter 12 current D0.2 | Pending | NOT STARTED |
 
 ## Source authority and status before rewrite
@@ -43,9 +43,9 @@
 | 4 | Approved canon | Not started | Pending |
 | 5 | Approved canon | Not started | Pending |
 | 6 | Approved canon | Not started | Pending |
-| 7 | Approved canon | Not started | Pending |
-| 8 | Approved canon | Not started | Pending |
-| 9 | Approved canon | Not started | Pending |
+| 7 | Approved canon | Provisional rewrite | Pending |
+| 8 | Approved canon | Provisional rewrite | Pending |
+| 9 | Approved canon | Provisional rewrite | Pending |
 | 10 | Provisional | Not started | Pending |
 | 11 | Approved canon D0.2 | Not started | Pending |
 | 12 | Provisional D0.2 | Not started | Pending |
