@@ -176,3 +176,17 @@ Copy this block for each new decision:
 - **Research guardrail:** No legal/religious marriage mechanism, formal marriage event or cohabitation arrangement is invented in D0.1. Research and author approval are required before a later chapter relies on these facts.
 - **Scope:** Chapters 10–15 only. Chapter 16 onward is not authorised by this decision.
 - **Affected files:** New Chapters 10–15 manuscript; Story Memory; Chapter Title Register; Changelog.
+
+
+### DEC-033 — Approve Chapter 11 D0.2 as canon
+
+- **Date:** 2026-12-01
+- **Author's exact instruction:** “approve **Chapter 11 D0.2** for canon”
+- **Decision:** The author explicitly approves Chapter 11, **“Baik Belum Tentu Cinta”**, version D0.2, exactly as written in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_11_D0_2.md`.
+- **Approved scope:** Chapter 11 D0.2 only, including its on-page events, dialogue, actions, emotional beats and ending.
+- **Continuity established:** Maya overhears Irfan speaking to Alya by phone and asks who Alya is. Irfan tells her Alya is someone he is getting to know. Maya has heard about Alya (K1) but has not met her. She shows curiosity only; no liking, acceptance, trust or attachment is established.
+- **Irfan's boundary:** He chooses not to tell Alya that Maya asked about her and does not use Maya as a bridge to accelerate the relationship.
+- **First Maya–Alya meeting:** Remains UNPLANNED. It must be separately planned and shown on-page before the state can advance to met / interacted.
+- **Not approved:** Chapter 10, Chapter 12–15, any content in the superseded Chapter 11 D0.1, the full story premise, unshown future events, marriage mechanism, final allowance terms or unresolved character details.
+- **Supersession:** Chapter 11 D0.2 supersedes the Chapter 11 D0.1 version embedded in `CHAPTER_10_CH15_D0_1.md`. The combined D0.1 file remains only as a historical source for its other provisional chapters; its Chapter 11 text is not authoritative.
+- **Affected files:** Standalone Chapter 11 D0.2; Canon Register; Story Memory; progressive character-state application; combined Chapters 10–15 D0.1 status note; Changelog.
