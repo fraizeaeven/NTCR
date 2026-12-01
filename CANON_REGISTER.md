@@ -170,3 +170,13 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | REL-002 | At the end of Chapter 7, Alya has not accepted the marriage arrangement; she keeps the business evaluation and marriage proposal separate and continues to seek clear boundaries | APPROVED CANON — CURRENT STORY STATE | Chapter 7 / MAN-002. No acceptance, allowance agreement or business investment is implied |
 
 **Approval boundary:** This approval does not promote Chapters 8–9, approve any future beat, or close any unresolved legal, religious, financial or relationship detail. Chapter 7 must not be silently rewritten; later changes require M12 change control.
+
+
+## 12. Approved manuscript canon — Chapters 8–9
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| MAN-003 | Chapters 8–9 in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md` are approved exactly as written | APPROVED CANON | Author approval on 1 December 2026. Approval is limited to these chapters and does not approve future beats or unresolved details |
+| REL-003 | At the end of Chapter 9, Alya and Irfan have completed a separate initial business walkthrough; Alya has not yet accepted the marriage arrangement | APPROVED CANON — CURRENT STORY STATE | Chapter 9 / MAN-003. The business evaluation is not a completed investment; no allowance amount or marriage terms are accepted |
+
+**Approval boundary:** Chapter 10 must respect the fact that Chapter 9 ends before Alya's decision. Any transition into an arrangement must establish her informed choice on-page or through a clearly bounded, non-legal time transition. Do not invent the marriage's legal/religious mechanism or imply the business evaluation itself secured her agreement. Chapters 10–15 remain provisional until separately approved.
