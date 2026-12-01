@@ -8,7 +8,7 @@ A research-led, author-controlled system for developing, writing, checking and p
 3. Follow [Engine Constitution](ENGINE_CONSTITUTION.md).
 4. Check [Milestone Map](MILESTONES/README.md) and [Cross-Cutting Layers](ENGINE_LAYERS/README.md).
 5. For story facts, use the root-level Story Bible, Canon Register, Character Register, Author Decision Log, Open Questions and Story Memory.
-6. For the next chapter, use its approved M7 plan, latest PCSE state, M9 production packet and (when invoked) M13 evidence ledger.
+6. For the next chapter, use its approved M7 plan, latest PCSE state, M9 production packet and approved M13 evidence ledger.
 
 ## Project targets
 - Manuscript target: 40,000–55,000 words.
@@ -21,7 +21,7 @@ A research-led, author-controlled system for developing, writing, checking and p
 - M0 Engine Constitution — APPROVED / COMPLETE.
 - M1 Market & Reader Research — COMPLETE; exploratory evidence limitations remain.
 - M2–M12 — ACTIVE under their existing milestone gates; story-specific approval is separate.
-- M13 Chapter Evidence Traceability — PROPOSED; not yet a permanent approved engine rule.
+- M13 Chapter Evidence Traceability — APPROVED FRAMEWORK; operational validation continues during live chapter audits.
 
 See [MILESTONES/README.md](MILESTONES/README.md) for purpose, dependencies and current status.
 
@@ -30,8 +30,8 @@ See [MILESTONES/README.md](MILESTONES/README.md) for purpose, dependencies and c
 |---|---|
 | `ENGINE_CONSTITUTION.md` | Governing rules |
 | `ENGINE_INDEX.md`, `ENGINE_ARCHITECTURE.md` | Navigation and system architecture |
-| `MILESTONES/M00–M13` | Milestone frameworks, templates, tests and acceptance records |
-| `ENGINE_LAYERS/` | Cross-milestone craft and continuity layers |
+| `MILESTONES/M00–M13` | Milestone frameworks, templates, tests and acceptance gates |
+| `ENGINE_LAYERS/` | Cross-milestone craft and continuity rules |
 | Root story registers | Story facts, decisions, character knowledge and unresolved questions |
 | `MANUSCRIPT/` | Active story plans, state sheets and current drafts |
 | `ARCHIVE/` | Superseded manuscript versions retained for reference |
@@ -45,10 +45,10 @@ Superseded drafts are under [ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI](ARCHIVE/M
 The intended operating loop is:
 `SOURCE FREEZE → CHAPTER PACKET → PCSE PREFLIGHT → SCENE DRAFT → EVIDENCE LEDGER → M10 QC → AUTHOR REVIEW → APPROVAL → STATE / CANON UPDATE → NEXT HANDOFF`.
 
-Use M9 complete-foundation mode when upstream material is approved. Use Rolling Research-and-Drafting only within the author's bounded instruction; hold only the scene or claim that depends on missing evidence. Use M13's sentence-level traceability protocol as a proposed high-confidence working aid until the author approves it.
+Use M9 complete-foundation mode when upstream material is approved. Use Rolling Research-and-Drafting only within the author's bounded instruction; hold only the scene or claim that depends on missing evidence. Apply M13's approved sentence-level traceability protocol to drafting and review. M13 does not itself approve prose or canon.
 
 ## Story authority
 The Story Bible, Canon Register, Character Register, Author Decision Log, Open Questions and Story Memory are story-specific. If they conflict, apply the M0 source hierarchy, identify the conflict and ask rather than silently selecting a convenient version. A manuscript draft is not itself proof of canon.
 
 ## Audit note
-The repository contains manual test definitions. A test suite is not a test result: report tests as NOT RUN until a dated run report records inputs, evidence, result, defects and retest.
+The M13 T01–T22 suite was manually run on 1 December 2026 and recorded 22/22 PASS. This validates the defined behaviours in controlled scenarios; it is not automated proof or a sentence-level audit of the manuscript.
