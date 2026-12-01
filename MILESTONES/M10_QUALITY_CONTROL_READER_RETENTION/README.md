@@ -33,6 +33,10 @@ M10 must not repair an upstream story decision silently. Route it to the correct
 9. **Reader experience & retention** — opening orientation, reader questions, emotional investment, progression, payoff, suspense, chapter ending, and desire to continue.
 10. **Production / publication readiness** — spelling, punctuation, formatting, unresolved placeholders, version status, and handoff.
 
+## Progressive character-state continuity gate
+
+Use `ENGINE_LAYERS/PROGRESSIVE_CHARACTER_STATE_ENGINE.md` as a required continuity source. Audit character knowledge provenance, heard/seen/met/interacted distinctions, off-page events, relationship-state changes, child understanding and next-chapter carry-forward. Every state change needs evidence and a chapter/scene source. A mismatch between the prior exit state and current entry state is at least a MAJOR finding; an unearned meeting, disclosure or child relationship assumption may be a BLOCKER where it breaks the scene's premise. Re-run downstream chapters after revising an earlier event.
+
 ## Finding severity
 - **BLOCKER** — cannot safely approve: canon contradiction, missing required input, serious factual/legal/religious uncertainty used as settled fact, broken causal premise, or serious agency/consent/welfare issue.
 - **MAJOR** — materially weakens comprehension, character logic, romance, continuity, or chapter function; author decision / revision required.
