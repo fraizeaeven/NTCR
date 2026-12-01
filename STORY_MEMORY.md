@@ -199,3 +199,17 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - **Length exception:** Below 800 words is a Prologue-only author exception. Chapters 1–12 retain the 1,400–2,000-word inclusive standard.
 - The previous long Wattpad-voice D2.0 draft remains archived. The approved D1.0 source remains preserved as historical canon; the compact D2.0 Prologue is now the current approved Prologue.
 - DEC-036 authorises proceeding with Chapters 1–12 using source/beat preservation, PCSE continuity, D2.0 Wattpad composite voice, length validation and M10/M13 QC. Each replacement chapter remains provisional until explicitly approved.
+
+
+## DEC-036 follow-through — Chapters 1–12 D2.1 refinement completed (1 December 2026)
+
+- Prologue D2.0 “Tiga Ribu Sebulan” is approved canon; the below-800-word limit is Prologue-only.
+- Completed D2.1 focused scene refinement for Chapters 1–12 in four batches. All chapters meet 1,400–2,000 prose words:
+  - Ch1–3: 1,478 / 1,431 / 1,415.
+  - Ch4–6: 1,489 / 1,419 / 1,422.
+  - Ch7–9: 1,492 / 1,413 / 1,459.
+  - Ch10–12: 1,413 / 1,410 / 1,495.
+- Created beat-preservation maps, D2.1 PCSE sheets and first-pass M10/M13 QC reports for each batch. Superseded D2.0 expanded batch sources are preserved in ARCHIVE.
+- D2.1 manuscripts remain provisional / NOT CANON pending explicit author approval. Previously approved source chapters remain authoritative until replacements are approved.
+- Continuity safeguards: DEC-035 terms visible to reader in Ch4; Alya's knowledge bounded; Ch6 has no invented exit process; Ch11 preserves Maya at K1 with no meeting and no bridge; Ch12's operational trial remains unproven.
+- Full sentence-level M13 Evidence Ledgers and final weighted voice scoring remain pending.
