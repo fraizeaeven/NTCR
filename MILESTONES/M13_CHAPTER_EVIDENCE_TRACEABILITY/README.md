@@ -1,6 +1,7 @@
 # M13 — Chapter Evidence Traceability
 
-**Status:** PROPOSED — not yet author-approved as a permanent engine milestone.  
+**Status:** APPROVED FRAMEWORK — 1 December 2026.  
+**Operational validation:** IN PROGRESS; chapter-wide pilot and workload checks remain.  
 **Purpose:** Make chapter drafting auditable at sentence level while preserving human unpredictability, character-specific instinct, narrative variety and planned future payoffs.
 
 ## Problem M13 solves
@@ -25,11 +26,11 @@ M13 does not turn fiction into academic prose, add citations to reader-facing ch
 7. Blocked / open item list.
 8. Post-revision re-audit record.
 
-## Mandatory rule proposed
+## Mandatory rule
 
 Every meaningful sentence must map to at least one evidence/function class and source reference. Purely connective or stylistic sentences may use CREATIVE, provided they do not smuggle in new facts, history, knowledge, motives, promises, skills or relationship states.
 
-A sentence below C95 is not automatically discarded. Its treatment depends on what kind of uncertainty it contains and the risk of asserting it:
+A sentence below C95 is not automatically discarded. Its treatment depends on what kind of uncertainty it contains:
 - resolve with an approved source or research;
 - derive a narrow character-fit inference from specific traits and behavioural evidence;
 - keep the motive or interpretation deliberately open in the prose;
@@ -92,8 +93,10 @@ Choose the form that suits POV, voice, scene purpose and reader experience. Vari
 - M10 audits evidence, state, continuity, style and whether seeds/payoffs are earned.
 - M12 governs changes to this process.
 
-## Gate
+## Gate and limits
 
-M13 does not approve a chapter. It returns one of: TRACEABLE, TRACEABLE WITH LOW-RISK INFERENCE, INTENTIONAL OPEN THREAD, HOLD FOR RESEARCH, HOLD FOR AUTHOR DECISION, or FAIL — SOURCE CONFLICT. Author review remains mandatory.
+M13 returns one of: TRACEABLE, TRACEABLE WITH LOW-RISK INFERENCE, INTENTIONAL OPEN THREAD, HOLD FOR RESEARCH, HOLD FOR AUTHOR DECISION, or FAIL — SOURCE CONFLICT.
 
-See `EVIDENCE_LEDGER_SCHEMA.md`, `CHAPTER_EVIDENCE_LEDGER_TEMPLATE.md` and `M13_TEST_SUITE.md`.
+M13 does not approve a chapter, override approved canon, or replace author review. The 22/22 manual test result validates the defined behaviours in controlled scenarios; it is not automated proof or a statistical guarantee. Operational validation continues through full-chapter audits, anchor regeneration, re-audit and workload review.
+
+See `EVIDENCE_LEDGER_SCHEMA.md`, `CHAPTER_EVIDENCE_LEDGER_TEMPLATE.md`, `M13_TEST_SUITE.md` and `ACCEPTANCE.md`.
