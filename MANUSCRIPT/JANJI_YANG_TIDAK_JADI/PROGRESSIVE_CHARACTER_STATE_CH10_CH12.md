@@ -2,7 +2,7 @@
 
 **Engine:** PCSE-01  
 **Branch:** engine-foundation  
-**Status:** PROVISIONAL APPLICATION / CONTINUITY RECONCILIATION IN PROGRESS  
+**Status:** PROVISIONAL APPLICATION / CH11 D0.2 STATE RECORDED  
 **Last updated:** 1 December 2026
 
 > This document records operational state for the current chapter run. It does not promote provisional chapter prose to canon. Where a user correction conflicts with a draft, the author instruction controls the next revision; the old draft is marked for correction, not silently treated as true.
@@ -10,7 +10,7 @@
 ## 1. Current review boundary
 
 - Chapter 10: author feedback — “okay”. Retain as current working baseline; do not infer a separate canon promotion from this comment alone.
-- Chapter 11: author identified a continuity error. Required correction: Maya has asked Irfan about Alya, but Maya has NOT met Alya yet. The current D0.1 version contains a meeting and must not be used as the valid state source.
+- Chapter 11: revised as D0.2 in `CHAPTER_11_D0_2.md`. Maya asks who Alya is after hearing Irfan speak to her by phone. Irfan answers only that Alya is someone he is getting to know. Maya and Alya have NOT met. D0.2 remains provisional / not canon pending author review. The earlier D0.1 meeting scene is superseded for Chapter 11 continuity.
 - Chapter 12: not yet reviewed by the author. Do not claim it has been approved or fully audited. Its planning and any future revision must carry forward that Maya has not met Alya.
 - Chapters 13–15: author has not reviewed them in this feedback cycle. Their content is not assessed here. They must be revalidated after Chapters 11–12 are corrected because downstream states may depend on the first-meeting timing.
 - Do not draft or rewrite prose as part of this state-ledger setup.
@@ -62,7 +62,37 @@ This is the working handoff baseline inferred from the current Chapter 10 D0.1 p
 - Knowledge of Alya / arrangement / Maya: use only the specific knowledge already established in approved story material. Do not assume new disclosures.
 - Carry-forward: preserve existing secrecy and family-knowledge boundaries.
 
-## 3. Chapter 11 — required corrected state plan
+## 3. Chapter 11 — actual D0.2 state record
+
+**Source:** `CHAPTER_11_D0_2.md` — DRAFT-OBSERVED, provisional.
+
+### Maya — entry and exit
+- Entry: no established direct contact with Alya. She has not met or seen Alya.
+- Trigger: Maya hears Irfan speak to Alya by phone and asks, “Alya tu siapa?”
+- Knowledge source: directly hears Irfan say Alya's name during the call; then Irfan tells her Alya is someone he is getting to know.
+- Exit: Maya knows Alya is a person Irfan is getting to know. This is K1 (heard about), not K2–K6.
+- Emotional position: curiosity only. No stated liking, dislike, acceptance, trust, attachment or expectation.
+- Distinctive action: Maya independently draws a green cat and names it Cendol. The drawing is not made for Alya and is not given to her.
+
+### Irfan — entry and exit
+- Entry: knows Alya; no meeting between Alya and Maya has occurred.
+- Change: answers Maya's question truthfully but briefly; avoids giving adult details or making promises.
+- Exit: knows Maya is curious enough to ask who Alya is. He deliberately does not message Alya about the question, avoiding use of Maya as a bridge.
+
+### Alya — entry and exit
+- Entry: direct contact with Irfan only; no established contact with Maya.
+- Change: phone conversation with Irfan is limited to their own practical discussion. No information about Maya's question is shared.
+- Exit: remains unaware Maya asked about her; no contact with Maya.
+
+### Other characters
+- Izzati, Nadia, Irfan's mother and other family: no new knowledge or state change established in this chapter.
+
+### Chapter 11 state result
+- Maya ↔ Alya: K1 (Maya has heard about Alya); NOT MET; no direct interaction.
+- First meeting event remains UNPLANNED.
+- Chapter 12 must inherit this exact state.
+
+## 4. Chapter 11 — prior corrected state plan (superseded by D0.2 actual state)
 
 **Current draft:** D0.1 — QC HOLD for the first-meeting contradiction.  
 **Author-directed correction:** Maya asks Irfan about Alya, but they have not met.
@@ -96,7 +126,7 @@ This is the working handoff baseline inferred from the current Chapter 10 D0.1 p
 - Preconditions: author-approved scene plan; both adults understand what is being proposed; child is not pressured; no promise of permanent relationship is implied.
 - The event becomes COMPLETED only after it appears in a revised, reviewed chapter and the state sheet is updated.
 
-## 4. Chapter 12 — entry-state constraints before author review
+## 5. Chapter 12 — entry-state constraints before author review
 
 Chapter 12 is not yet author-reviewed. Until a corrected first meeting is explicitly scheduled and completed:
 - Maya has not met Alya.
@@ -108,17 +138,17 @@ Chapter 12 is not yet author-reviewed. Until a corrected first meeting is explic
 - Chapter 12 can progress Alya's business agency and Alya–Irfan relationship independently of Maya.
 - If the chapter needs Maya to appear, preserve the separate locations and the child's established knowledge only; do not manufacture contact.
 
-## 5. First-meeting event tracker
+## 6. First-meeting event tracker
 
 | Event ID | Event | Status | Chapter |
 |---|---|---|---|
-| EVT-MAYA-ALYA-001 | Maya hears Alya's name / asks Irfan about Alya | AUTHOR-DIRECTED — TO BE WRITTEN IN CH11 REVISION | 11 |
+| EVT-MAYA-ALYA-001 | Maya hears Alya's name / asks Irfan about Alya | DRAFT-OBSERVED in Ch11 D0.2 | 11 |
 | EVT-MAYA-ALYA-002 | First face-to-face meeting between Maya and Alya | UNPLANNED | OPEN |
 | EVT-MAYA-ALYA-003 | First direct conversation between Maya and Alya | UNPLANNED | OPEN |
 | EVT-MAYA-ALYA-004 | Maya develops familiarity with Alya through repeated contact | UNPLANNED | OPEN |
 | EVT-MAYA-ALYA-005 | Maya demonstrates earned trust / attachment | UNPLANNED | OPEN |
 
-## 6. Relationship and character progression safeguards
+## 7. Relationship and character progression safeguards
 
 - Alya ↔ Irfan: track attraction, respect, trust/safety and emotional intimacy separately. Chapter 10's conditional decision is not proof of romantic commitment.
 - Maya → Alya: no relationship state beyond heard-about/curiosity until direct contact occurs. Curiosity is not acceptance.
@@ -128,11 +158,10 @@ Chapter 12 is not yet author-reviewed. Until a corrected first meeting is explic
 - Nadia → Irfan: sincere feelings remain; no villain framing or new knowledge may be assumed.
 - Irfan's mother → Alya/Nadia: track exactly what she has been told and witnessed; do not collapse preference, suspicion and knowledge into one state.
 
-## 7. Mandatory next workflow
+## 8. Mandatory next workflow
 
-1. Correct Chapter 11 D0.1 into a new version so Maya asks about Alya but does not meet her.
-2. Update this state sheet from the revised Chapter 11, using Irfan's exact response as the knowledge source.
-3. Review Chapter 12 against that handoff; revise only after the author has reviewed / authorised that scope.
-4. Before reviewing Chapters 13–15, regenerate their entry states from the corrected Ch11–12 sequence.
-5. Plan the first Maya–Alya meeting as a separate event before drafting it. Do not choose a chapter number automatically.
-6. Run the PCSE and M10 continuity tests before any chapter is presented for approval.
+1. Author review of Chapter 11 D0.2; do not promote it to canon without explicit approval.
+2. Review Chapter 12 against the D0.2 exit state; Maya knows of Alya only because Irfan answered her question, and they have not met.
+3. Before reviewing Chapters 13–15, regenerate their entry states from the approved/revised Ch11–12 sequence.
+4. Plan the first Maya–Alya meeting as a separate event before drafting it. Do not choose a chapter number automatically.
+5. Run PCSE and M10 continuity tests before any chapter is presented for approval.
