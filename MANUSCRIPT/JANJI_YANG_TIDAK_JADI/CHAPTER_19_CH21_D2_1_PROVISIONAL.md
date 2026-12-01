@@ -34,6 +34,32 @@ Staff itu mengira secara kasar.
 
 Aku tulis nota di tepi kertas. Aku mahu proses itu membantu, bukan nampak kemas sahaja.
 
+“Yang ni saya rasa kita boleh cuba dengan pelanggan yang selalu minta update,” staff aku kata.
+
+“Boleh. Tapi jangan guna untuk semua orang dulu.”
+
+“Kalau customer tanya kenapa dia tak dapat template yang sama?”
+
+“Kita jawab ikut jenis servis. Ada kucing yang cuma boarding, ada yang datang grooming sekali. Maklumat yang mereka perlukan tak sama.”
+
+Staff itu mengangguk dan menulis nota.
+
+Aku perasan dia sudah mula bertanya sebelum membuat perubahan sendiri. Itu lebih baik daripada ikut arahan bulat-bulat tanpa faham sebabnya. Aku mahu staff tahu bila mereka boleh membuat keputusan dan bila mereka perlu semak dengan aku.
+
+Seorang pelanggan datang tidak lama kemudian. Dia mahu tahu sama ada boleh mengambil kucing lebih awal kerana ada urusan lain. Aku semak jadual dan bertanya kepada staff yang menjaga ruang tersebut.
+
+“Boleh, tapi kita perlukan masa untuk pemeriksaan sebelum serah.”
+
+Aku terangkan perkara itu kepada pelanggan. Dia bersetuju menunggu sedikit.
+
+Selepas pelanggan pergi, staff aku bertanya, “Kalau dia tak boleh tunggu?”
+
+“Kita cari masa lain. Jangan potong langkah pemeriksaan hanya sebab customer nak cepat.”
+
+Aku tulis satu lagi nota pada jadual. Ada benda yang nampak kecil, tetapi kalau kita ubah tanpa fikir, orang lain yang menanggung risikonya.
+
+Telefon aku bergetar.
+
 Telefon aku bergetar.
 
 **Irfan:** Boleh kita jumpa petang ni? Ada perkembangan tentang projek yang saya cerita.
@@ -109,6 +135,40 @@ Aku dengar dia bergerak di hujung talian.
 “Baik.”
 
 Aku tidak mahu bergaduh. Aku cuma mahu perkara itu disebut dengan jelas.
+
+“Awak dah tahu bila mereka nak jawapan?” aku tanya.
+
+“Belum. Mereka minta saya sediakan cadangan awal dahulu.”
+
+“Cadangan itu perlukan awak komited berapa lama?”
+
+“Itu yang saya belum tahu. Saya akan tanya dalam perbincangan seterusnya.”
+
+“Jadi belum ada sebab untuk awak buat keputusan sekarang.”
+
+“Betul.”
+
+Aku memandang jadual kerja aku. Ada beberapa perkara yang masih belum selesai, dan aku tidak mahu menjadikan projek Irfan sebagai satu lagi perkara yang aku perlu selesaikan untuknya.
+
+“Awak boleh ambil masa untuk nilai peluang itu,” kataku. “Saya tak minta awak tolak.”
+
+“Saya tahu.”
+
+“Tapi jangan tunggu sampai semuanya selesai baru beritahu saya. Kalau ada perubahan yang memberi kesan kepada perbincangan kita, cakap.”
+
+“Baik.”
+
+Aku tidak pasti sama ada dia benar-benar akan ingat. Tetapi sekurang-kurangnya kali ini aku sudah menyebutnya tanpa berselindung di sebalik ayat yang terlalu lembut.
+
+***
+
+Selepas panggilan tamat, aku kembali kepada template. Ada satu ruang yang staff minta aku besarkan. Aku ubah susun atur dan cetak satu salinan untuk diuji.
+
+Aku tidak mahu business aku berhenti hanya kerana aku sedang memikirkan perkara lain. Pelanggan tetap datang, staff masih perlukan arahan dan kucing-kucing di sini tetap memerlukan rutin yang sama.
+
+Aku letak template itu dalam fail percubaan.
+
+Aku boleh memberi ruang kepada Irfan untuk menilai masa depannya. Tetapi aku juga perlu terus membina masa depan aku sendiri.
 
 ***
 
@@ -221,6 +281,12 @@ Ringkasan yang aku terima menyatakan bahawa projek tersebut mungkin memerlukan p
 
 Aku membaca dokumen itu beberapa kali.
 
+Ada bahagian yang menyebut fasa awal penilaian, kemudian kemungkinan penglibatan lebih rapat jika projek diteruskan. Tiada jadual yang boleh aku pegang. Tiada lokasi yang diputuskan. Mereka mahu tahu sama ada aku bersedia untuk mempertimbangkan peranan itu sebelum mereka menyediakan skop lengkap.
+
+Aku menulis beberapa soalan di tepi dokumen. Jika aku meminta tempoh penglibatan yang lebih pendek, adakah itu masih sesuai? Jika kehadiran fizikal hanya diperlukan pada fasa tertentu, berapa awal jadual itu akan diketahui? Dan siapa yang akan mengambil alih urusan biasa ketika aku tiada?
+
+Aku tahu cara menilai projek. Aku juga tahu tidak semua peluang perlu diterima hanya kerana ia menarik. Tetapi kali ini, setiap jawapan yang belum ada terasa seperti satu lagi ruang kosong dalam kehidupan peribadi aku.
+
 Aku boleh menolak. Aku juga boleh meminta mereka mengubah skop. Tetapi aku belum tahu pilihan mana yang paling masuk akal.
 
 Telefon aku menyala.
@@ -256,6 +322,36 @@ Aku tahu dia berhak bertanya. Aku juga tahu aku sedang menggunakan perkataan “
 **Alya:** Kenapa baru sekarang awak beritahu?
 
 Aku tidak mempunyai jawapan yang cukup baik.
+
+“Saya tak mahu buat awak tunggu,” aku kata.
+
+Alya memandang aku. “Awak masih fikir saya sedang tunggu?”
+
+Aku terdiam.
+
+“Saya ada kerja sendiri. Saya ada business yang perlu saya urus. Saya tak duduk di sini menunggu telefon awak berbunyi.”
+
+“Saya tahu.”
+
+“Kalau awak tahu, kenapa awak tak beritahu?”
+
+Aku memandang dokumen di atas meja.
+
+“Saya fikir lebih baik saya tunggu sampai skopnya jelas.”
+
+“Tapi awak boleh beritahu saya bahawa skopnya belum jelas.”
+
+Aku mengangguk.
+
+Dia menolak dokumen itu sedikit ke arah aku. “Saya tak perlu baca semua ni. Saya cuma nak tahu apa yang boleh memberi kesan kepada keputusan kita.”
+
+Aku mengambil semula dokumen tersebut. Dia tidak meminta maklumat sulit atau mahu menilai projek itu bagi pihak aku. Dia cuma mahu tahu perkara yang relevan.
+
+“Awak betul,” kataku.
+
+Alya menyusun pen di atas meja. “Saya bukan nak masuk campur kerja awak. Saya cuma tak mahu awak tentukan sendiri apa yang saya patut tahu.”
+
+Aku tidak menjawab. Kali ini, aku tahu sebarang penjelasan tambahan hanya akan membuatkan aku kedengaran seperti sedang mempertahankan pilihan yang salah.
 
 ***
 
@@ -383,6 +479,18 @@ Buat pertama kali, aku tidak boleh menyelesaikan masalah ini dengan menyusun jad
 
 Aku perlu menunggu jawapan yang bukan milik aku.
 
+Di pejabat, aku membuka semula kalendar. Slot yang aku kosongkan untuk perbincangan dengan Alya masih ada. Aku tidak memadamnya. Aku juga tidak menghantar jemputan baharu tanpa bertanya.
+
+Aku menulis satu nota pada tugasan projek: **Maklumkan perkembangan yang memberi kesan kepada komitmen bersama.**
+
+Ayat itu ringkas. Tetapi aku tahu ia bukan sekadar tentang projek.
+
+Aku sudah biasa mengurus maklumat supaya keputusan boleh dibuat pada masa yang tepat. Dalam kerja, itu mungkin kelihatan cekap. Dalam hubungan, menahan maklumat sehingga aku rasa semuanya selamat boleh membuat orang lain hilang peluang untuk memilih.
+
+Aku menutup dokumen itu.
+
+Aku tidak boleh mengubah apa yang sudah berlaku. Aku cuma boleh berhenti mengulanginya.
+
 ---
 
 # CHAPTER 21 — Perlindungan Yang Salah
@@ -423,6 +531,28 @@ Projek itu mungkin memerlukan masa yang panjang. Arrangement kami pula masih bel
 Aku boleh menangguhkan perbincangan. Aku boleh berhenti membawa perkara itu ke hadapan sehingga aku tahu apa yang akan berlaku.
 
 Bunyi pensel Maya menyentuh kertas menarik aku kembali.
+
+Dia sedang menyalin soalan daripada papan latihan. Beberapa nombor ditulis terlalu rapat sehingga sukar dibaca.
+
+“Uncle, kalau salah satu nombor, kena padam semua ke?”
+
+“Tak. Padam bahagian yang salah saja. Lepas tu semak semula.”
+
+“Kalau banyak salah?”
+
+“Kita buat satu-satu.”
+
+Maya mengangguk. Dia mengambil pemadam dan membetulkan satu nombor. Aku memerhatikannya beberapa saat sebelum kembali kepada pinggan.
+
+Aku terfikir betapa mudahnya aku memberi jawapan yang tenang kepada seorang kanak-kanak, tetapi betapa susahnya aku menggunakan prinsip yang sama pada diri sendiri. Aku mahu membetulkan semua perkara sekali gus. Aku mahu memastikan tiada siapa kecewa. Akhirnya, aku membuat keputusan bagi pihak orang lain supaya aku tidak perlu berdepan dengan ketidakpastian.
+
+Maya mengangkat buku latihannya semula.
+
+“Dah betul?”
+
+Aku semak. “Ya. Yang ni betul.”
+
+Dia tersenyum kecil dan menyambung soalan seterusnya.
 
 “Uncle.”
 
@@ -532,6 +662,20 @@ Aku mengangkat muka.
 
 Aku tahu itu benar.
 
+Aku cuba menerangkan, “Saya fikir kalau saya tangguhkan, awak tak perlu fikir tentang sesuatu yang belum pasti.”
+
+Alya menggeleng perlahan. “Saya tak minta awak pindahkan beban itu kepada saya. Saya cuma nak awak jangan sembunyikan keadaan sebenar.”
+
+“Apa beza dua benda itu?”
+
+“Beban itu tetap milik awak. Tapi maklumat yang saya perlukan untuk pilih, itu hak saya.”
+
+Aku terdiam.
+
+Dia menyambung, “Saya tak perlu urus projek awak. Saya tak perlu selesaikan masalah awak. Tapi saya perlu tahu kalau sesuatu yang awak buat akan mengubah apa yang kita sedang bincangkan.”
+
+Aku memandangnya. Buat pertama kali, aku nampak jelas bahawa dia tidak meminta aku menyerahkan keputusan kerja kepadanya. Dia cuma meminta aku tidak mengasingkan keputusan itu daripada kesannya terhadap orang lain.
+
 “Saya minta maaf.”
 
 Dia mengangguk, tetapi tidak terus menerima permohonan maaf itu sebagai penyelesaian.
@@ -556,7 +700,23 @@ Aku mengangguk.
 
 Aku melangkah keluar tanpa menambah apa-apa.
 
+Di luar, aku berhenti di tepi kereta. Aku mahu masuk dan terus memandu, tetapi tangan aku masih memegang kunci tanpa bergerak.
+
+Aku teringat semua perkara yang aku susun untuk mengelakkan risiko. Aku fikir jika aku berhenti dahulu, Alya tidak perlu membuat keputusan yang sukar. Tetapi aku tidak pernah bertanya sama ada dia mahu membuat keputusan itu.
+
+Aku duduk di dalam kereta dan meletakkan telefon di tempat pemegang. Aku tidak membuka mesejnya. Aku tidak mahu menghantar satu lagi penjelasan yang hanya meminta dia memahami niat aku.
+
+Aku hidup dengan tanggungjawab yang memerlukan aku membuat keputusan untuk orang lain. Tetapi aku tidak boleh membawa cara itu ke setiap hubungan.
+
 ***
+
+Sampai di rumah, aku membasuh pinggan yang Maya tinggalkan di sinki. Dia sudah tidur. Aku nampak buku latihan matematiknya di atas meja, terbuka pada halaman yang tadi kami semak.
+
+Aku tutup buku itu dan letak pensel di atasnya.
+
+Aku tidak tahu apa keputusan Alya nanti. Aku juga tidak tahu sama ada peluang kerja itu akan menjadi sesuatu yang besar atau sekadar satu perbincangan yang tidak ke mana.
+
+Yang aku tahu, aku tidak boleh menggunakan ketidakpastian sebagai alasan untuk menentukan pilihan orang lain.
 
 Malam itu, Maya sedang mewarna di meja makan apabila aku pulang.
 
