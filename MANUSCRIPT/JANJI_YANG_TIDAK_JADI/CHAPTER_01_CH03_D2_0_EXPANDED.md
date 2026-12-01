@@ -233,6 +233,24 @@ Dia menutup buku nota.
 
 “Take your time.”
 
+
+
+Aku semak semula jadual yang dia lihat tadi. Ada satu ruang kosong yang sebenarnya sengaja aku biarkan. Bukan kerana tiada permintaan, tetapi kerana aku tak mahu staff terpaksa mengejar masa untuk memenuhi semua tempahan. Kalau aku buka slot itu, mungkin ada duit tambahan. Tapi kalau kucing yang masuk terlalu banyak untuk dipantau dengan baik, aku yang perlu bertanggungjawab.
+
+“Awak memang tak ambil semua booking?” Irfan tanya.
+
+“Kalau tak sesuai, tak.”
+
+“Walaupun pelanggan mahu?”
+
+“Pelanggan boleh mahu macam-macam. Saya yang kena pastikan operasi mampu buat.”
+
+Dia menulis sesuatu. Aku tak cuba meneka apa yang dia fikir. Aku cuma tunjuk rekod yang berkaitan dan terangkan apa yang aku tahu.
+
+Bila satu staff memanggil dari belakang, aku minta diri sebentar. Aku semak satu perkara kecil, beri arahan ringkas, kemudian kembali ke meja. Irfan masih menunggu di tempat yang sama.
+
+Aku tak tahu sama ada dia sedang menilai cara aku bekerja atau sekadar memberi ruang. Buat masa ini, aku lebih selesa menganggap dia sedang menjalankan tugasnya.
+
 Aku kembali ke kaunter. Dia tunggu tanpa mendesak.
 
 Aku tahu tempat ini masih ada banyak ruang untuk diperbaiki. Aku yang uruskan setiap hari. Aku nampak sendiri bahagian yang tak berjalan lancar, bahagian yang perlukan duit dan bahagian yang sebenarnya cuma perlukan sistem lebih baik.
@@ -437,6 +455,42 @@ Dia berhenti sekejap.
 “Awak tak perlu teruskan.”
 
 Aku tak tahu sama ada dia memang sudah bersedia dengan semua kemungkinan itu atau sekadar mahu menamatkan perbualan dengan baik. Aku belum cukup kenal dia untuk membezakan.
+
+
+
+“Kalau saya tak jawab proposal itu?” aku tanya.
+
+“Saya akan anggap awak belum mahu teruskan.”
+
+“Dan kalau saya kata tidak?”
+
+“Saya terima.”
+
+Aku memerhatikan dia. “Awak tak akan cuba datang semula dengan tawaran lain?”
+
+“Kalau awak sudah beri jawapan tidak, saya tak patut anggap awak cuma perlukan angka atau ayat yang berbeza.”
+
+Aku diam sekejap. Itu jawapan yang sepatutnya mudah, tetapi entah kenapa aku tetap mahu mendengarnya dengan jelas.
+
+“Proposal itu akan tulis semua perkara yang awak sebut tadi?”
+
+“Ya. Setakat perkara yang saya boleh nyatakan sekarang. Kalau ada perkara yang perlu dipersetujui bersama, saya akan tandakan sebagai perkara untuk dibincangkan, bukan keputusan.”
+
+“Bagus. Saya tak suka dokumen yang nampak macam semuanya sudah diputuskan sedangkan saya belum pun setuju.”
+
+“Saya faham.”
+
+Aku menolak tablet sedikit ke tepi. Perbualan itu belum menjadikan tawaran tersebut lebih mudah diterima. Sekurang-kurangnya, aku sudah tahu dia tidak mengharapkan jawapan serta-merta.
+
+Aku masih mahu tahu sebab sebenar dia memilih aku. Aku juga mahu tahu apa yang akan berlaku jika arrangement itu tidak menjadi. Tetapi aku tak mahu bertanya semua soalan dalam satu nafas, kemudian pulang dengan kepala yang lebih berserabut.
+
+“Okay. Hantar proposal itu dulu. Saya baca.”
+
+“Baik.”
+
+“Dan jangan anggap saya sedang beri harapan.”
+
+“Saya tak akan.”
 
 Dia bangun dan mengambil semula dokumen.
 
@@ -704,6 +758,21 @@ Maya tunduk, tekun mewarna satu bahagian kecil dalam buku.
 “I know.”
 
 Aku tamatkan panggilan selepas mengucapkan selamat malam.
+
+
+
+Aku tahu ibu fikir aku sedang mengelak soal jodoh. Mungkin itu yang paling mudah untuk dia faham.
+
+Dia tak tahu ada perkara yang jauh lebih besar sedang aku cuba lindungi.
+
+Aku tak boleh menyalahkan dia kerana mahu aku mempunyai kehidupan yang stabil. Dia melihat apa yang ada di depan mata: anak lelakinya yang bekerja, rumah yang terurus, dan seorang wanita yang sudah lama dikenali keluarga. Dari sudut itu, Nadia memang pilihan yang mudah difahami.
+
+Tetapi hidup bukan sekadar memilih perkara yang paling mudah diterangkan kepada orang lain.
+
+Aku tak mahu memberi Nadia harapan yang aku sendiri tak mampu tunaikan. Aku juga tak mahu membuat keputusan tentang Alya hanya kerana aku mahu menjauhkan diri daripada satu jangkaan keluarga.
+
+Dua perkara itu perlu dinilai dengan jujur. Bukan disatukan untuk memudahkan aku.
+
 
 Aku tahu ibu fikir aku sedang mengelak soal jodoh. Mungkin itu yang paling mudah untuk dia faham.
 
