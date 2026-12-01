@@ -139,3 +139,12 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 - Authorised a voice-only rewrite of Chapters 1–12 in bounded batches. Prologue excluded.
 - All rewrite prose remains provisional until chapter-level author approval; existing approved text remains authoritative until replaced by explicit approval.
 - Changes limited to engine-foundation; main untouched.
+
+
+## [0.31.0] — Begin D2.0 rewrite of Chapters 1–12
+- Created the bounded rewrite tracker for Chapters 1–12, with original canon status and chapter approval ledger.
+- Rewrote Chapters 1–3 in `CHAPTER_01_CH03_D2_0.md` using Author Voice D2.0 while preserving the D1.0 event sequence and approved facts.
+- Added `PROGRESSIVE_CHARACTER_STATE_CH01_CH03_D2_0.md` with entry/exit states, knowledge provenance, contact ladder and regression checks.
+- Chapter 1–3 D2.0 prose is provisional / NOT CANON pending author review. Existing D1.0 canon remains authoritative.
+- Chapters 4–12 remain in the authorised rewrite scope and are not yet rewritten.
+- Changes limited to engine-foundation; main untouched.
