@@ -260,6 +260,11 @@ Buat pertama kali, aku rasa arrangement yang kami bincangkan mungkin tidak cukup
 
 Dan mungkin itulah perkara yang paling susah untuk diakui.
 
+
+Aku membuka semula jadual kerja untuk minggu depan. Ada beberapa perkara yang sudah aku janjikan kepada staff, dan aku tidak mahu mereka tertunggu-tunggu hanya kerana aku sendiri belum tahu apa yang akan berlaku. Aku tandakan perkara yang perlu diselesaikan lebih awal, kemudian tutup buku nota.
+
+Aku tidak boleh meminta Irfan memberi jawapan yang belum dia ada. Tetapi aku boleh meminta dia jujur tentang soalan yang sedang dia cuba jawab. Itu perbezaan yang perlu aku pegang.
+
 ---
 
 # CHAPTER 20 — Yang Tidak Diberitahu
@@ -518,6 +523,15 @@ Aku sudah biasa mengurus maklumat supaya keputusan boleh dibuat pada masa yang t
 Aku menutup dokumen itu.
 
 Aku tidak boleh mengubah apa yang sudah berlaku. Aku cuma boleh berhenti mengulanginya.
+
+
+Sebelum pulang, aku bertanya sama ada dia mahu aku simpan salinan ringkasan projek itu.
+
+“Tak perlu. Saya akan semak sendiri dahulu.”
+
+Aku mengangguk. Aku tidak mahu mengambil tanggungjawab yang bukan milik aku. Tetapi aku juga tidak mahu berpura-pura bahawa keputusan itu tidak akan memberi kesan kepada apa yang sedang kami bincangkan.
+
+Aku mengemas meja dan membiarkan dokumen itu berada di dalam begnya. Ada perkara yang dia perlu tentukan sendiri, dan ada perkara yang aku perlu tentukan sendiri. Masalahnya bermula apabila salah seorang cuba membuat kedua-duanya sekali.
 
 ---
 
@@ -787,6 +801,15 @@ Aku letak telefon.
 Aku selalu fikir melindungi seseorang bermaksud mengurangkan perkara yang perlu dia hadapi. Tetapi mungkin ada masa perlindungan itu hanya nama lain untuk mengawal apa yang orang lain boleh pilih.
 
 Dan kali ini, aku tidak boleh berpura-pura tidak nampak perbezaannya.
+
+
+Aku duduk di ruang tamu lebih lama daripada biasa. Aku teringat ayat Alya tentang hak untuk memilih. Dia tidak meminta aku menjamin masa depan. Dia meminta aku tidak menutup maklumat yang boleh membantunya membuat keputusan.
+
+Aku selalu percaya keputusan yang baik ialah keputusan yang mengurangkan risiko. Tetapi risiko bukan satu-satunya perkara yang perlu dipertimbangkan. Kebebasan orang lain untuk memilih juga ada nilainya.
+
+Aku bangun dan mematikan lampu ruang tamu. Esok aku masih perlu bekerja, menjawab e-mel projek dan menjaga rutin Maya. Aku tidak boleh mengubah semua perkara dalam satu malam.
+
+Tetapi sekurang-kurangnya aku tahu satu perkara yang tidak patut aku ulang: membuat keputusan untuk Alya, kemudian memanggilnya perlindungan.
 
 ---
 
