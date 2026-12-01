@@ -242,6 +242,10 @@ Bukan sebab aku takut orang nampak. Cuma ada perkara yang aku perlu fikir di lua
 
 Aku kunci pintu dan periksa sekali lagi sebelum bergerak ke kereta.
 
+Aku duduk sekejap di dalam kereta sebelum menghidupkan enjin. Helaian soalan itu masih ada dalam beg. Aku tak keluarkan semula.
+
+Aku sudah bercakap dengan Irfan. Sekarang aku perlu beri diri sendiri masa untuk memikirkan apa yang aku dengar, tanpa mengulang perbualan itu sehingga setiap ayat terasa seperti satu janji.
+
 Malam itu belum memberi semua jawapan.
 
 Tapi sekurang-kurangnya, aku sudah tahu satu perkara: aku boleh memilih untuk meneruskan perbincangan tanpa menyerahkan hak untuk berhenti.
