@@ -11,7 +11,7 @@
 - Alya and Irfan have completed a separate preliminary business walkthrough.
 - Alya has not accepted the marriage arrangement.
 - The business evaluation is not a completed investment.
-- Alya has no knowledge of Maya's parentage or Irfan's wider family secrecy.
+- Alya has read the written proposal: it sets a two-year partnership objective and asks her to care for a child explicitly named Maya as her own mother. She knows Maya's name and the proposed caregiving expectation, but not Maya's parentage, that Maya is Irfan's niece, the late sister's secret marriage or the wider family's lack of knowledge.
 - Maya has not heard about or met Alya before the Chapter 11 phone-call event.
 - No final allowance, formal marriage mechanism, cohabitation or business funding is established.
 
@@ -20,8 +20,8 @@
 **POV:** Alya | **Main event:** Alya agrees to continue to the next stage, subject to conditions.
 
 ### Alya
-- Entry: Has completed a preliminary business evaluation and remains undecided about the arrangement.
-- Change: Reads Irfan's initial evaluation summary; meets him to clarify expectations and boundaries; states her business remains hers, she is not Maya's caregiver or replacement mother, and Maya must not be told uncertain information or pressured to like her.
+- Entry: Has completed a preliminary business evaluation and remains undecided about the arrangement. She has read the written proposal, which names Maya and asks Alya to care for her as her own mother as part of a proposed two-year partnership.
+- Change: Reads Irfan's initial evaluation summary; meets him to clarify expectations and boundaries. She already knows from the written proposal that the proposed arrangement lasts two years and includes a request to care for the named child Maya as her own mother. She states her business remains hers, she will not be treated as an automatic replacement mother, and Maya must not be told uncertain information or pressured to like her.
 - Exit: Agrees only to continue the arrangement to the next stage, subject to proper verification and the right to stop if something is unacceptable.
 - Boundary: This is not acceptance of a completed marriage, legal mechanism, cohabitation or final financial agreement.
 - Emotional state: More willing to explore the arrangement, but still cautious.
@@ -89,7 +89,7 @@
 | Pair | End Ch10 | End Ch11 | End Ch12 |
 |---|---|---|---|
 | Maya → Alya | K0 | K1 heard about | K1 unchanged |
-| Alya → Maya | Knows Maya exists through arrangement context; no personal contact | Same; does not know Maya asked about her | Same; no meeting |
+| Alya → Maya | Knows the proposal names Maya and requests mother-like care; no personal contact | Same; no knowledge of Maya's question | Same; no meeting, familiarity or attachment |
 | Irfan → Alya | Direct ongoing contact | Direct call | Direct ongoing contact |
 | Maya → Irfan | Existing caregiver relationship | Ordinary homework / drawing interaction | Unchanged |
 | Nadia → Alya | K0 | K0 | K0 |
@@ -97,7 +97,7 @@
 
 ## 6. Hard carry-forward after Chapter 12
 
-1. Alya's Chapter 10 decision is conditional permission to proceed to the next stage only; not a completed marriage agreement.
+1. Alya knows the proposal's two-year partnership and Maya-care objectives from the written document. Her Chapter 10 decision is conditional permission to proceed to the next stage only; not acceptance of either objective as a final agreement.
 2. Maya has heard of Alya (K1) after overhearing the phone call; she has not seen or met her.
 3. Irfan does not tell Alya about Maya's question or use Maya to advance the relationship.
 4. Maya's green cat drawing named Cendol is independent and not intended for Alya.
@@ -126,3 +126,12 @@
 - The expanded prose adds scene texture, practical action, dialogue space and character reflection only.
 - No entry / exit character state, knowledge provenance, relationship level, contact ladder status or hard carry-forward rule has changed from the D2.0 first pass.
 - This sheet remains provisional. The expanded manuscript and state sheet require author review before canon promotion.
+
+
+## DEC-035 knowledge-provenance correction
+
+- **Source:** Author-confirmed written proposal content (DEC-035).
+- **Alya knows by Chapter 10:** the proposed two-year partnership; the proposal explicitly names Maya; the requested caregiving role is to care for Maya as her own mother.
+- **Alya does not know from this clause alone:** Maya's parentage, niece relationship to Irfan, late sister's secret marriage, wider family secrecy or full family history.
+- **Consent:** No acceptance of the two-year term or caregiving role. Chapter 10 remains conditional continuation only.
+- **Contact:** Alya has not met Maya; Maya's Chapter 11 K1 state remains unchanged.
