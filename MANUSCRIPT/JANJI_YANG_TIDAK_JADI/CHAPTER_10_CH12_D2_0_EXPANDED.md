@@ -590,6 +590,8 @@ Aku semak semula rekod yang sudah ditanda. Ada beberapa pelanggan yang boleh dih
 
 Aku baca semula arahan yang sudah ditulis. Tiada siapa perlu menghafalnya. Kalau staff ragu-ragu, mereka boleh tanya sebelum mengesahkan booking. Aku lebih suka mereka bertanya daripada membuat keputusan yang akhirnya menjejaskan jadual.
 
+Aku tulis tarikh percubaan di bahagian atas kertas supaya staff tahu rekod mana yang perlu diperhatikan. Aku tak letak sasaran angka yang belum ada asas. Aku cuma mahu melihat sama ada proses ini boleh berjalan tanpa menambah tekanan kepada operasi sedia ada.
+
 Aku tahu percubaan ini belum membuktikan apa-apa. Ia cuma memberi aku satu cara untuk memerhatikan sama ada susunan yang lebih jelas membantu pelanggan dan staff. Kalau tidak, aku masih boleh kembali kepada proses asal sambil menilai apa yang perlu diubah.
 
 Aku tak mahu menjanjikan hasil sebelum ada sesuatu yang boleh diukur.
