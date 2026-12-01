@@ -308,6 +308,8 @@ Dia berhenti. Letak pemadam. Kemudian cuba lagi.
 
 Kali ini betul.
 
+Dia baca semula jawapan itu sebelum mengangkat muka. Aku biarkan dia semak sendiri, walaupun aku sudah nampak jawapannya tepat.
+
 “See?”
 
 Dia tak senyum besar. Cuma bahunya turun sedikit, macam baru melepaskan sesuatu yang dia tahan.
