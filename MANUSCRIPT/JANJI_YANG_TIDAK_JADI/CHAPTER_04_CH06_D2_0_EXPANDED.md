@@ -425,6 +425,8 @@ Kalau Alya bersetuju, dia perlu masuk kerana dia sendiri memilihnya. Bukan keran
 
 
 
+Aku tahu keputusan itu mungkin mengecewakan aku. Tetapi kecewa bukan alasan untuk menukar tawaran menjadi tekanan. Kalau aku mahu dia memilih dengan rela, aku perlu bersedia menerima kemungkinan dia tidak memilih aku.
+
 Aku boleh tawarkan sesuatu.
 
 Dia masih berhak kata tidak.
