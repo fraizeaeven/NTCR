@@ -3,7 +3,7 @@
 **Project:** Janji Yang Tidak Jadi  
 **Review date:** 1 December 2026  
 **Active draft:** MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_D2_0.md  
-**Status:** PROVISIONAL — AUTHOR REVIEW / NOT CANON  
+**Status:** APPROVED CANON — AUTHOR APPROVED 1 DECEMBER 2026  
 **Voice baseline:** Author Voice D2.0 — Natural Intimate Romance / Wattpad composite.
 
 ## 1. Length gate
@@ -43,5 +43,5 @@ This is a structural continuity check only, not a completed sentence-level Evide
 
 ## 5. Overall result
 **Length / structural / first-pass continuity: PASS WITH AUTHOR REVIEW.**  
-**Canon status: NOT CANON.**  
+**Canon status: APPROVED CANON under DEC-036.**  
 The RM3,000 monthly allowance remains a proposed term from the established D1.0 source, not a newly accepted or finalised agreement. Author approval is required before canon promotion.
