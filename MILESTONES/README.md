@@ -17,13 +17,13 @@ The milestone folders contain reusable frameworks. The status of each story-spec
 | M10 | Quality Control & Reader Retention | M03–M09 | QC and regression reports | ACTIVE |
 | M11 | Publishing & Improvement | M01, M09–M10 | Publishing and learning system | ACTIVE |
 | M12 | Adaptive Change Management | All | Change request and revalidation | ACTIVE |
-| M13 | Chapter Evidence Traceability | M03, M04, M07–M10, PCSE, CINM | Sentence evidence ledger and confidence audit | PROPOSED — author review required |
+| M13 | Chapter Evidence Traceability | M03, M04, M07–M10, PCSE, CINM | Sentence evidence ledger and confidence audit | APPROVED FRAMEWORK; operational validation in progress |
 
 ## Important distinction
-A framework may be complete while a story application remains proposed, incomplete or blocked. No milestone status automatically approves story canon or manuscript prose.
+A framework may be approved while its story-specific application remains provisional, incomplete or blocked. No milestone status automatically approves story canon or manuscript prose.
 
 ## Cross-cutting dependencies
 - `ENGINE_LAYERS/PROGRESSIVE_CHARACTER_STATE_ENGINE.md`
 - `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md`
 - `ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md`
-- Proposed M13 evidence schema and chapter ledger
+- `MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/` — approved framework; see its acceptance record for rollout validation.
