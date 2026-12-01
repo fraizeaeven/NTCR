@@ -180,3 +180,12 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | REL-003 | At the end of Chapter 9, Alya and Irfan have completed a separate initial business walkthrough; Alya has not yet accepted the marriage arrangement | APPROVED CANON — CURRENT STORY STATE | Chapter 9 / MAN-003. The business evaluation is not a completed investment; no allowance amount or marriage terms are accepted |
 
 **Approval boundary:** Chapter 10 must respect the fact that Chapter 9 ends before Alya's decision. Any transition into an arrangement must establish her informed choice on-page or through a clearly bounded, non-legal time transition. Do not invent the marriage's legal/religious mechanism or imply the business evaluation itself secured her agreement. Chapters 10–15 remain provisional until separately approved.
+
+
+## 9. Chapter-level manuscript approvals
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| MAN-004 | Chapter 11, **“Baik Belum Tentu Cinta”**, version D0.2, is approved exactly as written in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_11_D0_2.md`. | APPROVED CANON | DEC-033, 1 December 2026. This approval covers only Chapter 11 D0.2. It does not approve Chapters 10 or 12–15, the full premise, or any unshown future event. |
+| REL-004 | At the end of Chapter 11, Maya has heard about Alya because she overheard Irfan's phone conversation and asked who Alya was. Irfan tells her only that Alya is someone he is getting to know. Maya and Alya have NOT met; Maya's state is K1 (heard about), with curiosity only. | ESTABLISHED ON-PAGE | MAN-004 / DEC-033. First face-to-face meeting remains UNPLANNED. |
+| REL-005 | Irfan deliberately does not tell Alya that Maya asked about her, and does not use Maya as a bridge to accelerate the relationship. | ESTABLISHED ON-PAGE | MAN-004 / DEC-033. |
