@@ -18,10 +18,10 @@
 
 | Batch | Chapters | Source baseline | D2.0 output | Status |
 |---|---|---|---|---|
-| 1 | 1–3 | D1.0 opening manuscript | `CHAPTER_01_CH03_D2_0.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
-| 2 | 4–6 | D1.0 opening manuscript | `CHAPTER_04_CH06_D2_0.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
-| 3 | 7–9 | Approved Chapters 7–9 in `CHAPTER_07_CH09_D0_1.md` | `CHAPTER_07_CH09_D2_0.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
-| 4 | 10–12 | Chapter 10 D0.1; approved Chapter 11 D0.2; Chapter 12 D0.2 | `CHAPTER_10_CH12_D2_0.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
+| 1 | 1–3 | D1.0 opening manuscript (archived) | `CHAPTER_01_CH03_D2_0_EXPANDED.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
+| 2 | 4–6 | D1.0 opening manuscript (archived) | `CHAPTER_04_CH06_D2_0_EXPANDED.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
+| 3 | 7–9 | Approved Chapters 7–9 (earlier draft archived) | `CHAPTER_07_CH09_D2_0_EXPANDED.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
+| 4 | 10–12 | Chapter 10 D0.1 (archived); approved Chapter 11 D0.2; Chapter 12 D0.2 | `CHAPTER_10_CH12_D2_0_EXPANDED.md` | EXPANDED DRAFT COMPLETE — PROVISIONAL / NOT CANON |
 
 ## Source authority and status before rewrite
 
@@ -121,3 +121,11 @@ The figures below record the original voice-first-pass drafts before the organic
 - [x] Four expanded PCSE state sheets created.
 - [ ] Full author review and D2.0 weighted scoring pending.
 - [ ] Author approval and canon promotion pending; no D2.0 expanded chapter is canon yet.
+
+
+## Repository cleanup note — 2026-12-01
+
+- The four expanded D2.0 manuscript batches and their four expanded PCSE sheets are the active D2.0 review files.
+- Superseded first-pass drafts, older manuscript versions and earlier PCSE sheets have been moved to `ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/`.
+- The archive preserves historical drafts unchanged; archive files are not active writing sources and do not override canon.
+- `CHAPTER_11_D0_2.md`, `CHAPTER_12_CH15_D0_2.md`, `PROGRESSIVE_CHARACTER_STATE_CH12_CH15.md`, and the title register remain in the active manuscript directory because they are still needed for canon reference or ongoing work.
