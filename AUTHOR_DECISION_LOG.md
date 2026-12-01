@@ -163,3 +163,16 @@ Copy this block for each new decision:
 - **Not approved:** Any future plot events, the decision/acceptance not shown in Chapter 9, legal/religious marriage mechanism, final allowance terms, business investment, or unresolved character facts.
 - **Next authorised scope:** Draft Chapters 10–15 as provisional working prose, preserving the canon continuity above.
 - **Affected files:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D0_1.md`; `CANON_REGISTER.md`; `AUTHOR_DECISION_LOG.md`; new Chapters 10–15 manuscript.
+
+
+### DEC-032 — Authorise drafting Chapters 10–15
+
+- **Date:** 2026-12-01
+- **Author's exact instruction:** “approve for canon ch 8-9, then start ch10-ch15, push into repo”
+- **Decision:** After approving Chapters 8–9 under DEC-031, the author explicitly authorised drafting Chapters 10–15 and pushing the draft to the repository.
+- **Status:** AUTHOR-AUTHORISED DRAFTING SCOPE; manuscript remains PROVISIONAL WORKING PROSE — NOT CANON.
+- **Draft file:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_10_CH15_D0_1.md`.
+- **Continuity guardrail:** Chapter 9 ends before Alya accepts the arrangement. Chapter 10 therefore contains her decision to proceed to the next stage. It does not retroactively alter Chapter 9.
+- **Research guardrail:** No legal/religious marriage mechanism, formal marriage event or cohabitation arrangement is invented in D0.1. Research and author approval are required before a later chapter relies on these facts.
+- **Scope:** Chapters 10–15 only. Chapter 16 onward is not authorised by this decision.
+- **Affected files:** New Chapters 10–15 manuscript; Story Memory; Chapter Title Register; Changelog.
