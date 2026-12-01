@@ -2,7 +2,7 @@
 
 **Project:** Janji Yang Tidak Jadi  
 **Version:** D0.1 — pilot diagnostic and revision brief  
-**Status:** AUTHOR-AUTHORISED PILOT SCOPE / ALL SCORES PROPOSED / MANUSCRIPT REVISIONS NOT YET APPROVED  
+**Status:** PILOT CANDIDATES CREATED / ALL SCORES PROPOSED / AUTHOR REVIEW REQUIRED  
 **Date:** 2 December 2026  
 **Source drafts:** Complete Manuscript individual files, Chapters 25, 27 and 28 (D2.1)  
 **Style authority:** AUTHOR VOICE D2.0 — sole governing writing-style reference
@@ -111,13 +111,18 @@ The pilot passes only if all conditions below are met:
 
 ## 6. Workflow and deliverables
 
-1. Freeze source versions and read the latest Chapter 24–29 context, PCSE-01, beat preservation map, CEMS framework, and Author Voice D2.0.
-2. Build a scene-level before / after map for each pilot chapter.
-3. Revise Chapter 25 first, then revalidate its emotional exit against Chapter 26.
-4. Revise Chapter 27 and revalidate its entry / exit against Chapters 26 and 28.
-5. Revise Chapter 28 and revalidate its exit against Chapter 29.
-6. Run D2.0 voice rubric, CEMS causality checks, PCSE continuity, beat-preservation comparison, word count and M13 evidence traceability.
-7. Present the three new candidates and QC results for author review. Do not overwrite the current D2.1 manuscript files.
+1. **Completed:** Freeze source versions and read Chapters 24–29 context, PCSE-01, beat preservation map, CEMS framework and Author Voice D2.0.
+2. **Completed:** Build the scene-level emotional trajectory and revision brief.
+3. **Completed:** Create new provisional CEMS candidates for Chapters 25, 27 and 28.
+4. **Completed:** Recheck the 1,400–2,000 prose-word range and preserve the D2.1 source files.
+5. **Next review gate:** Run the full D2.0 voice rubric, detailed beat-preservation comparison, PCSE regression and M13 sentence-evidence traceability before presenting the candidates for author approval.
+
+### Candidate files
+- [Chapter 25 CEMS D0.1](25_CHAPTER_25_CEMS_D0_1.md)
+- [Chapter 27 CEMS D0.1](27_CHAPTER_27_CEMS_D0_1.md)
+- [Chapter 28 CEMS D0.1](28_CHAPTER_28_CEMS_D0_1.md)
+
+The original D2.1 chapter files remain untouched.
 
 ## 7. Status
 
@@ -126,3 +131,4 @@ The pilot passes only if all conditions below are met:
 - This pilot authorises work on Chapters 25, 27 and 28 only.
 - The pilot does not authorise changes to Chapters 26, 29, 30, the Epilogue or any approved canon.
 - The D2.1 source chapters remain unchanged and remain PROVISIONAL / NOT CANON.
+- The three CEMS D0.1 candidates are also PROVISIONAL / NOT CANON until author approval.
