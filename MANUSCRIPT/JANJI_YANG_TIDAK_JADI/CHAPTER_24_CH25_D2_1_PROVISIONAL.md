@@ -282,6 +282,22 @@ Jawapan itu membuat aku sedar bahawa perkara paling penting bukan memastikan sem
 
 Aku menyimpan nota itu bersama dokumen lain. Ada banyak perkara yang masih belum selesai, tetapi sekurang-kurangnya aku tahu apa yang tidak boleh aku lakukan: aku tidak boleh menjadikan niat baik sebagai alasan untuk mengawal cara orang lain menerima perubahan.
 
+Sebelum aku pulang, Irfan menunjukkan satu jadual ringkas yang dia sediakan untuk rutin Maya. Ada waktu sekolah, waktu belajar dan masa bersama penjaga. Dia meminta aku melihatnya bukan untuk meluluskan, tetapi untuk memastikan tiada perkara yang dia terlepas pandang jika aku berada di rumah itu pada masa tertentu.
+
+Aku membaca jadual tersebut. “Kalau saya balik lambat, jangan tunggu saya untuk makan.”
+
+“Baik. Saya akan pastikan Maya makan ikut waktu.”
+
+“Dan kalau saya tak ada, jangan beritahu dia saya janji akan balik cepat. Saya tak mahu dia tunggu kalau saya tak boleh.”
+
+Irfan mengangguk. “Kita boleh beritahu dia perkara yang kita tahu, bukan apa yang kita harap.”
+
+Aku memandangnya. Ayat itu ringkas, tetapi aku tahu dia sedang mengamalkan perkara yang pernah kami bincangkan. Dia tidak membuat janji bagi pihak aku. Dia tidak meletakkan aku dalam rutin Maya tanpa bertanya.
+
+Aku menandakan satu waktu yang mungkin bertembung dengan jadual grooming aku. Kami mengubahnya tanpa perbalahan. Perbincangan itu mengambil masa beberapa minit sahaja, tetapi aku pulang dengan rasa bahawa ruang aku tidak perlu dipertahankan melalui pertengkaran setiap kali.
+
+Aku masih belum tahu sama ada arrangement ini akan menjadi pilihan yang tepat. Tetapi sekurang-kurangnya, aku tidak lagi perlu meneka sama ada suara aku akan didengar.
+
 # CHAPTER 25 — Ruang Yang Ditinggalkan
 
 **Stage:** Domestic closeness begins; emotional boundary tested  
