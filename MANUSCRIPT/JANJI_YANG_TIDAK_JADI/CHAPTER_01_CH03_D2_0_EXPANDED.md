@@ -523,7 +523,11 @@ Dia bangun dan mengambil semula dokumen.
 
 Bila dia keluar, aku duduk semula.
 
-Aku cuba buka semula tablet, tapi jari aku berhenti di atas skrin. Ada satu tempahan yang perlu aku sahkan. Ada staff yang mungkin akan tanya tentang jadual petang. Ada customer yang perlu aku balas.
+Aku cuba buka semula tablet, tapi jari aku berhenti di atas skrin.
+
+Aku tarik nafas dan semak satu lagi mesej pelanggan sebelum menutup aplikasi. Aku tak mahu perbualan tadi mengganggu kerja staff. Mereka tak tahu apa yang baru berlaku, dan aku tak perlu membawa kekeliruan itu ke setiap sudut tempat ini.
+
+Buat masa sekarang, Irfan masih seorang lelaki yang datang untuk menilai business aku. Tawaran dia pula masih satu tawaran. Aku belum perlu memberi nama lain kepada hubungan yang belum bermula. Ada satu tempahan yang perlu aku sahkan. Ada staff yang mungkin akan tanya tentang jadual petang. Ada customer yang perlu aku balas.
 
 Aku tahu semua itu.
 
