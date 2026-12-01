@@ -83,7 +83,7 @@
 ### Chapter 10 — “Bantuan Ada Harganya”
 - **Strength:** Alya agrees only to proceed to the next discussion stage, not to marriage, final allowance or investment.
 - **Defect:** the report summary (“Ringkas, jelas...”) and the process of sorting observations are restated.
-- **M13 HOLD — Maya knowledge provenance:** Alya refers to Maya by name and sets conditions about her role, but the reviewed Prologue and Chapters 1–9 do not show a clear information event where Alya learns Maya's identity / existence. Chapter 5 shows Maya only in Irfan's POV; it does not transfer knowledge to Alya. The proposal document may be the source, but its relevant content is not shown or explicitly recorded. Do not assume. Locate an existing source or ask the author before treating this as C95.
+- **M13 RESOLVED — Maya knowledge provenance (DEC-035):** The author confirms the written proposal explicitly names Maya and contains two central objectives: a two-year partnership and a request that Alya care for Maya as her own mother. Alya has read the proposal by Chapter 10, so her knowledge of Maya's name and the proposed caregiving expectation is C95 / DECISION + CANON. This does not give her knowledge of Maya's parentage, that Maya is Irfan's niece, the late sister's secret marriage or the wider family's ignorance. It does not mean she has met Maya or accepted the role. Her Chapter 10 decision remains conditional continuation only.
 - PCSE must record Alya's bounded decision to proceed to the next discussion stage while preserving that she has not accepted marriage terms.
 
 ### Chapter 11 — “Baik Belum Tentu Cinta”
@@ -146,3 +146,8 @@ This is a review aid only. It does not approve a new plot motive or seed.
 | Chapters 10–12 D2.0 Expanded | Completed | Pending | Provisional / not canon |
 
 **Final note:** This first pass does not approve, rewrite or canonise any manuscript. All findings are review notes pending author direction.
+
+
+## 8. Author clarification applied — DEC-035
+
+The author confirmed that the proposal's two central objectives are (1) a two-year partnership between Alya and Irfan and (2) Alya caring for a child explicitly named Maya as her own mother. The proposal is the source by which Alya knows Maya's name and the requested role before the Chapter 10 discussion. The previous knowledge-provenance HOLD is therefore CLOSED at C95 for those limited facts. Alya's knowledge does not extend to Maya's parentage or Irfan's wider family secret, and it does not imply personal contact or consent. No manuscript prose has been changed; this clarification updates authority and state records only.
