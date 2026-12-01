@@ -265,6 +265,8 @@ Aku membuka semula jadual kerja untuk minggu depan. Ada beberapa perkara yang su
 
 Aku tidak boleh meminta Irfan memberi jawapan yang belum dia ada. Tetapi aku boleh meminta dia jujur tentang soalan yang sedang dia cuba jawab. Itu perbezaan yang perlu aku pegang. Aku tidak perlu tahu pengakhirannya hari ini, tetapi aku perlu tahu sama ada kami masih bercakap tentang perkara yang sama. Kalau arah hidup kami berubah, aku mahu perubahan itu disebut sebelum ia menjadi keputusan yang tidak boleh ditarik balik. Aku tidak mahu hanya menerima berita selepas semuanya selesai. Aku mahu ada ruang untuk bertanya sebelum aku perlu membuat pilihan sendiri, bukan sekadar menerima keputusan.
 
+
+Aku menyimpan mesej itu tanpa menghantar soalan tambahan. Aku tidak mahu memaksa jawapan yang belum ada. Tetapi aku juga tidak akan membiarkan perbincangan ini hilang begitu saja. Kalau Irfan mahu meneruskan, dia perlu datang dengan maklumat yang boleh kami bincangkan bersama.
 ---
 
 # CHAPTER 20 — Yang Tidak Diberitahu
