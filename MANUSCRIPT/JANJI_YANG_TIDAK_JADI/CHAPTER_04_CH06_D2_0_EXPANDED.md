@@ -53,6 +53,17 @@ Aku tambah satu lagi ayat di bawahnya.
 
 **Aku bukan sedang menjual diri.**
 
+Aku buka semula bahagian yang menerangkan tanggungjawab masing-masing. Ada ayat yang nampak mudah, tetapi aku tak mahu menganggap maksudnya sama bagi kami berdua.
+
+Kalau dia kata dia perlukan komunikasi, adakah itu bermaksud aku perlu sentiasa melaporkan ke mana aku pergi? Kalau dia kata hal keluarga perlu dibincangkan bersama, adakah itu bermaksud aku perlu terlibat dalam semua urusan yang belum aku faham?
+
+Aku tak mahu menuduh dia mempunyai niat begitu. Aku cuma tahu bahawa sesuatu yang tidak dijelaskan boleh menjadi punca salah faham kemudian hari.
+
+Aku tandakan ayat itu dengan satu garis kecil. Bukan untuk menolak. Untuk bertanya.
+
+Aku juga tak mahu membuat keputusan hanya kerana aku sedang penat menguruskan business. Bila duit ketat, apa-apa tawaran yang nampak boleh memberi ruang memang mudah terasa seperti jalan keluar. Tetapi jalan keluar yang baik tetap perlu jelas ke mana ia membawa aku.
+
+
 Pen aku berhenti selepas titik terakhir.
 
 Ayat itu nampak keras. Tapi aku perlukan peringatan itu. Bukan sebab Irfan sudah buat sesuatu yang salah. Setakat ini, dia sekurang-kurangnya mendengar apabila aku letakkan batas. Cuma aku belum cukup kenal dia untuk tahu sama ada dia akan terus begitu apabila aku mula menolak perkara yang dia mahu.
@@ -298,6 +309,17 @@ Aku tepuk perlahan bahagian atas buku itu.
 Maya sambung menulis. Aku kembali ke dapur untuk ambil air.
 
 Ada perkara yang aku boleh sediakan untuk dia. Rumah yang teratur. Jadual. Orang yang membantu. Sekolah. Keperluan harian.
+
+Aku teringat cara Maya memadam jawapan tadi. Dia hampir mengoyakkan kertas kerana mahu membetulkannya dengan cepat. Aku boleh saja mengambil pensel dan menunjukkan jawapan yang betul. Lebih cepat. Kurang risiko kertas rosak.
+
+Tapi kalau aku buat begitu setiap kali, dia akan menunggu aku menyelesaikan semuanya.
+
+Aku perlu tahu bila hendak membantu dan bila hendak membiarkan dia mencuba sendiri. Itu bukan perkara yang boleh diselesaikan dengan wang atau jadual. Ia memerlukan masa, perhatian dan kesabaran yang kadang-kadang aku sendiri tak cukup.
+
+Aku tak mahu seorang wanita yang belum mengenali Maya dipaksa masuk ke dalam ruang itu hanya kerana aku mahu hidup aku lebih mudah diuruskan.
+
+Kalau Alya bersetuju, dia perlu masuk kerana dia sendiri memilihnya. Bukan kerana aku sudah menyediakan semua perkara dan menganggap selebihnya akan berlaku dengan sendiri.
+
 
 Tetapi ada juga perkara yang tak boleh aku beli atau susun mengikut jadual.
 
