@@ -61,9 +61,9 @@
 7. Author review; do not self-promote prose to canon.
 
 
-## First-pass word-count audit
+## Initial first-pass word-count audit — historical / superseded
 
-The current D2.0 prose pass is shorter than the project's general chapter target of 1,400–1,700 words. This is recorded rather than hidden. The next editorial pass must expand only where character action, scene development, interaction or emotional consequence genuinely needs room; do not pad or add unsupported plot events.
+The figures below record the original voice-first-pass drafts before the organic expansion pass. They are retained as production history only. The expanded chapter word counts and current deliverable status are recorded in the **D2.0 organic expansion register** below.
 
 | Chapter | Current approximate words | Status |
 |---|---:|---|
@@ -80,7 +80,7 @@ The current D2.0 prose pass is shorter than the project's general chapter target
 | 11 | 711 | Below target |
 | 12 | 613 | Below target |
 
-**Current deliverable:** D2.0 voice first pass for all 12 chapters. **Not yet final-length production copy.** Expansion and author review are still pending.
+**Historical deliverable:** D2.0 voice first pass. Superseded for production review by the expanded manuscripts listed below.
 
 
 ## D2.0 organic expansion register
