@@ -838,7 +838,7 @@ Maya menutup buku latihan dan mengumpulkan pensel warnanya. Satu pensel hijau be
 
 “Takut hilang.”
 
-Dia masukkan pensel itu ke dalam bekas, kemudian bawa buku ke bilik.
+Dia masukkan pensel itu ke dalam bekas, kemudian bawa buku ke bilik. Aku tunggu sehingga langkah kecilnya hilang di hujung koridor sebelum kembali ke meja. Beg sekolahnya masih di tepi kerusi, dan aku teringat janji untuk mengambilnya esok. Aku semak sekali lagi waktu dalam kalendar. Tak ada sebab untuk bergantung pada ingatan sahaja.
 
 Selepas Maya masuk, aku duduk semula di meja kerja.
 
