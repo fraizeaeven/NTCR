@@ -189,3 +189,14 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | MAN-004 | Chapter 11, **“Baik Belum Tentu Cinta”**, version D0.2, is approved exactly as written in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_11_D0_2.md`. | APPROVED CANON | DEC-033, 1 December 2026. This approval covers only Chapter 11 D0.2. It does not approve Chapters 10 or 12–15, the full premise, or any unshown future event. |
 | REL-004 | At the end of Chapter 11, Maya has heard about Alya because she overheard Irfan's phone conversation and asked who Alya was. Irfan tells her only that Alya is someone he is getting to know. Maya and Alya have NOT met; Maya's state is K1 (heard about), with curiosity only. | ESTABLISHED ON-PAGE | MAN-004 / DEC-033. First face-to-face meeting remains UNPLANNED. |
 | REL-005 | Irfan deliberately does not tell Alya that Maya asked about her, and does not use Maya as a bridge to accelerate the relationship. | ESTABLISHED ON-PAGE | MAN-004 / DEC-033. |
+
+
+## 13. Approved author voice — DEC-034
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| VOICE-001 | The house voice for *Janji Yang Tidak Jadi* is **Natural Intimate Romance — Author Voice D2.0** | APPROVED CANON | DEC-034, 1 December 2026. Applies to narrative delivery and prose execution only; does not approve or change story premise, plot, character biography or unapproved events. |
+| VOICE-002 | Primary market is Malay-language Wattpad / Malaysian romance readers; emotional tone is Balanced — romantic, funny, emotional and natural | APPROVED CANON | DEC-034. Use contemporary Malaysian Malay with natural, character-specific code-switching. |
+| VOICE-003 | Cik Tet, Anjell, Melur Jelita and broader Wattpad romance are technique case studies only; no stylistic imitation is permitted | APPROVED CANON | DEC-034. Composite voice must remain original to this novel. |
+| VOICE-004 | D2.0 governs first-person narrative voice, character-specific prose, dialogue, emotional execution, romance, scene rhythm, show-don't-tell balance, micro-actions, chapter endings and evaluation | APPROVED CANON | Full specification: `ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md`. |
+| VOICE-005 | Chapters 1–12 are authorised for a D2.0 prose rewrite in bounded batches while preserving canon events and PCSE states | APPROVED WORKFLOW SCOPE | DEC-034 / CRR-2026-12-01-034. Rewrites remain PROVISIONAL / NOT CANON until each chapter is explicitly approved; existing approved text remains authoritative until then. Prologue excluded. |
