@@ -127,3 +127,16 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - Irfan's wider family still does not know Maya exists or her parentage. Nadia is not villainised.
 - Chapter 10 remains the current working baseline and is unchanged. Chapter 11 D0.2 remains approved canon and is unchanged.
 - The former Chapters 12–15 D0.1 prose is superseded. New Chapters 12–15 D0.2 remain provisional / NOT CANON pending author review.
+
+
+## Latest author decision — DEC-034: Author Voice D2.0 approved (1 December 2026)
+
+- **Canonical house voice:** Natural Intimate Romance — Author Voice D2.0, in `ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md`.
+- **Market:** Malay-language Wattpad / Malaysian romance readers.
+- **Tone:** Balanced — romantic, funny, emotional and natural.
+- **Composite references:** Cik Tet, Anjell, Melur Jelita and broader Wattpad romance are technique case studies only. Never imitate distinctive wording, signature style, scenes, character constructions or plot devices. Keep the novel's house voice original.
+- D2.0 governs prose delivery only. It does not change story canon, plot, character knowledge, relationship state, biography, financial details or unresolved legal/religious matters.
+- **Author-authorised rewrite scope:** Chapters 1–12, in bounded batches. Prologue is excluded.
+- **Rewrite status rule:** New D2.0 chapter text is PROVISIONAL / NOT CANON until the author explicitly approves each chapter. Existing approved chapter text remains authoritative until replacement approval. Preserve original events, beat order, dialogue facts, relationship progression and PCSE state. Raise any proposed plot/canon change separately under M12.
+- **M12 record:** CRR-2026-12-01-034 — voice-only revision of Chapters 1–12 with canon and PCSE preservation.
+- Existing status baseline before rewrite: Chapters 1–9 approved canon; Chapter 11 D0.2 approved canon; Chapter 10 and Chapters 12–15 provisional. The D2.0 rewrite does not silently promote or demote any of these statuses.
