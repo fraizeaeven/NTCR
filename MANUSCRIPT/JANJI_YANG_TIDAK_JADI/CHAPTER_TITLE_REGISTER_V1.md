@@ -7,7 +7,7 @@
 
 ## Editorial rule
 
-- Every chapter title must contain fewer than five words (maximum four).
+- Every chapter title must contain five words or fewer.
 - Titles should challenge a reader belief, provoke a question, or create productive tension.
 - Titles must remain faithful to the chapter's actual events and emotional movement.
 - Provocation is not a licence for misleading clickbait.
@@ -29,17 +29,20 @@
 
 ## Provisional title directions — Chapters 10–12
 
-These are title proposals only. Chapters 10–12 have not yet been drafted or matched to a confirmed beat sheet. Do not treat the titles below as evidence that the described conflict or event has already been approved.
+Chapters 10–15 now have provisional D0.1 prose. These titles are provisional and must be reviewed against the final approved chapter content; their existence does not make the prose canon.
 
 | Chapter | Provisional title | Intended belief challenge |
 |---|---|---|
 | 10 | **Bantuan Ada Harganya** | Help can carry expectations, obligations or an unseen cost. |
 | 11 | **Baik Belum Tentu Cinta** | Kindness alone does not establish romantic compatibility. |
 | 12 | **Kahwin Bukan Cinta** | Marriage and love are not automatically the same thing. |
+| 13 | **Bukan Dalam Rancangan** | The most meaningful moments can happen outside a carefully managed plan. |
+| 14 | **Bukan Sekadar Sementara** | A temporary arrangement can create consequences that are not temporary. |
+| 15 | **Harga Dilihat Orang** | Other people's assumptions create a cost the couple can no longer ignore. |
 
 ## Change scope and status
 
 - Chapters 1–9: titles updated in the existing manuscript files after review against the actual chapter content.
-- Chapters 10–12: provisional title suggestions only; revise after their chapter beats and prose exist.
+- Chapters 10–15: provisional titles attached to D0.1 working prose; revise after author review and any chapter revision.
 - Prologue title remains **Proposal Yang Tak Pernah Aku Minta**.
 - No manuscript prose, chapter order, character action, relationship beat, financial term or story canon was changed by this title pass.
