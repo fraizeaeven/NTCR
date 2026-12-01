@@ -248,6 +248,20 @@ Aku tahu masih ada bahagian cerita yang belum aku dengar. Tetapi untuk kali pert
 
 Itu sudah cukup untuk hari itu.
 
+Sebelum dia bangun, aku bertanya satu perkara lagi.
+
+“Awak nak saya tahu apa yang awak perlukan daripada saya bila topik itu muncul lagi?”
+
+Dia berfikir seketika. “Saya cuma tak mahu awak rasa perlu bersaing dengan sesiapa.”
+
+“Saya tak boleh janji saya takkan rasa janggal. Tapi saya boleh janji saya takkan jadikan Nadia musuh hanya sebab dia pernah rapat dengan keluarga awak.”
+
+Irfan mengangguk. “Itu lebih daripada yang saya minta.”
+
+“Bagus. Sebab saya pun tak minta awak padam sejarah hidup awak.”
+
+Dia berdiri dan mengucapkan terima kasih sebelum keluar. Aku kembali kepada rekod pelanggan. Perbualan itu tidak menyelesaikan semua perkara, tetapi ia memberi kami satu cara yang lebih jujur untuk meneruskan perbualan seterusnya.
+
 Kalau aku mahu mengenali dia, aku perlu menerima bahawa dia datang bersama sejarah yang aku belum tahu sepenuhnya. Dan dia juga perlu belajar bahawa aku bukan seseorang yang boleh membaca semua perkara daripada diamnya.
 
 Telefon aku menyala lagi.
