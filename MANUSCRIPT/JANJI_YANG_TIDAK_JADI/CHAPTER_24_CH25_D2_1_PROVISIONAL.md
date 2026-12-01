@@ -635,34 +635,6 @@ Aku meletakkan telefon tanpa membalas. Aku tidak mahu perbualan kecil itu menjad
 
 Itu yang membuat aku lebih berhati-hati.
 
-Dalam perjalanan pulang selepas hujan reda, aku singgah di sebuah kedai serbaneka untuk membeli beberapa barang. Aku ternampak payung kecil yang hampir sama dengan payung Irfan pinjamkan. Aku mengambilnya, memeriksa harga, kemudian meletakkannya semula. Aku masih ada payung yang dia beri untuk dipulangkan. Tidak ada sebab untuk membeli satu lagi.
-
-Aku berhenti sekejap di lorong minuman. Telefon aku menyala dengan mesej daripada staff tentang jadual esok. Aku membalas dan menyimpan telefon. Hidup aku masih penuh dengan perkara yang perlu dibuat, dan aku tidak mahu setiap ruang kosong menjadi tempat untuk memikirkan Irfan.
-
-Tetapi apabila aku sampai ke kereta, aku melihat payung itu di tempat duduk sebelah. Aku teringat dia berdiri di bawah bumbung sehingga aku masuk ke kereta. Dia tidak cuba memanjangkan malam atau meminta aku tinggal. Dia cuma memastikan aku tidak perlu berjalan dalam hujan.
-
-Aku tahu perbuatan itu boleh jadi sekadar sopan. Aku tidak mahu memberi makna lebih daripada yang ada. Namun, aku juga tidak mahu menipu diri sendiri bahawa aku langsung tidak menyukainya.
-
-Di rumah, aku meletakkan payung itu dekat pintu supaya mudah dibawa semula. Kemudian aku membuka nota kerja dan menyemak tempahan esok. Aku sengaja menumpukan perhatian pada perkara yang boleh aku selesaikan.
-
-Beberapa minit kemudian, telefon berbunyi.
-
-**Irfan:** Hujan dah reda?
-
-**Aku:** Dah. Saya sampai rumah.
-
-**Irfan:** Bagus. Terima kasih sebab pulangkan payung nanti.
-
-Aku tersenyum kecil.
-
-**Aku:** Saya belum pulangkan lagi.
-
-**Irfan:** Saya tahu. Saya cuma nak pastikan awak selamat sampai.
-
-Aku meletakkan telefon tanpa membalas. Aku tidak mahu perbualan kecil itu menjadi sesuatu yang perlu aku tafsir. Tetapi malam itu, sebelum tidur, aku teringat bahawa aku sudah mula menantikan mesej yang tidak penting pun.
-
-Itu yang membuat aku lebih berhati-hati.
-
 ## D2.1 development and continuity audit
 
 - Chapter 24 gives Maya and Alya a second, ordinary interaction. Maya's interest remains focused on cats and the grooming brush; no instant attachment or maternal role.
