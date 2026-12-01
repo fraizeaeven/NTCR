@@ -52,7 +52,8 @@ Track only emotions relevant to the current scene. Do not fill every possible me
 
 | Channel | What it measures | Must be attached to |
 |---|---|---|
-| LOVE / AFFECTION | Warmth, romantic attachment, tenderness | A named person |
+| ATTRACTION / EARLY AFFECTION | Interest, warmth, romantic pull or growing fondness before a character recognises deeper love | A named person |
+| LOVE / ATTACHMENT | Deeper emotional bond, tenderness, care and desire to include someone in one's life | A named person |
 | TRUST | Willingness to rely on / believe a named person | A named person and evidence |
 | ANGER | Frustration, irritation, resentment | A person, action or situation |
 | SADNESS / GRIEF | Loss, disappointment, sorrow | A person, event or unmet need |
@@ -65,7 +66,7 @@ Track only emotions relevant to the current scene. Do not fill every possible me
 | RESENTMENT | Lingering sense of unfairness / injury | A person or repeated pattern |
 | HOPE | Positive expectation that a desired outcome is possible | A specific future possibility |
 
-A scene may contain several simultaneous channels. Do not average them into one mood number. A character can love someone at 80 and be angry with them at 70 in the same scene.
+A scene may contain several simultaneous channels. Do not average them into one mood number. A character can love someone at 80 and be angry with them at 70 in the same scene. Attraction and deeper love are separate channels: early chemistry must not be scored as established love.
 
 ## 4. Required score record
 
@@ -183,7 +184,7 @@ Keep these separate:
 
 Examples:
 - Maya can be curious about Alya at 70 while contact is only K1. Curiosity does not upgrade contact to K3 or trust.
-- Alya can feel attraction at 65 while still refusing the arrangement.
+- Alya can feel attraction at 65 while LOVE[person] remains 40 and she still refuses the arrangement.
 - Irfan can feel love at 90 and still respect Alya's decision to leave.
 - Anger can rise without trust or love automatically falling by the same amount.
 - A private promise ending an arrangement does not erase the underlying feeling.
@@ -226,7 +227,7 @@ CEMS must improve human realism, not turn prose into a role-playing game.
 - No instant love from the first meeting.
 - No instant trust from one respectful action.
 - Maya's curiosity / politeness does not mean she has accepted Alya as family.
-- Alya's growing affection does not erase her business goals, boundaries or independent career.
+- Alya's attraction or love does not erase her business goals, boundaries or independent career.
 - Irfan's love does not justify pursuing, pressuring or overriding Alya.
 - Nadia's feelings do not make her an antagonist or an obstacle to be defeated.
 - The no-love promise is a behavioural / plot boundary, not a switch that can turn love off.
