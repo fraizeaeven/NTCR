@@ -331,6 +331,12 @@ Kalau Alya bersetuju, dia perlu masuk kerana dia sendiri memilihnya. Bukan keran
 
 Tetapi ada juga perkara yang tak boleh aku beli atau susun mengikut jadual.
 
+Aku teringat satu perkara yang pernah aku fikirkan tetapi jarang aku sebut. Menjadi penjaga bukan sekadar memastikan seseorang cukup makan dan pergi ke sekolah. Ada hari dia akan penat, ada hari dia tak mahu bercakap, dan ada hari dia cuma mahu aku duduk dekat tanpa bertanya terlalu banyak.
+
+Aku tak boleh menyerahkan semua itu kepada orang lain. Aku juga tak boleh mengharapkan orang yang belum mengenali kami untuk terus tahu apa yang perlu dibuat.
+
+Kalau arrangement ini diteruskan, aku perlu memberi ruang kepada Alya untuk mengenali keadaan sebenar. Bukan menyembunyikannya, dan bukan juga menganggap dia akan terus menerima semuanya.
+
 Aku tak boleh beli rasa selamat.
 
 Aku tak boleh bayar seseorang supaya ikhlas menyayangi dia.
