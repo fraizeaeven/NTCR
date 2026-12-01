@@ -370,7 +370,11 @@ Aku fikir sekejap.
 
 “Belum boleh panggil kawan rapat. Kami baru kenal.”
 
-Maya mengangguk perlahan. Dia kembali mewarna, tetapi beberapa saat kemudian dia bertanya lagi.
+Maya mengangguk perlahan. Dia kembali mewarna. Aku biarkan dia memilih warna sendiri. Pensel hijau yang tadi di tangannya diletakkan di sebelah buku, kemudian dia mengambil warna lain.
+
+Aku tak tahu sama ada dia masih memikirkan nama yang didengarnya atau sudah kembali kepada lukisan. Aku tak bertanya. Kalau dia mahu tahu sesuatu lagi, dia boleh bertanya. Kalau tidak, aku tak perlu membuka cerita yang belum ada kaitan dengan hidup hariannya.
+
+Beberapa saat kemudian dia bertanya lagi.
 
 “Dia baik?”
 
