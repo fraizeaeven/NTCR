@@ -1,3 +1,10 @@
+## [0.41.0] — Confirm proposal objectives and resolve Alya–Maya knowledge provenance
+- Added DEC-035: the written proposal's two objectives are a two-year partnership and Alya caring for the explicitly named child Maya as her own mother.
+- Recorded that Alya has read these terms by the Chapter 10 discussion; this resolves the M13 knowledge-provenance hold at C95 for the limited facts.
+- Preserved boundaries: Alya does not thereby know Maya's parentage or Irfan's wider family secret, has not met Maya, and has not accepted the two-year arrangement or caregiving role.
+- Updated Canon Register, Story Memory, Open Questions, expanded Chapter 10–12 PCSE and M13 review report.
+- No manuscript prose changed; D2.0 Expanded Chapters 1–12 remain provisional / NOT CANON.
+
 ## [0.40.0] — Prologue–Chapter 12 M13 first-pass review
 - Started the manuscript review from the Prologue through Chapters 1–12 using the approved M13 framework.
 - Added a first-pass review report covering continuity, character knowledge, psychology, writing variety, reader experience, duplicate prose and future-payoff opportunities.
