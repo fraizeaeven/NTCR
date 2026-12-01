@@ -66,6 +66,11 @@ M5 designs the reciprocal romance arc; M6 integrates it with the whole-story eig
 Frameworks may be built before the story is canon. Story applications remain proposed until the author approves them.
 
 
+## Cross-milestone craft layers
+
+- [Progressive Character State Engine](ENGINE_LAYERS/PROGRESSIVE_CHARACTER_STATE_ENGINE.md) — tracks each character's chapter-by-chapter knowledge, contact, emotional position, relationships, decisions and carry-forward constraints. Mandatory handoff for M7/M9/M10; story application is maintained separately.
+- [Progressive Character State Sheet Template](ENGINE_LAYERS/PROGRESSIVE_CHARACTER_STATE_SHEET_TEMPLATE.md) — reusable per-chapter state record.
+
 ## Cross-milestone craft layer
 
 - [Character Instinct & Narrative Momentum](ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md) — Minimum Sufficient Motivation; permits instinctive, partially understood and deliberately unexplained character choices while protecting clarity, agency, causality and consequences.
