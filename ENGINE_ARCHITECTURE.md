@@ -106,6 +106,13 @@ Human behaviour is context-sensitive. A trait is a tendency or source of possibl
 
 M13 may recommend varied delivery—gesture, dialogue, deflection, silence, omission, uncertain interior thought, contrast between speech and action, choice under pressure, recurring motif, consequence or later echo—when it fits the POV, voice and scene. Variety must not disguise missing evidence.
 
+## 8A. Information asymmetry and controlled disclosure
+
+M13 tracks the difference between character knowledge and reader knowledge. It supports four configurations: Alya knows while reader does not; reader knows while Alya and Irfan do not; Irfan knows while Alya and reader do not; and no one has the whole picture. The Information Asymmetry Register records confirmed truth, knowledge by character, reader-facing cues, provenance, POV access, reason for withholding, seed, reveal window, payoff and continuity risks.
+
+Character knowledge remains a C95 PCSE claim and changes only through a traceable information event. A reader-only reveal does not update PCSE. Another-character POV may create dramatic irony only when consistent with approved POV architecture. First-person narration may use selective focus and meaningful omission, but not false denial to trick the reader. Suspense devices should vary and twists should recontextualise fair clues without rewriting established facts. See `MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/INFORMATION_ASYMMETRY_CONTROLLED_DISCLOSURE.md`.
+
+
 ## 9. What to do when evidence is missing
 
 - Missing story fact: do not invent; mark OPEN and ask / defer.
