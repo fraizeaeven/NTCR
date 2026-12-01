@@ -773,11 +773,6 @@ Aku tak mahu memberi Nadia harapan yang aku sendiri tak mampu tunaikan. Aku juga
 
 Dua perkara itu perlu dinilai dengan jujur. Bukan disatukan untuk memudahkan aku.
 
-
-Aku tahu ibu fikir aku sedang mengelak soal jodoh. Mungkin itu yang paling mudah untuk dia faham.
-
-Dia tak tahu ada perkara yang jauh lebih besar sedang aku cuba lindungi.
-
 Aku letak telefon di atas meja. Untuk beberapa saat aku hanya berdiri di situ, memandang skrin yang sudah gelap.
 
 Aku tak marah pada ibu. Dia mahu aku hidup dengan baik. Dia mahu seseorang yang dia kenal berada di sisi aku. Nadia pula bukan orang asing kepada keluarga kami.
