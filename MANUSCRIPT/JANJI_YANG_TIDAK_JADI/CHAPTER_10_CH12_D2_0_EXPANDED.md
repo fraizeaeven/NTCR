@@ -560,6 +560,12 @@ Aku tahu percubaan kecil ini mungkin nampak terlalu biasa untuk dipanggil peruba
 
 Aku semak semula rekod yang sudah ditanda. Ada beberapa pelanggan yang boleh dihubungi untuk bertanya sama ada mereka masih berminat. Aku belum menghantar apa-apa tawaran. Aku cuma menyediakan senarai untuk semakan, supaya tiada siapa menerima janji yang belum boleh kami tunaikan.
 
+Aku baca semula arahan yang sudah ditulis. Tiada siapa perlu menghafalnya. Kalau staff ragu-ragu, mereka boleh tanya sebelum mengesahkan booking. Aku lebih suka mereka bertanya daripada membuat keputusan yang akhirnya menjejaskan jadual.
+
+Aku tahu percubaan ini belum membuktikan apa-apa. Ia cuma memberi aku satu cara untuk memerhatikan sama ada susunan yang lebih jelas membantu pelanggan dan staff. Kalau tidak, aku masih boleh kembali kepada proses asal sambil menilai apa yang perlu diubah.
+
+Aku tak mahu menjanjikan hasil sebelum ada sesuatu yang boleh diukur.
+
 Aku letak pen di atas kertas. Setakat ini, itu sahaja yang perlu dibuat.
  Bukan pakej baharu. Bukan promosi besar-besaran. Cuma cara untuk menyelaras dua tempahan tanpa memaksa staff buat dua kerja pada masa yang sama.
 
