@@ -1,3 +1,11 @@
+## [0.43.0] — Prologue D2.0 planning and mandatory chapter length
+
+- Added the Prologue Pre-Writing Blueprint D2.0 and Prologue Beat Sheet D2.0 as author-review planning artifacts; neither changes manuscript prose or story canon.
+- Preserved the approved D1.0 Prologue as the source baseline and documented its internal D0.7 label / archive-path metadata inconsistency for M12 resolution before any manuscript replacement.
+- Set the author-directed prose length standard to 1,400–2,000 words inclusive for every chapter and the Prologue; 1,400 is a hard minimum and 2,000 a hard maximum. The Epilogue follows the same rule unless the author directs otherwise.
+- Updated Author Voice D2.0, the M7 chapter blueprint template, M7 README and master beat-sheet planning envelope. Word counts apply to manuscript prose only; QC must record actual count and pass/fail.
+- No manuscript prose, character knowledge, POV architecture, relationship state or story canon changed. Prologue drafting remains subject to author review of the planning documents and resolution of the metadata hold.
+
 ## [0.42.0] — M13 information asymmetry and controlled disclosure
 - Added the author-directed Information Asymmetry & Controlled Disclosure framework for four configurations: Alya knows / reader does not; reader knows / Alya and Irfan do not; Irfan knows / Alya and reader do not; and no participant has the whole picture.
 - Added the Information Asymmetry Register to track confirmed truth, character knowledge, reader-facing cues, provenance, narrative access, withholding rationale, seed, reveal window, payoff and continuity risks.
