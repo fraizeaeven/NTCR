@@ -44,6 +44,10 @@ Mathematical planning envelope: roughly 24–39 chapters. The actual count is de
 7. Run test suite; record failures and author decisions.
 8. Present the plan for author approval. Revise only approved decisions.
 
+## Progressive character-state requirement
+
+Apply `ENGINE_LAYERS/PROGRESSIVE_CHARACTER_STATE_ENGINE.md` when creating every chapter grid, blueprint and scene card. Each chapter must have character entry states, scene-level state deltas, exit states and an event schedule. Distinguish heard-about / seen / met / interacted / familiar / trust. First meetings, disclosures and relationship upgrades must be explicitly scheduled; an unplanned event cannot appear in prose by improvisation. Use the shared state-sheet template and carry the actual exit state into the next chapter.
+
 ## Dependency / exit gate
 M7 cannot be marked COMPLETE or finalise a story-specific chapter map until M2–M6 are sufficiently stable and the author approves the M6 architecture. M4 plot-critical legal/religious/cultural uncertainties must be verified or explicitly routed to a qualified specialist. Completion of M7 does not authorise chapter drafting.
 
