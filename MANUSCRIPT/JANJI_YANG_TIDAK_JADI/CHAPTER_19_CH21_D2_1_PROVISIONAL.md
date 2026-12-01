@@ -263,7 +263,7 @@ Dan mungkin itulah perkara yang paling susah untuk diakui.
 
 Aku membuka semula jadual kerja untuk minggu depan. Ada beberapa perkara yang sudah aku janjikan kepada staff, dan aku tidak mahu mereka tertunggu-tunggu hanya kerana aku sendiri belum tahu apa yang akan berlaku. Aku tandakan perkara yang perlu diselesaikan lebih awal, kemudian tutup buku nota.
 
-Aku tidak boleh meminta Irfan memberi jawapan yang belum dia ada. Tetapi aku boleh meminta dia jujur tentang soalan yang sedang dia cuba jawab. Itu perbezaan yang perlu aku pegang.
+Aku tidak boleh meminta Irfan memberi jawapan yang belum dia ada. Tetapi aku boleh meminta dia jujur tentang soalan yang sedang dia cuba jawab. Itu perbezaan yang perlu aku pegang. Aku tidak perlu tahu pengakhirannya hari ini, tetapi aku perlu tahu sama ada kami masih bercakap tentang perkara yang sama.
 
 ---
 
@@ -809,7 +809,7 @@ Aku selalu percaya keputusan yang baik ialah keputusan yang mengurangkan risiko.
 
 Aku bangun dan mematikan lampu ruang tamu. Esok aku masih perlu bekerja, menjawab e-mel projek dan menjaga rutin Maya. Aku tidak boleh mengubah semua perkara dalam satu malam.
 
-Tetapi sekurang-kurangnya aku tahu satu perkara yang tidak patut aku ulang: membuat keputusan untuk Alya, kemudian memanggilnya perlindungan.
+Tetapi sekurang-kurangnya aku tahu satu perkara yang tidak patut aku ulang: membuat keputusan untuk Alya, kemudian memanggilnya perlindungan. Niat baik tidak membatalkan kesan keputusan yang dibuat tanpa persetujuan.
 
 ---
 
