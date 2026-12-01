@@ -23,7 +23,7 @@ The story should feel like a contemporary Malaysian romance with family and busi
 
 - Proposed structure: Prologue + 30 chapters + Epilogue.
 - Target manuscript: approximately 40,000–55,000 words.
-- Typical chapter length: approximately 1,400–1,700 words; flexible when a scene needs more or less space.
+- Required chapter length: 1,400–2,000 prose words inclusive. 1,400 is a hard minimum and 2,000 is a hard maximum; do not treat this as a flexible range. The Prologue follows the same rule.- Typical chapter length: approximately 1,400–1,700 words; flexible when a scene needs more or less space.
 - Main language: contemporary Malaysian BM-English, following the approved Author Voice Guide.
 - Genre: Malay contemporary romance with family and business threads.
 - Ending intention: good ending.
