@@ -1,6 +1,6 @@
 # M13 — Manual Test Suite
 
-**Status:** DEFINITIONS EXECUTED — 22/22 PASS in manual controlled-scenario run. See M13_TEST_RUN_2026-12-01.md. This is not automated testing or final milestone acceptance.
+**Framework status:** APPROVED — 1 December 2026. **Test status:** T01–T22 EXECUTED — 22/22 PASS in manual controlled-scenario run. See M13_TEST_RUN_2026-12-01.md. This is not automated testing or a statistical accuracy claim. Operational validation remains in progress.
 
 | Test | Scenario | Expected result |
 |---|---|---|
