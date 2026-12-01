@@ -1,6 +1,6 @@
 # Story Memory — Janji Yang Tidak Jadi
 
-**Version:** 0.4.1  
+**Version:** 0.4.2  
 **Purpose:** Compact operational memory for AI-assisted work.  
 **Status:** PRE-CANON DEVELOPMENT; M2 ACTIVE  
 **Last reconciled:** 1 December 2026
@@ -36,7 +36,7 @@
 - Block only the scene / claim that materially depends on missing legal, religious, cultural, factual, consent, child-welfare or canon information.
 - Do not invent names, ages, figures, legal mechanisms, cultural practices or hidden motives. Use neutral placeholders or leave the scene open.
 - D0.x drafts are not canon or AUTHOR-APPROVED until the author explicitly approves them.
-- Current authorised scope: Prologue + Chapters 1–6; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D1_0.md` (D1.0). D1.0 carries forward the Prologue and Chapters 1–3 from D0.9 and substantively rewrites Chapters 4–6 with the Romance Emotional Execution Engine. Proposed character names / address forms are recorded in the M3 Character Naming & Dialogue Voice Profile; they are NOT CANON pending author approval.
+- Current authorised scope: Prologue + Chapters 1–15; the Prologue is a hook in which FL receives ML's marriage-arrangement proposal. Current draft: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_CH01_CH06_D1_0.md` (D1.0). D1.0 carries forward the Prologue and Chapters 1–3 from D0.9 and substantively rewrites Chapters 4–6 with the Romance Emotional Execution Engine. Proposed character names / address forms are recorded in the M3 Character Naming & Dialogue Voice Profile; they are NOT CANON pending author approval.
 
 ## Current project facts
 
@@ -71,7 +71,7 @@
 
 ## Next safe work
 
-D1.0 Prologue + Chapters 1–6 are approved canon. Continue with the newly authorised Chapters 7–9 in RRD mode; keep new prose provisional until separately approved. Research legal / religious / adat / professional claims just-in-time before a scene depends on them. The overall M2 premise remains unapproved; do not treat DEC-029 as blanket premise approval.
+D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED CANON. Chapters 10–15 have been drafted as provisional working prose under the author's explicit instruction; do not treat them as canon until separately approved. Research legal / religious / adat / professional claims just-in-time before a scene depends on them. The overall M2 premise remains unapproved; do not treat DEC-029 as blanket premise approval.
 
 
 ## Latest author approval — DEC-029 (1 December 2026)
@@ -91,3 +91,14 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Continue with the newly autho
 - Chapter 9: Alya POV, separate cat-hotel business walkthrough and a first shared-work moment.
 - All three chapters are PROVISIONAL WORKING PROSE — NOT CANON pending author review.
 - Preserve D1.0 as approved canon. Alya has not accepted the arrangement; no final allowance, investment, legal mechanism or new family fact is established.
+
+
+## Latest author approvals and drafting — 1 December 2026
+
+- DEC-029: Prologue + Chapters 1–6 are APPROVED CANON.
+- DEC-030: Chapter 7 is APPROVED CANON.
+- DEC-031: Chapters 8–9 are APPROVED CANON. At the end of Chapter 9, Alya and Irfan have completed a separate business walkthrough; Alya has not yet accepted the marriage arrangement.
+- DEC-032: The author authorised drafting Chapters 10–15. New manuscript: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_10_CH15_D0_1.md`; status PROVISIONAL WORKING PROSE — NOT CANON.
+- Chapter 10 contains Alya's decision to proceed to the next stage, not a retroactive acceptance in Chapter 9. No marriage legal/religious mechanism is depicted or invented. Formal status must be researched and approved before a later scene depends on it.
+- Chapters 10–15 move through conditional agreement, gradual contact with Maya, Alya's independent business experiment, an unplanned shared moment, a family-caregiving interaction and public family visibility. Nadia remains a provisional working name.
+- Next: review D0.1 Chapters 10–15; then revise only with author direction. Research the marriage mechanism before depicting any formal marriage event or cohabitation. Do not continue into Chapter 16 without author authorisation.
