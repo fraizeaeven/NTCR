@@ -430,6 +430,10 @@ Tetapi Maya cuma bertanya siapa Alya.
 
 Dia tak perlukan semua beban keputusan orang dewasa diletakkan di atas meja yang sama dengan kerja sekolahnya.
 
+Aku mahu dia boleh bertanya tentang orang yang dia dengar tanpa rasa bahawa jawapan itu akan mengubah seluruh hidupnya. Kalau suatu hari ada perubahan yang benar-benar melibatkan dia, aku perlu jelaskan dengan cara yang sesuai dan pada masa yang sesuai.
+
+Bukan malam ini.
+
 ***
 
 Maya menyambung mewarna selepas menutup buku latihan. Aku bangun untuk mengambil air. Bila kembali, dia sedang memilih antara dua pensel hijau yang hampir sama warnanya.
