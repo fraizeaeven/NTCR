@@ -140,3 +140,18 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - **Rewrite status rule:** New D2.0 chapter text is PROVISIONAL / NOT CANON until the author explicitly approves each chapter. Existing approved chapter text remains authoritative until replacement approval. Preserve original events, beat order, dialogue facts, relationship progression and PCSE state. Raise any proposed plot/canon change separately under M12.
 - **M12 record:** CRR-2026-12-01-034 — voice-only revision of Chapters 1–12 with canon and PCSE preservation.
 - Existing status baseline before rewrite: Chapters 1–9 approved canon; Chapter 11 D0.2 approved canon; Chapter 10 and Chapters 12–15 provisional. The D2.0 rewrite does not silently promote or demote any of these statuses.
+
+
+## Latest D2.0 rewrite status — Chapters 1–12 (1 December 2026)
+
+- DEC-034 / CRR-2026-12-01-034 authorises a voice-only rewrite of Chapters 1–12 under `ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md`. Prologue excluded.
+- D2.0 rewrite files:
+  - Chapters 1–3: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_0.md`.
+  - Chapters 4–6: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_04_CH06_D2_0.md`.
+  - Chapters 7–9: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_07_CH09_D2_0.md`.
+  - Chapters 10–12: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_10_CH12_D2_0.md`.
+- PCSE state sheets exist for each batch: `PROGRESSIVE_CHARACTER_STATE_CH01_CH03_D2_0.md`, `PROGRESSIVE_CHARACTER_STATE_CH04_CH06_D2_0.md`, `PROGRESSIVE_CHARACTER_STATE_CH07_CH09_D2_0.md`, and `PROGRESSIVE_CHARACTER_STATE_CH10_CH12_D2_0.md`.
+- Tracker: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/D2_0_REWRITE_TRACKER_CH01_CH12.md`.
+- All 12 chapter rewrites are now DRAFT COMPLETE but PROVISIONAL / NOT CANON pending chapter-level author review.
+- Existing source status remains unchanged until the author approves replacements: Chapters 1–9 approved canon; Chapter 11 D0.2 approved canon; Chapters 10 and 12 provisional. No D2.0 prose is promoted automatically.
+- Key continuity preserved: Alya has not accepted a completed marriage arrangement; Maya hears about Alya only in Chapter 11 (K1); they have not met by the end of Chapter 12; Irfan does not use Maya as a bridge; Alya's business trial remains self-directed and unproven.
