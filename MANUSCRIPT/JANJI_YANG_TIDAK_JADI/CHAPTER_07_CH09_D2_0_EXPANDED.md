@@ -318,45 +318,7 @@ Kuat.
 
 “Dah.”
 
-Maya mengangkat beg itu semula dan menyentuh butang yang baru aku jahit. Dia tarik perlahan, kemudian lepaskan.
-
-“Kalau tercabut lagi?”
-
-“Beritahu Uncle.”
-
-“Kalau Uncle kerja?”
-
-“Letak beg dekat sini. Nanti Uncle tengok.”
-
-Dia mengangguk, seolah-olah jawapan itu sudah cukup untuk menyelesaikan masalahnya. Kemudian dia bawa beg ke bilik.
-
-Aku pandang pintu yang tertutup selepas dia masuk. Aku boleh membayar orang untuk membantu urusan rumah. Aku boleh pastikan makanan tersedia dan jadual sekolah tidak terlepas. Tetapi ada perkara kecil yang tetap perlu aku sendiri hadir untuknya.
-
-Bukan kerana orang lain tidak boleh menjahit butang. Izzati pun boleh. Cuma Maya datang kepada aku malam itu, dan aku mahu dia tahu dia boleh meminta bantuan tanpa perlu menjelaskan kenapa.
-
-Aku kembali kepada laptop. Senarai penilaian business masih terbuka. Aku semak sekali lagi supaya permintaan dokumen nanti tidak terlalu luas. Aku tak mahu Alya rasa dia perlu menyerahkan seluruh urusan business hanya kerana aku datang untuk menilai.
-
-
 Maya ambil begnya dan periksa butang itu.
-
-Maya mengangkat beg itu semula dan menyentuh butang yang baru aku jahit. Dia tarik perlahan, kemudian lepaskan.
-
-“Kalau tercabut lagi?”
-
-“Beritahu Uncle.”
-
-“Kalau Uncle kerja?”
-
-“Letak beg dekat sini. Nanti Uncle tengok.”
-
-Dia mengangguk, seolah-olah jawapan itu sudah cukup untuk menyelesaikan masalahnya. Kemudian dia bawa beg ke bilik.
-
-Aku pandang pintu yang tertutup selepas dia masuk. Aku boleh membayar orang untuk membantu urusan rumah. Aku boleh pastikan makanan tersedia dan jadual sekolah tidak terlepas. Tetapi ada perkara kecil yang tetap perlu aku sendiri hadir untuknya.
-
-Bukan kerana orang lain tidak boleh menjahit butang. Izzati pun boleh. Cuma Maya datang kepada aku malam itu, dan aku mahu dia tahu dia boleh meminta bantuan tanpa perlu menjelaskan kenapa.
-
-Aku kembali kepada laptop. Senarai penilaian business masih terbuka. Aku semak sekali lagi supaya permintaan dokumen nanti tidak terlalu luas. Aku tak mahu Alya rasa dia perlu menyerahkan seluruh urusan business hanya kerana aku datang untuk menilai.
-
 
 “Senget.”
 
@@ -366,18 +328,23 @@ Dia cuba tarik sekali. Butang itu kekal di tempatnya.
 
 “Okay.”
 
-Dia bawa beg masuk ke bilik.
+Dia mengangkat beg itu semula dan menyentuh butang yang baru aku jahit. Dia tarik perlahan, kemudian lepaskan.
 
-Aku duduk di hujung sofa sekejap selepas Maya masuk ke bilik. Rumah kembali senyap, tetapi bukan senyap yang kosong. Ada bunyi televisyen dari jauh dan bunyi pinggan yang aku belum kemas.
+“Kalau tercabut lagi?”
 
-Aku fikir tentang cara Maya bertanya tadi. Dia tidak meminta aku memperkenalkan Alya. Dia tidak bertanya sama ada Alya akan datang ke rumah. Dia cuma mahu tahu siapa nama yang dia dengar.
+“Beritahu Uncle.”
 
-Aku perlu berhati-hati supaya jawapan aku tidak memberi makna lebih besar daripada yang dia faham. Kalau aku bercerita terlalu awal, dia mungkin mula membayangkan sesuatu yang belum tentu berlaku. Kalau aku diam sepenuhnya, dia mungkin fikir aku menyembunyikan sesuatu daripadanya.
+“Kalau Uncle kerja?”
 
-Jadi aku pilih jawapan yang paling hampir dengan keadaan sebenar: aku sedang mengenali seseorang.
+“Letak beg dekat sini. Nanti Uncle tengok.”
 
-Itu sahaja yang Maya perlu tahu sekarang.
- Aku kemas jarum dan benang sebelum kembali kepada laptop.
+Dia mengangguk, seolah-olah jawapan itu sudah cukup untuk menyelesaikan masalahnya. Kemudian dia bawa beg ke bilik.
+
+Aku pandang pintu yang tertutup selepas dia masuk. Aku boleh membayar orang untuk membantu urusan rumah. Aku boleh pastikan makanan tersedia dan jadual sekolah tidak terlepas. Tetapi ada perkara kecil yang tetap perlu aku sendiri hadir untuknya.
+
+Bukan kerana orang lain tidak boleh menjahit butang. Izzati pun boleh. Cuma Maya datang kepada aku malam itu, dan aku mahu dia tahu dia boleh meminta bantuan tanpa perlu menjelaskan kenapa.
+
+Aku kembali kepada laptop. Senarai penilaian business masih terbuka. Aku semak sekali lagi supaya permintaan dokumen nanti tidak terlalu luas. Aku tak mahu Alya rasa dia perlu menyerahkan seluruh urusan business hanya kerana aku datang untuk menilai.
 
 Aku boleh urus perkara begini. Makan, sekolah, jadual, kerja rumah, pakaian. Aku tahu apa yang perlu dibuat dan bila ia perlu dibuat. Kalau ada masalah, aku cari jalan.
 
@@ -449,11 +416,7 @@ Senarai dokumen untuk penilaian itu masih belum lengkap. Aku tulis semula skopny
 
 Ada perbezaan antara membuat penilaian dan mengambil alih.
 
-Aku tutup dokumen selepas menyimpannya. Aku semak sekali lagi bahawa semua yang diperlukan untuk penilaian sudah berada dalam folder yang betul. Aku tak mahu menghantar maklumat yang tidak berkaitan hanya kerana mahu nampak bersedia.
-
-Aku letak buku nota di atas meja dan matikan lampu ruang kerja. Esok aku masih perlu menjalankan tugas seperti biasa. Butang beg Maya sudah dijahit. Dokumen business sudah disusun. Proposal pula masih belum ada jawapan.
-
-Tiga perkara itu tidak boleh diselesaikan dengan cara yang sama.
+Aku tutup dokumen selepas menyimpannya.
 
 Kemudian aku pandang kotak jahit yang masih berada di hujung meja. Aku hampir terlupa menyimpannya semula. Aku bangun, masukkan ke dalam laci dan pastikan jarum tidak tertinggal di atas meja.
 
