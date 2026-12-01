@@ -322,6 +322,8 @@ Buat masa ini, dua perkara itu tidak bercanggah.
 
 Aku cuma perlu berhenti menganggap semua soalan memerlukan jawapan yang aku pilih sendiri. Kadang-kadang jawapan paling jujur ialah belum tahu, kemudian memberi ruang kepada orang lain untuk menentukan langkah mereka sendiri tanpa rasa bersalah atau perlu menunggu keputusan orang lain untuk dirinya.
 
+
+Aku mengembalikan pelekat itu ke dalam buku Maya. Aku tidak menghantar gambar kepadanya atau kepada Alya. Soalan Maya tentang lawatan itu perlu kekal sebagai rasa ingin tahu seorang budak, bukan alasan untuk aku membuka semula perbualan yang Alya minta aku tangguhkan.
 ---
 
 ## D2.1 development and continuity audit
