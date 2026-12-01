@@ -463,6 +463,14 @@ Aku tersenyum. “Kucing tu mungkin tahu orang dia dah sampai. Tapi kita tak bol
 
 Maya mengangguk. Dia tidak bertanya lagi.
 
+Aku perasan dia beberapa kali memandang ke arah pintu, kemudian kembali melihat ruang kucing. Dia tidak meminta untuk masuk atau memegang mana-mana haiwan. Apabila aku bertanya sama ada dia mahu melihat bahagian depan sekali lagi, dia menggeleng.
+
+“Dah cukup,” katanya.
+
+“Okay. Kalau ada soalan, boleh tanya.”
+
+Dia mengangguk dan berdiri di sisi Irfan. Aku tidak cuba memanjangkan lawatan hanya kerana suasana sedang tenang. Ada masa kita perlu tahu bila hendak berhenti.
+
 Aku tak tahu sama ada dia fikir tentang kucing atau tentang perkara lain. Aku tak bertanya.
 
 Irfan datang mendekat.
@@ -705,6 +713,16 @@ Ibu mengetap bibir. “Mak cuma bertanya.”
 “Saya tahu. Saya cuma tak mahu jawapan orang lain menggantikan jawapan dia.”
 
 Nadia mengangkat gelasnya dan minum. Dia tidak menyampuk atau cuba mengubah arah perbualan.
+
+Aku memandangnya sekejap. Dia masih duduk di meja yang sama, mendengar perkara yang mungkin tidak mudah untuknya. Aku tidak mahu dia menyangka aku sengaja menggunakan nama Alya untuk menolak dirinya di depan keluarga.
+
+“Nadia,” aku panggil selepas saudara itu mula bercakap tentang perkara lain. “Saya tak mahu awak rasa saya sedang bandingkan sesiapa.”
+
+Dia menggeleng perlahan. “Saya tahu.”
+
+Aku tidak pasti sama ada dia benar-benar tahu atau sekadar mahu menamatkan topik itu. Aku juga tidak boleh meminta dia meyakinkan aku bahawa semuanya baik-baik saja.
+
+Ibu mengalihkan pinggan kosong ke tepi. Perbualan kembali kepada hal biasa, tetapi aku sedar satu perkara telah berubah: aku sudah menyebut sempadan yang sebelum ini hanya aku simpan dalam fikiran.
 
 Aku sedar nada aku mungkin kedengaran tegas. Tetapi kalau aku terus membiarkan soalan itu bergerak, akhirnya Alya akan menjadi satu senarai andaian: business kecil, jadual kerja, keluarga, kesesuaian. Sedangkan dia belum pun duduk di meja ini.
 
