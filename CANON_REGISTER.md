@@ -213,3 +213,14 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | CONSENT-001 | Alya's Chapter 10 decision is only conditional permission to proceed to the next discussion stage; she has not accepted the proposed two-year partnership or caregiving role | APPROVED CANON — CURRENT CONSENT STATE | DEC-035 read with the Chapter 10 D2.0 working baseline. Marriage mechanism, final terms and legal status remain open |
 
 **Scope boundary:** DEC-035 confirms the proposal's contents and Alya's knowledge only. It does not approve a completed arrangement, marriage, legal / religious mechanism, financial terms, legal parenthood, custody, guardianship, or any Maya–Alya meeting / relationship progression.
+
+
+## 15. Approved manuscript canon — Prologue D2.0
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| MAN-005 | Prologue **“Tiga Ribu Sebulan”**, D2.0 Compact Allowance-Focused Revision, in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_D2_0.md`, is approved exactly as written | APPROVED CANON | DEC-036, author approval on 1 December 2026. Scope is the 467-word Prologue only |
+| REL-006 | Prologue ends with Alya deciding to read the written proposal carefully; she has not accepted the marriage arrangement, allowance, two-year partnership or caregiving expectation | APPROVED CANON — CURRENT STORY STATE | MAN-005 / DEC-036. No consent, relationship upgrade or financial agreement is implied |
+| FIN-002 | The proposal displays RM3,000 per month as a proposed personal allowance; Alya questions its meaning and conditions | APPROVED CANON — PROPOSAL PRESENTATION | MAN-005 / DEC-036. Amount remains proposed and unaccepted; business investment remains separate |
+
+**Approval boundary:** The author's below-800-word instruction is a Prologue-only exception. It does not alter the 1,400–2,000-word standard for Chapters 1–12 or the Epilogue. D1.0 remains preserved as an approved historical source; the D2.0 Prologue is the current approved Prologue text. No other chapter or unshown proposal term is approved by this decision.
