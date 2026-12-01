@@ -106,3 +106,8 @@ M9 framework may be accepted as a reusable process while story production remain
 ## Cross-milestone layer — draft forward, explain selectively
 
 Apply `ENGINE_LAYERS/INSTINCT_AND_NARRATIVE_MOMENTUM.md` during character, scene and pacing passes. Draft instinctive decisions as actions first when that best serves the scene. Do not automatically patch a surprising choice with backstory, internal monologue or explanatory dialogue. During revision, add only the minimum cue needed to make the action followable or repair a genuine continuity, agency, consent or factual defect. A question intentionally left open is not an unfinished draft by default.
+
+
+## Author Voice D2.0 integration
+
+All chapter prose production and revision passes for *Janji Yang Tidak Jadi* must apply [Author Voice D2.0](../../ENGINE_LAYERS/AUTHOR_VOICE_D2_0.md) (DEC-034). For an authorised rewrite, preserve the beat sheet, approved canon, character knowledge and PCSE state; score the rewrite with the D2.0 rubric; and keep the new text provisional until explicit chapter-level approval. Do not overwrite approved source text before replacement approval.
