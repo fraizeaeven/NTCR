@@ -29,7 +29,7 @@
 |---|---|---|---|---|---|---|
 | 5 | 13–15 | CHAPTER_13_CH15_D2_1_REFINED.md | CHAPTER_13_CH15_BEAT_PRESERVATION_D2_1.md | PROGRESSIVE_CHARACTER_STATE_CH13_CH15_D2_1_REFINED.md | CH13_CH15_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
 | 6 | 16–18 | CHAPTER_16_CH18_D2_1_PROVISIONAL.md | CHAPTER_16_CH18_BEAT_PRESERVATION_D2_1.md | PROGRESSIVE_CHARACTER_STATE_CH16_CH18_D2_1.md | CH16_CH18_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
-| 7 | 19–21 | Pending | Pending | Pending | Pending | Dependency review required |
+| 7 | 19–21 | CHAPTER_19_CH21_D2_1_PROVISIONAL.md | CHAPTER_19_CH21_BEAT_PRESERVATION_D2_1.md | PROGRESSIVE_CHARACTER_STATE_CH19_CH21_D2_1.md | CH19_CH21_D2_1_QC_REPORT_2026-12-01.md | Draft complete; author review pending |
 | 8 | 22–24 | Pending | Pending | Pending | Pending | Dependency review required |
 | 9 | 25–27 | Pending | Pending | Pending | Pending | Dependency review required |
 | 10 | 28–30 | Pending | Pending | Pending | Pending | Dependency review required |
