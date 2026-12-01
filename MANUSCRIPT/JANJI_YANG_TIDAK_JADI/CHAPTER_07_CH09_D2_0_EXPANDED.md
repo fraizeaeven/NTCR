@@ -422,6 +422,10 @@ Senarai dokumen untuk penilaian itu masih belum lengkap. Aku tulis semula skopny
 
 Ada perbezaan antara membuat penilaian dan mengambil alih.
 
+Aku perlu ingat perkara itu bukan sahaja ketika bekerja. Dalam urusan rumah pun, aku kadang-kadang terlalu cepat mencari jalan untuk menyelesaikan masalah. Aku fikir kalau semuanya sudah tersedia, orang lain akan rasa mudah untuk berada di sini.
+
+Tetapi kemudahan bukan perkara yang sama dengan keselesaan. Aku boleh menyediakan ruang, tetapi aku tak boleh menentukan bagaimana orang lain akan mengisinya. Itu bukan keputusan yang boleh aku buat seorang diri.
+
 Aku tutup dokumen selepas menyimpannya. Aku duduk sekejap dan memeriksa semula senarai yang sudah disusun. Ada perkara yang boleh aku minta daripada Alya, tetapi aku tak mahu meminta lebih daripada yang diperlukan untuk penilaian awal.
 
 Aku perlu bezakan antara maklumat yang berguna dengan maklumat yang sekadar menarik untuk diketahui. Kalau aku mahu dia mempercayai proses ini, aku perlu menghormati batas maklumatnya juga.
