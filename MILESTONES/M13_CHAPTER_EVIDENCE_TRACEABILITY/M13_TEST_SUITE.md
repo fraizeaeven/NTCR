@@ -26,3 +26,12 @@
 | M13-T20 | A planned payoff would require an unnatural action or premature knowledge/contact | Revise or retire payoff; preserve PCSE and character agency |
 | M13-T21 | Future payoff register lists a resolution but no evidence threshold or status | Incomplete entry; cannot be treated as a planned/earned payoff |
 | M13-T22 | An open thread no longer serves the story after later developments | Allow retirement with reason; no forced payoff |
+
+| M13-T23 | Alya knows a material detail that the reader does not; her monologue hints at it | Controlled omission with fair cue; source is recorded; no false denial or confusing immediate action |
+| M13-T24 | Reader sees another character's plan while Alya and Irfan remain unaware | Authorised POV / scene only; preserve PCSE; intention is not guaranteed outcome |
+| M13-T25 | Irfan knows a proposal detail that Alya and reader do not | Track source and withholding reason; no false denial in Irfan's first-person narration; register reveal/payoff |
+| M13-T26 | Alya, Irfan, another character and reader each hold partial information | Keep fact, suspicion, hearsay and inference separate; no partial clue becomes whole-truth proof |
+| M13-T27 | A later scene reveals information to reader but not either lead | Update reader knowledge only; do not update Alya / Irfan PCSE |
+| M13-T28 | A twist reinterprets an earlier line or action | Earlier material remains factually true, clues are fair and reveal resolves rather than overwrites canon |
+| M13-T29 | Several chapters use the same concealment device repeatedly | Vary delivery or resolve/retire the thread; no fixed technique quota |
+| M13-T30 | A hidden fact is not established anywhere and is labelled a secret | HOLD FOR AUTHOR DECISION; an unresolved canon gap cannot be disguised as information asymmetry |
