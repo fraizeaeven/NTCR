@@ -15,6 +15,10 @@ The author approves:
 - Optional writing-variety techniques, selected for POV, voice and scene purpose rather than applied as mandatory formulas.
 - M13's authority limits: it cannot alter canon, approve chapters or override author decisions.
 
+## Author-directed extension — information asymmetry
+
+The author directed M13 to support four information configurations: (1) Alya knows while the reader does not; (2) the reader knows while Alya and Irfan do not, usually through another authorised POV; (3) Irfan knows while Alya and the reader do not, including staged disclosure of proposal information; and (4) no single participant has the whole picture. The extension adds a separate Information Asymmetry Register, controlled narrative access, fair clue/payoff rules and variation of suspense devices. It extends the M13 method without changing story canon or automatically authorising a new POV structure.
+
 ## Framework validation
 - [x] Author approves the purpose, evidence classes and confidence definitions.
 - [x] Author approves the sentence-anchor and sidecar ledger workflow.
@@ -22,6 +26,8 @@ The author approves:
 - [x] Author approves the character-driven unpredictability / trait-fit standard.
 - [x] Author approves the writing-variety options and confirms they are not mandatory formulas.
 - [x] Run M13 tests T01–T22 against controlled scenarios — 22/22 PASS in manual execution; see M13_TEST_RUN_2026-12-01.md.
+- [x] Add author-directed Information Asymmetry & Controlled Disclosure extension, register and POV/knowledge gates.
+- [x] Run M13 tests T23–T30 against controlled scenarios — 8/8 PASS in manual execution; see M13_TEST_RUN_2026-12-01.md.
 
 ## Operational validation still open
 - [ ] Verify a revised paragraph triggers anchor regeneration and re-audit in a live chapter.
