@@ -86,12 +86,61 @@ Prose counts are calculated from the chapter bodies, excluding chapter title, st
 | 29 | Haluan Masing-Masing | 1,444 | PASS |
 | 30 | Kontrak Baru? | 1,747 | PASS |
 
+## D2.2 targeted romance progression pass — 1 December 2026
+
+The author approved proceeding with the recommendation to strengthen the romance inside existing chapters rather than adding chapters. Targeted refinements are now saved in the working manuscripts.
+
+- [Romance Arc Evidence Ledger Ch13–30 D2.2](ROMANCE_ARC_EVIDENCE_LEDGER_CH13_CH30_D2_2.md)
+- [Future Payoff Register — Romance D2.2](FUTURE_PAYOFF_REGISTER_ROMANCE_D2_2.md)
+- [Romance Progression QC D2.2](../../MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/ROMANCE_PROGRESSION_QC_D2_2_2026-12-01.md)
+
+### Relationship progression decisions applied
+1. Ch13 retains the first quiet evidence of Irfan making time and helping without taking over.
+2. Ch16 gives Alya a present-day vulnerability about the operational demands of her business; Irfan listens without trying to fix it.
+3. Ch18 lets Irfan revise his recommendation after Alya explains what staff actually need. Respect is demonstrated through changed judgement.
+4. Ch20–21 retain the trust rupture and partial repair. Irfan apologises but does not demand instant forgiveness or send repeated messages after Alya asks for time.
+5. Ch24 keeps Maya's interaction ordinary and voluntary. Alya does not perform a maternal role; Irfan notices her restraint.
+6. Ch25 adds ordinary conversation during the rain / umbrella scene. The moment is not required by the arrangement and becomes an attachment cue.
+7. Ch26 shows Irfan beginning to want Alya in his ordinary life, without knowingly naming love before Alya triggers the exit.
+8. Ch27 replaces a generic emotional summary with specific callbacks to Ch13, Ch18, Ch21, Ch24 and Ch25.
+9. Ch28 is cleaned to remove duplicated beats. Alya leaves, tells Irfan clearly that she has fallen in love and ends the contract; the scene is now one coherent sequence.
+10. Ch29 lets Irfan recognise his own love after reading Alya's message. He does not use that realisation to pressure her.
+11. Ch30 retains direct mutual confession and Alya's voluntary choice to move closer.
+
+### Romance confidence
+**C95 — TRACEABLE WITH DIRECT EMOTIONAL EVIDENCE** for the narrow question of whether the romance is earned and mutually confirmed. This is an M13 editorial grade, not a statistically calibrated probability or guarantee of reader response. Full-story C95 and final canon approval remain pending.
+
+### Current prose word-count register
+
+Counts exclude chapter title, stage / POV / timeline / location metadata and development audit.
+
+| Chapter | Title | Words | Gate |
+|---|---|---:|---|
+| 13 | Bukan Dalam Rancangan | 1,462 | PASS |
+| 14 | Bukan Sekadar Sementara | 1,402 | PASS |
+| 15 | Harga Dilihat Orang | 1,535 | PASS |
+| 16 | Bukan Bayang-Bayangnya | 1,550 | PASS |
+| 17 | Bukan Awak Yang Tentukan | 1,445 | PASS |
+| 18 | Dua Arah Berbeza | 1,514 | PASS |
+| 19 | Masa Tidak Menunggu | 1,437 | PASS |
+| 20 | Yang Tidak Diberitahu | 1,408 | PASS |
+| 21 | Perlindungan Yang Salah | 1,437 | PASS |
+| 22 | Soalan Yang Mudah | 1,436 | PASS |
+| 23 | Jangan Jatuh Cinta | 1,459 | PASS |
+| 24 | Bukan Pengganti | 1,557 | PASS |
+| 25 | Ruang Yang Ditinggalkan | 1,564 | PASS |
+| 26 | Masa Depan Orang Lain | 1,549 | PASS |
+| 27 | Yang Tidak Boleh Diukur | 1,620 | PASS |
+| 28 | Kontrak Itu Tamat | 1,424 | PASS |
+| 29 | Haluan Masing-Masing | 1,562 | PASS |
+| 30 | Kontrak Baru? | 1,747 | PASS |
+
 ## Remaining quality gates
 
 1. Chapters 13–30 remain PROVISIONAL / NOT CANON until explicit author approval.
-2. Word-count gate for Chapters 23–30 passes at the current saved revision. Earlier chapters 13–22 retain their recorded counts and statuses in their batch QC reports.
+2. The current prose word-count register above verifies all Chapters 13–30 at 1,400–2,000 words.
 3. First-pass structure / continuity review is not the same as final M13 validation.
-4. Full sentence-level M13 Evidence Ledgers and final weighted voice scoring remain pending for Chapters 13–30.
+4. The focused romance-arc ledger is complete at C95; full sentence-level M13 Evidence Ledgers and final weighted voice scoring remain pending for Chapters 13–30.
 5. The overseas destination is not named. Author may later choose the country / city; do not silently add one.
 6. The formal legal / religious status of the arrangement, its dissolution, and Maya's formal care arrangements require research and author decisions before any specific legal claims are added.
 7. Do not treat the ending draft as approval of all intervening story beats or as retroactive canon promotion.
