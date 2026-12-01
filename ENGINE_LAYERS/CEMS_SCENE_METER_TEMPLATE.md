@@ -20,7 +20,8 @@ Use only relevant channels. 50 = ordinary / normal intensity. Scores are target-
 
 | Character | Emotion | Target / event | Entry | Trigger / appraisal | Peak | Exit | Expression |
 |---|---|---|---:|---|---:|---:|---|
-|  | LOVE / AFFECTION |  |  |  |  |  | OPEN / CONTROLLED / MASKED / MISDIRECTED / LEAKING |
+|  | ATTRACTION / EARLY AFFECTION |  |  |  |  |  | OPEN / CONTROLLED / MASKED / MISDIRECTED / LEAKING |
+|  | LOVE / ATTACHMENT |  |  |  |  |  |  |
 |  | TRUST |  |  |  |  |  |  |
 |  | ANGER |  |  |  |  |  |  |
 |  | SADNESS / GRIEF |  |  |  |  |  |  |
