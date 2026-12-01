@@ -110,6 +110,14 @@ Aku letak jag semula. Kucing yang tidur tadi mengangkat kepala sekejap, kemudian
 
 Sekurang-kurangnya dia tak minta aku jelaskan apa-apa.
 
+Aku pandang semula tiga angka itu sebelum menutup buku. Aku tak mahu membiarkan angka tersebut menentukan sama ada aku patut mempercayai seseorang.
+
+Kalau Irfan mahu aku melihat dia sebagai manusia, dia juga perlu menerima bahawa aku akan menilai tindakannya satu demi satu. Bukan berdasarkan jumlah yang dia boleh tawarkan, dan bukan berdasarkan satu mesej yang kedengaran baik.
+
+Aku kembali ke kaunter.
+
+Telefon aku menyala.
+
 Aku kembali ke kaunter.
 
 Telefon aku menyala.
