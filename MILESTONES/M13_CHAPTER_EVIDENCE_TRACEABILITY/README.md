@@ -83,6 +83,9 @@ When a character truth is not ready to be stated directly, M13 may recommend var
 
 Choose the form that suits POV, voice, scene purpose and reader experience. Variety is not decoration and must not be used to disguise an unsupported claim. The ledger should record the function of the technique, not force every chapter to use every technique.
 
+## Information asymmetry and controlled disclosure
+
+M13 also tracks the distribution of information between Alya, Irfan, other characters and the reader. Use `INFORMATION_ASYMMETRY_CONTROLLED_DISCLOSURE.md` and an Information Asymmetry Register where a planned knowledge gap materially serves suspense or payoff. The four configurations are: Alya knows but the reader does not; the reader knows but Alya and Irfan do not; Irfan knows but Alya and the reader do not; and no single participant has the whole picture. Character knowledge remains governed by PCSE and requires a C95 source event. Reader-only information does not update PCSE. POV access must follow approved POV architecture; no false narration or continuity break may be used as a shortcut. Vary suspense devices rather than forcing every chapter to contain a secret.
 ## Relationship to existing milestones
 
 - M3 supplies specific traits, beliefs, wounds, coping patterns, contradictions, boundaries and demonstrated behaviours.
@@ -100,6 +103,3 @@ M13 returns one of: TRACEABLE, TRACEABLE WITH LOW-RISK INFERENCE, INTENTIONAL OP
 M13 does not approve a chapter, override approved canon, or replace author review. The 22/22 manual test result validates the defined behaviours in controlled scenarios; it is not automated proof or a statistical guarantee. Operational validation continues through full-chapter audits, anchor regeneration, re-audit and workload review.
 
 See `EVIDENCE_LEDGER_SCHEMA.md`, `CHAPTER_EVIDENCE_LEDGER_TEMPLATE.md`, `M13_TEST_SUITE.md` and `ACCEPTANCE.md`.
-
-
-<!-- information-asymmetry-extension-marker -->
