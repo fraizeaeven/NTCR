@@ -2,7 +2,7 @@
 
 **Engine:** PCSE-01  
 **Branch:** engine-foundation  
-**Status:** PROVISIONAL APPLICATION / CH11 D0.2 STATE RECORDED  
+**Status:** PROVISIONAL APPLICATION / CH11 CANON / CH12–15 D0.2 DRAFT STATES RECORDED  
 **Last updated:** 1 December 2026
 
 > This document records operational state for the current chapter run. It does not promote provisional chapter prose to canon. Where a user correction conflicts with a draft, the author instruction controls the next revision; the old draft is marked for correction, not silently treated as true.
@@ -10,10 +10,10 @@
 ## 1. Current review boundary
 
 - Chapter 10: author feedback — “okay”. Retain as current working baseline; do not infer a separate canon promotion from this comment alone.
-- Chapter 11: revised as D0.2 in `CHAPTER_11_D0_2.md`. Maya asks who Alya is after hearing Irfan speak to her by phone. Irfan answers only that Alya is someone he is getting to know. Maya and Alya have NOT met. D0.2 remains provisional / not canon pending author review. The earlier D0.1 meeting scene is superseded for Chapter 11 continuity.
-- Chapter 12: not yet reviewed by the author. Do not claim it has been approved or fully audited. Its planning and any future revision must carry forward that Maya has not met Alya.
-- Chapters 13–15: author has not reviewed them in this feedback cycle. Their content is not assessed here. They must be revalidated after Chapters 11–12 are corrected because downstream states may depend on the first-meeting timing.
-- Do not draft or rewrite prose as part of this state-ledger setup.
+- Chapter 11: D0.2 in `CHAPTER_11_D0_2.md` is APPROVED CANON under DEC-033. Maya asks who Alya is after hearing Irfan speak to her by phone. Maya and Alya have NOT met at the end of Ch11.
+- Chapters 12–15: rewritten as D0.2 in `CHAPTER_12_CH15_D0_2.md`, with a separate chapter-by-chapter state ledger. They remain PROVISIONAL / NOT CANON pending author review.
+- First Maya–Alya meeting is deliberately planned for Chapter 14. Chapter 12 and 13 preserve no meeting; Chapter 13 obtains separate consent from Maya and Alya; Chapter 14 records the first face-to-face meeting (K4); Chapter 15 preserves that no trust or attachment is automatically implied.
+- Current draft and state ledger must be checked together. If prose changes, update actual state deltas rather than preserving planned events that no longer occur.
 
 ## 2. State at the end of Chapter 10
 
@@ -179,3 +179,14 @@ Chapter 11 D0.2 is now APPROVED CANON. Its actual exit state is authoritative fo
 - First face-to-face meeting remains UNPLANNED.
 
 Chapter 12 must begin from this exact state. The earlier D0.1 Chapter 11 meeting scene is superseded and must not be carried forward.
+
+
+## 10. Rewritten Chapters 12–15 D0.2 state handoff
+
+Full chapter-by-chapter entry/exit states, knowledge provenance, event schedule, contact ladder and QC checks are in `PROGRESSIVE_CHARACTER_STATE_CH12_CH15.md`.
+
+- Chapter 12: no Maya–Alya contact; Maya remains K1.
+- Chapter 13: Irfan asks Maya whether she wants to visit and separately asks Alya's permission. Both agree to a low-pressure visit. They still have not met at chapter end.
+- Chapter 14: first face-to-face meeting occurs at the cat hotel. Maya and Alya reach K4 (met/interacted) only; no trust, attachment or family role is inferred.
+- Chapter 15: no new Maya–Alya contact. Irfan's mother still does not know Maya exists or her parentage. Nadia remains a non-villain character.
+- Chapters 12–15 D0.2 are provisional / NOT CANON pending author review.
