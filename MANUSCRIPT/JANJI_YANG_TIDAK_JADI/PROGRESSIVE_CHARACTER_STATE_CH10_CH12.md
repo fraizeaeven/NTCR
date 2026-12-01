@@ -64,7 +64,7 @@ This is the working handoff baseline inferred from the current Chapter 10 D0.1 p
 
 ## 3. Chapter 11 — actual D0.2 state record
 
-**Source:** `CHAPTER_11_D0_2.md` — DRAFT-OBSERVED, provisional.
+**Source:** `CHAPTER_11_D0_2.md` — APPROVED CANON under DEC-033.
 
 ### Maya — entry and exit
 - Entry: no established direct contact with Alya. She has not met or seen Alya.
@@ -142,7 +142,7 @@ Chapter 12 is not yet author-reviewed. Until a corrected first meeting is explic
 
 | Event ID | Event | Status | Chapter |
 |---|---|---|---|
-| EVT-MAYA-ALYA-001 | Maya hears Alya's name / asks Irfan about Alya | DRAFT-OBSERVED in Ch11 D0.2 | 11 |
+| EVT-MAYA-ALYA-001 | Maya hears Alya's name / asks Irfan about Alya | APPROVED CANON in Ch11 D0.2 | 11 |
 | EVT-MAYA-ALYA-002 | First face-to-face meeting between Maya and Alya | UNPLANNED | OPEN |
 | EVT-MAYA-ALYA-003 | First direct conversation between Maya and Alya | UNPLANNED | OPEN |
 | EVT-MAYA-ALYA-004 | Maya develops familiarity with Alya through repeated contact | UNPLANNED | OPEN |
@@ -165,3 +165,17 @@ Chapter 12 is not yet author-reviewed. Until a corrected first meeting is explic
 3. Before reviewing Chapters 13–15, regenerate their entry states from the approved/revised Ch11–12 sequence.
 4. Plan the first Maya–Alya meeting as a separate event before drafting it. Do not choose a chapter number automatically.
 5. Run PCSE and M10 continuity tests before any chapter is presented for approval.
+
+
+## 9. Canon approval reconciliation — DEC-033
+
+Chapter 11 D0.2 is now APPROVED CANON. Its actual exit state is authoritative for all subsequent chapters:
+
+- Maya has heard about Alya (K1) and is curious only.
+- Maya and Alya have NOT met; no direct contact, familiarity, trust or attachment exists.
+- Irfan has not told Alya about Maya's question.
+- Irfan has deliberately avoided using Maya as a bridge.
+- Maya's green-cat drawing named Cendol is her independent drawing, not a gift or message for Alya.
+- First face-to-face meeting remains UNPLANNED.
+
+Chapter 12 must begin from this exact state. The earlier D0.1 Chapter 11 meeting scene is superseded and must not be carried forward.
