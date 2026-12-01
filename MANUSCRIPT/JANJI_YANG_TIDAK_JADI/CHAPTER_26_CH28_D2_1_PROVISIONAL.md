@@ -539,6 +539,22 @@ Aku memandang skrin. Aku hampir membalas bahawa aku tidak jadi. Tetapi aku tahu 
 
 Aku meletakkan telefon. Aku belum bersedia untuk bercakap, tetapi sekurang-kurangnya aku sudah berhenti berpura-pura bahawa tiada apa-apa yang perlu disebut.
 
+Aku cuba mengingat bila perasaan itu mula berubah. Adakah ketika dia meminta maaf tanpa menyalahkan keadaan? Ketika dia membiarkan aku memilih? Atau ketika dia duduk bersama Maya dan membetulkan satu soalan matematik tanpa menjadikan dirinya pusat perhatian?
+
+Aku tidak dapat memilih satu hari.
+
+Mungkin itulah sebabnya aku tidak boleh menganggap perasaan ini sebagai kesilapan kecil yang boleh diselesaikan dengan menutup mata. Ia tumbuh melalui perkara yang berulang. Melalui kejujuran yang datang selepas dia belajar daripada kesilapan. Melalui cara dia menjaga Maya tanpa meminta aku mengambil alih. Melalui cara dia menghormati business aku walaupun dia mempunyai lebih banyak pengalaman mengurus syarikat besar.
+
+Aku pernah fikir cinta akan membuat aku hilang kawalan. Sekarang aku sedar yang membuat aku takut bukan perasaan itu sendiri, tetapi kemungkinan aku akan mula mengubah keputusan supaya dia tidak pergi.
+
+Aku tidak mahu menjadi orang yang mengorbankan dirinya untuk memastikan seseorang kekal. Tetapi aku juga tidak mahu menggunakan ketakutan itu untuk menafikan bahawa aku sudah memilih dia dalam hati.
+
+Aku membuka laci dan mengeluarkan kunci kecil. Buku nota janji itu masih tersimpan. Aku meletakkannya di atas meja, kemudian duduk lama tanpa menyentuhnya.
+
+Aku tahu apa yang perlu dibuat.
+
+Aku cuma belum cukup berani.
+
 # CHAPTER 28 — Kontrak Itu Tamat
 
 **Stage:** Alya triggers the exit  
