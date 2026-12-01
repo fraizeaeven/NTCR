@@ -158,3 +158,12 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 - Added PCSE-01 state record for Chapters 4–6.
 - Updated the D2.0 rewrite tracker. Chapters 1–6 now have provisional D2.0 rewrites; original approved canon remains authoritative pending author review.
 - Changes limited to engine-foundation; main untouched.
+
+
+## [0.33.0] — Complete D2.0 rewrite batch for Chapters 7–9
+- Created `CHAPTER_07_CH09_D2_0.md` applying Author Voice D2.0 to the approved Chapters 7–9 source.
+- Preserved Alya's non-acceptance, the business-only evaluation, the first shared work moment and Irfan's respect for Alya's instructions.
+- Preserved Maya's existing knowledge state: she has not met or heard about Alya in these chapters.
+- Added PCSE-01 state record for Chapters 7–9 and updated the D2.0 rewrite tracker.
+- Rewrites remain provisional / NOT CANON pending author review; approved source chapters remain authoritative.
+- Changes limited to engine-foundation; main untouched.
