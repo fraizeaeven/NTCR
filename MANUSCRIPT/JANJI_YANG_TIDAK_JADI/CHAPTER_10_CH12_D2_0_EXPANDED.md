@@ -392,6 +392,18 @@ Maya memusingkan pensel di antara jari.
 
 “Kita tetap kena hormat orang. Tapi tak perlu paksa diri jadi rapat.”
 
+Aku sambung menyemak buku latihan. Ada satu jawapan yang Maya tulis terlalu kecil sehingga hampir tak nampak. Aku tunjuk bahagian itu dan minta dia tulis semula dengan lebih jelas.
+
+“Besar macam ni?”
+
+“Boleh nampak. Itu yang penting.”
+
+Dia membetulkan tulisan tanpa membantah. Aku tunggu sehingga dia selesai sebelum melihat semula telefon.
+
+Panggilan tadi sudah tamat. Nama Alya masih tertera dalam senarai panggilan terkini. Aku tak perlu menjelaskan kepada Maya siapa dia secara terperinci. Aku juga tak perlu berpura-pura nama itu tidak wujud.
+
+Buat masa ini, jawapan yang ringkas dan benar sudah memadai.
+
 Dia mengangguk sekali lagi. Kali ini dia tak bertanya apa-apa.
 
 Maya menolak buku latihan sedikit ke tepi apabila selesai. Dia tak terus meminta aku melihat lukisannya. Dia hanya menyusun pensel yang berselerak dan mengutip satu yang jatuh ke lantai.
