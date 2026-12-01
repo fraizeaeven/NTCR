@@ -1,3 +1,11 @@
+## [0.38.0] — M13 future-payoff planning and human-behaviour confidence protocol
+- Expanded proposed M13 so below-C95 uncertainty is classified rather than automatically removed: factual/continuity gaps remain held, while genuinely unresolved human motives may remain ambiguous when prose asserts only observable or tentative information.
+- Added the Future Payoff Register to carry useful open questions across chapters, including known/unknown facts, character psychology basis, plausible seeds, development windows, evidence thresholds, payoff options, continuity risks and review checkpoints.
+- Clarified that later approved actions, consequences, disclosures or research can raise confidence only when they genuinely add evidence; no retroactive certainty.
+- Expanded character-instinct tracing to include specific traits, beliefs, coping patterns, contradictions, triggers, perception, competing needs, choices and consequences. Traits support plausibility but do not deterministically prove behaviour.
+- Added optional writing-variety techniques (gesture, dialogue/deflection, silence, omission, interior uncertainty, action/speech contrast, choices, motifs, consequences and later echoes); techniques are selected for POV, voice and scene purpose, not applied as a formula.
+- Updated M13 ledger schema, chapter template, manual tests (T01–T22) and acceptance gates. M13 remains PROPOSED; tests NOT RUN; no story canon changed.
+
 ## [0.37.0] — Engine architecture, M13 traceability proposal and main integration
 - Added a single Engine Index and Engine Architecture to separate engine rules, story authority, planning, manuscript and evidence layers.
 - Added milestone and cross-cutting-layer maps; clarified framework status versus story-specific approval.
