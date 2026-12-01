@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.27.0] — Chapter 11 D0.2 Character-State Revision
+- Revised Chapter 11 so Maya hears Irfan speak to Alya by phone, asks who Alya is, and learns only that Alya is someone Irfan is getting to know.
+- Removed the premature Maya–Alya meeting, invitation, shared drawing, direct conversation and any implied familiarity.
+- Maya's independent green-cat drawing (Cendol) remains her own activity and is not a gift or message for Alya.
+- Recorded Maya's knowledge as K1 (heard about); first face-to-face meeting remains UNPLANNED.
+- Updated the Chapter 10–12 progressive character-state application. Chapter 12 must inherit Maya/Alya as not yet met.
+- Chapter 11 D0.2 remains provisional / NOT CANON pending author review. Previous combined D0.1 retained for traceability; standalone D0.2 is the revised candidate.
+- Changes limited to engine-foundation; main untouched.
+
+
+
 ## [0.26.0] — Progressive Character State Engine
 - Added reusable PCSE-01 to track character knowledge, contact, emotional state, relationship progression, decisions, boundaries and carry-forward state chapter by chapter.
 - Added a reusable state-sheet template and integrated mandatory preflight / handoff checks into M7, M9 and M10 documentation.
