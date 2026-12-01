@@ -61,11 +61,11 @@ Every meaningful sentence must have one primary evidence/function class and one 
 - **DECISION:** explicit author direction, with its status and scope.
 - **STATE:** PCSE entry state, knowledge, presence, contact or carry-forward fact.
 - **PLAN:** approved or clearly provisional M6/M7 beat, scene purpose or chapter contract.
-- **PSYCHOLOGY:** character trait, belief, wound, coping pattern, boundary or learned response.
+- **PSYCHOLOGY:** character trait, belief, wound, coping pattern, boundary, contradiction or learned response; a trait supports plausibility but does not deterministically prove an action.
 - **RESEARCH:** external factual source, including date and limitations.
-- **INFERENCE:** a reasoned bridge from identified sources; must show its premises.
+- **INFERENCE:** a reasoned bridge from identified sources; must show its premises and retain uncertainty where multiple human interpretations remain.
 - **CREATIVE:** permitted sensory texture, phrasing, metaphor, micro-action or connective detail that does not create a new material fact or constrain future canon.
-- **OPEN / HOLD:** unsupported, conflicting or unresolved material; do not present it as fact.
+- **OPEN / HOLD:** unsupported, conflicting or unresolved material; do not present it as fact. A narratively useful uncertainty may be carried in a Future Payoff Register.
 
 The evidence ledger is a sidecar file, not citations embedded in reader-facing prose. Use stable sentence anchors such as `CH05-P03-S02` (chapter, paragraph, sentence). Rebuild anchors after substantive edits.
 
@@ -96,7 +96,17 @@ Not every link must be narrated on-page. The writer's evidence ledger must be ab
 
 Do not infer a fixed behaviour from a broad label such as “strong”, “shy”, “curious” or “traumatised”. Use specific established traits and demonstrated patterns. A character may contradict their usual pattern when the trigger, stakes or deliberate choice make that deviation credible. Record the deviation; do not erase the contradiction.
 
-## 8. What to do when evidence is missing
+## 8. Below-C95 uncertainty and future payoff
+
+Do not try to force every uncertainty to C95 immediately. First distinguish a factual gap from a deliberately unresolved human motive or emotional contradiction. Factual, continuity, knowledge, legal, religious and cultural claims must be verified, neutralised or held. A character's not-yet-understood motive may remain ambiguous when the prose sticks to observable behaviour or explicitly tentative POV interpretation.
+
+For a useful open question, M13 records a Future Payoff Register entry: what is known/unknown, character and specific psychology basis, why the answer is deferred, a plausible seed, possible development window, evidence threshold, payoff options and continuity risks. Later approved actions, consequences or disclosures may add evidence and raise confidence. The planned payoff is not canon and must not force unnatural behaviour.
+
+Human behaviour is context-sensitive. A trait is a tendency or source of possible impulses, not a deterministic rule. Trace specific trait / belief / coping / contradiction through trigger, perception, competing needs, choice and consequence. Allow mixed motives and surprising but credible choices. The character need not understand their own motive; the prose need not explain it all.
+
+M13 may recommend varied delivery—gesture, dialogue, deflection, silence, omission, uncertain interior thought, contrast between speech and action, choice under pressure, recurring motif, consequence or later echo—when it fits the POV, voice and scene. Variety must not disguise missing evidence.
+
+## 9. What to do when evidence is missing
 
 - Missing story fact: do not invent; mark OPEN and ask / defer.
 - Missing external fact: research and cite; do not improvise legal, religious, medical, adat or professional details.
@@ -105,6 +115,6 @@ Do not infer a fixed behaviour from a broad label such as “strong”, “shy�
 - Missing scene detail: use a low-stakes CREATIVE detail only if it does not imply new canon, history, location, money, equipment, skill or relationship.
 - Conflicting sources: stop the affected sentence or scene and report the conflict.
 
-## 9. Author authority and approval
+## 10. Author authority and approval
 
 Evidence supports a draft; it does not approve it. Only the author can accept a new material story fact, change canon, approve a chapter or promote provisional prose. A sentence with perfect traceability can still be artistically rejected.
