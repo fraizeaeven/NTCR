@@ -18,7 +18,7 @@
 |---|---|---|
 | `ENGINE_CONSTITUTION.md` | Global rules, source hierarchy, author control | Governing |
 | `MILESTONES/M00–M12` | Reusable milestone frameworks and acceptance gates | Framework |
-| `MILESTONES/M13` | Proposed sentence-level evidence and traceability system | Proposal until approved |
+| `MILESTONES/M13` | Approved sentence-level evidence and traceability framework | Approved framework; operational validation tracked separately |
 | `ENGINE_LAYERS/` | Cross-milestone craft / continuity rules | Layer-specific status |
 | Root story registers | Story facts, decisions, unresolved items and memory | Story source of truth |
 | `MANUSCRIPT/` | Active story plans, state sheets and manuscript drafts | Per-file status |
@@ -28,7 +28,7 @@
 
 `M0 Governance → M1 Market → M2 Premise → M3 Character → M4 Cultural / factual research → M5 Romance → M6 Whole-story architecture → M7 Chapter / scene plan → M8 Voice / prose rules → M9 Draft production → M10 QC / regression → M11 Publishing & learning`.
 
-M12 governs changes across the whole system. Cross-cutting layers (PCSE, instinct / narrative momentum, author voice and proposed evidence traceability) are invoked wherever relevant; they are not additional linear story stages.
+M12 governs changes across the whole system. Cross-cutting layers (PCSE, instinct / narrative momentum, author voice and M13 evidence traceability) are invoked wherever relevant; they are not additional linear story stages.
 
 A dependency is a gate only for the chapter, scene or claim that actually relies on it. Rolling Research-and-Drafting may proceed on supported material while a dependent scene remains on hold.
 
@@ -36,7 +36,7 @@ A dependency is a gate only for the chapter, scene or claim that actually relies
 
 - **APPROVED / COMPLETE:** accepted at the stated scope.
 - **ACTIVE:** work remains open; not a claim of completion.
-- **PROPOSED / NOT APPROVED:** design candidate only.
+- **APPROVED FRAMEWORK / OPERATIONAL VALIDATION IN PROGRESS:** reusable rules are author-approved; live application checks remain.
 - **BLOCKED:** a named dependency prevents the specified work.
 - **PROVISIONAL / NOT CANON:** draft material awaiting author decision.
 - **APPROVED CANON:** only when explicitly recorded in the Canon Register / decision log.
@@ -64,13 +64,13 @@ M9 supports both complete-foundation production and author-authorised Rolling Re
 - Freeze the scope and source versions.
 - Build a chapter production packet.
 - Load the previous chapter's actual exit state.
-- Trace each meaningful sentence to its source, inference or explicitly permitted creative function using the proposed M13 evidence ledger.
+- Trace each meaningful sentence to its source, inference or explicitly permitted creative function using the approved M13 evidence ledger.
 - Ground instinctive behaviour in character psychology and scene pressure without forcing a full verbal explanation.
 - Run continuity, knowledge, causality, style, factual and reader-experience checks.
 - Produce the next handoff only from what the draft actually establishes.
 - Keep the draft provisional until author approval.
 
-See `MILESTONES/M09_CHAPTER_PRODUCTION_ENGINE/README.md` and the proposed `MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/`.
+See `MILESTONES/M09_CHAPTER_PRODUCTION_ENGINE/README.md` and `MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/`.
 
 ## 7. Maintenance rule
 
