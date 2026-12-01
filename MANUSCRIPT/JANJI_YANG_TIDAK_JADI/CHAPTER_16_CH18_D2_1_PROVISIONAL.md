@@ -577,6 +577,8 @@ Mungkin aku belum perlu menjawab semua perkara malam ini.
 
 Buat masa sekarang, aku hanya perlu memastikan keputusan yang aku buat masih milik aku.
 
+
+Aku kembali kepada template yang belum siap. Aku padam satu arahan yang terlalu panjang dan tinggalkan hanya langkah yang staff perlu ikut. Telefon aku berada di sebelah komputer, tetapi aku tidak memeriksa sama ada Irfan sudah membaca mesej terakhir. Buat masa ini, aku mahu menyiapkan kerja aku sendiri.
 ---
 
 # CHAPTER 18 — Dua Arah Berbeza
