@@ -109,7 +109,7 @@
 - Chapter 11 preserves Maya at K1 and does not create a Maya–Alya meeting.
 - The cat-handling sequence may be a deliberate motif, with Chapter 9 the clearest behavioural progression.
 
-**Defects / holds**
+**Remaining defects / holds**
 1. Prologue source path and status metadata conflict.
 2. Alya's knowledge provenance for Maya by Chapter 10 is unresolved.
 3. Duplicate prose is present in Chapters 4, 5, 7, 10 and 11; idea-level repetition also affects Chapters 1–3, 6, 8 and 12.
@@ -128,7 +128,7 @@ This is a review aid only. It does not approve a new plot motive or seed.
 ## 6. Recommended correction order
 
 1. Resolve Prologue source path / status metadata without changing approved prose.
-2. Resolve Alya's knowledge provenance for Maya before later chapters rely on it.
+2. Keep DEC-035 knowledge boundaries intact in later chapters; do not infer Alya knows Maya's parentage or has met her.
 3. Remove exact duplicate passages in Chapters 4, 5, 7, 10 and 11.
 4. Reduce idea-level repetition in Chapters 1–3, 6, 8 and 12.
 5. Adjust Maya's Chapter 11 dialogue to sound like a Darjah 2 child.
