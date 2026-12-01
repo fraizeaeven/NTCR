@@ -539,11 +539,19 @@ Aku memandang skrin. Aku hampir membalas bahawa aku tidak jadi. Tetapi aku tahu 
 
 Aku meletakkan telefon. Aku belum bersedia untuk bercakap, tetapi sekurang-kurangnya aku sudah berhenti berpura-pura bahawa tiada apa-apa yang perlu disebut.
 
-Aku cuba mengingat bila perasaan itu mula berubah. Adakah ketika dia meminta maaf tanpa menyalahkan keadaan? Ketika dia membiarkan aku memilih? Atau ketika dia duduk bersama Maya dan membetulkan satu soalan matematik tanpa menjadikan dirinya pusat perhatian?
+Aku cuba mengingat bila perasaan itu mula berubah.
 
-Aku tidak dapat memilih satu hari.
+Mungkin ketika dia datang ke cat hotel walaupun jadualnya padat, kemudian menunggu aku menyelesaikan masalah pelanggan tanpa membuat aku rasa bersalah. Atau ketika dia mengubah cadangannya selepas aku terangkan kenapa staff perlukan catatan yang lebih lengkap. Dia tidak mempertahankan idea sendiri hanya kerana dia biasa menjadi orang yang memberi nasihat.
 
-Mungkin itulah sebabnya aku tidak boleh menganggap perasaan ini sebagai kesilapan kecil yang boleh diselesaikan dengan menutup mata. Ia tumbuh melalui perkara yang berulang. Melalui kejujuran yang datang selepas dia belajar daripada kesilapan. Melalui cara dia menjaga Maya tanpa meminta aku mengambil alih. Melalui cara dia menghormati business aku walaupun dia mempunyai lebih banyak pengalaman mengurus syarikat besar.
+Aku teringat juga cara dia mengakui kesilapan apabila dia menyimpan maklumat projek terlalu lama. Dia tidak terus meminta aku memaafkan. Dia mendengar apabila aku kata keputusan itu bukan hak dia seorang.
+
+Dan petang hujan itu. Payung yang masih ada di dalam kereta aku. Perbualan bodoh tentang makan roti untuk dinner. Dia tidak cuba menjadikan masa menunggu itu sesuatu yang istimewa. Mungkin sebab itu aku mengingatinya.
+
+Aku tidak dapat memilih satu hari. Perasaan itu terkumpul daripada perkara yang pada awalnya nampak terlalu kecil untuk disimpan.
+
+Aku juga teringat Maya di cat hotel, berdiri memerhatikan kucing yang sedang tidur. Irfan tidak meminta aku menjadi apa-apa kepada budak itu. Dia membiarkan hubungan itu bergerak pada kadar yang selesa untuk semua orang.
+
+Aku tidak jatuh cinta kerana dia sempurna. Aku jatuh cinta kerana aku mula percaya bahawa aku boleh menjadi diri sendiri di hadapannya, dan dia masih mahu mendengar.
 
 Aku pernah fikir cinta akan membuat aku hilang kawalan. Sekarang aku sedar yang membuat aku takut bukan perasaan itu sendiri, tetapi kemungkinan aku akan mula mengubah keputusan supaya dia tidak pergi.
 
