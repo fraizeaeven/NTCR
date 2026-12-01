@@ -354,7 +354,9 @@ Izzati membantu memastikan rutin berjalan ketika aku bekerja. Aku hargai itu. Te
 
 Tapi ada perkara yang tidak boleh diselesaikan hanya dengan memastikan semuanya berjalan.
 
-Aku tahu itu sejak lama.
+Aku tahu itu sejak lama. Kadang-kadang, perkara yang paling susah bukan mencari jalan keluar. Ia menerima bahawa ada bahagian hidup yang tidak boleh aku kawal sepenuhnya.
+
+Aku boleh menyediakan tempat yang selamat untuk Maya. Aku boleh cuba memastikan dia tidak kekurangan keperluan. Tetapi aku tak boleh menjanjikan bahawa dia tidak akan pernah sedih atau kecewa. Aku hanya boleh berada di sini apabila dia memerlukan aku.
 
 ***
 
