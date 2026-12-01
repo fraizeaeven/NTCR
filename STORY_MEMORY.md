@@ -178,3 +178,13 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - Expansion was limited to existing scenes, business operations, domestic routine, dialogue space, character reflection and emotional consequences. No new major plot event, marriage status, allowance acceptance, investment, child contact, family disclosure or relationship progression was introduced.
 - Existing approved source chapters remain canon. Expanded D2.0 manuscripts remain provisional / NOT CANON pending author review and explicit approval.
 - Tracker: `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/D2_0_REWRITE_TRACKER_CH01_CH12.md`.
+
+
+## DEC-035 — Proposal content and Alya's knowledge by Chapter 10 (1 December 2026)
+
+- The written proposal contains two central objectives: a two-year partnership between Alya and Irfan, and a request that Alya care for a child named Maya as her own mother.
+- The proposal explicitly names Maya. Alya has read these terms by the Chapter 10 discussion, so her question about Maya and her boundary-setting are grounded in documented proposal content, not an unexplained knowledge leap.
+- Alya knows the proposed caregiving expectation and Maya's name. She does NOT thereby know Maya's parentage, that Maya is Irfan's niece, the late sister's secret marriage, or the wider family's ignorance of Maya.
+- Alya has not met Maya. Knowledge from a written proposal is not personal contact, familiarity, trust or attachment.
+- The two-year period is a proposed term, not a final accepted agreement. Alya's Chapter 10 decision remains conditional permission to continue discussions only. She has not accepted marriage, the two-year arrangement, the caregiving role, legal parenthood, custody or guardianship.
+- Start date, exact endpoint, legal / religious mechanism, enforceability, exit process, financial terms and practical care arrangements remain open.
