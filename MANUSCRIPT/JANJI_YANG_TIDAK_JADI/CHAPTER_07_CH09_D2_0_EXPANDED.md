@@ -309,6 +309,25 @@ Kuat.
 
 “Dah.”
 
+Maya mengangkat beg itu semula dan menyentuh butang yang baru aku jahit. Dia tarik perlahan, kemudian lepaskan.
+
+“Kalau tercabut lagi?”
+
+“Beritahu Uncle.”
+
+“Kalau Uncle kerja?”
+
+“Letak beg dekat sini. Nanti Uncle tengok.”
+
+Dia mengangguk, seolah-olah jawapan itu sudah cukup untuk menyelesaikan masalahnya. Kemudian dia bawa beg ke bilik.
+
+Aku pandang pintu yang tertutup selepas dia masuk. Aku boleh membayar orang untuk membantu urusan rumah. Aku boleh pastikan makanan tersedia dan jadual sekolah tidak terlepas. Tetapi ada perkara kecil yang tetap perlu aku sendiri hadir untuknya.
+
+Bukan kerana orang lain tidak boleh menjahit butang. Izzati pun boleh. Cuma Maya datang kepada aku malam itu, dan aku mahu dia tahu dia boleh meminta bantuan tanpa perlu menjelaskan kenapa.
+
+Aku kembali kepada laptop. Senarai penilaian business masih terbuka. Aku semak sekali lagi supaya permintaan dokumen nanti tidak terlalu luas. Aku tak mahu Alya rasa dia perlu menyerahkan seluruh urusan business hanya kerana aku datang untuk menilai.
+
+
 Maya ambil begnya dan periksa butang itu.
 
 Maya mengangkat beg itu semula dan menyentuh butang yang baru aku jahit. Dia tarik perlahan, kemudian lepaskan.
