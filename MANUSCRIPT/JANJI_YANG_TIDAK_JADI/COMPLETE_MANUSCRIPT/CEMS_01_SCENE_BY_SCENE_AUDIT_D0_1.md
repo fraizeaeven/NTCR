@@ -194,7 +194,7 @@ Values show **entry → peak → exit** where a meaningful shift occurs. If no s
 - Suggested: TRUST[A→I] 55 → 62 → 60; GUILT[I] 42 → 52 → 48.
 - Improve: a small, specific fact about his sister is more effective than a full confession. Preserve his right to pause and Alya's right not to guess.
 
-### Chapter 17 — [Scheduling / mutual boundary repair]
+### Chapter 17 — Bukan Awak Yang Tentukan
 **17.1 — Irfan changes or assumes a meeting time; Alya challenges the assumption.**
 - Suggested: ANGER[A→I] 25 → 55 → 42; ANX[A] 48 → 62 → 52; GUILT[I] 30 → 48 → 42.
 - Improve: keep the conflict about a real scheduling consequence, not a contrived jealousy or misunderstanding. Alya can be direct; Irfan should hear the actual impact.
@@ -422,7 +422,7 @@ The manuscript often uses:
 These can remain character-consistent, but vary the behaviour by function. Sometimes the character should ask a direct question, make a practical choice, change a routine, or deliberately stop an action rather than repeatedly stare at a screen.
 
 ### D. Main continuity risk: emotional score must not outrun contact
-Maya's CURIOSITY about Alya rises before the first meeting, but ATTACHMENT must remain low. After the first meeting, contact level is K4, but trust and affection still require repeated evidence. Keep these as separate ledgers.
+Maya's CURIOSITY about Alya rises before the first meeting, but ATTACHMENT must remain low. After the first meeting, Maya and Alya move from K3 (met) to K4 (interacted); trust and affection still require repeated evidence. Keep these as separate ledgers.
 
 ### E. Main structural risk: the ending is emotionally strong but can be made more causally legible
 - Chapter 27: Alya's recognition is accumulated, not caused solely by seeing Irfan help Maya.
