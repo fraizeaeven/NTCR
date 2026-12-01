@@ -1,3 +1,12 @@
+## [0.45.0] — Prologue D2.0 revised to the studied Wattpad composite voice
+
+- Rewrote the active Prologue D2.0 using the approved Natural Intimate Romance composite: Cik Tet's warmth / accessibility; Anjell's dialogue-led relationship momentum; Melur Jelita's grounded context / detail control; and Wattpad serial hooks / anticipation. This uses techniques only and does not imitate any author's distinctive voice.
+- Reaffirmed this composite as the default voice for all future and revised prose in Janji Yang Tidak Jadi, including the Prologue, chapters and Epilogue.
+- New Prologue prose count: 1,493 words, excluding title and metadata; passes the hard 1,400–2,000 word range.
+- Preserved the previous D2.0 draft and its QC report unchanged in ARCHIVE with PRE_WATTPAD_REWRITE labels.
+- Preserved the approved D1.0 combined manuscript unchanged. It remains the historical canon authority under DEC-029; the active D2.0 remains PROVISIONAL / NOT CANON.
+- Updated the active Prologue QC report and archive README. No story canon, proposal terms, Maya knowledge/contact, relationship state or hidden motive was changed.
+
 ## [0.44.0] — Prologue D2.0 provisional manuscript draft
 
 - Created MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROLOGUE_D2_0.md as a separate provisional author-review manuscript, following the approved D2.0 pre-writing blueprint and beat sheet.
