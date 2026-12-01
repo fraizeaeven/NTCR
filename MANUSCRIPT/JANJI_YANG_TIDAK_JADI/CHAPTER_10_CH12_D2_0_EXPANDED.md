@@ -528,7 +528,7 @@ Aku tidak masuk.
 
 Kalau suatu hari nanti Alya dan Maya bertemu, biarlah pertemuan itu berlaku kerana masanya sesuai dan kedua-duanya bersedia. Bukan kerana aku mahu mempercepatkan sesuatu yang belum tentu mereka sendiri mahukan.
 
-Aku tutup lampu meja.
+Aku tutup lampu meja. Aku semak sekali lagi telefon yang sudah diletakkan di tepi laptop, kemudian biarkan skrin gelap.
 
 Esok, masih ada kerja sekolah yang perlu disiapkan. Masih ada perkara yang perlu aku bincangkan dengan Alya. Dan buat masa ini, dua perkara itu tak perlu dicampurkan.
 
