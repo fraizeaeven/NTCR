@@ -136,6 +136,10 @@ Aku tulis satu lagi nota: **Jangan setuju kerana rasa terhutang budi.**
 
 Aku tutup pen. Itu lebih penting daripada berapa banyak angka yang tertera dalam dokumen.
 
+Aku susun semula halaman yang sudah aku tandakan. Ada beberapa soalan yang mungkin nampak terlalu teliti, tetapi aku lebih rela bertanya sekarang daripada menyesal kemudian.
+
+Aku tak mahu menjadi orang yang mengangguk kerana malu bertanya. Kalau aku tak faham satu ayat, aku akan minta dia jelaskan. Kalau aku tak setuju, aku akan cakap. Itu lebih adil untuk kami berdua.
+
 Menjelang tengah hari, operasi mula sibuk. Seorang pelanggan datang untuk menghantar kucingnya bagi grooming. Aku sambut, semak maklumat tempahan dan pastikan arahan pemilik dicatat.
 
 “Dia agak takut kalau orang baru pegang,” pelanggan itu beritahu.
