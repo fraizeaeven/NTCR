@@ -527,7 +527,7 @@ Sebelum menutup buku, aku tulis satu nota: **Jangan sahkan masa sebelum semua pi
 
 Aku baca ayat itu dan tersenyum sendiri. Nampak macam perkara asas, tetapi kadang-kadang perkara asas yang paling mudah kita langgar apabila terlalu yakin kita sedang membantu.
 
-Aku tutup buku nota. Esok masih ada kerja lain, pelanggan lain dan keputusan lain yang perlu dibuat. Aku tak boleh mengawal semuanya. Aku cuma boleh pastikan aku tidak mengambil hak orang lain untuk memilih.
+Aku tutup buku nota. Esok masih ada kerja lain, pelanggan lain dan keputusan lain yang perlu dibuat. Aku tak boleh mengawal semuanya. Aku cuma boleh pastikan aku tidak mengambil hak orang lain untuk memilih. Dan aku perlu ingat, sempadan bukan hukuman; ia cara untuk terus bekerjasama tanpa saling mengambil alih.
 
 ***
 
