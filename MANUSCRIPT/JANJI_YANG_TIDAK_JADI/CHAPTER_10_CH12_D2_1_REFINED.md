@@ -372,25 +372,15 @@ Aku tak tahu sama ada dia masih memikirkan nama yang didengarnya atau sudah kemb
 
 Beberapa saat kemudian dia bertanya lagi.
 
-“Dia baik?”
+“Dia datang sini?”
 
-Soalan itu mudah. Jawapannya tak semestinya.
+“Belum.”
 
-“Uncle belum cukup kenal dia untuk tahu semua tentang dia.”
+“Kenapa?”
 
-“Kalau orang baik, kita boleh kawan?”
+“Belum ada sebab untuk dia datang.”
 
-“Boleh. Tapi kita ambil masa untuk kenal orang. Tak semestinya sebab seseorang baik, kita terus kena rapat dengan dia.”
-
-Maya memusingkan pensel di antara jari.
-
-“Macam kawan kelas saya?”
-
-“Lebih kurang. Ada kawan yang kita selalu main sama-sama. Ada juga yang kita cuma tegur.”
-
-“Kalau tak nak kawan?”
-
-“Kita tetap kena hormat orang. Tapi tak perlu paksa diri jadi rapat.”
+Maya mengangguk. Dia memilih semula pensel hijau yang tadi diletakkan di sebelah buku, kemudian menyambung lukisan. Aku tak sambung cerita. Soalannya sudah dijawab setakat yang dia perlu tahu. Aku tak mahu menjadikan nama Alya satu cerita panjang yang dia belum perlukan.
 
 Aku sambung menyemak buku latihan. Ada satu jawapan yang Maya tulis terlalu kecil sehingga hampir tak nampak. Aku tunjuk bahagian itu dan minta dia tulis semula dengan lebih jelas.
 
@@ -433,7 +423,7 @@ Aku tengok kedua-duanya.
 
 “Kalau nak pokok, mungkin yang gelap.”
 
-Dia pilih pensel yang lebih gelap dan sambung mewarna. Aku duduk di kerusi bertentangan sambil menyemak beberapa mesej kerja.
+Dia pilih pensel yang lebih gelap dan sambung mewarna. Dia menekan hujung pensel perlahan-lahan, kemudian berhenti untuk melihat warna yang sudah memenuhi bahagian kecil pada kertas. Ada satu ruang yang tertinggal putih. Dia pusing kertas sedikit, mencari sudut yang lebih mudah dicapai, lalu menyambung tanpa meminta aku memegangnya. Aku terus menyemak mesej kerja sambil sesekali mengangkat mata. Dia nampak puas hati dengan pilihannya sendiri.
 
 Sesekali dia mengangkat kertas untuk melihat hasilnya dari jauh. Aku tak bertanya apa yang dilukis. Dia belum tunjuk.
 
