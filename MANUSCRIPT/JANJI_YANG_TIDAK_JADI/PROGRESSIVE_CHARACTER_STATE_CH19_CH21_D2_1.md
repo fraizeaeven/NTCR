@@ -41,7 +41,8 @@
 ### Irfan
 - Entry: Has received a preliminary project outline and has delayed telling Alya until he considers the information sufficiently clear.
 - Change: Reschedules a discussion, then discloses the project outline after Alya asks directly. He recognises that withholding relevant information removed her ability to choose.
-- Exit: Knows Alya objects to being denied information, not to his work opportunity itself.
+- Exit: Knows Alya objects to being denied information, not to his work opportunity itself. In Chapter 21, apologises directly but does not treat the apology as instant repair.
+- Relationship evidence: After Alya asks for time, Irfan does not send another apology to ease his own guilt. He lets her decide when to resume the conversation.
 - Micro-action: Adds a reminder to communicate developments affecting shared commitments.
 - Boundary: No lie about a final offer; no accepted project or location.
 
@@ -65,7 +66,8 @@
 ### Alya
 - Entry: Has asked Irfan not to decide for her.
 - Change: Rejects his unilateral pause and states she can choose whether to continue if given honest information.
-- Exit: Requests time to think. She has not accepted or terminated the arrangement.
+- Exit: Requests time to think. She has not accepted or terminated the arrangement. She hears Irfan's apology but does not immediately forgive or reassure him.
+- Relationship evidence: Trust is still under repair; the change is that Irfan now recognises that honesty and consent matter more than managing Alya's reaction.
 - Boundary: Her agency remains central.
 
 ### Maya
