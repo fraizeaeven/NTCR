@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.26.0] — Progressive Character State Engine
+- Added reusable PCSE-01 to track character knowledge, contact, emotional state, relationship progression, decisions, boundaries and carry-forward state chapter by chapter.
+- Added a reusable state-sheet template and integrated mandatory preflight / handoff checks into M7, M9 and M10 documentation.
+- Added the Janji Yang Tidak Jadi Chapter 10–12 state application: Maya asks Irfan about Alya but has not met her; Chapter 11 D0.1 is marked QC HOLD for its meeting scene; Chapter 12 remains unreviewed; first meeting remains unplanned.
+- No chapter prose was rewritten and no new story canon was promoted. Changes limited to engine-foundation; main untouched.
+
+
+
 ## [0.25.0] — Chapters 8–9 Canon Approval and Chapters 10–15 Draft
 - Recorded explicit author approval of Chapters 8–9 as canon (DEC-031); Chapters 1–9 are now approved canon.
 - Recorded that Chapter 9 ends after the separate business walkthrough; Alya has not yet accepted the marriage arrangement.
