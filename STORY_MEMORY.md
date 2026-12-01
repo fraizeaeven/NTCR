@@ -31,7 +31,7 @@
 
 ## Progressive character-state engine — mandatory
 
-Apply `ENGINE_LAYERS/PROGRESSIVE_CHARACTER_STATE_ENGINE.md` and its template for every chapter. Each recurring/affected character must have an entry and exit state, including chapters where they do not appear. Track knowledge source, contact ladder (heard / seen / met / interacted / familiar / trust), emotional position, boundaries, promises and future events separately. Never equate hearing about someone with meeting them. Update the story-specific ledger at `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROGRESSIVE_CHARACTER_STATE_CH10_CH12.md`. Current author correction: Chapter 11 D0.2 (`MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_11_D0_2.md`) now has Maya hear Irfan speak to Alya by phone, ask who Alya is, and learn only that Alya is someone Irfan is getting to know. Maya and Alya have NOT met; Maya's knowledge is K1 (heard about), with curiosity only. The earlier D0.1 meeting scene is superseded for continuity. D0.2 remains provisional / NOT CANON pending author review. Chapter 12 has not yet been author-reviewed and must inherit this state. First Maya–Alya meeting remains UNPLANNED; do not assign a chapter until explicitly planned.
+Apply `ENGINE_LAYERS/PROGRESSIVE_CHARACTER_STATE_ENGINE.md` and its template for every chapter. Each recurring/affected character must have an entry and exit state, including chapters where they do not appear. Track knowledge source, contact ladder (heard / seen / met / interacted / familiar / trust), emotional position, boundaries, promises and future events separately. Never equate hearing about someone with meeting them. Update the story-specific ledger at `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/PROGRESSIVE_CHARACTER_STATE_CH10_CH12.md`. Current author correction: Chapter 11 D0.2 (`MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_11_D0_2.md`) now has Maya hear Irfan speak to Alya by phone, ask who Alya is, and learn only that Alya is someone Irfan is getting to know. Maya and Alya have NOT met; Maya's knowledge is K1 (heard about), with curiosity only. The earlier D0.1 meeting scene is superseded for continuity. D0.2 is APPROVED CANON under DEC-033 (1 December 2026). Chapter 12 has not yet been author-reviewed and must inherit this approved state. First Maya–Alya meeting remains UNPLANNED; do not assign a chapter until explicitly planned.
 
 ## Rolling Research-and-Drafting Mode
 
@@ -106,3 +106,13 @@ D1.0 Prologue + Chapters 1–6 are approved canon. Chapters 1–9 are APPROVED C
 - Chapter 10 contains Alya's decision to proceed to the next stage, not a retroactive acceptance in Chapter 9. No marriage legal/religious mechanism is depicted or invented. Formal status must be researched and approved before a later scene depends on it.
 - Chapters 10–15 move through conditional agreement, gradual contact with Maya, Alya's independent business experiment, an unplanned shared moment, a family-caregiving interaction and public family visibility. Nadia remains a provisional working name.
 - Next: review D0.1 Chapters 10–15; then revise only with author direction. Research the marriage mechanism before depicting any formal marriage event or cohabitation. Do not continue into Chapter 16 without author authorisation.
+
+
+## Latest chapter approval — DEC-033 (1 December 2026)
+
+- Chapter 11 “Baik Belum Tentu Cinta” D0.2 is APPROVED CANON exactly as written in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_11_D0_2.md`.
+- Maya has heard about Alya (K1) after overhearing Irfan's phone conversation and asking who Alya is. Irfan says Alya is someone he is getting to know. Maya and Alya have NOT met; curiosity only.
+- Irfan does not tell Alya that Maya asked about her and does not use Maya as a bridge.
+- First Maya–Alya meeting remains UNPLANNED.
+- Chapter 11 D0.2 supersedes the Chapter 11 D0.1 text in the combined Chapters 10–15 file. That embedded version is historical and must not be used as current story text.
+- Chapter 10 and Chapters 12–15 remain provisional / not canon. Chapter 12 must inherit Maya and Alya as not yet met.
