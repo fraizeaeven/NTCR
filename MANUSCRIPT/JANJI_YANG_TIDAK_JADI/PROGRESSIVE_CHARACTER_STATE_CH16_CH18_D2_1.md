@@ -22,7 +22,8 @@
 ### Alya
 - Entry: Knows Nadia is connected to Irfan's family and that his mother prefers her; has no direct contact with Nadia.
 - Change: Hears that Nadia was close friends with Irfan's late sister and that Nadia has feelings for Irfan. Alya refuses to frame Nadia as an enemy or herself as a replacement.
-- Exit: Understands one limited part of Irfan's history; still does not know the full story of his sister or Maya's parentage.
+- Exit: Understands one limited part of Irfan's history; still does not know the full story of his sister or Maya's parentage. Shares a present-day concern about how people underestimate the operational demands of her cat hotel.
+- Relationship evidence: Alya explains why unannounced schedule changes affect staff, customers and animal care. Irfan listens without turning her disclosure into a plan or unsolicited fix.
 - Boundary: Does not compete with a deceased woman or demand that Irfan erase his past.
 - Micro-action: Pauses her own work to listen, then returns to the customer records without turning the conversation into a demand for all details.
 
@@ -50,7 +51,7 @@
 ### Irfan
 - Entry: Tends to organise variables and assumes Alya can adapt to his schedule.
 - Change: Recognises that a schedule convenient to him can impose costs on Alya and her staff. He apologises and asks her to choose a suitable time.
-- Exit: Has not solved every control habit; demonstrates one behavioural correction by waiting for her choice.
+- Exit: Has not solved every control habit; demonstrates one behavioural correction by waiting for her choice. In Chapter 16, he also listens to Alya's business concern without immediately offering a solution.
 - Boundary: No formal agreement is changed.
 
 ### Relationship
@@ -64,7 +65,8 @@
 ### Alya
 - Entry: Continues the independent business process trial.
 - Change: Creates and tests a customer-update template; identifies a layout issue from staff feedback and plans a revision.
-- Exit: Has a process improvement under trial only. No measured commercial success or financial result.
+- Exit: Has a process improvement under trial only. No measured commercial success or financial result. In the review, she explains why staff need meaningful notes rather than a superficially faster status field.
+- Relationship evidence: Irfan changes his recommendation after understanding her operational reasoning; admiration is shown through a changed decision, not praise.
 - Boundary: Business decision is independent of marriage or Irfan's funding.
 
 ### Irfan
