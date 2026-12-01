@@ -192,6 +192,62 @@ Tetapi aku tahu aku tidak perlu bersaing dengan orang yang sudah tiada.
 
 Aku tidak mahu menjadi pengganti kepada sesiapa. Aku juga tidak mahu meminta Irfan melupakan orang yang pernah membentuk hidupnya.
 
+Keesokan harinya, aku masih teringat perbualan itu ketika sedang mengira stok kecil di rak depan. Staff aku bertanya sama ada aku mahu tambah satu jenis berus grooming. Aku minta dia tunggu sehingga kami semak permintaan pelanggan. Aku tak mahu beli sesuatu hanya kerana nampak menarik.
+
+“Kalau customer tanya, kita boleh order kemudian,” aku kata.
+
+Staff itu mengangguk dan menyambung kerja.
+
+Aku sedar aku sedang melakukan perkara yang sama seperti yang aku minta daripada Irfan: jangan buat keputusan sebelum tahu apa yang sebenarnya diperlukan.
+
+Tengah hari itu, dia datang tanpa memberitahu lebih awal. Aku sedang menyusun dokumen, jadi aku minta dia tunggu sebentar.
+
+“Awak ada masa?” tanyanya selepas aku selesai.
+
+“Sepuluh minit.”
+
+“Cukup.”
+
+Kami duduk di meja kecil berhampiran kaunter. Dia tidak membuka telefon atau mengeluarkan sebarang dokumen.
+
+“Saya fikir tentang apa yang awak cakap semalam,” katanya.
+
+“Yang mana satu?”
+
+“Bezakan belum bersedia dengan sengaja membiarkan orang tertanya-tanya.”
+
+Aku memandangnya.
+
+“Saya tak nak awak fikir saya sengaja sembunyikan sesuatu untuk mengawal apa yang awak tahu.”
+
+“Jadi kenapa awak belum cerita?”
+
+Dia menunduk seketika. “Sebab saya belum tahu bagaimana nak mula tanpa rasa saya perlu teruskan sampai habis.”
+
+Aku mengangguk perlahan.
+
+“Awak boleh mula dengan satu perkara yang awak selesa cerita. Lepas tu berhenti kalau awak perlukan masa.”
+
+Dia memandang aku semula.
+
+“Kakak saya dah lama meninggal. Nadia rapat dengan dia. Itu sebab nama Nadia masih ada dalam keluarga kami.”
+
+Aku tidak menyampuk.
+
+“Saya tak mahu awak fikir saya membandingkan awak dengan kakak saya. Atau dengan Nadia.”
+
+“Saya tak fikir begitu.”
+
+“Tapi saya tak pernah cakap dengan jelas.”
+
+“Sekarang awak dah cakap.”
+
+Dia mengangguk. Tiada butiran lain yang dia tambah. Aku tidak meminta.
+
+Aku tahu masih ada bahagian cerita yang belum aku dengar. Tetapi untuk kali pertama, dia tidak menutup perbualan dengan jawapan bahawa semuanya rumit.
+
+Itu sudah cukup untuk hari itu.
+
 Kalau aku mahu mengenali dia, aku perlu menerima bahawa dia datang bersama sejarah yang aku belum tahu sepenuhnya. Dan dia juga perlu belajar bahawa aku bukan seseorang yang boleh membaca semua perkara daripada diamnya.
 
 Telefon aku menyala lagi.
@@ -406,6 +462,30 @@ Dia mengangguk perlahan.
 “Terima kasih sebab beritahu.”
 
 Aku tidak tahu sama ada perbualan itu mengubah apa-apa secara besar. Tetapi sekurang-kurangnya kami sudah menyebut satu perkara yang sebelum ini hanya bergerak dalam fikiran masing-masing.
+
+Sebelum dia pulang, staff aku datang membawa satu helaian jadual yang perlu disahkan.
+
+“Kak, yang ni nak letak pukul tiga atau empat?”
+
+Aku semak tempahan. “Empat. Pukul tiga kita kena siapkan grooming yang ni dulu.”
+
+Irfan menunggu tanpa mencelah. Aku tandatangan helaian itu dan serahkan semula kepada staff.
+
+“Awak nampak?” aku tanya selepas staff berlalu. “Kadang-kadang satu jam tu bukan sekadar satu jam.”
+
+“Saya nampak.”
+
+“Kalau awak datang tadi pukul tiga, mungkin saya kena tinggalkan semua ni.”
+
+“Saya faham sekarang.”
+
+Aku mengangguk. Aku tidak mahu menguji sama ada dia benar-benar faham dengan memberi satu lagi contoh. Masa akan tunjuk.
+
+Dia mengemas telefon. “Saya akan hantar beberapa pilihan masa. Awak pilih mana yang sesuai.”
+
+“Okay.”
+
+Kali ini, aku percaya dia akan menunggu jawapan.
 
 ***
 
@@ -623,6 +703,50 @@ Aku sedar aku belum menyebut kemungkinan projek itu memerlukan penglibatan di lu
 Itu sahaja jawapannya.
 
 Aku hampir menjelaskan bahawa belum ada keputusan, tetapi dia sudah kembali melihat dokumen di hadapannya. Aku tidak mahu menjadikan perkara yang belum pasti sebagai masalah yang perlu dia tanggung.
+
+Tetapi aku juga teringat perbualan kami tentang diam. Kalau aku terus menunggu sehingga semuanya pasti, mungkin aku hanya akan memberitahunya apabila keputusan sudah dibuat. Itu tidak adil jika perkara tersebut boleh memberi kesan kepada orang lain.
+
+Aku buka semula e-mel projek. Aku baca bahagian tentang keperluan penglibatan, kemudian menulis soalan kepada rakan sekerja yang menghantarnya. Aku mahu tahu sama ada kehadiran fizikal benar-benar diperlukan sepanjang tempoh projek atau hanya pada fasa tertentu. Aku juga mahu tahu berapa lama komitmen itu dijangka berlangsung.
+
+Aku tidak bertanya tentang lokasi. Belum ada sebab untuk memilih satu tempat sebelum skop kerja jelas.
+
+Selepas menghantar soalan itu, aku simpan e-mel dalam folder untuk disemak kemudian.
+
+Aku sedar aku sedang melakukan perkara yang sama seperti Alya dengan templatenya. Dia tidak terus menggunakan proses baharu untuk semua pelanggan. Dia mengujinya dahulu. Aku juga perlu menilai peluang ini sebelum memberi jawapan.
+
+***
+
+Beberapa hari kemudian, rakan sekerja membalas. Maklumatnya masih belum lengkap, tetapi projek itu mungkin memerlukan beberapa fasa penglibatan. Ada kemungkinan sebahagian kerja boleh dibuat dari sini, manakala fasa tertentu memerlukan kehadiran lebih lama di lokasi projek.
+
+Aku cetak ringkasan itu dan menulis beberapa nota di tepi.
+
+Aku belum membuat keputusan. Tetapi kemungkinan itu sudah cukup nyata untuk aku mula mempertimbangkan bagaimana ia akan memberi kesan kepada jadual hidup aku.
+
+Petang itu, aku menerima mesej Alya.
+
+**Alya:** Staff dah cuba template tu. Ada benda yang perlu saya ubah.
+
+Aku balas.
+
+**Irfan:** Apa yang tak kena?
+
+**Alya:** Ruang catatan terlalu kecil. Saya ingat cukup, rupanya staff perlukan ruang lebih panjang untuk kes tertentu.
+
+Aku senyum. Benda kecil, tetapi dia sedang belajar daripada percubaan sebenar.
+
+**Irfan:** Jadi awak nak besarkan ruang itu?
+
+**Alya:** Ya. Tapi saya nak pastikan tak buat helaian tu jadi terlalu padat.
+
+Aku menaip, *Saya boleh bantu reka layout.* Kemudian aku berhenti.
+
+**Irfan:** Kalau awak nak saya semak versi seterusnya, hantar saja.
+
+**Alya:** Boleh. Nanti saya hantar.
+
+Aku letak telefon.
+
+Aku tidak perlu menawarkan diri untuk mengambil alih setiap perkara. Kadang-kadang cukup untuk berada di tempat yang diminta.
 
 ***
 
