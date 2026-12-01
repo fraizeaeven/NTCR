@@ -124,7 +124,7 @@
 ## Expansion pass state verification
 
 - The expanded prose adds scene texture, practical action, dialogue space and character reflection only.
-- No entry / exit character state, knowledge provenance, relationship level, contact ladder status or hard carry-forward rule has changed from the D2.0 first pass.
+- During the organic expansion pass itself, no entry / exit state, relationship level, contact ladder status or hard carry-forward rule was changed. DEC-035 subsequently clarified Alya's already-existing knowledge from the proposal and is recorded below; it does not represent a new on-page event or personal contact.
 - This sheet remains provisional. The expanded manuscript and state sheet require author review before canon promotion.
 
 
