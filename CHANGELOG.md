@@ -178,3 +178,10 @@ All notable changes to the NTCR Malay Romance Novel Engine are recorded here.
 - Updated the D2.0 rewrite tracker and Story Memory. Chapters 1–12 are now DRAFT COMPLETE in four batches; all rewrite prose remains provisional / NOT CANON pending author review.
 - Existing approved manuscript text remains authoritative until the author approves each replacement chapter.
 - Changes limited to engine-foundation; main untouched.
+
+
+## [0.35.0] — D2.0 first-pass length audit for Chapters 1–12
+- Audited approximate word counts for all 12 D2.0 chapter rewrites.
+- Recorded that the voice first pass is complete but all chapters remain below the project's general 1,400–1,700-word target (Chapter 6 is closest at approximately 1,308 words).
+- Updated the D2.0 rewrite tracker and Story Memory. An organic expansion pass remains pending; no padding or unsupported plot changes permitted.
+- No canon status changed. Existing approved text remains authoritative until chapter-level approval.
