@@ -28,7 +28,7 @@
 
 `M0 Governance → M1 Market → M2 Premise → M3 Character → M4 Cultural / factual research → M5 Romance → M6 Whole-story architecture → M7 Chapter / scene plan → M8 Voice / prose rules → M9 Draft production → M10 QC / regression → M11 Publishing & learning`.
 
-M12 governs changes across the whole system. Cross-cutting layers (PCSE, instinct / narrative momentum, author voice and M13 evidence traceability) are invoked wherever relevant; they are not additional linear story stages.
+M12 governs changes across the whole system. Cross-cutting layers (PCSE, CEMS, instinct / narrative momentum, author voice and M13 evidence traceability) are invoked wherever relevant; they are not additional linear story stages.
 
 A dependency is a gate only for the chapter, scene or claim that actually relies on it. Rolling Research-and-Drafting may proceed on supported material while a dependent scene remains on hold.
 
@@ -66,11 +66,12 @@ M9 supports both complete-foundation production and author-authorised Rolling Re
 - Load the previous chapter's actual exit state.
 - Trace each meaningful sentence to its source, inference or explicitly permitted creative function using the approved M13 evidence ledger.
 - Ground instinctive behaviour in character psychology and scene pressure without forcing a full verbal explanation.
+- Use CEMS to plan / audit scene-level emotional intensity and expression alongside PCSE state; do not collapse them into a single relationship score.
 - Run continuity, knowledge, causality, style, factual and reader-experience checks.
 - Produce the next handoff only from what the draft actually establishes.
 - Keep the draft provisional until author approval.
 
-See `MILESTONES/M09_CHAPTER_PRODUCTION_ENGINE/README.md` and `MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/`.
+See `MILESTONES/M09_CHAPTER_PRODUCTION_ENGINE/README.md`, `MILESTONES/M13_CHAPTER_EVIDENCE_TRACEABILITY/` and `ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md`.
 
 ## 7. Maintenance rule
 
