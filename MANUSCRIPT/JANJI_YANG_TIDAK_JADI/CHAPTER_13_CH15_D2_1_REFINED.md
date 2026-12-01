@@ -469,7 +469,7 @@ Aku perasan dia beberapa kali memandang ke arah pintu, kemudian kembali melihat 
 
 “Okay. Kalau ada soalan, boleh tanya.”
 
-Dia mengangguk dan berdiri di sisi Irfan. Aku tidak cuba memanjangkan lawatan hanya kerana suasana sedang tenang. Ada masa kita perlu tahu bila hendak berhenti.
+Dia mengangguk dan berdiri di sisi Irfan. Aku tidak cuba memanjangkan lawatan hanya kerana suasana sedang tenang. Itu pun satu bentuk menghormati ruang orang lain. Ada masa kita perlu tahu bila hendak berhenti.
 
 Aku tak tahu sama ada dia fikir tentang kucing atau tentang perkara lain. Aku tak bertanya.
 
