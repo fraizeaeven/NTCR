@@ -188,6 +188,36 @@ Aku berhenti sekejap.
 
 Maya mengangguk. Dia tidak meminta aku menjanjikan apa-apa.
 
+Dia menyambung lukisan kucingnya. Kali ini dia melukis satu mangkuk kecil di sebelah kaki kucing.
+
+“Kenapa ada mangkuk?” aku tanya.
+
+“Dia lapar.”
+
+“Awak nak lukis makanan?”
+
+Maya menggeleng. “Nanti penuh.”
+
+Aku tersenyum. Dia mengira ruang pada kertas seperti sedang menyusun barang dalam kotak. Aku biarkan dia memilih sendiri apa yang mahu dimasukkan.
+
+“Kalau kucing tu tak nak makan?” dia bertanya.
+
+“Kita tengok dulu. Mungkin dia belum lapar, mungkin ada sebab lain. Orang yang jaga dia kena periksa.”
+
+“Kalau dia tak cakap?”
+
+“Kita tengok apa yang dia buat.”
+
+Maya memandang lukisan itu lama sedikit.
+
+“Macam bila orang diam?”
+
+Aku terdiam seketika. “Kadang-kadang. Tapi kita tak boleh terus teka. Kita boleh tanya dengan baik.”
+
+Dia mengangguk, kemudian mewarna mangkuk itu.
+
+Aku tidak mahu mengaitkan soalan itu dengan Alya atau keadaan aku. Maya sedang bercakap tentang kucing yang dilukisnya. Aku perlu membiarkan perbualan itu kekal begitu.
+
 ***
 
 Selepas Maya masuk tidur, aku duduk seorang diri di ruang tamu.
@@ -199,6 +229,12 @@ Aku hampir menjadikan soalan itu alasan untuk menghantar mesej kepada Alya. Aku 
 Maya tidak meminta aku menggunakan namanya untuk memujuk Alya.
 
 Dia cuma bertanya sama ada kami boleh pergi lagi.
+
+Aku teringat cara Maya berdiri di cat hotel, memerhatikan ruang kucing tanpa cuba menyentuh apa-apa. Dia tidak meminta Alya melayannya sepanjang masa. Dia juga tidak meminta hadiah selain pelekat yang memang disediakan untuk pengunjung.
+
+Mungkin dia hanya suka tempat itu. Itu penjelasan yang cukup.
+
+Aku tidak perlu menganggap lawatan itu lebih besar daripada pengalaman seorang kanak-kanak melihat sesuatu yang menarik. Jika aku membesarkan maknanya, aku mungkin mula meminta Alya menjaga perasaan yang bukan tanggungjawabnya.
 
 Aku tidak patut menukar rasa ingin tahu itu menjadi tanggungjawab untuk orang lain.
 
@@ -255,6 +291,14 @@ Aku memandangnya.
 Maya mengangguk.
 
 Aku tidak mahu dia belajar bahawa keperluannya perlu disimpan hanya kerana orang dewasa sedang sibuk.
+
+Maya memeriksa tali begnya sebelum menutup pintu kereta. Aku menunggu sehingga dia berjalan ke arah pintu masuk, kemudian baru mengalihkan kereta.
+
+Aku terfikir tentang jadual minggu ini. Ada beberapa perkara yang aku boleh pindahkan, tetapi ada juga yang memerlukan perhatian aku sendiri. Aku perlu belajar menyusun masa tanpa menganggap orang lain akan sentiasa menyesuaikan diri.
+
+Aku tidak boleh menjadikan Maya alasan untuk mengelakkan perbualan dengan Alya. Aku juga tidak boleh menjadikan kerja alasan untuk tidak hadir dalam rutin Maya.
+
+Dua tanggungjawab itu berbeza, tetapi kedua-duanya memerlukan aku hadir dengan jujur.
 
 “Uncle akan cuba letak phone bila kita tengah bercakap,” tambahku.
 
