@@ -134,6 +134,20 @@ Balasan dia datang beberapa minit kemudian.
 
 Aku letak telefon.
 
+
+Aku kembali duduk dan buka semula halaman yang aku tandakan. Ada satu perkara yang aku tak tulis tadi: aku tak mahu semua batas ini dianggap sebagai tanda aku menolak dia.
+
+Aku cuma belum tahu sama ada aku boleh menerima apa yang dia tawarkan. Dua perkara itu berbeza.
+
+Aku cuba susun ayat untuk menjelaskannya, tetapi setiap versi kedengaran seperti aku sedang meminta dia menunggu. Aku tak mahu memberi janji yang aku sendiri belum pasti boleh tunaikan.
+
+Akhirnya aku biarkan sahaja.
+
+Kalau dia benar-benar mahu memahami, dia perlu tahu bahawa aku boleh menghargai cara dia menjawab soalan tanpa semestinya bersetuju dengan tawarannya. Aku boleh menghormati seseorang dan masih memilih untuk tidak berkahwin dengannya.
+
+Aku baca semula mesej terakhirnya. Dia tidak mendesak. Itu satu perkara yang baik. Tetapi satu perkara baik belum cukup untuk aku membuat keputusan besar.
+
+
 Itu saja.
 
 Tak ada emoji. Tak ada ayat tambahan. Tak ada cubaan sambung perbualan.
@@ -316,7 +330,18 @@ Dia cuba tarik sekali. Butang itu kekal di tempatnya.
 
 “Okay.”
 
-Dia bawa beg masuk ke bilik. Aku kemas jarum dan benang sebelum kembali kepada laptop.
+Dia bawa beg masuk ke bilik.
+
+Aku duduk di hujung sofa sekejap selepas Maya masuk ke bilik. Rumah kembali senyap, tetapi bukan senyap yang kosong. Ada bunyi televisyen dari jauh dan bunyi pinggan yang aku belum kemas.
+
+Aku fikir tentang cara Maya bertanya tadi. Dia tidak meminta aku memperkenalkan Alya. Dia tidak bertanya sama ada Alya akan datang ke rumah. Dia cuma mahu tahu siapa nama yang dia dengar.
+
+Aku perlu berhati-hati supaya jawapan aku tidak memberi makna lebih besar daripada yang dia faham. Kalau aku bercerita terlalu awal, dia mungkin mula membayangkan sesuatu yang belum tentu berlaku. Kalau aku diam sepenuhnya, dia mungkin fikir aku menyembunyikan sesuatu daripadanya.
+
+Jadi aku pilih jawapan yang paling hampir dengan keadaan sebenar: aku sedang mengenali seseorang.
+
+Itu sahaja yang Maya perlu tahu sekarang.
+ Aku kemas jarum dan benang sebelum kembali kepada laptop.
 
 Aku boleh urus perkara begini. Makan, sekolah, jadual, kerja rumah, pakaian. Aku tahu apa yang perlu dibuat dan bila ia perlu dibuat. Kalau ada masalah, aku cari jalan.
 
