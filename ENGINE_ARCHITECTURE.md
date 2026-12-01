@@ -1,6 +1,6 @@
 # NTCR Engine Architecture
 
-**Version:** 1.0 proposal for repository organisation  
+**Version:** 1.0 — approved operating architecture  
 **Scope:** Reusable Malay romance writing engine and its application to individual novels.
 
 ## 1. Four separate information layers
