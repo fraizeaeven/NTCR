@@ -40,9 +40,9 @@
 | 1 | Approved canon | Provisional rewrite | Pending |
 | 2 | Approved canon | Provisional rewrite | Pending |
 | 3 | Approved canon | Provisional rewrite | Pending |
-| 4 | Approved canon | Not started | Pending |
-| 5 | Approved canon | Not started | Pending |
-| 6 | Approved canon | Not started | Pending |
+| 4 | Approved canon | Provisional rewrite | Pending |
+| 5 | Approved canon | Provisional rewrite | Pending |
+| 6 | Approved canon | Provisional rewrite | Pending |
 | 7 | Approved canon | Provisional rewrite | Pending |
 | 8 | Approved canon | Provisional rewrite | Pending |
 | 9 | Approved canon | Provisional rewrite | Pending |
