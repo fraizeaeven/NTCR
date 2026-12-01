@@ -260,6 +260,24 @@ Irfan mengangguk. “Itu lebih daripada yang saya minta.”
 
 “Bagus. Sebab saya pun tak minta awak padam sejarah hidup awak.”
 
+Aku menyusun semula buku nota di hadapan aku. Ada satu perkara yang aku jarang jelaskan kepada orang yang baru mengenali business aku.
+
+“Kadang-kadang orang tengok cat hotel ni macam kerja yang boleh saya ubah ikut suka. Kalau pelanggan minta masa lain, staff kena susun semula. Kalau ada kucing perlukan perhatian lebih, jadual pun berubah. Saya bukan tak boleh bertolak ansur. Cuma setiap perubahan ada orang lain yang perlu menanggung kesannya.”
+
+Irfan tidak terus memberi cadangan.
+
+“Sebab itu awak tak suka bila orang ubah jadual tanpa tanya?”
+
+“Ya. Saya boleh terima perubahan. Saya cuma nak tahu sebelum orang buat keputusan untuk saya.”
+
+Dia mengangguk perlahan. “Saya faham sekarang.”
+
+“Tak perlu faham semuanya hari ni.”
+
+“Saya tahu.”
+
+Aku perasan dia tidak cuba mengubah cerita itu menjadi satu pelan tindakan. Dia hanya mendengar. Entah kenapa, itu membuatkan aku lebih selesa untuk menyambung kerja selepas perbualan kami.
+
 Dia berdiri dan mengucapkan terima kasih sebelum keluar. Aku kembali kepada rekod pelanggan. Perbualan itu tidak menyelesaikan semua perkara, tetapi ia memberi kami satu cara yang lebih jujur untuk meneruskan perbualan seterusnya.
 
 Kalau aku mahu mengenali dia, aku perlu menerima bahawa dia datang bersama sejarah yang aku belum tahu sepenuhnya. Dan dia juga perlu belajar bahawa aku bukan seseorang yang boleh membaca semua perkara daripada diamnya.
