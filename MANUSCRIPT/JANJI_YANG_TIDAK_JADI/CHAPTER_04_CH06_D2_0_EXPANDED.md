@@ -337,7 +337,11 @@ Aku tak boleh menyerahkan semua itu kepada orang lain. Aku juga tak boleh mengha
 
 Kalau arrangement ini diteruskan, aku perlu memberi ruang kepada Alya untuk mengenali keadaan sebenar. Bukan menyembunyikannya, dan bukan juga menganggap dia akan terus menerima semuanya.
 
-Aku tak boleh beli rasa selamat.
+Aku teringat satu lagi perkara. Ada masa Maya hanya mahu aku dengar cerita kecil tentang sekolahnya, walaupun ceritanya tidak penting bagi orang lain. Aku tak boleh menjangka bila dia mahu bercerita. Aku cuma perlu ada apabila dia memilih untuk berkongsi.
+
+Itu sebabnya aku tak mahu menjadikan arrangement sebagai jalan pintas untuk mendapatkan kehidupan keluarga yang nampak lengkap. Orang yang masuk ke dalam hidup kami perlu diberi ruang untuk mengenali kami, dan Maya juga perlu diberi ruang untuk mengenali orang itu dengan caranya sendiri.
+
+
 
 Aku tak boleh bayar seseorang supaya ikhlas menyayangi dia.
 
