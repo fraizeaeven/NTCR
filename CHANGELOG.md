@@ -1,3 +1,12 @@
+## [0.28.0] — Chapter 11 D0.2 Canon Approval
+- Recorded DEC-033: author approved Chapter 11 “Baik Belum Tentu Cinta” D0.2 as canon.
+- Promoted the standalone D0.2 manuscript and added MAN-004 / REL-004 / REL-005 to the Canon Register.
+- Updated Story Memory and the Chapter 10–12 progressive character-state application.
+- Canon continuity: Maya has heard about Alya (K1) after overhearing Irfan's call, but they have NOT met; curiosity only. Irfan does not tell Alya about Maya's question or use Maya as a bridge.
+- First Maya–Alya meeting remains UNPLANNED.
+- Marked the embedded Chapter 11 D0.1 in the combined Chapters 10–15 file as superseded / historical. Chapters 10 and 12–15 remain provisional and unapproved.
+- Changes limited to engine-foundation; main untouched.
+
 # Changelog
 
 ## [0.27.0] — Chapter 11 D0.2 Character-State Revision
