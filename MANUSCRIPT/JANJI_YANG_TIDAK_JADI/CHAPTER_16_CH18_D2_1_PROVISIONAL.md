@@ -246,7 +246,7 @@ Dia mengangguk. Tiada butiran lain yang dia tambah. Aku tidak meminta.
 
 Aku tahu masih ada bahagian cerita yang belum aku dengar. Tetapi untuk kali pertama, dia tidak menutup perbualan dengan jawapan bahawa semuanya rumit.
 
-Itu sudah cukup untuk hari itu.
+Itu sudah cukup untuk hari itu. Aku tidak perlukan seluruh sejarahnya untuk menghormati bahagian hidup yang belum mampu dia ceritakan.
 
 Sebelum dia bangun, aku bertanya satu perkara lagi.
 
@@ -500,6 +500,26 @@ Dia mengemas telefon. “Saya akan hantar beberapa pilihan masa. Awak pilih mana
 “Okay.”
 
 Kali ini, aku percaya dia akan menunggu jawapan.
+
+Tidak lama selepas Irfan pulang, seorang pelanggan menelefon untuk meminta perubahan waktu grooming. Aku semak jadual dan nampak permintaan itu akan bertindih dengan satu lagi tempahan.
+
+“Boleh tak kita buat selepas pukul lima?” staff aku bertanya.
+
+Aku semak semula masa yang diperlukan. “Kalau selepas lima, siapa yang masih bertugas?”
+
+Staff itu menyebut nama seorang rakan sekerja. Aku tanya sama ada dia sudah bersetuju untuk menukar giliran. Staff itu menggeleng.
+
+“Kalau macam tu, jangan confirm dulu. Tanya dia dahulu. Kalau tak boleh, kita bagi pilihan esok.”
+
+Aku dengar staff itu mengulangi arahan sebelum membuat panggilan.
+
+Beberapa minit kemudian, dia kembali dengan jawapan. Giliran boleh ditukar, tetapi staff itu perlu pulang sedikit lewat. Aku tanya sama ada dia okay dengan perubahan tersebut. Dia mengangguk.
+
+Barulah aku menghubungi pelanggan dan mengesahkan masa baharu.
+
+Aku menulis perubahan itu pada jadual, kemudian memandang bulatan yang aku lukis tadi. Pukul tiga masih kosong untuk semakan Irfan, tetapi aku tidak perlu mengorbankan urusan lain untuk mengisinya.
+
+Mungkin itulah yang aku cuba jelaskan kepadanya. Setiap keputusan ada orang lain yang akan menanggung kesannya. Kalau aku mahu mereka diberi pilihan, aku perlu buat perkara yang sama kepada mereka.
 
 ***
 
