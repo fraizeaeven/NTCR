@@ -422,7 +422,11 @@ Senarai dokumen untuk penilaian itu masih belum lengkap. Aku tulis semula skopny
 
 Ada perbezaan antara membuat penilaian dan mengambil alih.
 
-Aku tutup dokumen selepas menyimpannya.
+Aku tutup dokumen selepas menyimpannya. Aku duduk sekejap dan memeriksa semula senarai yang sudah disusun. Ada perkara yang boleh aku minta daripada Alya, tetapi aku tak mahu meminta lebih daripada yang diperlukan untuk penilaian awal.
+
+Aku perlu bezakan antara maklumat yang berguna dengan maklumat yang sekadar menarik untuk diketahui. Kalau aku mahu dia mempercayai proses ini, aku perlu menghormati batas maklumatnya juga.
+
+
 
 Kemudian aku pandang kotak jahit yang masih berada di hujung meja. Aku hampir terlupa menyimpannya semula. Aku bangun, masukkan ke dalam laci dan pastikan jarum tidak tertinggal di atas meja.
 
