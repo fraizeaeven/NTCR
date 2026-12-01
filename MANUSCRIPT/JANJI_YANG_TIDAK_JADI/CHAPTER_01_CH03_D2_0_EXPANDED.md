@@ -555,7 +555,9 @@ Kalau orang lain dengar, mungkin mereka fikir aku dah hilang akal.
 
 Aku sendiri pun belum pasti apa yang aku fikir.
 
-Tapi satu benda jelas. Hari ini baru sahaja jadi jauh lebih complicated.
+Aku tahu staff aku akan terus bekerja seperti biasa. Mereka tak perlu tahu semua perkara yang baru berlaku. Aku juga tak perlu membuat keputusan di depan sesiapa.
+
+Aku boleh baca proposal itu bila ia sampai. Aku boleh bertanya. Aku boleh menolak. Untuk hari ini, itu sudah cukup.
 
 Kenapa dia pilih aku untuk arrangement macam ini?
 
