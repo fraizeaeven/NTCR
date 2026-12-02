@@ -101,7 +101,7 @@ DEC-040 approves the fictional marital-status direction only. It does not approv
 ## 6. Suggested execution order
 
 1. **Completed — DEC-040 selects Path A:** preserve the existing marriage during the separation; no divorce or remarriage.
-2. Build a consistent story timeline and term sheet: informed acceptance, akad / marriage date, start and end of the two-year arrangement, move-in / shared-life start, Chapter 28 departure, overseas transition and reunion.
+2. **Completed — Marriage Timeline & Term Sheet D0.1 created:** relative anchors, proposed two-year term, domestic-care boundaries, Path A separation continuity and unresolved author confirmations are documented. The term sheet is a proposal, not canon.
 3. Lock the minimum practical arrangement details needed on-page, including Alya's agency, Maya's care routine, household boundaries and how the cat business continues. Do not invent custody / guardianship changes.
 4. Research only jurisdiction-specific legal / religious details that the chosen setting and scenes explicitly require; do not add procedural exposition that the story does not need.
 5. Revise Chapter 23 to show informed final acceptance and the private no-love promise without conflating it with legal status.
@@ -120,4 +120,6 @@ DEC-040 approves the fictional marital-status direction only. It does not approv
 - No legal / religious process, wedding date, divorce, custody, guardianship, immigration or financial term is approved here.
 - All chapter approval states remain as recorded in the Complete Manuscript README and Canon Register.
 
-**End — CONTRACT-MARRIAGE INTEGRATION PLAN D0.1 (updated after DEC-040)**
+See [Marriage Timeline & Term Sheet D0.1](MARRIAGE_TIMELINE_AND_TERM_SHEET_D0_1.md) for the proposed chronology and practical continuity framework.
+
+**End — CONTRACT-MARRIAGE INTEGRATION PLAN D0.1 (updated after DEC-040 and timeline draft)**
