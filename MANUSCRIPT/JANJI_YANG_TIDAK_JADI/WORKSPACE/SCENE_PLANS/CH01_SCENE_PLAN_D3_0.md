@@ -150,7 +150,7 @@ Permitted final range: 1,400–2,000 words. Do not pad; expand only where the em
 
 - Draft: [CH01_DRAFT_D3_0.md](../../CHAPTERS/CH01_DRAFT_D3_0.md)
 - Draft status: author review required; not canon.
-- Revised working word count: 1,440; within the 1,400–2,000 chapter target.
+- Revised working word count: 1,447; within the 1,400–2,000 chapter target.
 - Three-scene progression retained: animal-welfare decision → evaluator friction → permission-based return request.
 - Prose deliberately leaves exact corporate client, target group, deal structure, exact date and detailed animal-care protocols unspecified.
 
@@ -163,3 +163,13 @@ Permitted final range: 1,400–2,000 words. Do not pad; expand only where the em
 - Non-romance operational detail is compressed to the information required for the scene's purpose.
 - First-meeting chemistry is foregrounded through conversational friction, mutual attention, restraint and one small physical near-contact; no love declaration or premature intimacy.
 - The revised draft is 1,440 words and remains non-canon pending author review.
+
+
+## 12. Voice-source revision — archived D2.0 Chapters 1–3 (2026-12-02)
+
+**Primary style source:** [ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_0.md](../../../ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_0.md). Transfer style only; D2.0 story events and canon remain archived.
+
+- Alya's POV narration now uses first-person **aku**, spontaneous self-talk, short conversational observations, situational humour and natural Malaysian BM-English.
+- Irfan's archived POV voice is tracked as first-person **aku**, concise and observant, practical, emotionally restrained, with warmth expressed through action and understated responses.
+- CH01 has been rewritten to restore Alya's archived voice while retaining D3.0's approved professional first meeting and acquisition-evaluator mandate. D2.0's marriage proposal and other plot beats are not imported.
+- Revised CH01: 1,447 words; draft remains not canon pending author review.
