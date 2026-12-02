@@ -3,7 +3,7 @@
 **Title:** Perkara Yang Kita Janjikan  
 **POV:** Alya · **Timeline:** malam selepas akad nikah · **Target:** 700–1,000 prose words  
 **Revised draft word count:** 946 (including metadata)
-**Status:** REVISED DRAFT — AUTHOR REVIEW REQUIRED — NOT CANON
+**Status:** CANON APPROVED — AUTHOR APPROVAL: 2 DECEMBER 2026
 
 ## Dramatic purpose
 Open on the emotional contradiction at the centre of the romance: Alya is genuinely married to a man she is attracted to, but both have agreed to boundaries intended to keep emotional dependence under control. The scene should feel like two people negotiating closeness on the first night of marriage, not like a contract briefing. Chapter 1 returns to their first meeting; CH08 retains the full wedding sequence from Irfan's POV and must not repeat this scene.
@@ -43,6 +43,6 @@ Post-wedding disorientation → teasing awkwardness → unease about the no-love
 - [x] No unearned intimacy
 - [x] Marriage / private arrangement distinction clear
 - [x] No contradiction with CH08 or Path A
-- [ ] Author approval
+- [x] Author approval — 2 December 2026
 
 Draft: [DRAFT_D3_0.md](DRAFT_D3_0.md).
