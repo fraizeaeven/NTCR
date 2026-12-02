@@ -296,7 +296,7 @@ Do not begin with sentence-level polishing. Resolve the structural questions fir
 
 | Order | Work | Required outcome |
 |---:|---|---|
-| 1 | Author decision on AUD-001 | Decide whether the story truly includes an enacted contract marriage or remains a pre-marriage arrangement |
+| 1 | Marriage integration | Implement the approved enacted contract-marriage premise and selected Path A marital-status continuity |
 | 2 | POV repair — Chapter 24 | One consistent first-person POV per chapter |
 | 3 | Offer continuity — Chapters 26 and 29 | One unambiguous offer / acceptance / departure sequence |
 | 4 | Overseas transition — Chapters 28–30 | Alya's independent decision and Maya's practical move are visible and credible |
@@ -314,3 +314,10 @@ Do not begin with sentence-level polishing. Resolve the structural questions fir
 - This audit is not author approval of any proposed story change.
 
 **End — MANUSCRIPT CONSISTENCY & ROMANCE PROGRESSION AUDIT D0.1**
+
+
+## 8. Author decision update — DEC-040
+
+The author selected **Path A**: Alya and Irfan remain legally married after Alya leaves in Chapter 28 and throughout their separation / overseas period. The private arrangement ends, but the marriage does not. Chapter 30 and the Epilogue are reconciliation and renewed mutual commitment within the existing marriage, not divorce / remarriage.
+
+This resolves the marital-status direction only. Timeline, akad / registration details, jurisdiction-specific legal or religious procedure and any factual legal claims remain open and require research / author approval. No chapter prose has been changed by this decision. Chapter 25 remains protected approved canon; all other chapter approval states remain unchanged.
