@@ -16,3 +16,9 @@
 | KR-010 | Maya has visited Alya's cat hotel and met Snowy | Knows Maya and the visit | Knows the visit | Knows after CH03 | CH03 | DRAFT |
 | KR-011 | Irfan's mother prefers a family-arranged introduction | Not yet | Knows from family history | CH04 POV | CH04 | DRAFT |
 | KR-012 | Any business support must remain separate from Alya's personal answer | Knows after CH05 discussion | Knows and states the boundary | Knows after CH05 | CH05 | DRAFT |
+
+
+| KR-009 | Irfan's interest in Alya extends beyond professional evaluation | Notices emerging interest but has not named love | Knows his own attention | CH02 / CH04 | CH02–04 | DRAFT |
+| KR-010 | Maya has visited Alya's cat hotel and met Snowy | Knows Maya and the visit | Knows the visit | Knows after CH03 | CH03 | DRAFT |
+| KR-011 | Irfan's mother prefers a family-arranged introduction | Not yet | Knows from family discussion | CH04 POV | CH04 | DRAFT |
+| KR-012 | Business support must remain separate from Alya's personal answer | Knows after CH05 | Knows and states the boundary | Knows after CH05 | CH05 | DRAFT |
