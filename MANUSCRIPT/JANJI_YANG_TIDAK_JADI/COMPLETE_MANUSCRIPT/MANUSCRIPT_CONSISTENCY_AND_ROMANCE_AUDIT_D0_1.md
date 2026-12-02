@@ -321,3 +321,161 @@ Do not begin with sentence-level polishing. Resolve the structural questions fir
 The author selected **Path A**: Alya and Irfan remain legally married after Alya leaves in Chapter 28 and throughout their separation / overseas period. The private arrangement ends, but the marriage does not. Chapter 30 and the Epilogue are reconciliation and renewed mutual commitment within the existing marriage, not divorce / remarriage.
 
 This resolves the marital-status direction only. Timeline, akad / registration details, jurisdiction-specific legal or religious procedure and any factual legal claims remain open and require research / author approval. No chapter prose has been changed by this decision. Chapter 25 remains protected approved canon; all other chapter approval states remain unchanged.
+
+
+---
+
+## 9. Direct continuity audit — Chapters 23–30 and Epilogue (D0.2 addendum)
+
+**Date:** 2 December 2026  
+**Mode:** Read-only inspection of the current individual chapter files after DEC-039 / DEC-040 and Timeline D0.1.  
+**Result:** No manuscript prose changed. Findings below supersede earlier assumptions where stated.
+
+### Executive result
+
+The strongest continuity-safe placement for the actual marriage is **after Chapter 25 and before Chapter 26**, not between Chapters 23 and 24.
+
+Reason: Chapters 23 and 24 are still exploratory; Chapter 25 explicitly says nothing has been finalised. Chapter 25 is approved canon and should not be rewritten merely to force an earlier marriage. A short marriage bridge after Chapter 25 preserves the approved chapter and still fulfils the true contract-marriage premise before Alya's love recognition / exit.
+
+This is a recommended placement, not yet an author-approved date or scene.
+
+### AUD-011 — Marriage placement proposed in Timeline D0.1 conflicts with Chapter 25
+
+**Severity:** CRITICAL  
+**Evidence:**
+- Chapter 23: Alya says “Kita belum kahwin pun” and clarifies she has not agreed to everything. The chapter's development note confirms the arrangement is not formally accepted or activated.
+- Chapter 24: the chapter continues practical discussions and family contact; Irfan says he cannot use Alya and Maya to confirm a decision he has not made.
+- Chapter 25 (APPROVED CANON): Alya says the practical discussion is happening “sebelum arrangement kami diteruskan” and that “Belum ada apa-apa yang dimuktamadkan.”
+
+**Finding:** Placing the marriage between Chapters 23 and 24, as D0.1 proposed, would contradict the explicit status of Chapters 23–25. Chapter 25 cannot be treated as post-marriage without changing approved canon.
+
+**Recommendation:** Move the actual informed acceptance and marriage bridge to after Chapter 25 and before Chapter 26. Keep Chapters 23–25 pre-marriage. This is the earliest structurally viable point that preserves Chapter 25. Chapter 26 then needs a clear post-marriage marker and a clarification that Alya's “still thinking” concerns her own career / overseas decision, not whether to marry.
+
+### AUD-012 — Chapter 24 POV breach remains valid
+
+**Severity:** HIGH  
+**Evidence:** Chapter 24 is labelled first-person Irfan. The early scenes remain Irfan POV. In the trailing section after the second scene break, narration shifts to Alya: “Sebelum aku pulang, Irfan menunjukkan satu jadual ringkas...” and the narrator speaks about her own grooming schedule / return time.
+
+**Recommendation:** Keep Chapter 24 in Irfan POV and rewrite the trailing section from his perspective. Do not change the chapter's POV rule unless the author separately approves a split.
+
+### AUD-013 — Chapter 25 is a protected pre-marriage canon anchor
+
+**Severity:** CRITICAL  
+**Evidence:** Chapter 25 is author-approved canon and explicitly states that the arrangement has not yet been finalised.
+
+**Finding:** Chapter 25 must remain pre-marriage under the current text. It cannot be quietly reinterpreted as married domestic life.
+
+**Recommendation:** Preserve all approved events and dialogue. Place the marriage bridge after it. If any edit to Chapter 25 becomes unavoidable, present the exact proposed change separately and obtain explicit author approval first.
+
+### AUD-014 — Chapter 26 does not clearly establish post-marriage status
+
+**Severity:** HIGH  
+**Evidence:** Chapter 26 occurs “beberapa bulan selepas Chapter 25” and discusses “arrangement kita”, but does not state that Alya and Irfan have married. Alya says she is still thinking, and both discuss what happens if Irfan accepts an overseas role.
+
+**Finding:** If the marriage occurs after Chapter 25, Chapter 26 must orient the reader to that changed status. Otherwise the story still reads like a pending arrangement.
+
+**Recommendation:** Add one concise post-marriage continuity cue near the opening or first relevant exchange. Clarify that Alya is evaluating her own professional / relocation options, not reconsidering marriage consent. Do not overload the chapter with exposition.
+
+### AUD-015 — Chapter 28 ends the private contract but leaves legal marriage status unstated
+
+**Severity:** HIGH  
+**Evidence:** Alya says “kontrak kita terbatal” and “Saya tak boleh teruskan kontrak ini”; the chapter's audit note says exact legal status / dissolution mechanics remain open.
+
+**Finding:** This is not a direct divorce statement, but after DEC-040 the reader must understand that only the private arrangement ends. The legal marriage continues.
+
+**Recommendation:** Add a small, natural clarification that Alya is leaving the shared arrangement / home and not ending the marriage. Avoid legal procedure or jurisdiction-specific exposition.
+
+### AUD-016 — Chapter 29 repeats Irfan's overseas offer acceptance
+
+**Severity:** HIGH  
+**Evidence:**
+- Chapter 26 ends with Irfan signing / accepting the offer after conditions are confirmed.
+- Chapter 29 again says he receives the official offer, reviews it and “Akhirnya, aku menerimanya.”
+
+**Finding:** This is a confirmed duplicate decision, not merely ambiguous timing.
+
+**Recommendation:** Preserve one acceptance only. Preferred low-impact repair: Chapter 26 contains the definitive acceptance; Chapter 29 begins with practical relocation preparation and Maya's care / school arrangements. Remove the second acceptance beat.
+
+### AUD-017 — Alya's independent overseas decision and departure are missing on-page
+
+**Severity:** HIGH  
+**Evidence:**
+- Chapter 26: Alya only signals a possible professional opportunity and says she has not decided.
+- Chapter 28: she checks a training / professional opportunity and marks an application date, but has not accepted an offer.
+- Chapter 29: the Irfan POV audit note says she independently pursues an overseas opportunity; the chapter does not show Alya's actual offer, acceptance or departure.
+- Chapter 30: Alya is already living and working overseas.
+
+**Finding:** The independence principle is present in intent, but the decision / acceptance / departure bridge is absent from the scenes.
+
+**Recommendation:** Add a concise Alya-owned decision beat, ideally as a short scene in Chapter 29 or a clearly marked transition. Establish why the opportunity fits her, what she decides about the cat hotel / staff, and that she leaves independently of Irfan. Do not make her move because she expects reunion.
+
+### AUD-018 — Chapter 29 / 30 do not establish the Path A marriage continuity
+
+**Severity:** HIGH  
+**Evidence:** Chapter 29's audit note still calls legal status / dissolution open. Chapter 30 treats them as two people who have met again and says Alya does not know what to call their relationship after this. Neither chapter clearly reminds the reader that they remain married.
+
+**Finding:** The text does not explicitly state a divorce, but it does not implement DEC-040's continuing-marriage direction either.
+
+**Recommendation:** Establish once in Chapter 29 that they remain married while living separately. In Chapter 30, make the reunion a reconciliation between existing spouses; their “new contract” joke refers only to mutual promises / communication boundaries. Avoid language implying a new relationship status that erases the existing marriage.
+
+### AUD-019 — Epilogue directly contradicts DEC-040
+
+**Severity:** CRITICAL  
+**Evidence:** The Epilogue has Irfan say, “Saya nak minta izin untuk kahwin dengan awak,” gives Alya an engagement-style ring, and asks whether she will build a future with him. Alya accepts the proposal. This implies the earlier marriage did not occur or that they are marrying again.
+
+**Finding:** This is incompatible with Path A, under which they remain married throughout separation and reunion. It is not a minor wording issue.
+
+**Recommendation:** Rebuild the Epilogue's central romantic gesture as a renewal of commitment within the existing marriage. Remove the new marriage proposal / engagement implication and do not depict a second akad. Preserve the happy-ending warmth, Maya's gradual bond and the “new promises” theme.
+
+### AUD-020 — Chapter 27's emotional recognition is strong but needs a clean trigger-to-exit chain
+
+**Severity:** MEDIUM  
+**Evidence:** Alya recognises her love through accumulated everyday behaviour and recalls the private no-love promise. She does not tell Irfan until Chapter 28.
+
+**Finding:** The asymmetry and emotional cause work. The problem is not insufficient romance; it is the gap between recognition, disclosure and the practical exit.
+
+**Recommendation:** Preserve the Chapter 27 recognition. In Chapter 28, distinguish the moment Alya decides to end the private arrangement from the practical moment she leaves. Reduce repeated restatements while retaining the sister conversation and her agency.
+
+### AUD-021 — Two-year term start remains unestablished
+
+**Severity:** HIGH  
+**Evidence:** The two-year objective is in the proposal canon, but Chapters 23–30 do not give a clear commencement date. The marriage itself is not yet enacted in the current manuscript.
+
+**Recommendation:** After author confirms the bridge placement, state that the two-year private term begins on the actual marriage date only if this matches the original proposal wording. Do not assume a calendar date or silently change the source terms.
+
+### AUD-022 — Maya's care and overseas transition need a credible bridge
+
+**Severity:** HIGH  
+**Evidence:** Chapter 29 says arrangements are made with relevant people and shows Maya relocating / settling into a new routine, but the trusted support structure and school transition are largely summarised. The Epilogue later refers to a guardian / caregiver for an activity.
+
+**Recommendation:** Add a few concrete details showing who supports Irfan, how Maya is told, and how school / daily routines are handled. Keep her age-appropriate agency and gradual adjustment. Do not invent custody, guardianship, immigration or legal mechanisms.
+
+### AUD-023 — Chapter 30 reunion works emotionally but requires status-sensitive wording
+
+**Severity:** MEDIUM  
+**Evidence:** The mutual confession and no-pressure conversation are strong. However, “Aku tidak tahu apa nama hubungan kami selepas ini” and some “new beginning” language may imply they are no longer spouses.
+
+**Recommendation:** Keep the emotional uncertainty about how to rebuild trust and shared life, not whether they are married. The reunion should not erase the fact that they remained married.
+
+### Superseded / retained findings
+
+- **AUD-002 (Chapter 24 POV): retained.** Direct review confirms the unmarked switch remains in the current file.
+- **AUD-001 (central premise): direction resolved by DEC-039, implementation still open.** The new placement recommendation is after Chapter 25, not between Chapters 23 and 24.
+- **AUD-003 (duplicate offer acceptance): retained and confirmed.**
+- **AUD-004 / AUD-005 (overseas transitions): retained and expanded as AUD-017 / AUD-022.**
+- Earlier D0.1 recommendations that Chapter 25 could simply be treated as post-marriage are withdrawn. That assumption is contradicted by the approved Chapter 25 text.
+
+### D0.2 revision order
+
+1. Author confirms marriage bridge after Chapter 25 and before Chapter 26.
+2. Verify the original two-year clause and set the start point.
+3. Draft informed final consent and actual marriage bridge without editing Chapter 25.
+4. Add post-marriage orientation to Chapter 26.
+5. Repair Chapter 24 POV.
+6. Revise Chapter 28 to distinguish private contract exit from continuing marriage.
+7. Repair Chapter 29's duplicate offer acceptance, Alya's independent departure, Maya's care bridge and Path A status.
+8. Rebuild the Epilogue's proposal / engagement beat as a renewal of commitment within the existing marriage.
+9. Reconcile Chapter 30 wording with existing-marriage continuity.
+10. Run full regression and word-count checks. Keep all provisional / canon labels unchanged until author review.
+
+**Audit boundary:** This D0.2 addendum is read-only. It does not revise chapter prose, establish dates, add legal / religious procedure or approve any proposed story change.
