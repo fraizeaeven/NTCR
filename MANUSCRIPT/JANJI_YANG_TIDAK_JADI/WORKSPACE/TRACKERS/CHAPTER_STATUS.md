@@ -5,7 +5,7 @@
 
 | Chapter | Packet | Scene plan | Draft | QC | Author decision | Words | Blockers |
 |---|---|---|---|---|---|---:|---|
-| CH01 | COMPLETE | 3 SCENES EXECUTED | REVISED DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | PENDING AUTHOR REVIEW | 1,440 | Review revised Alya/Irfan voices and romance-forward balance; align CH02 date; specific buyer/group remains undisclosed |
+| CH01 | COMPLETE | 3 SCENES EXECUTED | REVISED DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | PENDING AUTHOR REVIEW | 1,447 | Review archived D2.0 voice transfer and romance-forward balance; align CH02 date; specific buyer/group remains undisclosed |
 | CH02 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
 | CH03 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
 | CH04 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
