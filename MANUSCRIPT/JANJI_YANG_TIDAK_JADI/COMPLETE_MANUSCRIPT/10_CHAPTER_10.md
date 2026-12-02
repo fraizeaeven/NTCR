@@ -116,7 +116,7 @@ Aku keluarkan satu helaian yang sudah penuh dengan tulisan tangan. Ada yang aku 
 
 Irfan tak terus menjawab.
 
-“Kejujuran. Dan komunikasi. Saya tak perlukan awak berhenti jadi diri sendiri.”
+“Saya nak kita jujur. Kalau ada apa-apa, kita cakap. Saya tak minta awak ubah diri sebab arrangement ni.”
 
 “Jawapan yang cantik.”
 
