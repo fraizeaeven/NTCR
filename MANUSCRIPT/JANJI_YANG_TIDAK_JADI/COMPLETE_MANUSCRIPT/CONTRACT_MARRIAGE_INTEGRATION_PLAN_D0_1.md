@@ -101,13 +101,15 @@ DEC-040 approves the fictional marital-status direction only. It does not approv
 ## 6. Suggested execution order
 
 1. **Completed — DEC-040 selects Path A:** preserve the existing marriage during the separation; no divorce or remarriage.
-2. Prepare a concise marriage timeline and term sheet (acceptance date, akad date, two-year start / end, living arrangement, Maya-care expectations, private no-love promise).
-3. Research only the factual legal / religious details the chosen story location requires.
-4. Revise Chapter 23 and Chapter 24 as the marriage-activation bridge.
-5. Reconcile Chapters 26–30 and Epilogue against the approved timeline and selected exit path.
-6. Preserve Chapter 25's approved canon text unless the author explicitly approves a change.
-7. Reconcile Chapter 28–Epilogue language with continuing marital status; remove any implication of divorce / remarriage.
-8. Run regression audit and present all changed chapters for author review. No revised chapter becomes canon without separate author approval.
+2. Build a consistent story timeline and term sheet: informed acceptance, akad / marriage date, start and end of the two-year arrangement, move-in / shared-life start, Chapter 28 departure, overseas transition and reunion.
+3. Lock the minimum practical arrangement details needed on-page, including Alya's agency, Maya's care routine, household boundaries and how the cat business continues. Do not invent custody / guardianship changes.
+4. Research only jurisdiction-specific legal / religious details that the chosen setting and scenes explicitly require; do not add procedural exposition that the story does not need.
+5. Revise Chapter 23 to show informed final acceptance and the private no-love promise without conflating it with legal status.
+6. Add the actual marriage activation and clear time transition between Chapters 23 and 24; revise Chapter 24's POV inconsistency and establish the first post-marriage domestic phase.
+7. Preserve Chapter 25 approved canon text; check only for contradictions created by surrounding revised chapters.
+8. Reconcile Chapters 26–30 and Epilogue with the timeline and Path A: remove any implication that the marriage is dissolved or that a new akad occurs; preserve emotional separation and mutual reconciliation.
+9. Remove embedded editorial notes from affected chapter files only after retaining them in a separate audit record; correct stale Voice Bible approval metadata.
+10. Run regression checks for POV, PCSE, CEMS, M13 knowledge state, beat preservation, romance progression, word count and reader retention. Present changed chapters for review; no revised chapter becomes canon without separate author approval.
 
 ## 7. Approval boundary
 
