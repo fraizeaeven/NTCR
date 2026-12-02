@@ -1,6 +1,7 @@
 # FOUNDATION DECISION PACKET D3.0 — ALYA & IRFAN
 
-**Status:** CREATIVE RECOMMENDATION · AUTHOR REVIEW REQUIRED · NOT CANON  
+**Status:** AUTHOR APPROVED · CANON D3.0
+**Approval:** All five decisions approved by author on 2026-12-02. Prologue direction approved; dialogue and emotional execution remain open for revision.  
 **Purpose:** Resolve the emotional logic that supports CH04–CH09 and the prologue.
 
 ## 1. Why Irfan proposes marriage
@@ -62,11 +63,16 @@ The prologue is deliberately short: 700–1,000 words, around half the standard 
 - Path A remains: no divorce, dissolution, remarriage or new akad in the separation/reunion arc.
 - The legal enforceability of private terms is not asserted. Research and qualified Malaysian family-law / religious review are required.
 - Rania is a full person with agency, not a villain or a prize Irfan rejects.
-- These recommendations are not canon until author approval.
+- These approved foundation decisions are canon; scene execution and prose remain subject to author review.
 
 ## Author approval checklist
-- [ ] Approve / revise Irfan's motivation
-- [ ] Approve / revise Alya's motivation
-- [ ] Approve / revise the two-year review horizon
-- [ ] Approve / revise the no-love trigger
-- [ ] Approve / revise prologue framing and text
+- [x] APPROVED — Irfan's motivation
+- [x] APPROVED — Alya's motivation
+- [x] APPROVED — two-year private review horizon
+- [x] APPROVED — no-love trigger ends private arrangement, not legal marriage
+- [x] APPROVED — framing and direction; dialogue/emotional polish remains pending
+
+
+## Author decision record — 2026-12-02
+
+The author explicitly approved all five foundation decisions: Irfan's motivation, Alya's independent acceptance, the two-year private review horizon, the no-love trigger, and the prologue's current direction. This approval makes the foundation logic canon for D3.0. It does **not** mean the prologue prose is locked: dialogue, emotional texture and line-level execution remain eligible for revision. All legal/religious implementation and other research gates remain open as stated above.
