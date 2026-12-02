@@ -70,7 +70,7 @@
 - No chapter prose, story canon or relationship state was changed. All proposed story fixes remain subject to author approval.
 
 
-## 2026-12-02 — Contract-marriage premise direction confirmed (DEC-038)
+## 2026-12-02 — Contract-marriage premise direction confirmed (DEC-039)
 
 - Recorded the author's decision to retain a true, enacted contract-marriage premise: Alya and Irfan must actually marry through the arrangement before the later separation / reunion arc.
 - Updated the Canon Register, Author Decision Log and Manuscript Consistency & Romance Progression Audit. AUD-001 is resolved at the premise-direction level; the manuscript still requires a chapter-by-chapter integration plan and approved revisions.
