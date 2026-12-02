@@ -35,7 +35,7 @@ The premise direction is approved. The actual acceptance, wedding / akad event, 
 
 ## 3. Primary structural recommendation
 
-**Use the existing Chapter 23 → Chapter 24 transition as the marriage-activation bridge. Do not add a new chapter unless the scene cannot fit naturally.**
+**After direct review of the chapter text, place the marriage-activation bridge after Chapter 25 and before Chapter 26.** Chapter 25 explicitly says the arrangement has not been finalised and is approved canon. Do not place the marriage before Chapter 24 or reinterpret Chapter 25 as post-marriage. A short bridge / interstitial after Chapter 25 is the safest option; see Marriage Timeline & Term Sheet D0.2.
 
 ### Proposed sequence
 
@@ -44,10 +44,10 @@ The premise direction is approved. The actual acceptance, wedding / akad event, 
 | Chapters 1–10 | Proposal, questions, evaluation and conditional discussion | Keep Alya's consent gradual. No retroactive acceptance. |
 | Chapters 11–22 | Trust-building, Maya contact, conflict and repair | Do not imply that the marriage has already occurred. Keep the existing emotional progression. |
 | Chapter 23 | Private no-love promise and final decision pathway | Preserve the promise as a private agreement. Add or revise a clear moment where Alya makes an informed final choice after reviewing the final terms. |
-| Between Chapters 23 and 24 | Actual marriage activation | Show or clearly dramatise the actual akad / marriage event, not merely a vague statement that the arrangement has begun. Set a clear time marker. Research any specific procedure before including factual details. |
-| Chapter 24 | First practical phase of married life | Correct the unmarked POV switch. Make the declared Irfan POV consistent, or use a separately approved structural split. |
-| Chapter 25 | Domestic closeness and emotional boundary test | Preserve the approved Chapter 25 events/dialogue. Treat it as occurring after the marriage activation. Do not insert a contradictory unmarried-status line. |
-| Chapters 26–27 | Diverging futures and Alya's love recognition | Clarify that the two-year arrangement is active and how much time has elapsed; do not let the contract duration become vague. |
+| After Chapter 25 and before Chapter 26 | Actual marriage activation | Preserve Chapters 23–25 as pre-marriage. Show informed final acceptance and the actual marriage event / clear confirmation before Chapter 26. Research any specific procedure before including factual details. |
+| Chapter 24 | Pre-marriage practical discussion and Maya visit | Keep it pre-marriage. Correct the unmarked POV switch and keep the declared Irfan POV consistent. |
+| Chapter 25 | Practical boundaries and early closeness, before finalisation | APPROVED CANON. It explicitly says the arrangement is not finalised; preserve it as pre-marriage. Do not alter its events or dialogue without separate author approval. |
+| Chapters 26–27 | Post-marriage future pressures and Alya's love recognition | Add a clear post-marriage marker in Chapter 26; clarify that Alya is considering her own career / overseas decision, not whether to marry. Clarify elapsed time and the active two-year arrangement. |
 | Chapter 28 | Alya ends the arrangement / leaves | Distinguish ending the private agreement and leaving the shared home from the legal status of the marriage. These are not automatically the same event. |
 | Chapter 29 | Irfan's recognition and separate overseas life | Align with the chosen marriage-status outcome. Preserve Irfan's post-separation recognition and avoid a second acceptance of the same job offer. |
 | Chapter 30 + Epilogue | Reunion and freely chosen future | Align rings, marital status and any new marriage decision with the selected exit path. The old no-love clause must not return. |
@@ -104,9 +104,9 @@ DEC-040 approves the fictional marital-status direction only. It does not approv
 2. **Completed — Marriage Timeline & Term Sheet D0.1 created:** relative anchors, proposed two-year term, domestic-care boundaries, Path A separation continuity and unresolved author confirmations are documented. The term sheet is a proposal, not canon.
 3. Lock the minimum practical arrangement details needed on-page, including Alya's agency, Maya's care routine, household boundaries and how the cat business continues. Do not invent custody / guardianship changes.
 4. Research only jurisdiction-specific legal / religious details that the chosen setting and scenes explicitly require; do not add procedural exposition that the story does not need.
-5. Revise Chapter 23 to show informed final acceptance and the private no-love promise without conflating it with legal status.
-6. Add the actual marriage activation and clear time transition between Chapters 23 and 24; revise Chapter 24's POV inconsistency and establish the first post-marriage domestic phase.
-7. Preserve Chapter 25 approved canon text; check only for contradictions created by surrounding revised chapters.
+5. Keep Chapter 23 as the private no-love promise / ongoing discussion; add informed final acceptance in the post-Chapter-25 bridge, not retroactively in Chapter 23.
+6. Add the actual marriage activation and clear time transition after Chapter 25 and before Chapter 26. Keep Chapter 24 pre-marriage and repair its POV inconsistency. Establish the post-marriage phase in Chapter 26.
+7. Preserve Chapter 25 approved canon text and events unchanged. It is the pre-marriage anchor for the revised timeline.
 8. Reconcile Chapters 26–30 and Epilogue with the timeline and Path A: remove any implication that the marriage is dissolved or that a new akad occurs; preserve emotional separation and mutual reconciliation.
 9. Remove embedded editorial notes from affected chapter files only after retaining them in a separate audit record; correct stale Voice Bible approval metadata.
 10. Run regression checks for POV, PCSE, CEMS, M13 knowledge state, beat preservation, romance progression, word count and reader retention. Present changed chapters for review; no revised chapter becomes canon without separate author approval.
@@ -120,6 +120,6 @@ DEC-040 approves the fictional marital-status direction only. It does not approv
 - No legal / religious process, wedding date, divorce, custody, guardianship, immigration or financial term is approved here.
 - All chapter approval states remain as recorded in the Complete Manuscript README and Canon Register.
 
-See [Marriage Timeline & Term Sheet D0.1](MARRIAGE_TIMELINE_AND_TERM_SHEET_D0_1.md) for the proposed chronology and practical continuity framework.
+See [Marriage Timeline & Term Sheet D0.2](MARRIAGE_TIMELINE_AND_TERM_SHEET_D0_2.md) for the revised chronology and practical continuity framework. D0.1 is retained as the earlier proposal.
 
 **End — CONTRACT-MARRIAGE INTEGRATION PLAN D0.1 (updated after DEC-040 and timeline draft)**
