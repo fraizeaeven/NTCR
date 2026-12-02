@@ -90,29 +90,26 @@ However, choices still have causes even if not fully verbalised; consequences st
 | M10 — QC | Distinguish productive ambiguity from confusion, contradiction or implausibility. Do not mark a deliberate unanswered motive as a defect by default. |
 | M12 — Change | Preserve this layer when adapting milestones. A request for more logic must not automatically become a demand for more explanation. |
 
-## 8. Worked application — Janji Yang Tidak Jadi (illustrative, not canon)
+## 8. Worked application — D3.0 romance rebuild (illustrative, not canon)
 
-ML visits FL's already-operating pet hotel as part of his professional evaluation of a possible turnaround target. He is also worried about his niece and facing pressure from his mother to marry. He speaks with FL and then decides to propose a contract marriage, offering an allowance to help sustain the business.
-
-The engine may accept this sequence without requiring the author to explain every internal step at the point of decision.
+Alya's independent cat hotel is under pressure. Irfan enters her professional world through a credible business evaluation. Several encounters create friction, curiosity and attraction before he proposes a genuine marriage with a separate private arrangement. The proposal is a flawed attempt to make emotional uncertainty predictable; the story does not need to explain every internal step at the moment he makes it.
 
 What must be legible:
-- Why ML is at the pet hotel in a professional capacity.
-- That he has personal pressures in the background.
-- That a conversation with FL occurs before his proposal.
-- What he proposes and what the offer means in practical terms.
-- FL's freedom to accept, reject, question or negotiate.
-- The consequences of combining a marriage proposal with financial support.
+- Why Irfan is visiting the cat hotel professionally.
+- What Alya is protecting in her business and why she challenges him.
+- That repeated interaction precedes the proposal.
+- The practical and personal motives visible at that point.
+- Alya's genuine freedom to question, negotiate or refuse.
+- The separation between business support and marital consent.
 
-What may remain open for now:
-- The exact instant thought that produces the idea.
-- Whether ML himself fully understands why he chooses FL at that moment.
-- Whether attraction, curiosity, admiration, timing, instinct or several factors contribute.
-- The full emotional meaning of the encounter.
+What may remain open:
+- Whether Irfan fully understands his attraction when he proposes.
+- The exact mix of curiosity, admiration, family pressure, fear and instinct behind his choice.
+- The full emotional meaning of their early encounters.
 
-Do not invent a secret strategic calculation to make the decision appear perfectly rational. Do not make the proposal coercive by tying business survival to romantic consent. The scene can move forward and let later events deepen its meaning.
+Do not import old D0–D2 story beats, previous allowance mechanics or legacy character motives into D3.0. Do not invent a hidden calculation to make the proposal perfectly rational. The action must be clear, consequential and ethically legible; the deeper emotional meaning may emerge later.
 
-This application is illustrative PRE-CANON guidance only. It does not approve new story facts or settle the contract's legal mechanics.
+This example is a craft illustration only. The D3.0 Story Bible and architecture remain the sole story sources.
 
 ## 9. Authoring checklist
 

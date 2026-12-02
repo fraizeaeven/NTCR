@@ -172,17 +172,18 @@ See `PROGRESSIVE_CHARACTER_STATE_SHEET_TEMPLATE.md`.
 
 Never present DRAFT-OBSERVED or PLANNED information as an event that has already happened.
 
-## 9. Story application rules
+## 9. Story application rules — D3.0
 
-For *Janji Yang Tidak Jadi*:
-- Maya being in Darjah 2 does not make her emotionally or socially mature beyond her age.
-- Maya hearing Alya's name or asking Irfan about Alya does not mean Maya has met Alya.
-- The first meeting between Maya and Alya is a separately scheduled event. The chapter, setting, who initiates it, what Maya has been told, and what each adult expects must be planned before drafting that scene.
-- Until that event is marked COMPLETED in an author-reviewed draft, all later chapters must preserve “Maya has not met Alya”.
-- Do not infer Maya's feelings about Alya from Irfan's hopes or Alya's intentions.
-- Apply the same state discipline to Irfan, Alya, Izzati, Nadia, Irfan's mother, Alya's family, staff and any later recurring character.
+For the D3.0 rebuild of *Janji Yang Tidak Jadi*:
+- Maya is in Darjah 2; keep her reasoning, vocabulary and emotional interpretation age-appropriate.
+- The D3.0 beat sheet plans an early Maya–Alya interaction in Chapter 3. This remains PLANNED until an author-reviewed draft actually depicts it.
+- Do not upgrade Maya's awareness, contact, familiarity or trust beyond what the new chapter text establishes.
+- A child's question, drawing, politeness or willingness to approach a cat does not automatically mean attachment, acceptance or adult-level understanding of the marriage.
+- Track Alya, Irfan, Maya and each new supporting character against the D3.0 character register. Nura Hani, Danish, Puan Mariam, Rania and Aqil remain proposed until approved.
+- Legacy Izzati / Nadia character states and old Chapter 11 first-meeting constraints are archived; do not carry them into D3.0.
+- Every first meeting, disclosure, promise, jealousy trigger, trust repair and separation consequence must have a planned or on-page source event.
 
-This application is a continuity safeguard, not a decision about which chapter the first meeting must occur in.
+This application is a continuity safeguard. The D3.0 beat sheet is the active plan; actual chapter text determines completed state.
 
 ## 10. Acceptance tests
 
