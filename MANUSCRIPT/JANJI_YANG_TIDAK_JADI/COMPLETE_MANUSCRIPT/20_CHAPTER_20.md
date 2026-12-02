@@ -97,7 +97,7 @@ Aku mengambil semula dokumen tersebut. Dia tidak meminta maklumat sulit atau mah
 
 Aku memandangnya.
 
-“Awak tak perlu jadikan jawapan sementara itu sebagai keputusan akhir,” katanya. “Cuma jangan panggil ia sesuatu yang lain.”
+“Itu jawapan awak buat masa ni. Tak perlu jadikan keputusan akhir. Tapi jangan sorok belakang ayat lain.”
 
 Aku mengangguk.
 
