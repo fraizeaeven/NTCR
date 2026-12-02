@@ -159,10 +159,10 @@ Permitted final range: 1,400–2,000 words. Do not pad; expand only where the em
 
 **Active standard:** [Romance Voice & 85:15 Standard](../FOUNDATION/ROMANCE_VOICE_AND_RATIO_STANDARD_D3_0.md).
 
-- Alya's F1+F3+F4 voice and Irfan's M1+M3+M5 voice are applied to spoken dialogue and Alya's first-person narration.
+- The archived D2.0 Chapters 1–3 voice is the primary style reference: Alya's first-person 'aku' narration uses spontaneous self-talk, conversational observations, situational humour and natural BM-English; Irfan's first-person 'aku' narration is concise, observant, practical and emotionally restrained.
 - Non-romance operational detail is compressed to the information required for the scene's purpose.
 - First-meeting chemistry is foregrounded through conversational friction, mutual attention, restraint and one small physical near-contact; no love declaration or premature intimacy.
-- The revised draft is 1,440 words and remains non-canon pending author review.
+- This earlier pass is superseded by Section 12. The current revised draft is 1,447 words and remains non-canon pending author review.
 
 
 ## 12. Voice-source revision — archived D2.0 Chapters 1–3 (2026-12-02)
