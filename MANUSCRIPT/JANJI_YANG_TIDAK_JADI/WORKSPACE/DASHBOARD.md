@@ -20,6 +20,9 @@ Foundation decisions are approved and canon. CH01 scene plan is being developed;
 D3.0 only; preserve Author Voice D2.0, Dialogue Voice Bible, CEMS-01, PCSE-01, CINM-01, M12 and M13. First-person Alya/Irfan POV. Marriage is genuine; two years applies only to private arrangement; no-love ends that arrangement, not the legal marriage. Path A: no divorce or new akad. Business support and marriage consent remain separate. New cast and Aster Pet Group remain proposals.
 
 
+## Current scene plan
+[CH01 detailed scene plan](SCENE_PLANS/CH01_SCENE_PLAN_D3_0.md) · Three-scene outline, character-state changes, reveal control and M13 confidence gates. Author review required; no prose drafting until Irfan's professional mandate and timeline are confirmed.
+
 ## Prologue
 [Draft D3.0](../PROLOGUE/DRAFT_D3_0.md) · [Packet and QC](../PROLOGUE/PROLOGUE_PACKET_D3_0.md) · Target 700–1,000 words.
 
