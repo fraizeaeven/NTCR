@@ -68,3 +68,10 @@
 - Recorded manuscript length at approximately 47,057 words; all Chapters 1–30 and the Epilogue remain within the 1,400–2,000-word target after excluding metadata and embedded editorial notes. The Prologue remains the approved 467-word exception.
 - Flagged the un-enacted contract-marriage premise, Chapter 24 POV switch, duplicate overseas-offer acceptance sequence, Alya's under-shown overseas transition, Maya's practical relocation bridge, embedded editorial notes in 11 chapters, and smaller voice / prose cleanup items.
 - No chapter prose, story canon or relationship state was changed. All proposed story fixes remain subject to author approval.
+
+
+## 2026-12-02 — Contract-marriage premise direction confirmed (DEC-038)
+
+- Recorded the author's decision to retain a true, enacted contract-marriage premise: Alya and Irfan must actually marry through the arrangement before the later separation / reunion arc.
+- Updated the Canon Register, Author Decision Log and Manuscript Consistency & Romance Progression Audit. AUD-001 is resolved at the premise-direction level; the manuscript still requires a chapter-by-chapter integration plan and approved revisions.
+- No chapter prose or relationship-state data was changed. Wedding / akad / registration timing, jurisdiction-specific legal and religious mechanics, two-year term commencement, residence arrangements and any dissolution procedure remain open. Existing chapter approval statuses are unchanged.
