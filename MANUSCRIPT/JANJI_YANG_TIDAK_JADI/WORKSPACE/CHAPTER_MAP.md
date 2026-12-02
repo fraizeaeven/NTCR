@@ -5,7 +5,7 @@
 
 | Ch | Title | POV | Stage | Status |
 |---|---|---|---|---|
-| 01 | The cat that will not cooperate | Alya | Hook | PACKET IN PROGRESS |
+| 01 | The cat that will not cooperate | Alya | Hook | DRAFT D3.0 — AUTHOR REVIEW |
 | 02 | The return visit | Irfan | Inciting Incident | PACKET IN PROGRESS |
 | 03 | Maya's first impression | Alya | Inciting Incident | PACKET IN PROGRESS |
 | 04 | The family expectation | Irfan | Inciting Incident | PACKET IN PROGRESS |
