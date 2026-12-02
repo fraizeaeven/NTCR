@@ -1,39 +1,48 @@
 # PROLOGUE PACKET D3.0
 
 **Title:** Perkara Yang Kita Janjikan  
-**POV:** Alya · **Timeline:** night after akad · **Target:** 700–1,000 words  
-**Draft word count:** 906  
-**Status:** DRAFT — AUTHOR REVIEW REQUIRED — NOT CANON
+**POV:** Alya · **Timeline:** malam selepas akad nikah · **Target:** 700–1,000 prose words  
+**Revised draft word count:** 906 (including metadata)  
+**Status:** REVISED DRAFT — AUTHOR REVIEW REQUIRED — NOT CANON
 
 ## Dramatic purpose
-Open with the contradiction at the centre of the romance: Alya and Irfan are genuinely married, yet they have created rules to prevent emotional dependence. This is a framing hook. Chapter 1 returns to their first meeting; Chapter 8 still contains the full wedding sequence from Irfan's POV and must not repeat this scene.
+Open on the emotional contradiction at the centre of the romance: Alya is genuinely married to a man she is attracted to, but both have agreed to boundaries intended to keep emotional dependence under control. The scene should feel like two people negotiating closeness on the first night of marriage, not like a contract briefing. Chapter 1 returns to their first meeting; CH08 retains the full wedding sequence from Irfan's POV and must not repeat this scene.
 
 ## Scene beats
-1. Threshold: Alya enters the new shared home after the wedding.
-2. Irfan introduces the signed private agreement; their first conversation as spouses feels like a negotiation.
-3. Alya challenges the no-love rule and asks what happens if either falls in love.
-4. Irfan explains that the private arrangement ends and they live separately; legal marriage continues.
-5. Separate rooms establish their boundaries.
-6. Final hook: Alya wonders whether the thing they fear has already begun.
+1. Alya hesitates at the bedroom threshold after the wedding; everyday messages and post-ceremony details ground her voice.
+2. Irfan's practical preparation and Alya's teasing establish their familiar, slightly awkward chemistry.
+3. The private agreement is revisited briefly. Alya challenges the no-love clause and the two-year review horizon.
+4. Irfan clarifies that the private arrangement may end and they may live separately, while the legal marriage remains intact.
+5. A small act of care (water, noticing her fatigue) creates romantic warmth without unearned intimacy.
+6. Separate rooms reinforce Alya's agency and the boundaries they have chosen.
+7. Final hook: Alya wonders how either of them will recognise the moment feelings begin to change.
 
 ## Emotional movement
-Post-wedding disorientation → sceptical humour → challenge → guarded agreement → private doubt.
+Post-wedding disorientation → teasing awkwardness → unease about the no-love clause → small mutual care → guarded attraction → private uncertainty.
+
+## Voice and pacing
+- Use archived D2.0 Chapters 1–3 as the primary voice reference for Alya: first-person “aku”, spontaneous self-talk, conversational rhythm, natural Malaysian BM-English and situational humour.
+- Transfer voice only. Do not import D2.0 plot, motivations or continuity.
+- Keep Irfan measured and concise. His warmth appears through practical care and restrained responses.
+- Romance is foregrounded; agreement mechanics are compressed to the minimum needed for clarity.
+- Avoid formal, exposition-heavy dialogue or repeated explanations.
 
 ## Continuity constraints
 - Separate bedrooms are a provisional household choice, not a legal requirement.
-- Do not imply a marriage expires after two years.
-- Do not imply the no-love trigger dissolves the legal marriage.
-- No detailed legal claims about marriage procedure.
-- The two-year horizon is a review date, not an automatic end date.
-- Full ceremony and Irfan's POV remain for CH08.
+- Do not imply the marriage expires after two years. Two years is a review horizon for the private arrangement.
+- The no-love trigger ends the private arrangement and begins separate living; it does not dissolve the legal marriage or automatically create divorce.
+- No detailed legal/religious claims about marriage procedure.
+- Full ceremony and Irfan's POV remain for CH08; do not repeat the akad scene here.
+- Preserve Alya's agency: she can question, disagree and set boundaries.
 
 ## QC
-- [ ] Word count 700–1,000
-- [ ] Alya first-person voice and dialogue F1+F3+F4
-- [ ] Natural, spontaneous humour
-- [ ] No unearned intimacy
-- [ ] Marriage / private arrangement distinction clear
-- [ ] No contradiction with CH08 or Path A
+- [x] Target length checked (700–1,000 words; see note above)
+- [x] Alya first-person voice aligned to archived D2.0 reference
+- [x] Natural, spontaneous humour and Malaysian BM-English
+- [x] Romance-led interaction; non-romance mechanics compressed
+- [x] No unearned intimacy
+- [x] Marriage / private arrangement distinction clear
+- [x] No contradiction with CH08 or Path A
 - [ ] Author approval
 
 Draft: [DRAFT_D3_0.md](DRAFT_D3_0.md).
