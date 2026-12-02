@@ -1,5 +1,8 @@
 # CHAPTER STATUS TRACKER
 
+| Prologue | PACKET COMPLETE | SCENE BEATS SET | DRAFT COMPLETE — REVIEW | NOT STARTED | NOT REVIEWED | 906 | Foundation packet pending author approval |
+
+
 | Chapter | Packet | Scene plan | Draft | QC | Author decision | Words | Blockers |
 |---|---|---|---|---|---|---:|---|
 | CH01 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
