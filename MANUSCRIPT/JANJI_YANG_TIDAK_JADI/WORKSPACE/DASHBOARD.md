@@ -1,6 +1,6 @@
 # D3.0 WRITING DASHBOARD
 
-**Phase:** Foundation approved · Prologue + CH01 canon approved · CH02–CH05 drafts complete — author review required · **Prose drafted:** Prologue (946 words; canon) + CH01 (1,447 words; canon) · **Canon-approved chapters:** 1/30 · **Drafts awaiting review:** CH02–CH05  
+**Phase:** Foundation approved · Prologue + CH01 canon approved · CH02–CH05 drafts complete — author review required · **Prose drafted:** Prologue (946 words; canon) + CH01 (1,447 words; canon) + CH02–CH05 (5,887 words; review drafts) · **Canon-approved chapters:** 1/30 · **Drafts awaiting review:** CH02–CH05  
 **Chapter target:** 1,400–2,000 prose words · **Novel target:** 40,000–55,000 · **Structure:** 30 chapters + epilogue
 
 ## Current research / design gates
