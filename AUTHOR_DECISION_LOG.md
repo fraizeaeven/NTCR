@@ -61,3 +61,14 @@ The author approved the revised CH01 draft, “The Cat That Will Not Cooperate,�
 **Date:** 2 December 2026 · **Status:** AUTHOR-DIRECTED REVISION ORDER
 
 Revise the D3.0 prologue before proceeding to CH02. Use archived D2.0 Chapters 1–3 as the primary Alya voice reference (style transfer only), foreground post-akad romantic tension and emotional texture, keep non-romance agreement exposition compact, and preserve the genuine marriage / private arrangement distinction, two-year review horizon, no-love trigger and separate-room boundary. The revised prologue remains non-canon until explicitly approved.
+
+
+## D3-013 — Prologue D3.0 prose approved as canon
+**Date:** 2 December 2026 · **Status:** AUTHOR-APPROVED CANON
+
+The author approved the revised prologue “Perkara Yang Kita Janjikan” as D3.0 canon. Preserve the current 946-word version, Alya first-person POV, post-akad framing, separate-room boundary, no-love trigger and two-year private review horizon. CH08 remains the full wedding chapter from Irfan's POV and must not repeat the prologue scene.
+
+## D3-014 — CH02–CH05 drafting order
+**Date:** 2 December 2026 · **Status:** AUTHOR-DIRECTED PRODUCTION ORDER
+
+Proceed with CH02–CH05 as D3.0 drafts. Each chapter targets 1,400–2,000 prose words, first-person POV and archived D2.0 Alya/Irfan voice, with approximately 85:15 romance-to-non-romance reading experience. Preserve at least three distinct voluntary non-business interactions initiated or extended by Irfan before the CH06 proposal. Business support must remain separate from marriage consent. New supporting-cast names and unresolved legal, guardianship, finance and corporate mechanics remain unapproved/research-gated. New prose remains non-canon until author approval.
