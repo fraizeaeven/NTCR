@@ -6,10 +6,10 @@
 | Ch | Title | POV | Stage | Status |
 |---|---|---|---|---|
 | 01 | The cat that will not cooperate | Alya | Hook | CANON APPROVED |
-| 02 | The return visit | Irfan | Inciting Incident | PACKET IN PROGRESS |
-| 03 | Maya's first impression | Alya | Inciting Incident | PACKET IN PROGRESS |
-| 04 | The family expectation | Irfan | Inciting Incident | PACKET IN PROGRESS |
-| 05 | Terms before trust | Alya | Inciting Incident | PACKET IN PROGRESS |
+| 02 | The return visit | Irfan | Inciting Incident | DRAFT D3.0 — AUTHOR REVIEW (1,448 words) |
+| 03 | Maya's first impression | Alya | Inciting Incident | DRAFT D3.0 — AUTHOR REVIEW (1,464 words) |
+| 04 | The family expectation | Irfan | Inciting Incident | DRAFT D3.0 — AUTHOR REVIEW (1,484 words) |
+| 05 | Terms before trust | Alya | Inciting Incident | DRAFT D3.0 — AUTHOR REVIEW (1,491 words) |
 | 06 | The proposal | Irfan | Inciting Incident | PACKET IN PROGRESS |
 | 07 | The negotiation | Alya | First Plot Point | PACKET IN PROGRESS |
 | 08 | The wedding and the threshold | Irfan | First Plot Point | PACKET IN PROGRESS |
