@@ -27,3 +27,8 @@ They remain legally married through separation, overseas period, reunion and epi
 ## D3-007 — New cast and corporate twist
 **Date:** 2 December 2026 · **Status:** PROPOSED / NOT CANON  
 Develop Nura Hani, Danish, Puan Mariam, Rania and Aqil. The proposed twist connects Irfan's turnaround assignment to a regional pet-care consolidation plan that may affect Alya's business. Details require review and research.
+
+
+## D3-008 — Irfan's professional mandate in CH01
+**Date:** 2 December 2026 · **Status:** AUTHOR-APPROVED CHAPTER DECISION  
+Irfan's role in the first meeting is Corporate Acquisition Evaluator: he assesses businesses that may be suitable for acquisition or merger. In CH01 he attends a pre-arranged initial operational-evaluation appointment at Alya's cat-care business. He may disclose the broad purpose but must not identify a prospective buyer, client, group or specific transaction. The meeting is professional, not a purchase offer or rescue. CH02 is his scheduled return visit. This approval establishes his role and CH01 meeting frame; it does not approve any unnamed buyer, acquisition target, group or transaction mechanics.
