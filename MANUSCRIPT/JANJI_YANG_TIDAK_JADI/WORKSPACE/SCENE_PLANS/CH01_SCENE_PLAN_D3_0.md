@@ -120,17 +120,17 @@ Permitted final range: 1,400–2,000 words. Do not pad; expand only where the em
 | Cat-care operational details | Medium | Keep observable and conservative; research specific procedures if used |
 | Financial pressure signal | Medium | Use a light touch; exact debt facts remain unrevealed |
 
-**Confidence gate:** Do not draft CH01 prose until Irfan's professional mandate, the appointment setup and the timeline link to CH02 are confirmed. Target ≥95% confidence after those decisions and continuity checks.
+**Confidence gate:** The mandate and initial appointment setup are author-approved and executed in the draft. Before CH02 drafting, align the exact calendar date and return-visit interval in the master timeline. Target ≥95% confidence after continuity checks.
 
 ## 8. Author review checklist
 
 - [ ] Approve / revise the three-scene progression
 - [ ] Approve / revise the cat-care incident and Alya's consequential choice
-- [ ] Confirm Irfan's professional mandate and why he has an appointment
+- [x] Confirm Irfan's professional mandate and why he has an appointment
 - [ ] Approve / revise the ending hook
 - [ ] Confirm timeline continuity with CH02 and CH03
 
-**Canon status:** Foundation logic is canon. This chapter's detailed scene execution remains a proposal until author review.
+**Canon status:** Foundation logic and Irfan's broad CH01 professional mandate are approved. CH01 scene execution and prose remain draft-only until author review.
 
 
 ## 9. Author decision — Irfan's professional mandate (2026-12-02)
