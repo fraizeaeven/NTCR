@@ -1,146 +1,224 @@
 # PROLOGUE — Perkara Yang Kita Janjikan
 
-**POV:** Alya · **Timeline:** malam selepas akad nikah · **Status:** DRAFT D3.0 — belum canon  
-**Sasaran:** 700–1,000 perkataan (sekitar separuh panjang bab biasa)
+**POV:** First person — Alya  
+**Timeline:** Malam selepas akad nikah  
+**Status:** REVISED DRAFT D3.0 · AUTHOR REVIEW REQUIRED · NOT CANON  
+**Target:** 700–1,000 prose words
 
-Aku sangka perkara paling susah tentang berkahwin ialah memilih baju, menahan senyum sepanjang majlis, dan menjawab soalan saudara-mara yang entah datang dari mana.
+Aku ingat selepas akad, perkara paling susah ialah senyum sampai pipi lenguh.
 
-Rupanya, yang paling susah ialah berdiri di depan sebuah pintu dan tertanya-tanya sama ada aku patut masuk.
+Rupanya bukan.
 
-Pintu bilik itu terbuka sedikit. Cahaya lampu dari dalam jatuh memanjang ke lantai koridor. Di tangan kanan aku ada beg kecil. Di tangan kiri, telefon yang sejak tadi tidak berhenti menyala dengan ucapan tahniah.
+Perkara paling susah ialah masuk ke bilik sendiri selepas semua orang balik, sedangkan lelaki yang baru sah menjadi suami aku sedang menunggu di ruang sebelah.
 
-Aku sudah sah menjadi isteri orang.
+Aku berdiri depan pintu dengan beg kecil di tangan. Telefon pula tak berhenti berbunyi. Ucapan tahniah, gambar majlis, sticker bunga, soalan bila nak buat kenduri sebelah sana.
 
-Ayat itu masih terasa pelik apabila diulang dalam kepala.
+“Awak nak berdiri dekat situ sampai pagi?”
 
-“I need to explain something.”
+Suara Irfan datang dari dalam.
 
-Suara Irfan datang dari dalam bilik. Tenang seperti biasa. Seolah-olah dia sedang memulakan mesyuarat, bukannya bercakap dengan perempuan yang baru beberapa jam tadi sah menjadi isterinya.
+Aku jenguk. Dia berdiri dekat meja kecil, lengan kemeja sudah dilipat sampai siku. Kotnya tersangkut pada belakang kerusi. Nampak lebih santai daripada tadi, masa duduk di depan tok kadi.
 
-Aku melangkah masuk.
+“I'm considering it.”
 
-Bilik itu kemas. Terlalu kemas, kalau hendak dibandingkan dengan keadaan bilik aku di rumah. Dua beg pakaian diletakkan di sisi almari. Satu di sebelah kiri, satu lagi di sebelah kanan. Di atas meja, ada dua gelas air dan satu sampul nipis.
+“Kenapa?”
+
+“Saya tengah fikir macam mana nak biasakan diri panggil awak suami.”
+
+Dia diam sekejap.
+
+“Awak boleh panggil Irfan macam biasa.”
+
+“Bagus. Satu masalah selesai.”
+
+Aku masuk. Dia tarik kerusi untuk aku, tapi aku letak beg dulu sebelum duduk. Atas meja ada dua gelas air dan satu sampul nipis. Sudah tentu.
 
 Aku pandang sampul itu.
 
-“Dokumen lagi?”
+“Please tell me itu bukan dokumen tambahan.”
 
-“Bukan dokumen rasmi.” Irfan menarik kerusi untuk aku. “Salinan persetujuan kita.”
+“Bukan dokumen rasmi.”
 
-Aku tidak duduk.
+“Leganya. Saya ingat lepas akad tadi ada ujian bertulis pula.”
 
-“Awak memang tak boleh bercakap tanpa kertas, ya?”
+Hujung bibirnya bergerak sedikit. Senyum kecil yang cepat hilang.
 
-Dia berhenti seketika. Ada sesuatu bergerak di hujung bibirnya, hampir menjadi senyuman.
+“Salinan persetujuan kita. Saya fikir lebih baik kita semak sekali lagi.”
 
-“Lebih mudah kalau semuanya jelas.”
+Aku duduk dan tarik sampul itu ke arah sendiri.
 
-“Untuk siapa?”
+“Awak memang tak boleh biarkan satu malam berlalu tanpa paperwork, ya?”
 
-Kali ini dia memandang aku betul-betul.
+“Kalau ada perkara yang kita dah persetujui, lebih baik kita jelas.”
 
-“Untuk kita berdua.”
+Aku keluarkan helaian pertama. Aku tahu kandungannya. Aku dah baca sebelum ini. Aku juga yang minta beberapa bahagian diubah. Tapi bila tengok semula malam ini, semuanya terasa lain.
 
-Aku akhirnya duduk. Bukan kerana dia menarik kerusi. Aku cuma tidak mahu nampak seperti orang yang takut kepada sekeping kertas.
+Mungkin sebab cincin di jari aku masih baru.
 
-Sampul itu terbuka. Di dalamnya ada beberapa helaian yang sudah aku baca berkali-kali sebelum bersetuju. Tempoh dua tahun. Ruang peribadi. Tanggungjawab yang dipersetujui. Hal kewangan yang tidak dicampurkan dengan urusan perniagaan aku. Dan satu perkara yang masih terasa tidak masuk akal walaupun aku sendiri sudah menurunkan tandatangan.
+Mungkin sebab nama Irfan sekarang ada dalam ruang yang sebelum ini kosong.
 
-Jangan jatuh cinta.
+Dua tahun sebagai tempoh untuk menilai semula aturan kami. Tanggungjawab yang dipersetujui. Ruang peribadi. Hal kewangan yang berasingan daripada urusan cat hotel aku.
 
-Aku menyentuh hujung kertas itu.
+Dan satu klausa yang dari awal lagi aku rasa macam ditulis oleh orang yang terlalu yakin manusia boleh ikut arahan.
 
-“Awak betul-betul fikir kita boleh kawal benda macam ni?”
+“Yang ini,” aku ketuk perlahan pada helaian. “Awak masih nak kekalkan?”
 
-Irfan tidak terus menjawab. Dia berdiri di hujung meja, kedua-dua tangannya bersandar pada permukaan kayu.
+Irfan ikut memandang.
 
-“Kita boleh kawal tindakan kita.”
+“Ya.”
 
-“Itu bukan jawapan.”
+“Kalau salah seorang daripada kita jatuh cinta, kita kena beritahu. Lepas tu aturan peribadi ini tamat dan kita tinggal berasingan.”
 
-“Itu jawapan yang saya ada.”
+“Betul.”
 
-Aku ketawa kecil. Bukan sebab lucu. Lebih kepada aku tidak tahu hendak buat apa dengan lelaki ini.
+Aku angkat muka.
 
-Hari ini, dia memegang tangan aku ketika akad. Dia menyebut nama aku dengan jelas. Dia memandang aku seolah-olah keputusan itu bukan sesuatu yang dibuat sambil lewa. Tetapi sekarang, lelaki yang sama sedang menerangkan bagaimana kami patut memastikan perasaan tidak mengganggu perkahwinan sendiri.
+“Awak dengar tak macam mana bunyinya? Kita baru kahwin, tapi dah ada peraturan kalau jatuh cinta.”
 
-“Kalau salah seorang daripada kita jatuh cinta?” soalku.
+“Saya tahu.”
 
-Matanya turun seketika kepada helaian di atas meja.
+“Macam pelik.”
 
-“Kita beritahu.”
+“Saya tak kata ia biasa.”
 
-“Lepas tu?”
+Aku tahan senyum. Entah kenapa, jawapan itu buat aku kurang geram.
 
-“Kita tamatkan persetujuan peribadi ini. Kita tinggal berasingan.”
+“Tapi awak tetap nak?”
 
-Aku diam.
+Dia tak terus menjawab. Matanya turun pada dokumen, kemudian kembali kepada aku.
 
-“Perkahwinan kita?” Aku sengaja bertanya walaupun aku tahu jawapannya.
+“Saya nak kita jujur kalau perasaan salah seorang berubah. Saya tak mahu kita berpura-pura semuanya masih sama hanya sebab kita dah bersetuju dengan aturan ini.”
 
-“Tidak terbatal hanya kerana persetujuan itu tamat.”
+Aku mainkan hujung kertas dengan jari.
 
-Sekurang-kurangnya dia tidak cuba menyembunyikan perkara tersebut. Itu satu perkara yang aku hargai tentang Irfan. Dia boleh jadi terlalu tersusun, terlalu berhati-hati, kadang-kadang menyakitkan hati. Tetapi apabila dia memilih untuk menjawab, dia jarang memberi jawapan yang kabur.
+“Dan kalau aturan itu tamat, perkahwinan kita?”
 
-“Dan kalau sampai dua tahun kita tak jatuh cinta?”
+“Masih kekal. Persetujuan peribadi ini bukan perkahwinan kita.”
 
-“Kita bincang semula. Tiada siapa wajib menyambung aturan yang sama.”
+Sekurang-kurangnya dia tak cuba menjadikan semuanya satu benda. Aku tak perlu teka maksudnya, dan aku tak perlu pura-pura faham.
 
-Aku meneliti wajahnya. Ada garis letih di bawah mata lelaki itu. Sejak beberapa minggu lalu, aku sudah belajar bahawa Irfan tidak banyak bercakap tentang perkara yang membebankan fikirannya. Dia akan susun semuanya dalam kepala, buat keputusan, kemudian datang dengan jawapan yang kelihatan sempurna.
+“Dua tahun itu pun bukan tarikh luput, kan?” aku tanya.
 
-Mungkin itulah yang membuatkan aku bersetuju.
+“Bukan. Kita bincang semula bila sampai waktunya. Tiada siapa perlu teruskan aturan yang sama kalau ia tak lagi sesuai.”
 
-Bukan kerana aku percaya semuanya akan berjalan seperti yang dirancang. Aku cuma mahu percaya bahawa kali ini, aku masih boleh memilih. Aku boleh berkata tidak. Aku boleh menetapkan sempadan. Dan jika suatu hari nanti aku tidak lagi mampu hidup dalam aturan ini, aku boleh keluar daripadanya tanpa perlu meminta izin sesiapa.
+Aku angguk perlahan.
 
-Aku juga tidak mahu menipu diri sendiri.
+Irfan menolak gelas air ke arah aku.
 
-Aku tertarik kepada lelaki di depan aku. Kepada cara dia mendengar walaupun wajahnya nampak seperti sedang menilai semua kemungkinan. Kepada caranya mengingati perkara kecil yang aku sendiri sudah lupa pernah sebut. Kepada sisi lembut yang sesekali muncul apabila dia bersama Maya.
+“Awak belum minum sejak tadi.”
 
-Tetapi tertarik bukan bermaksud percaya.
+Aku pandang gelas itu, kemudian dia.
 
-Dan berkahwin bukan bermaksud aku sudah mengenalinya.
+“Awak perasan?”
 
-“Baiklah,” kataku sambil menutup sampul itu. “Kita cuba.”
+“Dari tadi awak pegang telefon.”
 
-Irfan mengangguk. Tiada senyuman lega. Tiada janji manis. Cuma satu anggukan kecil yang entah kenapa terasa lebih jujur daripada ucapan panjang.
+Aku ambil gelas. Airnya masih sejuk.
 
-Aku bangun dan mengambil beg di lantai.
+“Terima kasih.”
+
+Dia duduk bertentangan. Tak rapat sangat. Tak jauh sangat. Jarak yang mungkin dia fikir paling sesuai untuk dua orang yang baru beberapa jam menjadi suami isteri.
+
+Aku minum sedikit.
+
+“Awak tak rasa awkward?”
+
+“Rasa.”
+
+Aku hampir tersedak.
+
+“Really?”
+
+“Awak ingat saya tak?”
+
+Aku ketawa kecil. Kali ini betul-betul sebab lucu.
+
+“Entahlah. Muka awak dari tadi macam tengah semak laporan.”
+
+“Saya memang sedang fikir.”
+
+“See?”
+
+Dia tunduk, menyembunyikan senyum yang kali ini sempat aku nampak.
+
+Ada sesuatu tentang lelaki ini yang buat aku susah nak membaca dia. Dia boleh jadi sangat teratur sampai aku rasa mahu kacau susunan barang atas mejanya. Tapi dia juga ingat perkara kecil. Dia tahu bila aku belum makan. Dia tak pernah memaksa aku menjawab cepat. Dan setiap kali bersama Maya, suaranya berubah sedikit—lebih lembut, lebih sabar.
+
+Aku tertarik kepada semua itu.
+
+Itu yang aku tak boleh nafikan.
+
+Tapi tertarik bukan bermaksud aku sudah percaya sepenuhnya. Dan berkahwin bukan bermaksud aku perlu menyerahkan semua keputusan kepada dia.
+
+“Awak tahu saya masih boleh ubah fikiran tentang banyak perkara, kan?” aku tanya.
+
+“Saya tahu.”
+
+“Kalau saya tak selesa, saya akan cakap.”
+
+“Saya harap awak buat begitu.”
+
+Aku pandang dia beberapa saat. Jawapannya ringkas, tapi tak kedengaran seperti ayat untuk menyenangkan hati aku.
+
+Aku masukkan semula helaian ke dalam sampul.
+
+“Okay. Kita cuba.”
+
+Irfan mengangguk.
+
+Aku bangun dan capai beg.
 
 “Bilik saya yang mana?”
 
-Dia menunjuk ke arah pintu di sebelah kanan.
+“Sebelah kanan. Saya di bilik satu lagi.”
 
-“Bilik awak. Saya di sebelah.”
+Aku berhenti di muka pintu.
 
-Aku memandangnya semula. “Awak dah sediakan bilik berasingan?”
+“Awak dah sediakan bilik berasingan?”
 
-“Saya fikir itu lebih selesa untuk permulaan.”
+“Saya fikir awak lebih selesa begitu untuk permulaan.”
 
-Untuk permulaan.
+Aku angguk. “Good. Sebab saya belum bersedia nak berkongsi almari.”
 
-Aku mengangguk, kemudian melangkah ke pintu yang ditunjukkan. Sebelum keluar, aku berpaling.
+“Kita ada dua almari.”
+
+Aku pandang dia.
+
+“Awak dah fikir sampai situ?”
+
+“Saya cuba bersedia.”
+
+“Of course you did.”
+
+Kali ini dia ketawa perlahan.
+
+Aku bawa beg masuk ke bilik yang dia tunjuk. Sebelum tutup pintu, aku berpaling semula.
 
 “Irfan?”
 
 “Ya?”
 
-“Jangan anggap saya akan ikut semua benda hanya sebab kita dah kahwin.”
+“Jangan buat keputusan untuk saya hanya sebab awak rasa itu yang terbaik.”
 
-“Saya tak pernah minta awak buat begitu.”
+“Saya tak akan.”
 
-“Bagus.”
+Jadi aku tutup pintu.
 
-Aku masuk ke bilik sendiri dan menutup pintu perlahan-lahan.
+Bila duduk di hujung katil, barulah aku perasan cincin di jari sendiri. Aku pusing perlahan dengan ibu jari.
 
-Di luar, aku dengar bunyi langkahnya menjauh. Tiada ketukan susulan. Tiada cubaan untuk memujuk atau mengubah fikiran aku.
+Hari ini aku berkahwin.
 
-Aku meletakkan beg di tepi katil, kemudian duduk di hujung tilam. Telefon masih penuh dengan ucapan tahniah. Ada yang menghantar gambar majlis. Ada yang bertanya bila boleh datang melawat. Aku belum bersedia menjawab sesiapa.
+Dengan lelaki yang aku suka, walaupun belum cukup kenal. Lelaki yang menginginkan kepastian sampai sanggup menulis peraturan untuk perkara yang tak semestinya boleh dikawal.
 
-Di atas meja kecil, cincin di jari aku memantulkan cahaya lampu.
+Aku letak telefon di sebelah bantal. Satu mesej masuk daripada kawan yang bertanya, *Happy tak jadi isteri orang?*
 
-Aku sudah menjadi isteri Irfan Hakimi.
+Aku taip, *Tanya esok.*
 
-Tetapi malam ini, kami tidur di bilik berasingan, dengan satu persetujuan yang meminta kami menjaga jarak daripada sesuatu yang belum pun kami miliki.
+Kemudian aku padam.
 
-Aku cuma tidak tahu satu perkara.
+Apa yang patut aku jawab?
 
-Bagaimana kalau perkara yang paling kami takutkan itu sebenarnya sudah pun bermula?
+Aku memang gembira. Aku juga takut. Dan entah kenapa, aku masih teringat cara Irfan menolak gelas air tadi, seolah-olah perkara sekecil itu pun dia tak mahu terlepas pandang.
+
+Kami sudah berjanji untuk jujur kalau perasaan berubah.
+
+Cuma aku tak pasti bagaimana nak tahu bila perubahan itu bermula.
