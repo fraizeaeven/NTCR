@@ -1,4 +1,4 @@
-> > **Draft status:** DIALOGUE VOICE TEST CANDIDATE D0.1 — PROVISIONAL / NOT CANON. Author review required.
+> **Draft status:** DIALOGUE VOICE TEST CANDIDATE D0.1 — PROVISIONAL / NOT CANON. Author review required.
 > **Source:** Chapter 25 CEMS D0.1 (itself derived from Chapter 25 D2.1). Dialogue-focused test; original D2.1 and CEMS D0.1 files remain unchanged.
 > **Voice:** AUTHOR VOICE D2.0 — sole governing style reference. Dialogue direction tested: Alya F1+F3+F4; Irfan M1+M3+M5; natural BM with light English; spontaneous, restrained humour.
 
@@ -251,7 +251,7 @@ Aku mengangguk. Di luar, dia berdiri di bawah bumbung sementara aku membuka payu
 
 “Hati-hati drive.”
 
-“Awak pun, jangan lupa.”
+“Awak pun. Hati-hati.”
 
 Aku berjalan ke kereta. Sebelum masuk, aku berpaling. Irfan masih berdiri di tempat yang sama. Dia hanya mengangkat tangan sedikit apabila aku melambai.
 
