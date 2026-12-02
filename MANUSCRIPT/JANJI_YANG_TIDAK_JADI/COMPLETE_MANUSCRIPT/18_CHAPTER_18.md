@@ -69,7 +69,7 @@ Aku membaca semula ruang tersebut. Pada pandangan pertama, aku nampak peluang un
 
 Alya mengangkat kening. “Awak setuju?”
 
-“Saya ubah cadangan.”
+“Okay, saya tarik balik cadangan tu.”
 
 “Bagus. Tak semua benda perlu dioptimumkan sampai hilang fungsi.”
 
