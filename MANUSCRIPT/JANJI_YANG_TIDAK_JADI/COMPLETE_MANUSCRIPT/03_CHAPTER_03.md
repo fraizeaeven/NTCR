@@ -95,7 +95,7 @@ Maya pandang aku sebaik pintu tertutup.
 
 “Lambat.”
 
-“Work.”
+“Kerja tadi.”
 
 Dia kembali memandang televisyen. Atas meja ada buku latihan Darjah 2 yang belum ditutup dan beberapa pensel warna. Aku kutip satu pensel yang hampir jatuh, kemudian letak semula.
 
