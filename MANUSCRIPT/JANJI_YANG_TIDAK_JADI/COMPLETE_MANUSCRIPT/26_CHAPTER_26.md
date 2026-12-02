@@ -77,7 +77,7 @@ Alya meletakkan dokumen itu.
 
 Aku mengambil masa sebelum menjawab.
 
-“Saya mahu. Ini peluang yang saya dah lama cari. Tetapi saya perlu pastikan tanggungjawab saya di sini boleh diurus dengan betul, terutama Maya.”
+“Saya memang nak. Dah lama saya cari peluang macam ni. Cuma saya kena pastikan urusan Maya boleh dijaga dengan betul.”
 
 “Awak dah bincang dengan keluarga?”
 
@@ -91,7 +91,7 @@ Aku menunggu soalan seterusnya.
 
 Aku memandangnya.
 
-“Saya tak mahu awak anggap saya akan tunggu awak.”
+“Saya tak nak awak fikir saya akan tunggu awak.”
 
 “Saya tak anggap begitu.”
 
@@ -109,7 +109,7 @@ Alya memandang failnya sendiri.
 
 Dia menutup fail.
 
-“Awak boleh teruskan perbincangan projek itu. Tapi kalau awak terima, kita perlu bercakap tentang arrangement kita secara jujur.”
+“Teruskan dulu perbincangan projek tu. Tapi kalau awak terima, kita kena bincang semula arrangement kita dengan jujur.”
 
 “Ya.”
 
@@ -199,11 +199,11 @@ Mereka menjawab satu demi satu. Ada perkara yang masih tertakluk kepada rundinga
 
 Selepas pertemuan itu, aku menelefon Alya. Aku tidak mahu dia mengetahui keputusan melalui perubahan jadual atau mesej ringkas.
 
-“Saya mungkin akan terima,” kataku.
+“Saya rasa saya akan terima,” kataku.
 
 “Awak dah fikir masak-masak?”
 
-“Ya. Saya masih perlu selesaikan beberapa urusan, terutama Maya. Tapi dari segi kerja, ini peluang yang saya mahu.”
+“Ya. Ada beberapa urusan yang saya kena selesaikan, terutama hal Maya. Tapi dari segi kerja, memang ini peluang yang saya nak.”
 
 Alya diam seketika.
 
