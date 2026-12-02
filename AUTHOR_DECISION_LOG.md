@@ -259,3 +259,15 @@ Copy this block for each new decision:
 - **Continuity guardrail:** Preserve the approved no-love promise as a private story agreement, distinct from any legal marriage status. Do not invent legal or religious mechanics, dates, custody / guardianship, or a divorce procedure. Research jurisdiction-specific facts before presenting them as factual. Existing chapter approval statuses remain unchanged.
 - **Next authorised work:** Prepare a Contract-Marriage Integration Plan D0.1 mapping the minimum required changes across the existing 30 chapters and Epilogue, with source evidence, proposed insertion / adjustment points, PCSE and knowledge-state effects, and unresolved research questions. Present the plan before changing manuscript chapters.
 - **Affected files:** CANON_REGISTER.md; AUTHOR_DECISION_LOG.md; manuscript consistency audit; CHANGELOG.md; subsequent integration plan and affected PCSE / timeline / manuscript files only after approval.
+
+
+### DEC-040 — Select Path A: remain married during separation
+
+- **Date:** 2026-12-02
+- **Author's exact decision:** “Saya pilih Path A — Alya dan Irfan berpisah tetapi masih sah berkahwin. Proceed revision plan.”
+- **Decision:** After Alya leaves in Chapter 28 and ends the private contract arrangement, Alya and Irfan remain legally married throughout their period apart and overseas lives. No divorce / dissolution occurs. Chapter 30 and the Epilogue depict reconciliation and renewed mutual commitment within the existing marriage, not remarriage.
+- **Status:** APPROVED STORY DIRECTION — implementation plan authorised; manuscript revisions not yet approved or performed.
+- **Approved scope:** Fictional marital-status continuity from Chapter 28 through Chapter 30 and the Epilogue; the private arrangement ending is distinct from the legal marriage ending.
+- **Still open:** exact timeline, date of acceptance and akad, jurisdiction, legal / religious procedure and any procedural facts, two-year term commencement / expiry, residence arrangements, and any relevant practical implications during separation.
+- **Continuity guardrail:** Do not write a divorce, dissolution or second marriage / new akad during Chapters 28–30 or the Epilogue. Do not treat the private no-love promise as a legal dissolution mechanism. Keep the leads' separation emotionally and practically real while their marital status continues. Do not add unsupported claims about Malaysian law, maintenance, court procedure, registration or immigration.
+- **Next authorised work:** Execute the chapter-by-chapter revision plan after establishing a consistent story timeline and researching only jurisdiction-specific factual details that the manuscript will explicitly state. Protect Chapter 25 approved canon; no chapter is promoted to canon by this decision.
