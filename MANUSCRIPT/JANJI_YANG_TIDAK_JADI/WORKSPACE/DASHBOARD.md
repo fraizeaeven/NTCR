@@ -1,6 +1,6 @@
 # D3.0 WRITING DASHBOARD
 
-**Phase:** Foundation approved · CH01 draft ready for author review · **Prose drafted:** Prologue (906 words) + CH01 draft (1,795 words; not canon) · **Canon-approved chapters:** 0/30  
+**Phase:** Foundation approved · CH01 revised draft ready for author review · **Prose drafted:** Prologue (906 words) + CH01 revised draft (1,440 words; not canon) · **Canon-approved chapters:** 0/30  
 **Chapter target:** 1,400–2,000 prose words · **Novel target:** 40,000–55,000 · **Structure:** 30 chapters + epilogue
 
 ## Current research / design gates
@@ -14,14 +14,14 @@
 See [Research Gates](TRACKERS/RESEARCH_GATES.md) and root [Open Questions](../../../OPEN_QUESTIONS.md).
 
 ## Next action
-Foundation decisions are approved and canon. CH01 draft is ready for author review. Next: revise CH01 from author feedback, then plan CH02's return visit. Research-gate legal/religious, Maya, business-support, corporate and overseas mechanics before they become plot facts.
+Foundation decisions are approved and canon. CH01 has been rewritten to align with the approved Alya/Irfan voices and the romance-forward 85:15 direction. Await author review; after approval/revisions, align CH02's return-visit date and plan its scenes. Research-gate legal/religious, Maya, business-support, corporate and overseas mechanics before they become plot facts.
 
 ## Non-negotiables
-D3.0 only; preserve Author Voice D2.0, Dialogue Voice Bible, CEMS-01, PCSE-01, CINM-01, M12 and M13. First-person Alya/Irfan POV. Marriage is genuine; two years applies only to private arrangement; no-love ends that arrangement, not the legal marriage. Path A: no divorce or new akad. Business support and marriage consent remain separate. New cast and Aster Pet Group remain proposals.
+D3.0 only; preserve Author Voice D2.0, Dialogue Voice Bible, and [Romance Voice & 85:15 Standard](../FOUNDATION/ROMANCE_VOICE_AND_RATIO_STANDARD_D3_0.md), plus CEMS-01, PCSE-01, CINM-01, M12 and M13. First-person Alya/Irfan POV. Marriage is genuine; two years applies only to private arrangement; no-love ends that arrangement, not the legal marriage. Path A: no divorce or new akad. Business support and marriage consent remain separate. New cast and Aster Pet Group remain proposals.
 
 
 ## Current scene plan
-[CH01 detailed scene plan](SCENE_PLANS/CH01_SCENE_PLAN_D3_0.md) · [CH01 draft](../CHAPTERS/CH01_DRAFT_D3_0.md) · Three-scene execution: animal-welfare decision → evaluator friction → permission-based return request. Draft is 1,795 words and awaits author review; it is not canon.
+[CH01 detailed scene plan](SCENE_PLANS/CH01_SCENE_PLAN_D3_0.md) · [CH01 draft](../CHAPTERS/CH01_DRAFT_D3_0.md) · Three-scene execution: animal-welfare decision → evaluator friction → permission-based return request. Revised draft is 1,440 words and awaits author review; it is not canon. Non-romance exposition is compressed; the first-meeting chemistry is foregrounded without declaring love.
 
 ## Prologue
 [Draft D3.0](../PROLOGUE/DRAFT_D3_0.md) · [Packet and QC](../PROLOGUE/PROLOGUE_PACKET_D3_0.md) · Target 700–1,000 words.
