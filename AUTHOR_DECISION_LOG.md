@@ -233,3 +233,16 @@ Copy this block for each new decision:
 - **Canon boundary:** This does not approve any other chapter, new proposal clause, financial mechanism, legal/religious arrangement, relationship progression or character knowledge beyond the approved Prologue.
 - **Next authorised work:** Proceed with the existing Chapters 1–12 rewrite scope using the same staged method: source/beat preservation, canon and PCSE checks, prose revision in the Natural Intimate Romance / Wattpad composite house voice, length check, M10 and M13 QC, and separate author approval for each replacement chapter.
 - **Affected files:** Prologue manuscript status; Canon Register; Story Memory; Prologue QC; Changelog; Chapters 1–12 rewrite tracker.
+
+
+### DEC-037 — Approve Dialogue Voice Bible D0.1 and Chapter 25 dialogue implementation
+
+- **Date:** 2026-12-02
+- **Author's exact instruction:** “approved for canon, you can do for the rest of chapter in complete manuscript folder” in response to the Chapter 25 Dialogue Voice Test D0.1.
+- **Decision:** Approve the tested dialogue execution profile as the operational dialogue voice for *Janji Yang Tidak Jadi*, and approve the Chapter 25 implementation for canon.
+- **Approved voice scope:** Alya F1+F3+F4 (spontaneous/witty, warm/playful, guarded/dry humour); Irfan M1+M3+M5 (quiet/dry humour, gentle/observant, awkwardly sincere); natural contemporary BM Malaysia with light English when natural; humour spontaneous and restrained rather than punchline-heavy.
+- **Approved manuscript scope:** Chapter 25, “Ruang Yang Ditinggalkan”, as saved in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/25_CHAPTER_25.md` after the author-approved dialogue voice test.
+- **Authorised next work:** Apply the approved dialogue profile across the remaining chapters in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/`, including the Prologue / Epilogue where dialogue occurs, in controlled batches.
+- **Continuity guardrails:** Preserve existing plot, POV, timeline, knowledge state, progressive character state, CEMS progression, chapter beats and all approved canon. Do not change story events merely to make dialogue more conversational. Keep a character's voice responsive to emotional state and relationship stage.
+- **Status boundary:** This approval does not automatically approve every provisional chapter as story canon. Chapter 25 is approved; other chapters retain their previous approval status until the author approves them separately. Supporting-character voice examples in the Bible do not promote pre-canon biography or arc details.
+- **Affected files:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/DIALOGUE_VOICE_BIBLE_D0_1.md`; `25_CHAPTER_25.md`; `README.md`; `CANON_REGISTER.md`; `AUTHOR_DECISION_LOG.md`; remaining Complete Manuscript chapters as they receive the voice pass.
