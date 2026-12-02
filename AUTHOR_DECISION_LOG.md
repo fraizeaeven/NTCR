@@ -72,3 +72,11 @@ The author approved the revised prologue “Perkara Yang Kita Janjikan” as D3.
 **Date:** 2 December 2026 · **Status:** AUTHOR-DIRECTED PRODUCTION ORDER
 
 Proceed with CH02–CH05 as D3.0 drafts. Each chapter targets 1,400–2,000 prose words, first-person POV and archived D2.0 Alya/Irfan voice, with approximately 85:15 romance-to-non-romance reading experience. Preserve at least three distinct voluntary non-business interactions initiated or extended by Irfan before the CH06 proposal. Business support must remain separate from marriage consent. New supporting-cast names and unresolved legal, guardianship, finance and corporate mechanics remain unapproved/research-gated. New prose remains non-canon until author approval.
+
+
+## D3-015 — CH02–CH05 drafts completed for author review
+**Date:** 2 December 2026 · **Status:** DRAFTS COMPLETE — NOT CANON
+
+CH02 “The Return Visit” (1,448 words), CH03 “Maya's First Impression” (1,464 words), CH04 “The Family Expectation” (1,484 words) and CH05 “Terms Before Trust” (1,491 words) have been added to the manuscript. Each has a three-scene plan and a completed chapter packet. All four remain drafts pending author review; none is canon yet.
+
+The early sequence now shows three voluntary non-business contacts initiated or extended by Irfan before the CH06 proposal: lunch in CH02, a personal visit with Maya in CH03, and a personal message in CH04. CH05 separates business evaluation/support from personal consent and ends with Alya choosing a public conversation. Proposed supporting cast remain unnamed and research-gated mechanics remain out of prose.
