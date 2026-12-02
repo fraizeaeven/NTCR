@@ -51,6 +51,9 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 - [Chapter 25 — approved dialogue voice implementation](25_CHAPTER_25.md)
 - [Chapter 25 — dialogue voice test record](25_CHAPTER_25_DIALOGUE_VOICE_TEST_D0_1.md)
 
+## Contract-marriage integration
+- [Contract-Marriage Integration Plan D0.1 — author direction confirmed; exit-status decision still open](CONTRACT_MARRIAGE_INTEGRATION_PLAN_D0_1.md)
+
 ## Emotional development review
 - [Manuscript Consistency & Romance Progression Audit D0.1 — findings only; no story text changed](MANUSCRIPT_CONSISTENCY_AND_ROMANCE_AUDIT_D0_1.md)
 - [CEMS-01 — Character Emotional Meter System](../../../ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md)
