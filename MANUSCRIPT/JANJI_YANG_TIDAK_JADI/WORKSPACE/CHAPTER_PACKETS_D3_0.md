@@ -57,212 +57,171 @@ These are packet starters, not approved scene plans. Expand each chapter into fu
 ---
 
 ## CH02 — The return visit
-**POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words  
-**Beat:** He returns with a specific business question. Alya insists on limits; he remembers a detail; respect and attraction deepen.
+**POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,448 prose words  
+**Beat:** Irfan returns with a specific question about staff authority to stop a grooming session. Alya explains her animal-welfare boundary. After the business question is resolved, he voluntarily invites her to lunch; they pay separately. Respect begins to extend beyond the evaluation.
 
 ### Chapter design
-- Chapter promise:
-- POV external goal / emotional want:
-- Other lead's want:
-- Supporting agenda:
-- Opposition / stakes:
-- Misbelief / coping response:
-- Observable choice / consequence:
-- Relationship variable changed:
-- Ending hook:
-- Timeline / elapsed time / location:
-- Research gates:
+- **Promise:** The second meeting is not a repeat audit; Irfan notices a value behind Alya's operational choice and takes the first personal step.
+- **Irfan's goal / emotional want:** Clarify one operational point; privately extend contact without hiding behind the evaluation.
+- **Alya's want:** Protect her standards and staff autonomy; know whether Irfan sees more than a weak business.
+- **Opposition:** Her suspicion of evaluators who arrive with conclusions; his habit of keeping personal interest controlled.
+- **Misbelief / coping:** Irfan assumes a legitimate work reason is a safe way to keep seeing her.
+- **Observable choice / consequence:** He closes the file, then asks her to lunch with explicit no-work framing. Alya accepts for twenty minutes and insists they pay separately.
+- **Relationship delta:** Professional respect → curiosity and the first voluntary non-business interaction (#1).
+- **Hook:** Irfan recognises that the reasons he wants to return no longer fit neatly into his report.
+- **Timeline / location:** A few days after CH01; cat hotel, then a nearby casual eatery. No calendar date fixed.
+- **Research gates:** No buyer/client/group named; no financial terms or acquisition offer.
 
-### Provisional scene slots
-**CH02-SC01 — Opening disturbance:** establish concrete action and immediate POV goal. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
+### Scene plan
+1. **CH02-SC01 — The question he could have emailed (approx. 430 words):** Irfan returns with one focused question about staff stopping grooming when a cat is distressed. Alya answers from her standards, not defensiveness. Turn: he records the decision as a welfare standard, not staff failure.
+2. **CH02-SC02 — Lunch without an agenda (approx. 650 words):** Irfan closes the work discussion and asks Alya to lunch, explicitly separating it from the evaluation. She accepts briefly and insists on separate payment. Their conversation turns to how they approach questions, work and personal time. Turn: each sees the other's conversational rhythm.
+3. **CH02-SC03 — A reason outside the report (approx. 368 words):** They part without a promise. Irfan notices he wants to know about her day beyond the business. Turn/hook: he admits internally that not every reason to return can be put in a report.
 
-**CH02-SC02 — Escalation:** add pressure, resistance or information. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
-
-**CH02-SC03 — Chapter turn:** consequential choice changes a variable and creates the hook. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
-
-### State and evidence
-- Alya entry → exit:
-- Irfan entry → exit:
-- Maya / supporting cast:
-- Relationship entry → exit:
-- On-page evidence:
-- Prior facts required:
-- Foreshadowing seeds / payoffs:
-- Information concealed:
+### State / evidence
+- Irfan: stranger → professional respect plus emerging personal curiosity; he initiates lunch.
+- Alya: evaluator remains under scrutiny, but she accepts a bounded personal interaction.
+- Maya: not present; Irfan mentions her only as part of ordinary life.
+- Relationship evidence: lunch is explicitly not an evaluation; both retain boundaries.
+- Knowledge concealed: no family pressure or marriage intention disclosed.
 
 ### Word budget
 | Scene | Target | Actual |
 |---|---:|---:|
-| SC01 | TBD | 0 |
-| SC02 | TBD | 0 |
-| SC03 | TBD | 0 |
-| **Total** | **1,400–2,000** | **0** |
+| SC01 | 430 | — |
+| SC02 | 650 | — |
+| SC03 | 368 | — |
+| **Total** | **1,448** | **1,448** |
 
 ### Production
-- Draft file: create when drafting begins.
-- Evidence ledger:
-- QC report:
-- Author decision: NOT REVIEWED.
-- Canon: NOT APPROVED.
-- QC: eight-stage logic; scene turns; romance evidence; CEMS/PCSE/CINM; reveal ledger; continuity/research; voice; word count; M10/M13; author approval.
-
----
+- Draft: [CH02_DRAFT_D3_0.md](../CHAPTERS/CH02_DRAFT_D3_0.md)
+- Scene plan: [CH02_SCENE_PLAN_D3_0.md](SCENE_PLANS/CH02_SCENE_PLAN_D3_0.md)
+- Author decision: NOT REVIEWED. Canon: NOT APPROVED.
+- QC: first-person Irfan voice; archived D2.0 rhythm; romance-forward 85:15; voluntary contact #1; no premature confession or buyer details.
 
 ## CH03 — Maya's first impression
-**POV:** Alya · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words  
-**Beat:** Maya appears in an ordinary credible circumstance. Alya lets her approach cats at her own pace; Irfan's gentleness and Alya's warmth become visible.
+**POV:** Alya · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,464 prose words  
+**Beat:** Irfan chooses to bring Maya for a personal visit, not an evaluation. Alya lets Maya observe cats at her own pace. Irfan's gentle, non-intrusive care and Alya's warmth become visible.
 
 ### Chapter design
-- Chapter promise:
-- POV external goal / emotional want:
-- Other lead's want:
-- Supporting agenda:
-- Opposition / stakes:
-- Misbelief / coping response:
-- Observable choice / consequence:
-- Relationship variable changed:
-- Ending hook:
-- Timeline / elapsed time / location:
-- Research gates:
+- **Promise:** Show values alignment through a child-centred, ordinary interaction without using Maya as a matchmaking device.
+- **Alya's goal / emotional want:** Keep the visit safe and unobtrusive while understanding the softer side of Irfan.
+- **Irfan's want:** Give Maya a chance to see cats while choosing to extend contact with Alya outside work.
+- **Opposition:** Alya's work continues; Maya is cautious; Irfan must respect both the child's pace and Alya's workplace boundaries.
+- **Misbelief / coping:** Alya tells herself this is only a small visit and tries not to assign meaning to it.
+- **Observable choice / consequence:** Alya allows a short supervised visit in a public area; Irfan stays responsible for Maya and never asks Alya to entertain her.
+- **Relationship delta:** Curiosity → warmth and values-based attraction; voluntary personal interaction #2.
+- **Hook:** Alya realises she felt no need to defend herself around Irfan when he came with Maya.
+- **Timeline / location:** A few days after CH02; phone request, then next-day visit at the cat hotel.
+- **Research gates:** Do not specify Maya's parents, guardianship or legal status; no child used to pressure either lead.
 
-### Provisional scene slots
-**CH03-SC01 — Opening disturbance:** establish concrete action and immediate POV goal. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
+### Scene plan
+1. **CH03-SC01 — A request with room to refuse (approx. 300 words):** Irfan phones and asks permission to bring Maya during public hours. Alya sets boundaries; he accepts without negotiation.
+2. **CH03-SC02 — Snowy chooses his distance (approx. 850 words):** Maya watches cats through the approved viewing area, asks simple questions, draws Snowy and is allowed to approach at her own pace. Irfan remains present and attentive, letting Maya try before helping. Alya sees his restraint and warmth. Turn: Maya gives Irfan her drawing to keep.
+3. **CH03-SC03 — A small message that stays with her (approx. 314 words):** Irfan thanks Alya and shares that Maya is still talking about Snowy. Their short exchange continues after the visit. Hook: Alya notices her comfort with them is different from the guarded feeling during business visits.
 
-**CH03-SC02 — Escalation:** add pressure, resistance or information. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
-
-**CH03-SC03 — Chapter turn:** consequential choice changes a variable and creates the hook. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
-
-### State and evidence
-- Alya entry → exit:
-- Irfan entry → exit:
-- Maya / supporting cast:
-- Relationship entry → exit:
-- On-page evidence:
-- Prior facts required:
-- Foreshadowing seeds / payoffs:
-- Information concealed:
+### State / evidence
+- Alya: sees Irfan as a careful uncle who respects boundaries; warmth toward Maya is natural, not maternal role-play.
+- Irfan: observes Alya's patience and child-friendly explanation without asking her to take responsibility for Maya.
+- Maya: first meeting with Alya; cautious but comfortable; no adult secrets disclosed.
+- Relationship evidence: personal visit initiated by Irfan; he accepts conditions; small follow-up message.
+- Knowledge concealed: no family history or guardianship facts revealed.
 
 ### Word budget
 | Scene | Target | Actual |
 |---|---:|---:|
-| SC01 | TBD | 0 |
-| SC02 | TBD | 0 |
-| SC03 | TBD | 0 |
-| **Total** | **1,400–2,000** | **0** |
+| SC01 | 300 | — |
+| SC02 | 850 | — |
+| SC03 | 314 | — |
+| **Total** | **1,464** | **1,464** |
 
 ### Production
-- Draft file: create when drafting begins.
-- Evidence ledger:
-- QC report:
-- Author decision: NOT REVIEWED.
-- Canon: NOT APPROVED.
-- QC: eight-stage logic; scene turns; romance evidence; CEMS/PCSE/CINM; reveal ledger; continuity/research; voice; word count; M10/M13; author approval.
-
----
+- Draft: [CH03_DRAFT_D3_0.md](../CHAPTERS/CH03_DRAFT_D3_0.md)
+- Scene plan: [CH03_SCENE_PLAN_D3_0.md](SCENE_PLANS/CH03_SCENE_PLAN_D3_0.md)
+- Author decision: NOT REVIEWED. Canon: NOT APPROVED.
+- QC: child-centred agency; no guardianship claims; no matchmaking; archived Alya voice; romance-forward 85:15.
 
 ## CH04 — The family expectation
-**POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words  
-**Beat:** Puan Mariam raises Rania and Irfan's future. He avoids direct conflict; reader sees his desire for a controlled alternative.
+**POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,484 prose words  
+**Beat:** Irfan's mother raises a family-preferred introduction. He declines without blaming the woman, but struggles with the emotional fallout. His private message to Alya is a third voluntary non-business contact before CH06.
 
 ### Chapter design
-- Chapter promise:
-- POV external goal / emotional want:
-- Other lead's want:
-- Supporting agenda:
-- Opposition / stakes:
-- Misbelief / coping response:
-- Observable choice / consequence:
-- Relationship variable changed:
-- Ending hook:
-- Timeline / elapsed time / location:
-- Research gates:
+- **Promise:** Show the family pressure as emotional expectation, not coercion or an ultimatum; show Irfan can say no but finds disappointment difficult to sit with.
+- **Irfan's goal / emotional want:** Attend the family meal without surrendering his choice; keep his private interest separate from the family conversation.
+- **Alya's want:** Not in scene; she remains a private presence through messages only.
+- **Opposition:** Mother's worry and disappointment; Irfan's habit of smoothing conflict by delaying or yielding.
+- **Misbelief / coping:** He assumes he must repair other people's disappointment after making an honest choice.
+- **Observable choice / consequence:** He clearly declines the proposed introduction, then sends Alya Maya's drawing and asks how her day went without a business reason.
+- **Relationship delta:** Personal curiosity becomes chosen contact; voluntary interaction #3.
+- **Hook:** Irfan begins to wonder whether he is willing to choose what he wants rather than the life others have planned.
+- **Timeline / location:** Two days after CH03; family home, then Irfan's home.
+- **Research gates:** The proposed match and supporting cast remain unnamed/unapproved; do not imply a forced marriage or legal obligation. Maya's legal status remains unspecified.
 
-### Provisional scene slots
-**CH04-SC01 — Opening disturbance:** establish concrete action and immediate POV goal. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
+### Scene plan
+1. **CH04-SC01 — A message before the family meal (approx. 300 words):** Irfan exchanges a playful message with Alya about Milo, then takes Maya to a family dinner. The drawing from CH03 remains a small prop.
+2. **CH04-SC02 — A no that does not end the conversation (approx. 750 words):** His mother raises a woman the family thinks suitable. Irfan declines the introduction without attacking her character. Mother is disappointed; Irfan does not reverse his answer just to restore comfort. Maya's presence remains ordinary and child-centred.
+3. **CH04-SC03 — The message he chooses to send (approx. 434 words):** At home, Irfan sends Alya the drawing and then asks about her day. She answers without prying. Hook: he recognises that he wants contact without a professional reason.
 
-**CH04-SC02 — Escalation:** add pressure, resistance or information. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
-
-**CH04-SC03 — Chapter turn:** consequential choice changes a variable and creates the hook. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
-
-### State and evidence
-- Alya entry → exit:
-- Irfan entry → exit:
-- Maya / supporting cast:
-- Relationship entry → exit:
-- On-page evidence:
-- Prior facts required:
-- Foreshadowing seeds / payoffs:
-- Information concealed:
+### State / evidence
+- Irfan: has said no to family preference; discomfort remains, but he does not retract his choice.
+- Alya: unaware of the family discussion; receives a personal message only.
+- Maya: ordinary family presence; no adult pressure or matchmaking.
+- Relationship evidence: Irfan initiates a non-business message and shares a small personal object/story.
+- Knowledge asymmetry: reader knows family expectation; Alya does not.
 
 ### Word budget
 | Scene | Target | Actual |
 |---|---:|---:|
-| SC01 | TBD | 0 |
-| SC02 | TBD | 0 |
-| SC03 | TBD | 0 |
-| **Total** | **1,400–2,000** | **0** |
+| SC01 | 300 | — |
+| SC02 | 750 | — |
+| SC03 | 434 | — |
+| **Total** | **1,484** | **1,484** |
 
 ### Production
-- Draft file: create when drafting begins.
-- Evidence ledger:
-- QC report:
-- Author decision: NOT REVIEWED.
-- Canon: NOT APPROVED.
-- QC: eight-stage logic; scene turns; romance evidence; CEMS/PCSE/CINM; reveal ledger; continuity/research; voice; word count; M10/M13; author approval.
-
----
+- Draft: [CH04_DRAFT_D3_0.md](../CHAPTERS/CH04_DRAFT_D3_0.md)
+- Scene plan: [CH04_SCENE_PLAN_D3_0.md](SCENE_PLANS/CH04_SCENE_PLAN_D3_0.md)
+- Author decision: NOT REVIEWED. Canon: NOT APPROVED.
+- QC: measured Irfan voice; no named unapproved cast; family pressure not coercion; voluntary contact #3; no Maya backstory invention.
 
 ## CH05 — Terms before trust
-**POV:** Alya · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words  
-**Beat:** Transparent business discussion reveals pressure and Irfan's professional role. Business support remains separate from marriage; he requests a private conversation.
+**POV:** Alya · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,491 prose words  
+**Beat:** A transparent business discussion clarifies Irfan's evaluator role and the boundary between business support and marriage. Alya asks hard questions; Irfan accepts her right to refuse. He asks to meet privately, outside business.
 
 ### Chapter design
-- Chapter promise:
-- POV external goal / emotional want:
-- Other lead's want:
-- Supporting agenda:
-- Opposition / stakes:
-- Misbelief / coping response:
-- Observable choice / consequence:
-- Relationship variable changed:
-- Ending hook:
-- Timeline / elapsed time / location:
-- Research gates:
+- **Promise:** Alya tests whether Irfan respects her agency when the subject is money, information and the future of her business.
+- **Alya's goal / emotional want:** Understand the evaluation and protect confidential information; decide whether she wants to know Irfan outside work.
+- **Irfan's want:** Be transparent about his role and ask for a personal conversation without disguising it as work.
+- **Opposition:** Information asymmetry around a still-unidentified client/group; Alya's fear that business help could become leverage.
+- **Misbelief / coping:** Alya assumes every offer may carry an invisible price; Irfan tries to control the conversation by preparing the right words.
+- **Observable choice / consequence:** Irfan confirms no acquisition offer exists and any independent business support must stand on its own merits, regardless of Alya's personal answer. Alya limits disclosure to general information and agrees to a public meeting the next day.
+- **Relationship delta:** Respect strengthens; Alya chooses to hear him out but has not agreed to any relationship or proposal.
+- **Hook:** His message “Saya tunggu” leaves the decision with her.
+- **Timeline / location:** A few days after CH04; cat hotel; private conversation scheduled for the following day at a public place chosen by Alya.
+- **Research gates:** No exact financial figures, financing instrument, buyer/group or acquisition terms; do not assert legal enforceability of any support.
 
-### Provisional scene slots
-**CH05-SC01 — Opening disturbance:** establish concrete action and immediate POV goal. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
+### Scene plan
+1. **CH05-SC01 — Notes, not an offer (approx. 350 words):** Alya reviews Irfan's initial notes and meets him at the cat hotel. She keeps the office door open and shares only information she is comfortable disclosing.
+2. **CH05-SC02 — Separate the business from the person (approx. 800 words):** Irfan explains his role as Corporate Acquisition Evaluator and the limits of his authority. Alya challenges who may see her information and whether a refusal of acquisition or personal interest affects independent business support. He confirms they are separate. Turn: Alya sees he accepts a boundary without punishing her.
+3. **CH05-SC03 — A conversation without a file (approx. 341 words):** Irfan asks to speak outside work because he wants to know her beyond the evaluation. Alya sets a public place and the right to leave; she agrees to meet, not to a proposal. Hook: she wonders why she does not want to refuse.
 
-**CH05-SC02 — Escalation:** add pressure, resistance or information. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
-
-**CH05-SC03 — Chapter turn:** consequential choice changes a variable and creates the hook. Goal / opposition / tactic / turn / choice / relationship delta / CEMS-PCSE-CINM / knowledge / word budget.
-
-### State and evidence
-- Alya entry → exit:
-- Irfan entry → exit:
-- Maya / supporting cast:
-- Relationship entry → exit:
-- On-page evidence:
-- Prior facts required:
-- Foreshadowing seeds / payoffs:
-- Information concealed:
+### State / evidence
+- Alya: maintains agency and information boundaries; agrees to one public conversation only.
+- Irfan: discloses role limits and separates personal interest from business assessment.
+- Relationship evidence: his personal invitation is direct; her acceptance is cautious and self-directed.
+- Knowledge concealed: no specific buyer/group/client; no final business support terms.
 
 ### Word budget
 | Scene | Target | Actual |
 |---|---:|---:|
-| SC01 | TBD | 0 |
-| SC02 | TBD | 0 |
-| SC03 | TBD | 0 |
-| **Total** | **1,400–2,000** | **0** |
+| SC01 | 350 | — |
+| SC02 | 800 | — |
+| SC03 | 341 | — |
+| **Total** | **1,491** | **1,491** |
 
 ### Production
-- Draft file: create when drafting begins.
-- Evidence ledger:
-- QC report:
-- Author decision: NOT REVIEWED.
-- Canon: NOT APPROVED.
-- QC: eight-stage logic; scene turns; romance evidence; CEMS/PCSE/CINM; reveal ledger; continuity/research; voice; word count; M10/M13; author approval.
-
----
+- Draft: [CH05_DRAFT_D3_0.md](../CHAPTERS/CH05_DRAFT_D3_0.md)
+- Scene plan: [CH05_SCENE_PLAN_D3_0.md](SCENE_PLANS/CH05_SCENE_PLAN_D3_0.md)
+- Author decision: NOT REVIEWED. Canon: NOT APPROVED.
+- QC: business and marriage consent separated; no financial leverage; no buyer/group invented; Alya has right to refuse; CH06 conversation can now carry the proposal without making it abrupt.
 
 ## CH06 — The proposal
 **POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words  
