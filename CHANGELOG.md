@@ -75,3 +75,11 @@
 - Recorded the author's decision to retain a true, enacted contract-marriage premise: Alya and Irfan must actually marry through the arrangement before the later separation / reunion arc.
 - Updated the Canon Register, Author Decision Log and Manuscript Consistency & Romance Progression Audit. AUD-001 is resolved at the premise-direction level; the manuscript still requires a chapter-by-chapter integration plan and approved revisions.
 - No chapter prose or relationship-state data was changed. Wedding / akad / registration timing, jurisdiction-specific legal and religious mechanics, two-year term commencement, residence arrangements and any dissolution procedure remain open. Existing chapter approval statuses are unchanged.
+
+
+## 2026-12-02 — Contract-Marriage Integration Plan D0.1
+
+- Created a chapter-by-chapter integration plan following DEC-039, which confirms the true contract-marriage premise direction.
+- Identified the Chapter 23–24 transition as the preferred marriage-activation bridge, subject to final acceptance and timeline planning.
+- Flagged the key unresolved issue: whether Alya and Irfan remain legally married while separated after Chapter 28, or divorce before their overseas period. The private no-love promise does not itself dissolve a marriage.
+- No chapter prose or chapter approval status was changed. Chapter 25 approved canon is protected; legal / religious mechanisms and all marriage dates remain open.
