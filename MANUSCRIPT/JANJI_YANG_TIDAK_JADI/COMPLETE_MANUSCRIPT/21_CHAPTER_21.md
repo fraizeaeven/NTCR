@@ -95,7 +95,7 @@ Aku meletakkan telefon dan menyambung kerja. Dua puluh minit kemudian, mesejnya 
 
 Aku balas.
 
-**Irfan:** Saya rasa itu pilihan paling adil buat masa ini.
+**Irfan:** Saya rasa lebih baik kita tangguh dulu.
 
 **Alya:** Untuk siapa?
 
@@ -145,7 +145,7 @@ Aku diam.
 
 Aku menarik nafas.
 
-“Saya tak mahu awak menunggu sesuatu yang saya sendiri belum pasti.”
+“Saya tak nak awak tunggu benda yang saya sendiri belum pasti.”
 
 Alya memandang aku lama sedikit.
 
