@@ -246,3 +246,16 @@ Copy this block for each new decision:
 - **Continuity guardrails:** Preserve existing plot, POV, timeline, knowledge state, progressive character state, CEMS progression, chapter beats and all approved canon. Do not change story events merely to make dialogue more conversational. Keep a character's voice responsive to emotional state and relationship stage.
 - **Status boundary:** This approval does not automatically approve every provisional chapter as story canon. Chapter 25 is approved; other chapters retain their previous approval status until the author approves them separately. Supporting-character voice examples in the Bible do not promote pre-canon biography or arc details.
 - **Affected files:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/DIALOGUE_VOICE_BIBLE_D0_1.md`; `25_CHAPTER_25.md`; `README.md`; `CANON_REGISTER.md`; `AUTHOR_DECISION_LOG.md`; remaining Complete Manuscript chapters as they receive the voice pass.
+
+
+### DEC-038 — Confirm true contract-marriage execution as the story premise
+
+- **Date:** 2026-12-02
+- **Author's exact decision:** “saya ikut recommendation awak - mengekalkan contract marriage sebenar”
+- **Decision:** The author confirms that *Janji Yang Tidak Jadi* must retain a true, enacted contract-marriage premise. Alya and Irfan will actually marry through the proposed arrangement before the later romantic separation / reunion arc; the story must not remain only at proposal, negotiation or informal partnership stage.
+- **Status:** APPROVED STORY-PREMISE DIRECTION — IMPLEMENTATION NOT YET DRAFTED OR CANONISED.
+- **Approved scope:** The genre / premise direction that an actual marriage takes place as part of the arrangement.
+- **Still open:** Alya's explicit acceptance point; exact wedding / akad / registration timing and process; chosen Malaysian state / jurisdiction; how the two-year term is counted; residence / domestic arrangement; practical terms; and any legally or religiously consequential exit / dissolution process. No specific clause or procedure is approved by this decision.
+- **Continuity guardrail:** Preserve the approved no-love promise as a private story agreement, distinct from any legal marriage status. Do not invent legal or religious mechanics, dates, custody / guardianship, or a divorce procedure. Research jurisdiction-specific facts before presenting them as factual. Existing chapter approval statuses remain unchanged.
+- **Next authorised work:** Prepare a Contract-Marriage Integration Plan D0.1 mapping the minimum required changes across the existing 30 chapters and Epilogue, with source evidence, proposed insertion / adjustment points, PCSE and knowledge-state effects, and unresolved research questions. Present the plan before changing manuscript chapters.
+- **Affected files:** CANON_REGISTER.md; AUTHOR_DECISION_LOG.md; manuscript consistency audit; CHANGELOG.md; subsequent integration plan and affected PCSE / timeline / manuscript files only after approval.
