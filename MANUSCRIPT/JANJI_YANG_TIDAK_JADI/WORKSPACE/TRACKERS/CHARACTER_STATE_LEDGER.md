@@ -14,8 +14,8 @@ Update after every approved scene. Trust, familiarity and attachment require on-
 | Chapter | Character | Provisional state change | Evidence | Status |
 |---|---|---|---|---|
 | CH02 | Irfan | Professional respect becomes personal curiosity; initiates lunch outside work | Lunch invitation explicitly not part of evaluation | DRAFT |
-| CH02 | Alya | Accepts bounded lunch; remains cautious but enjoys conversation | Twenty-minute limit and separate payment | DRAFT |
-| CH03 | Alya | Sees Irfan's gentle, non-intrusive care with Maya; feels more at ease | Observes him waiting and helping only when asked | DRAFT |
+| CH02 | Alya | Accepts bounded lunch; knows Irfan has an unnamed niece in primary school and is curious why he cares for her | Twenty-minute limit, separate payment, and restrained curiosity without pressing for details | DRAFT |
+| CH03 | Alya | Learns the child's name is Maya on arrival; sees Irfan's gentle, non-intrusive care and feels more at ease | Hears Irfan address the child by name, then observes him waiting and helping only when asked | DRAFT |
 | CH03 | Irfan | Chooses personal visit and follows Alya's workplace boundaries | Asks permission; remains responsible for Maya | DRAFT |
 | CH03 | Maya | Meets Alya in a safe, ordinary setting; curiosity grows at her pace | Observes Snowy and draws him | DRAFT |
 | CH04 | Irfan | Declines family-preferred introduction; tolerates disappointment rather than appeasing | Clear refusal to mother | DRAFT |
@@ -27,8 +27,8 @@ Update after every approved scene. Trust, familiarity and attachment require on-
 | Chapter | Character | Provisional state change | Evidence | Status |
 |---|---|---|---|---|
 | CH02 | Irfan | Professional respect becomes personal curiosity; initiates lunch outside work | Invitation explicitly not part of evaluation | DRAFT |
-| CH02 | Alya | Accepts bounded lunch; remains cautious but enjoys conversation | Twenty-minute limit and separate payment | DRAFT |
-| CH03 | Alya | Sees Irfan's gentle, non-intrusive care with Maya; feels more at ease | Observes him waiting and helping only when asked | DRAFT |
+| CH02 | Alya | Accepts bounded lunch; knows Irfan has an unnamed niece in primary school and is curious why he cares for her | Twenty-minute limit, separate payment, and restrained curiosity without pressing for details | DRAFT |
+| CH03 | Alya | Learns the child's name is Maya on arrival; sees Irfan's gentle, non-intrusive care and feels more at ease | Hears Irfan address the child by name, then observes him waiting and helping only when asked | DRAFT |
 | CH03 | Irfan | Chooses personal visit and follows Alya's workplace boundaries | Asks permission; remains responsible for Maya | DRAFT |
 | CH03 | Maya | Meets Alya in an ordinary setting; curiosity grows at her pace | Observes Snowy and draws him | DRAFT |
 | CH04 | Irfan | Declines family-preferred introduction; tolerates disappointment rather than appeasing | Clear refusal to mother | DRAFT |
