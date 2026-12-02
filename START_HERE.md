@@ -24,3 +24,7 @@ D0–D2 story-specific data is under ARCHIVE/STORY_D2_SUPERSEDED and is historic
 
 ## Current status
 D3.0 architecture and foundation are active. New chapter prose has not yet been drafted. New supporting-character, background and twist proposals require review. Legal, religious, child-welfare, financial, business and migration details require research before use.
+
+
+## Writing operations
+- [D3.0 Writing Workspace](MANUSCRIPT/JANJI_YANG_TIDAK_JADI/WORKSPACE/README.md) — dashboard, chapter packets, scene tracker, character state, reveal and continuity ledgers.
