@@ -45,6 +45,9 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 - [30 — Chapter 30](30_CHAPTER_30.md)
 - [31 — Epilogue](31_EPILOGUE.md)
 
+## Dialogue voice development
+- [Dialogue Voice Bible D0.1 — candidate for author review](DIALOGUE_VOICE_BIBLE_D0_1.md)
+
 ## Emotional development review
 - [CEMS-01 — Character Emotional Meter System](../../../ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md)
 - [CEMS-01 — Reusable scene meter template](../../../ENGINE_LAYERS/CEMS_SCENE_METER_TEMPLATE.md)
