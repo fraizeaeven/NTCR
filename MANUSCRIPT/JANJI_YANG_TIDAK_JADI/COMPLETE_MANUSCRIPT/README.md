@@ -52,6 +52,7 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 - [Chapter 25 — dialogue voice test record](25_CHAPTER_25_DIALOGUE_VOICE_TEST_D0_1.md)
 
 ## Emotional development review
+- [Manuscript Consistency & Romance Progression Audit D0.1 — findings only; no story text changed](MANUSCRIPT_CONSISTENCY_AND_ROMANCE_AUDIT_D0_1.md)
 - [CEMS-01 — Character Emotional Meter System](../../../ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md)
 - [CEMS-01 — Reusable scene meter template](../../../ENGINE_LAYERS/CEMS_SCENE_METER_TEMPLATE.md)
 - [CEMS-01 — Scene-by-scene manuscript audit D0.1](CEMS_01_SCENE_BY_SCENE_AUDIT_D0_1.md)
