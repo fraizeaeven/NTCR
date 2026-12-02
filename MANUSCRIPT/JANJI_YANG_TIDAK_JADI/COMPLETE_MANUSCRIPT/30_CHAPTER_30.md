@@ -369,7 +369,7 @@ Aku tidak terus menjawab apabila Irfan berkata dia mencari aku. Aku mahu tahu sa
 
 Dia menjawab tanpa berputar.
 
-“Saya tak datang untuk minta awak sambung kontrak lama. Saya datang sebab saya masih ada perasaan dan saya nak tahu sama ada kita boleh bercakap tentangnya dengan jujur.”
+“Saya bukan datang nak sambung kontrak lama. Saya cuma nak cakap dengan awak. Nak tahu kalau kita masih boleh bercakap jujur tentang apa yang kita rasa.”
 
 Aku mengangguk perlahan.
 
@@ -379,13 +379,13 @@ Aku mengangguk perlahan.
 
 “Awak tak marah?”
 
-“Saya terluka. Tapi saya tak boleh marah awak kerana memegang janji yang kita buat bersama. Saya cuma harap awak tak perlu lari untuk beritahu saya.”
+“Saya memang terluka. Tapi kita sama-sama buat janji tu. Saya tak boleh salahkan awak sebab pegang janji. Cuma saya harap lain kali awak tak perlu lari untuk cakap dengan saya.”
 
 Aku menunduk.
 
 “Saya minta maaf sebab pergi macam tu.”
 
-“Saya terima. Tapi saya tak nak kita buat seolah-olah tak ada apa-apa yang berlaku.”
+“Saya terima. Tapi kita tak boleh buat macam tak ada apa-apa yang berlaku.”
 
 Aku memandangnya. “Saya pun tak nak.”
 
