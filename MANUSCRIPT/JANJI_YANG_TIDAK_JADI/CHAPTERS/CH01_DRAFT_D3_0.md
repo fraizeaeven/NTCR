@@ -1,277 +1,250 @@
 # CHAPTER 01 — THE CAT THAT WILL NOT COOPERATE
 
 **POV:** Alya  
-**Status:** DRAFT D3.0 · AUTHOR REVIEW REQUIRED · NOT CANON  
-**Target:** 1,400–2,000 words · **Draft count:** 1,795 (including headings/metadata; prose remains within target)
+**Status:** REVISED DRAFT D3.0 · AUTHOR REVIEW REQUIRED · NOT CANON  
+**Target:** 1,400–2,000 prose words  
+**Revision focus:** Alya/Irfan voice alignment · romance-forward chemistry · compressed business exposition
 
 ---
 
-Pukul sembilan dua puluh pagi, seekor kucing bernama Milo sudah berjaya membuatkan jadual kerja saya kelihatan seperti satu cadangan yang tidak pernah dipersetujui sesiapa.
+Pukul sembilan dua puluh pagi, Milo sudah buat saya rasa macam pekerja paling tidak cekap dalam bangunan sendiri.
 
-Dia duduk di atas meja grooming dengan muka paling tidak bersalah. Ekor bergerak perlahan. Telinga pula sesekali menghala ke belakang. Setiap kali saya cuba mendekatkan berus, badannya menegang.
+“Sayang, boleh tak kita cooperate lima minit?”
 
-“Okay, handsome. Kita cuba sekali lagi, ya?”
+Kucing oren itu pandang saya. Kemudian dia tarik kaki ke bawah badan, rapatkan telinga dan buat muka seolah-olah saya baru minta dia bayar sewa.
 
-Milo memandang saya.
+Saya letak berus.
 
-Kemudian dia mengundur sampai punggungnya rapat ke tepi meja.
+“Okay. Kita break.”
 
-Saya berhenti.
+Di belakang saya, staf sedang menunggu arahan. Pemilik Milo pula sudah dua kali menjenguk dari ruang menunggu. Saya tahu jadual akan lari. Saya tahu pelanggan seterusnya mungkin merungut. Saya juga tahu saya boleh paksa sesi itu habis kalau saya pentingkan masa lebih daripada keadaan Milo.
 
-Di belakang saya, bunyi pengering dari ruang sebelah tiba-tiba terasa kuat. Saya minta staf perlahankan sedikit, kemudian alihkan berus dan beri Milo ruang. Pemiliknya sudah menunggu di ruang depan. Selepas ini ada satu lagi tempahan. Kalau sesi ini meleret, seluruh jadual akan berganjak.
+Tapi saya tak buat.
 
-Saya tahu semua itu.
+Bila saya keluar menerangkan keadaan kepada pemiliknya, wanita itu nampak kecewa. Saya faham. Saya pun kecewa. Cuma saya tak mahu dia balik dengan kucing yang makin takut setiap kali nampak carrier.
 
-Milo tidak tahu. Dia cuma tahu dia tidak selesa.
+“Kita sambung hari lain,” saya cadangkan. “Saya akan letak slot lebih panjang.”
 
-Saya cuba lagi selepas beberapa minit. Kali ini dia membenarkan saya menyentuh bahagian belakang badannya, tetapi sebaik berus bergerak, dia berpusing pantas dan cuba turun dari meja.
+“Tak boleh siap hari ini?”
 
-Saya sempat menyokong badannya sebelum dia melompat.
+“Saya boleh cuba. Tapi saya tak nak janji sesuatu yang saya sendiri tak yakin.”
 
-“Tak apa. Tak apa, Milo.”
+Dia menghela nafas sebelum akhirnya bersetuju. Saya minta maaf, susun semula tempahan dan kembali ke kaunter dengan senyuman yang saya harap nampak lebih ikhlas daripada keadaan akaun bank saya.
 
-Saya letakkan dia semula di dalam carrier yang dibawa pemiliknya. Bukan sebab saya mahu mengalah. Saya cuma tak mahu satu sesi grooming bertukar menjadi pengalaman yang dia akan takut untuk ulang.
+“Akak okay?” staf saya bertanya.
 
-Saya tarik nafas, kemudian pandang jam.
+“Okay. Cuma Milo tak setuju dengan KPI pagi ni.”
 
-Cantik. Baru pagi, saya sudah kalah dengan seekor kucing yang beratnya tak sampai lima kilogram.
+Dia ketawa kecil. Saya pun ikut ketawa, walaupun dalam kepala sudah mula mengira berapa banyak masa dan duit yang baru sahaja hilang.
 
-“Macam mana, Kak Alya?” staf saya bertanya dari pintu.
+“Appointment pukul sepuluh dah sampai?” saya tanya.
 
-“Pause dulu. Tolong maklumkan owner dia saya nak bincang sekejap.”
+“Belum nampak lagi.”
 
-Saya basuh tangan sebelum keluar ke ruang menunggu. Pemilik Milo bangun sebaik nampak saya.
+Bagus. Sekurang-kurangnya satu perkara hari ini belum buat hal.
 
-“Dah siap?”
+“Puan Alya?”
 
-Saya menggeleng perlahan. “Belum. Milo nampak makin tak selesa bila kita cuba teruskan. Saya rasa lebih baik kita berhenti dulu.”
+Saya berpaling.
 
-“Tak boleh buat juga ke? Saya memang nak ambil dia sebelum tengah hari.”
+Lelaki di depan kaunter itu berdiri dengan sebuah fail nipis di tangan. Kemeja gelap, lengan dilipat kemas. Wajahnya tenang. Bukan jenis tenang yang dibuat-buat untuk nampak mahal. Lebih kepada seseorang yang tak rasa perlu memenuhi ruang dengan suara sendiri.
 
-Nada suaranya bukan marah. Lebih kepada kecewa, dan saya faham. Dia sudah susun masa untuk datang ke sini. Saya pun sudah susun masa untuk menerima tempahan lain.
-
-“Boleh saya cuba terangkan? Tadi dia mula tegang, kemudian cuba mengelak setiap kali berus dekatkan. Saya tak nak paksa dia sampai dia panik.”
-
-“Kalau sikit lagi?”
-
-“Saya tak boleh janji dia akan okay kalau kita teruskan.”
-
-Wanita itu memandang carrier di belakang saya. Milo duduk diam di dalamnya, seolah-olah dia tidak terlibat langsung dalam masalah yang baru berlaku.
-
-“Jadi saya kena datang semula?”
-
-“Kita boleh buat sesi lebih pendek lain kali. Atau kita bincang bahagian mana yang paling penting untuk dibuat dulu. Tapi hari ini saya tak mahu teruskan dengan keadaan dia macam tadi.”
-
-Dia diam beberapa saat. Saya beri ruang. Ada masa saya rasa kerja paling susah dalam bisnes ini bukan menguruskan kucing. Ia menguruskan jangkaan manusia yang datang bersama kucing.
-
-Akhirnya dia mengangguk kecil.
-
-“Okay. Saya faham. Cuma saya harap lain kali boleh siap.”
-
-“Saya akan cuba susun masa lebih panjang untuk Milo. Terima kasih sebab bagi kami peluang berhenti dulu.”
-
-Saya tawarkan pilihan untuk menjadualkan semula bahagian yang belum dibuat. Dia setuju, walaupun wajahnya masih tidak puas hati sepenuhnya.
-
-Bila pintu tertutup di belakangnya, saya kembali ke ruang grooming. Staf saya sedang mengemas peralatan.
-
-“Slot selepas ni?” dia bertanya.
-
-“Saya uruskan. Kita adjust jadual.”
-
-Saya cakap dengan nada yakin. Dalam kepala, saya sudah mengira berapa minit perlu dipindahkan, siapa perlu dimaklumkan, dan sama ada pelanggan seterusnya boleh datang sedikit lewat.
-
-Semua boleh disusun semula.
-
-Cuma saya harap akaun bank pun boleh disusun semula dengan cara yang sama.
-
----
-
-Lelaki itu muncul ketika saya sedang menyemak tempahan seterusnya.
-
-“Kak Alya?”
-
-Saya angkat muka. Seorang lelaki berdiri di hadapan kaunter dengan fail nipis di tangan. Kemejanya kemas, lengan dilipat sekali. Wajahnya tenang, tetapi matanya bergerak memerhatikan ruang sekitar sebelum kembali kepada saya.
-
-“Ya. Saya Alya.”
+“Ya?”
 
 “Saya Irfan. Kita ada janji temu pukul sepuluh.”
 
-Saya teringat e-mel yang dibaca malam tadi. Sesi penilaian operasi. Pihak yang menghubungi saya menyebut mereka sedang menilai beberapa perniagaan dalam sektor penjagaan haiwan untuk kemungkinan pengambilalihan atau penggabungan. Saya bersetuju untuk sesi awal, dengan syarat mereka datang melihat operasi sebenar dan bukan sekadar meminta angka dari jauh.
+Saya terus teringat e-mel semalam. Penilaian awal untuk kemungkinan pengambilalihan atau penggabungan. Saya setuju sebab mahu tahu apa sebenarnya yang pihak itu cari. Bukan sebab saya sedang menunggu penyelamat.
 
-“Maaf, saya sedang uruskan satu tempahan yang terganggu. Boleh tunggu sekejap?”
+“Maaf, saya tengah selesaikan satu masalah kecil.”
 
-“Boleh.”
+Dia memandang ke arah ruang grooming. “Milo?”
 
-Dia tidak bertanya kenapa. Tidak juga melihat jam dengan cara yang membuatkan saya rasa perlu meminta maaf sekali lagi. Dia duduk di kerusi menunggu dan membuka failnya.
+Saya terdiam. “Awak dah kenal nama dia?”
 
-Saya kembali menyemak jadual, kemudian meminta staf meneruskan kerja di ruang sebelah. Bila saya kembali ke kaunter, Irfan sudah menutup fail.
+“Saya dengar staf awak panggil tadi.”
 
-“Saya dimaklumkan sesi ini untuk melihat operasi,” katanya. “Kalau keadaan sekarang tak sesuai, kita boleh jadualkan semula.”
+“Oh.” Saya pandang dia semula. “Kalau dia dah sempat buat reputasi, saya minta maaf bagi pihak dia.”
 
-“Saya boleh teruskan. Cuma ada satu appointment yang perlu diubah.”
+“Tak perlu. Dia nampak macam ada pendirian sendiri.”
 
-“Berkaitan kucing tadi?”
+Saya hampir tersenyum. Hampir.
 
-Saya pandang dia. “Awak nampak?”
+“Awak selalu datang tempat orang dan terus berkawan dengan kucing yang tak mahu cooperate?”
 
-“Sedikit. Saya tak berniat mengganggu.”
+“Tak selalu. Ini pengalaman pertama.”
 
-“Baguslah. Kalau awak datang untuk tengok grooming yang sempurna, hari ini bukan hari yang sesuai.”
+“Bagus. Jadi jangan letak harapan tinggi.”
 
-Dia memandang saya seketika. “Saya datang untuk tengok operasi sebenar.”
+Kali ini, dia tersenyum sedikit. Tak besar. Cukup untuk mengubah wajahnya yang tadi nampak terlalu serius.
 
-Jawapan itu membuatkan saya terdiam setengah saat. Bukan sebab ia istimewa. Cuma saya menjangkakan ayat yang lebih panjang, mungkin penjelasan tentang standard penilaian atau objektif lawatan.
+“Saya akan cuba.”
 
-“Baik. Saya boleh tunjuk ruang operasi. Tapi saya tak benarkan pemerhatian mengganggu sesi yang sedang berjalan.”
+Saya tunjuk kerusi menunggu. “Beri saya dua minit.”
 
-“Setuju.”
+“Take your time.”
 
-Kami bergerak ke ruang belakang. Saya terangkan aliran tempahan, proses daftar masuk, rekod arahan pemilik dan cara staf mengasingkan ruang menunggu daripada kawasan grooming. Saya tunjukkan jadual harian tanpa membuka maklumat peribadi pelanggan.
+Saya sambung menyusun jadual. Entah kenapa, saya sedar dia tidak mengeluarkan telefon, tidak mengetuk kaki dan tidak memandang jam setiap beberapa saat. Dia cuma duduk, memerhati ruang itu dengan senyap.
 
-Irfan mendengar lebih banyak daripada bercakap.
+Bila saya kembali, dia sudah berdiri.
 
-“Berapa banyak tempahan yang boleh diterima dalam sehari?” tanyanya.
+“Dah selesai?”
 
-“Bergantung pada jenis servis. Grooming bukan semuanya sama. Ada kucing yang okay dalam masa singkat. Ada yang perlukan rehat. Kalau saya letak satu angka tetap, angka itu tak semestinya menggambarkan kapasiti sebenar.”
+“Untuk sementara. Milo masih belum maafkan saya.”
 
-“Jadi kapasiti bergantung pada keadaan setiap haiwan?”
+“Awak nampak macam orang yang biasa dipersalahkan oleh kucing.”
 
-“Dan staf, ruang, masa, jenis bulu, perangai. Banyak benda.”
+“Awak nampak macam orang yang biasa bertanya soalan.”
 
-“Kalau begitu, macam mana awak ukur produktiviti?”
+“Memang kerja saya.”
 
-Saya bersandar pada hujung meja. “Awak nak jawapan yang nampak cantik dalam spreadsheet atau jawapan sebenar?”
+“Patutlah.”
 
-Dia tidak terus menjawab. Kemudian, hujung bibirnya bergerak sedikit.
+Saya bawa dia ke ruang operasi. Sebelum masuk, saya berhenti.
 
-“Jawapan sebenar.”
+“Cuma satu perkara. Awak boleh tengok cara kami bekerja, tapi jangan ambil gambar pelanggan atau staf tanpa izin. Dan jangan ganggu sesi yang sedang berjalan.”
 
-“Jadi saya tengok berapa banyak kerja boleh dibuat dengan selamat, berapa banyak tempahan perlu dijadualkan semula, dan berapa ramai pelanggan yang datang balik. Kalau semua orang keluar dengan kucing yang siap cepat tapi kucing itu trauma, saya tak rasa itu produktif.”
+“Baik. Saya ikut.”
 
-Dia mencatat sesuatu.
+Jawapannya ringkas. Saya suka orang yang tak perlu saya terangkan perkara sama dua kali.
 
-Saya tidak tahu sama ada dia bersetuju. Lelaki itu ada cara mendengar yang sukar dibaca. Dia tidak mengangguk berlebihan, tidak memberi pujian kosong. Kadang-kadang saya lebih selesa dengan orang yang terus terang tidak setuju.
+Saya tunjuk ruang grooming dan penginapan. Terangkan secara ringkas bagaimana tempahan diuruskan dan kenapa kami tak menetapkan jumlah servis yang sama untuk setiap haiwan. Dia mendengar, sesekali bertanya. Soalannya tepat, tapi ada masa saya rasa dia sedang cuba mencari lubang dalam jawapan saya.
 
-“Keputusan awak tadi,” katanya. “Berhenti separuh jalan. Itu berlaku selalu?”
+“Kalau satu hari ada lebih banyak tempahan daripada kapasiti, apa awak buat?”
 
-“Tak. Tapi ia boleh berlaku.”
+“Tolak atau jadualkan semula.”
 
-“Dan awak tanggung kos masa serta kemungkinan pelanggan tak kembali.”
+“Walaupun pelanggan tak puas hati?”
 
-“Ya.”
+“Terutama kalau pelanggan tak puas hati.”
 
-“Awak ada prosedur untuk keadaan macam itu?”
+Dia pandang saya.
 
-Saya terdiam sekejap.
+Saya angkat bahu. “Kalau saya terima semua, lepas tu buat kerja cincai, awak rasa pelanggan akan datang balik?”
 
-Ada panduan kerja. Ada langkah asas. Tetapi sebahagiannya masih bergantung pada pengalaman staf dan penilaian saya sendiri. Saya tahu itu bukan jawapan yang paling meyakinkan untuk seseorang yang sedang menilai bisnes.
+“Tak semestinya.”
 
-“Kami ada panduan. Tapi saya belum jadikan semuanya satu sistem yang konsisten untuk setiap staf.”
+“Ha. Jadi kita setuju.”
 
-“Kenapa belum?”
+Dia mencatat sesuatu. Saya cuba tidak melihat apa yang ditulisnya.
 
-Soalan itu kedengaran mudah. Jawapannya tidak.
+“Awak memang jawab semua soalan macam sedang berdebat?” tanyanya.
 
-“Sebab saya buat banyak benda sendiri. Bila ada masa, saya kemas kini. Bila ada masalah, saya selesaikan dulu. Lepas itu datang benda lain.”
+Saya pandang dia. “Awak memang tanya soalan macam orang sedang audit?”
 
-“Jadi operasi masih bergantung pada awak.”
+“Fair.”
 
-Saya mengetap bibir. “Sebahagiannya.”
+Saya tak dapat tahan senyum kali ini. Dia pun nampak sedikit terhibur, walaupun wajahnya cepat kembali tenang.
 
-Dia tidak menulis apa-apa untuk beberapa saat. Saya hampir mahu mempertahankan diri, tetapi dia menyambung.
+Aneh. Saya ingat sesi ini akan jadi lebih tegang.
 
-“Itu bukan semestinya bermaksud operasi ini lemah. Cuma ia satu risiko kalau perniagaan mahu berkembang atau diteruskan oleh pihak lain.”
+“Berapa ramai staf tetap?” dia bertanya.
 
-Saya pandang dia. Buat pertama kali sejak dia masuk, saya rasa dia sedang bercakap tentang sesuatu yang lebih besar daripada jadual grooming.
+Saya jawab. Dia bertanya tentang pergantungan operasi kepada saya. Saya tak cuba menutup kelemahan itu. Sebahagian sistem memang belum cukup kemas. Ada perkara yang staf boleh uruskan sendiri, ada yang masih perlu saya semak.
 
-“Pihak lain?”
+“Jadi kalau awak tak ada, operasi akan perlahan?” katanya.
 
-“Saya sedang menilai kesesuaian operasi untuk kemungkinan pengambilalihan atau penggabungan. Belum ada keputusan. Lawatan hari ini sebahagian daripada penilaian awal.”
+“Boleh jadi.”
 
-Dia menyebutnya tanpa nada mahu mengagumkan sesiapa.
+“Awak dah ada rancangan untuk ubah itu?”
 
-Saya lipat tangan. “Maksudnya awak datang untuk tengok sama ada tempat ini boleh dibeli?”
+“Awak datang untuk nilai bisnes saya atau nak jadi kaunselor kerjaya?”
 
-“Secara mudah, ya. Tetapi penilaian bukan sekadar tengok jualan atau aset. Saya perlu faham cara operasi berjalan, apa yang boleh dipertahankan, dan apa yang perlu diperbaiki.”
+Dia berhenti menulis. Kemudian memandang saya dengan wajah yang hampir tidak berubah.
 
-“Dan kalau awak rasa boleh diperbaiki, maksudnya pemilik sekarang tak pandai urus?”
+“Belum pasti. Awak perlukan kedua-duanya?”
 
-“Bukan begitu.”
+Saya terlepas ketawa pendek.
 
-“Tapi orang yang datang menilai biasanya sudah ada jawapan sebelum masuk.”
+“Okay. Itu agak bagus.”
 
-Irfan menutup pen. “Kalau saya sudah ada jawapan, saya tak perlu datang.”
+“Saya akan catat sebagai maklum balas positif.”
 
-Saya tidak menjawab. Ada sesuatu pada cara dia menyebutnya yang membuatkan saya percaya dia memang mahu melihat sendiri, walaupun saya belum tentu suka apa yang dia nampak.
+“Jangan. Nanti saya menyesal.”
 
----
+Dia menunduk semula pada fail. Saya sambung menerangkan perkara yang perlu sahaja. Saya tidak mahu sesi itu bertukar menjadi lawatan panjang yang membuat staf rasa sedang diperiksa. Lagipun, saya mula sedar saya lebih banyak memerhatikan cara dia mendengar daripada apa yang dia tulis.
 
-Selepas hampir setengah jam, saya tunjukkan ruang penginapan kucing. Irfan bertanya tentang proses pembersihan, jadual pemeriksaan dan bagaimana staf merekodkan perubahan tingkah laku haiwan. Saya jawab setakat yang saya tahu. Ada perkara yang saya boleh tunjukkan melalui rekod. Ada juga yang masih perlu saya kemaskan.
+Dia tak menyampuk. Tak pura-pura faham. Bila tak jelas, dia tanya semula. Bila saya tak tahu jawapan tepat, dia tunggu tanpa mendesak.
 
-Dia tidak meminta saya berpura-pura semuanya sempurna.
+Saya tak pasti kenapa perkara kecil itu terasa menyenangkan.
 
-Sebelum keluar, dia berhenti di tepi kaunter.
+Mungkin sebab kebanyakan orang yang datang menilai perniagaan kecil sudah ada kesimpulan sendiri. Mereka nampak ruang yang tak cukup besar, staf yang tak ramai, atau pemilik yang masih buat terlalu banyak kerja. Mereka jarang bertanya kenapa saya memilih cara itu.
 
-“Saya nak faham satu perkara lagi.”
+Irfan menutup fail selepas hampir setengah jam.
 
-Saya sudah bersedia untuk satu lagi soalan tentang angka.
+“Saya rasa saya perlu datang sekali lagi.”
 
-“Kenapa awak tak teruskan servis tadi?”
+Saya bersandar pada kaunter. “Baru setengah jam, awak dah give up?”
 
-Saya pandang dia. “Saya dah terangkan.”
+“Saya belum cukup maklumat untuk buat kesimpulan.”
 
-“Saya tahu. Saya nak tahu sama ada keputusan itu dibuat berdasarkan panduan, atau awak sendiri yang tentukan.”
+“Bagus. Sekurang-kurangnya awak sedar.”
 
-“Dua-dua. Panduan bagi asas. Tapi orang yang berada depan kucing itu kena tahu bila perlu berhenti.”
+Dia mengangguk, seolah-olah menerima teguran itu tanpa perlu mempertahankan diri.
 
-“Kalau staf lain buat keputusan berbeza?”
+“Saya sedang menilai beberapa perniagaan dalam sektor ini untuk kemungkinan pengambilalihan atau penggabungan,” katanya. “Lawatan hari ini penilaian awal. Belum ada keputusan atau tawaran.”
 
-“Itu yang saya perlu perbaiki.”
+Saya memandangnya lebih lama. “Jadi awak datang untuk tengok sama ada tempat ini boleh dibeli?”
 
-Dia mengangguk perlahan. “Saya rasa saya perlu lihat satu lagi hari operasi. Hari yang lebih sibuk, kalau awak selesa.”
+“Secara asasnya, ya. Tapi saya bukan datang untuk paksa awak jual.”
 
-Saya memandang fail di tangannya. “Untuk penilaian?”
+“Bagus. Sebab saya belum cakap saya nak jual.”
 
-“Ya. Saya juga mahu faham bagaimana keputusan dibuat apabila beberapa tempahan bertembung. Hari ini saya nampak satu situasi. Belum cukup untuk saya membuat kesimpulan.”
+“Saya tahu.”
 
-Sekurang-kurangnya dia tidak berpura-pura sudah faham semuanya.
+“Awak tahu?”
 
-“Saya tak boleh janji bila. Jadual kami berubah-ubah.”
+“Kalau awak sudah bersedia menjual, mungkin perbualan kita tadi berbeza.”
 
-“Awak boleh cadangkan masa. Saya akan ikut slot yang sesuai.”
+Saya tak tahu sama ada itu pujian atau sekadar pemerhatian. Yang pasti, dia tidak cuba memujuk saya dengan angka atau janji manis.
 
-“Dan saya tak mahu staf rasa mereka sedang diperiksa sampai takut buat kerja.”
+“Kalau awak datang lagi, saya nak tahu siapa yang akan masuk dan apa yang mereka akan perhatikan. Saya tak mahu staf saya rasa mereka sedang diuji.”
 
-“Saya akan jelaskan tujuan lawatan. Saya tak akan masuk campur dalam operasi.”
+“Boleh. Saya akan maklumkan lebih awal. Awak tentukan masa yang sesuai.”
 
-Saya mengangguk. “Hantar permintaan melalui e-mel. Saya semak jadual dulu.”
+“E-mel dulu. Saya tengok jadual.”
 
 “Baik.”
 
-Dia menghulurkan kad nama. Saya mengambilnya. Nama dan nombor telefon tertera ringkas, bersama jawatan yang membuatkan saya faham kenapa soalan-soalannya begitu teratur.
+Dia menghulurkan kad nama. Saya mengambilnya. Nama, nombor telefon dan jawatan tertera kemas.
 
 Irfan Hakimi. Corporate Acquisition Evaluator.
 
-“Terima kasih, Alya.”
+Saya membaca jawatan itu sekali lagi sebelum menyimpan kad di tepi komputer.
 
-“Sama-sama.”
+“Terima kasih sebab luangkan masa,” katanya.
 
-Dia melangkah keluar tanpa meminta saya membuat keputusan hari itu juga. Saya letakkan kadnya di tepi komputer, kemudian kembali kepada tempahan yang menunggu.
+“Sama-sama. Harap lawatan hari ini tak terlalu mengecewakan.”
 
-Lima minit kemudian, saya masih memandang kad itu.
+“Tak.”
 
-Bukan sebab saya teruja ada orang mungkin mahu membeli bisnes saya. Saya belum tahu sama ada itu berita baik atau permulaan kepada masalah yang lebih besar.
+Satu perkataan saja.
 
-Saya cuma tidak suka apabila seseorang datang, bertanya soalan yang saya sendiri cuba elakkan, kemudian pulang sebelum saya sempat memutuskan sama ada saya patut marah kepadanya.
+Saya angkat kening. “Itu saja?”
 
-Telefon saya bergetar. Mesej pelanggan seterusnya masuk, bertanya sama ada boleh datang lima belas minit lewat.
+Dia seperti mahu berkata sesuatu, tetapi akhirnya hanya mengangguk kecil.
 
-Saya taip jawapan, kemudian menolak kad nama Irfan ke tepi supaya tidak menghalang papan kekunci.
+“Untuk hari pertama, cukup.”
 
-Hari ini sudah cukup sibuk.
+Saya tak sempat bertanya apa maksudnya. Dia sudah mengucapkan selamat tinggal dan melangkah keluar.
 
-Saya tak perlukan satu lagi perkara untuk difikirkan.
+Saya pandang pintu kaca beberapa saat sebelum kembali kepada komputer.
 
-Malangnya, soalan lelaki itu masih ada dalam kepala saya.
+Pelik.
 
-*Kalau operasi masih bergantung pada saya, apa sebenarnya yang saya sedang bina selama ini?*
+Lelaki itu datang untuk menilai perniagaan saya. Sepatutnya saya lebih sibuk memikirkan apa yang dia tulis dalam failnya, apa yang dia akan laporkan, dan sama ada penilaian ini akan membawa masalah baru.
+
+Tapi yang melekat dalam kepala saya ialah senyuman kecilnya ketika saya mengusik cara dia bertanya soalan.
+
+Saya menggeleng sendiri.
+
+Alya, please. Dia datang untuk kerja.
+
+Telefon di atas meja bergetar. Mesej daripada pemilik Milo masuk, mengesahkan slot baru untuk minggu depan. Saya membalas, kemudian mengambil kad nama Irfan dan meletakkannya di dalam laci.
+
+Jauh sikit daripada pandangan.
+
+Bukan sebab saya fikirkan dia.
+
+Cuma saya tak suka benda yang mengganggu fokus.
+
+Dan entah kenapa, sejak lelaki itu keluar tadi, saya susah betul nak fokus.
