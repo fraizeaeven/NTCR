@@ -14,7 +14,7 @@ The manuscript has a workable 30-chapter structure and a credible emotional prog
 
 The audit also identifies several issues that should be resolved before full manuscript approval:
 
-1. **Central-premise execution gap:** the draft is framed as a contract-marriage romance, but the leads repeatedly state that they are not married and have not finalised or accepted the arrangement. The manuscript moves from negotiation and a private no-love promise to domestic familiarity, separation and reunion without a clear on-page activation of the marriage arrangement.
+1. **Central-premise execution gap — DIRECTION APPROVED; IMPLEMENTATION OPEN:** the author has confirmed that this must remain a true, enacted contract-marriage romance (DEC-038). The current manuscript still does not show a clear on-page acceptance / marriage / shared-life transition. The premise direction is now settled, but the chapter-level integration has not yet been drafted.
 2. **Chapter 24 POV breach:** the chapter is labelled first-person Irfan but switches to first-person Alya in its latter section without a POV label or chapter boundary.
 3. **Irfan's overseas offer is accepted twice:** Chapter 26 records his acceptance / signature, while Chapter 29 presents the formal offer and final acceptance again.
 4. **Alya's overseas transition is under-shown:** Chapter 28 leaves her future unresolved; Chapter 29 summarises her independent opportunity; Chapter 30 opens after she has moved overseas, without a clear decision / departure bridge.
@@ -70,7 +70,7 @@ During revision, do not trim these chapters aggressively without recounting. The
 
 ## 4. Priority findings
 
-### CRITICAL — AUD-001: Contract-marriage premise is not visibly enacted
+### CRITICAL — AUD-001: Contract-marriage premise is not visibly enacted (author direction confirmed; manuscript repair pending)
 
 **Evidence**
 - Chapter 23 includes Alya saying, “Kita belum kahwin pun,” and later reiterates that she has not agreed to everything.
@@ -82,12 +82,11 @@ During revision, do not trim these chapters aggressively without recounting. The
 **Why it matters**
 The current reader experience is closer to a marriage proposal / conditional relationship negotiation than a contract-marriage story. The central genre promise is therefore not fulfilled on-page. The reader may reasonably ask: when did they actually agree, marry, begin the shared arrangement and acquire the domestic life that later becomes difficult to leave?
 
-**Recommendation — author decision required**
-Choose one direction before structural revision:
-1. **Retain contract marriage:** add a clear, credible acceptance / marriage / shared-life transition before the domestic-romance phase. Preserve the distinction between private no-love promise and legal / religious marriage status. Research any legal or religious mechanism before stating it as fact.
-2. **Retain a pre-marriage arrangement only:** revise the premise framing, contract language, domestic expectations and marketing promise so the story does not imply an enacted contract marriage.
+**Author decision — resolved by DEC-038 (2 December 2026):** retain a true, enacted contract marriage. Alya and Irfan must actually marry through the arrangement before the later separation / reunion arc. The alternative pre-marriage-only direction is rejected.
 
-Do not silently invent a wedding, marriage registration, cohabitation date, legal dissolution or custody status.
+**Implementation recommendation — next step:** prepare a chapter-by-chapter Contract-Marriage Integration Plan before rewriting. It must identify where Alya gives informed acceptance, where the marriage occurs, how the shared-life phase begins, and how the existing two-year / no-love terms operate in the story. Keep the private no-love promise distinct from legal marriage status. Research any Malaysian legal / religious mechanism for the selected jurisdiction before stating it as fact.
+
+Do not silently invent a wedding date, marriage registration, cohabitation date, legal dissolution, custody or guardianship status. This decision approves the premise direction only; it does not approve any of those details or any replacement chapter prose.
 
 ### HIGH — AUD-002: Chapter 24 has an unmarked POV switch
 
