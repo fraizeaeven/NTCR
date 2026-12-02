@@ -7,18 +7,18 @@ Scene IDs are provisional until scene planning. Split, merge or remove as needed
 | CH01-SC01 | CH01 | Opening / goal | Alya | PLACEHOLDER | TBD | TBD | 0 |
 | CH01-SC02 | CH01 | Escalation / opposition | Alya | PLACEHOLDER | TBD | TBD | 0 |
 | CH01-SC03 | CH01 | Choice / consequence / hook | Alya | PLACEHOLDER | TBD | TBD | 0 |
-| CH02-SC01 | CH02 | Opening / goal | Irfan | PLACEHOLDER | TBD | TBD | 0 |
-| CH02-SC02 | CH02 | Escalation / opposition | Irfan | PLACEHOLDER | TBD | TBD | 0 |
-| CH02-SC03 | CH02 | Choice / consequence / hook | Irfan | PLACEHOLDER | TBD | TBD | 0 |
-| CH03-SC01 | CH03 | Opening / goal | Alya | PLACEHOLDER | TBD | TBD | 0 |
-| CH03-SC02 | CH03 | Escalation / opposition | Alya | PLACEHOLDER | TBD | TBD | 0 |
-| CH03-SC03 | CH03 | Choice / consequence / hook | Alya | PLACEHOLDER | TBD | TBD | 0 |
-| CH04-SC01 | CH04 | Opening / goal | Irfan | PLACEHOLDER | TBD | TBD | 0 |
-| CH04-SC02 | CH04 | Escalation / opposition | Irfan | PLACEHOLDER | TBD | TBD | 0 |
-| CH04-SC03 | CH04 | Choice / consequence / hook | Irfan | PLACEHOLDER | TBD | TBD | 0 |
-| CH05-SC01 | CH05 | Opening / goal | Alya | PLACEHOLDER | TBD | TBD | 0 |
-| CH05-SC02 | CH05 | Escalation / opposition | Alya | PLACEHOLDER | TBD | TBD | 0 |
-| CH05-SC03 | CH05 | Choice / consequence / hook | Alya | PLACEHOLDER | TBD | TBD | 0 |
+| CH02-SC01 | CH02 | Focused return question / staff welfare standard | Irfan | DRAFT COMPLETE — REVIEW | Respect increases; sees Alya's standards | Business question resolved without over-exposition | 430 |
+| CH02-SC02 | CH02 | Voluntary lunch outside work | Irfan | DRAFT COMPLETE — REVIEW | First voluntary non-business interaction | Clear no-work framing; separate payment | 650 |
+| CH02-SC03 | CH02 | Personal curiosity after lunch | Irfan | DRAFT COMPLETE — REVIEW | Attraction/curiosity beyond evaluation | Wants to return for personal reasons | 368 |
+| CH03-SC01 | CH03 | Irfan requests personal visit with Maya | Alya | DRAFT COMPLETE — REVIEW | Alya sees boundary-respect | Permission and public-area limits | 300 |
+| CH03-SC02 | CH03 | Maya meets Snowy; Irfan's care observed | Alya | DRAFT COMPLETE — REVIEW | Values-based attraction | Maya chooses pace; Irfan remains responsible | 850 |
+| CH03-SC03 | CH03 | Follow-up message after visit | Alya | DRAFT COMPLETE — REVIEW | Comfort grows | Personal contact #2 | 314 |
+| CH04-SC01 | CH04 | Personal message then family meal | Irfan | DRAFT COMPLETE — REVIEW | Alya remains on his mind | Milo exchange; drawing prop | 300 |
+| CH04-SC02 | CH04 | Declines family-preferred introduction | Irfan | DRAFT COMPLETE — REVIEW | Self-directed choice; emotional fallout | Refusal without blaming the woman | 750 |
+| CH04-SC03 | CH04 | Sends drawing and asks Alya's day | Irfan | DRAFT COMPLETE — REVIEW | Personal contact #3 | Non-business message initiated by Irfan | 434 |
+| CH05-SC01 | CH05 | Reviews notes; limits disclosure | Alya | DRAFT COMPLETE — REVIEW | Maintains agency | General info only; office door open | 350 |
+| CH05-SC02 | CH05 | Business role and support separation | Alya | DRAFT COMPLETE — REVIEW | Respect and trust cautiously increase | Refusal does not affect separate business pathway | 800 |
+| CH05-SC03 | CH05 | Private conversation invitation | Alya | DRAFT COMPLETE — REVIEW | Chooses one public meeting | Right to leave; no agreement to proposal | 341 |
 | CH06-SC01 | CH06 | Opening / goal | Irfan | PLACEHOLDER | TBD | TBD | 0 |
 | CH06-SC02 | CH06 | Escalation / opposition | Irfan | PLACEHOLDER | TBD | TBD | 0 |
 | CH06-SC03 | CH06 | Choice / consequence / hook | Irfan | PLACEHOLDER | TBD | TBD | 0 |
