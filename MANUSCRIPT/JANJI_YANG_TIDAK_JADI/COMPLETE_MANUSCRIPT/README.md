@@ -47,6 +47,7 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 
 ## Dialogue voice development
 - [Dialogue Voice Bible D0.1 — candidate for author review](DIALOGUE_VOICE_BIBLE_D0_1.md)
+- [Chapter 25 — Dialogue Voice Test D0.1 (provisional; not canon)](25_CHAPTER_25_DIALOGUE_VOICE_TEST_D0_1.md)
 
 ## Emotional development review
 - [CEMS-01 — Character Emotional Meter System](../../../ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md)
