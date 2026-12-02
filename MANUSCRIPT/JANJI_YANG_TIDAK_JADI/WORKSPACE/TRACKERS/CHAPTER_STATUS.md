@@ -5,7 +5,7 @@
 
 | Chapter | Packet | Scene plan | Draft | QC | Author decision | Words | Blockers |
 |---|---|---|---|---|---|---:|---|
-| CH01 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
+| CH01 | SCENE PLAN DRAFTED | 3 SCENES MAPPED | NOT STARTED | NOT STARTED | PENDING REVIEW | 0 | Confirm Irfan's professional mandate before prose |
 | CH02 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
 | CH03 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
 | CH04 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
