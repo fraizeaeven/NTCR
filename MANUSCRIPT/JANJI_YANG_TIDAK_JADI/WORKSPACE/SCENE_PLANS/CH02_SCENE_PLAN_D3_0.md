@@ -1,6 +1,6 @@
 # CH02 SCENE PLAN — The Return Visit
 
-**POV:** Irfan · **Actual draft:** 1,448 prose words · **Status:** DRAFT COMPLETE — AUTHOR REVIEW REQUIRED — NOT CANON
+**POV:** Irfan · **Actual draft:** 1,469 prose words · **Status:** DRAFT COMPLETE — AUTHOR REVIEW REQUIRED — NOT CANON
 
 ## Chapter engine
 Irfan has a narrow operational question but chooses to return in person. The business question is resolved quickly; the important choice is his invitation to lunch with no work agenda. Alya accepts with a clear time and payment boundary.
