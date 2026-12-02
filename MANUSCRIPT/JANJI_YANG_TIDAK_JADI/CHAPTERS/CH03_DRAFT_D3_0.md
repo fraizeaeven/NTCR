@@ -1,4 +1,4 @@
-# CHAPTER 03 — Maya's First Impression
+# CHAPTER 03 — Tetamu Kecil
 
 **POV:** First person — Alya  
 **Status:** DRAFT D3.0 · AUTHOR REVIEW REQUIRED · NOT CANON  
@@ -38,11 +38,11 @@ Aku pandang carrier. Kucing di dalamnya sudah berhenti menguis pintu.
 
 “Okay. Tanya.”
 
-“Maya nak tengok kucing. Saya teringat tempat awak. Kalau awak selesa, boleh saya bawa dia datang sekejap waktu operasi biasa? Bukan untuk penilaian. Saya cuma nak dia tengok dari ruang yang dibenarkan.”
+“Anak saudara saya nak tengok kucing. Saya teringat tempat awak. Kalau awak selesa, boleh saya bawa dia datang sekejap waktu operasi biasa? Bukan untuk penilaian. Saya cuma nak dia tengok dari ruang yang dibenarkan.”
 
 Aku diam sebentar.
 
-Maya. Anak saudara Irfan yang dia sebut masa makan hari itu.
+Anak saudara Irfan. Aku masih tak tahu kenapa dia yang menguruskan budak itu, dan aku tak pasti sama ada itu soalan yang patut aku tanya.
 
 “Dia pernah datang tempat macam ni?”
 
@@ -78,9 +78,11 @@ Esok petang, aku sedang menyusun beberapa kad maklumat kucing apabila loceng pin
 
 Irfan masuk dahulu. Di sebelahnya seorang budak perempuan memegang tali beg kecil dengan kedua-dua tangan.
 
-“Hi,” katanya.
+Irfan tunduk sedikit kepadanya. “Maya, salam dulu.”
 
-Aku senyum. “Hi. Awak Maya?”
+Budak itu mengangkat muka. “Hi.”
+
+Aku senyum. “Hi, Maya.”
 
 Dia mengangguk, kemudian memandang ke arah ruang belakang.
 
