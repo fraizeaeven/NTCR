@@ -2,7 +2,7 @@
 
 **POV:** First person — Alya  
 **Timeline:** Malam selepas akad nikah  
-**Status:** REVISED DRAFT D3.0 · AUTHOR REVIEW REQUIRED · NOT CANON  
+**Status:** CANON APPROVED · D3.0 · AUTHOR APPROVAL: 2 DECEMBER 2026  
 **Target:** 700–1,000 prose words
 
 Aku ingat selepas akad, perkara paling susah ialah senyum sampai pipi lenguh.
