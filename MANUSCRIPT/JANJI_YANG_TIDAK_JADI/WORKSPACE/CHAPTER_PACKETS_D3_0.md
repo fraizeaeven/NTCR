@@ -57,8 +57,8 @@ These are packet starters, not approved scene plans. Expand each chapter into fu
 ---
 
 ## CH02 — The return visit
-**POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,448 prose words  
-**Beat:** Irfan returns with a specific question about staff authority to stop a grooming session. Alya explains her animal-welfare boundary. After the business question is resolved, he voluntarily invites her to lunch; they pay separately. Respect begins to extend beyond the evaluation.
+**POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,469 prose words  
+**Beat:** Irfan returns with a specific question about staff authority to stop a grooming session. Alya explains her animal-welfare boundary. At lunch, he mentions an unnamed niece in primary school; Alya is curious why he cares for her but does not learn her name or family circumstances. After the business question is resolved, he voluntarily invites her to lunch; they pay separately.
 
 ### Chapter design
 - **Promise:** The second meeting is not a repeat audit; Irfan notices a value behind Alya's operational choice and takes the first personal step.
@@ -80,7 +80,7 @@ These are packet starters, not approved scene plans. Expand each chapter into fu
 ### State / evidence
 - Irfan: stranger → professional respect plus emerging personal curiosity; he initiates lunch.
 - Alya: evaluator remains under scrutiny, but she accepts a bounded personal interaction.
-- Maya: not present; Irfan mentions her only as part of ordinary life.
+- Irfan's niece: not present; Alya knows only that he spends time with an unnamed niece who is in primary school. She is curious why he cares for her but does not press for details.
 - Relationship evidence: lunch is explicitly not an evaluation; both retain boundaries.
 - Knowledge concealed: no family pressure or marriage intention disclosed.
 
@@ -99,12 +99,12 @@ These are packet starters, not approved scene plans. Expand each chapter into fu
 - Draft and scene plan complete; author review required.
 - Canon: NOT APPROVED.
 
-## CH03 — Maya's first impression
-**POV:** Alya · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,464 prose words  
-**Beat:** Irfan chooses to bring Maya for a personal visit, not an evaluation. Alya lets Maya observe cats at her own pace. Irfan's gentle, non-intrusive care and Alya's warmth become visible.
+## CH03 — Tetamu kecil
+**POV:** Alya · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,489 prose words  
+**Beat:** Irfan asks to bring his unnamed niece for a personal visit, not an evaluation. Alya hears the child's name, Maya, only when Irfan addresses her on arrival. Alya lets her observe cats at her own pace. Irfan's gentle, non-intrusive care and Alya's warmth become visible.
 
 ### Chapter design
-- **Promise:** Show values alignment through a child-centred, ordinary interaction without using Maya as a matchmaking device.
+- **Promise:** Reveal the niece's name naturally at the visit and show values alignment through a child-centred, ordinary interaction without using Maya as a matchmaking device.
 - **Alya's goal / emotional want:** Keep the visit safe and unobtrusive while understanding the softer side of Irfan.
 - **Irfan's want:** Give Maya a chance to see cats while choosing to extend contact with Alya outside work.
 - **Opposition:** Alya's work continues; Maya is cautious; Irfan must respect both the child's pace and Alya's workplace boundaries.
