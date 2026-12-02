@@ -63,7 +63,7 @@ Aku letak sudu.
 
 Aku tidak menjawab terlalu cepat. Aku mahu memilih ayat yang tepat, bukan ayat yang paling mudah.
 
-“Kami sedang mengenali satu sama lain. Saya tak mahu orang buat andaian tentang dia.”
+“Kami tengah kenal. Saya tak nak orang buat cerita sendiri pasal dia.”
 
 Ibu meletakkan gelas.
 
@@ -103,7 +103,7 @@ Saudara itu mengangguk, tetapi aku dapat melihat dia sedang menyusun tanggapan s
 
 Aku meletakkan sudu.
 
-“Itu perkara yang kami perlu bincang sendiri. Jangan buat keputusan tentang hidup dia sebelum kenal dia.”
+“Biar kami bincang sendiri. Jangan buat keputusan tentang hidup dia sebelum kenal dia.”
 
 Ibu mengetap bibir. “Mak cuma bertanya.”
 
@@ -155,7 +155,7 @@ Nadia memandang ke luar.
 
 Aku tidak mahu menjawab bagi pihak Alya.
 
-“Saya sedang cuba buat keputusan dengan betul. Dan saya tak mahu bagi awak harapan yang saya tak boleh tunaikan.”
+“Saya sedang cuba buat keputusan dengan betul. Saya tak nak bagi awak harapan kalau saya sendiri tak pasti.”
 
 Dia mengangguk perlahan.
 
