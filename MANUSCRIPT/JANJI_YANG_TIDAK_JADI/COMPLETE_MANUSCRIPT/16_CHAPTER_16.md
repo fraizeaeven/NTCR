@@ -47,13 +47,13 @@ Aku bersandar pada kerusi. “Awak tak perlu jelaskan kalau awak tak selesa.”
 
 Aku diam, memberi ruang untuk dia menyambung.
 
-“Nadia memang rapat dengan arwah kakak saya. Mereka kawan baik. Dia banyak kenal keluarga saya melalui kakak saya, bukan sebab dia cuba masuk dalam hidup saya.”
+“Nadia memang kawan baik arwah kakak saya. Sebab tu dia rapat dengan keluarga. Bukan sebab dia cuba masuk dalam hidup saya.”
 
 Cara Irfan menyebutnya membuatkan aku sedar dia sudah lama memikirkan ayat itu.
 
 “Awak rapat dengan Nadia juga?”
 
-“Kami kenal lama. Tapi hubungan kami tak sama seperti hubungan dia dengan kakak saya.”
+“Kami memang dah lama kenal, tapi tak rapat macam dia dengan kakak saya.”
 
 “Dan dia ada perasaan dekat awak?”
 
@@ -149,7 +149,7 @@ Kali ini dia menelefon semula.
 
 “Awak rasa saya sengaja?”
 
-“Tak. Tapi mungkin awak dah terlalu biasa simpan sampai awak sendiri tak perasan bila diam awak mula memberi kesan dekat orang lain.”
+“Tak. Tapi mungkin awak dah biasa simpan benda sampai tak sedar orang lain tertanya-tanya.”
 
 Dia senyap.
 
@@ -159,7 +159,7 @@ Aku sambung, “Saya tak minta awak cerita semua. Saya cuma nak tahu bila sesuat
 
 Aku sedar pilihan perkataan aku.
 
-“Maksud saya, apa yang sedang kita cuba kenal ni.”
+“Maksud saya... apa yang tengah berlaku antara kita ni.”
 
 “Oh.”
 
@@ -215,11 +215,11 @@ Aku memandangnya.
 
 “Jadi kenapa awak belum cerita?”
 
-Dia menunduk seketika. “Sebab saya belum tahu bagaimana nak mula tanpa rasa saya perlu teruskan sampai habis.”
+Dia menunduk seketika. “Sebab saya tak tahu nak mula dari mana. Bila dah mula cerita, saya rasa macam kena cerita semuanya.”
 
 Aku mengangguk perlahan.
 
-“Awak boleh mula dengan satu perkara yang awak selesa cerita. Lepas tu berhenti kalau awak perlukan masa.”
+“Cerita satu benda dulu pun okay. Kalau tak nak sambung, kita berhenti situ.”
 
 Dia memandang aku semula.
 
@@ -243,11 +243,11 @@ Itu sudah cukup untuk hari itu. Aku tidak perlukan seluruh sejarahnya untuk meng
 
 Sebelum dia bangun, aku bertanya satu perkara lagi.
 
-“Awak nak saya tahu apa yang awak perlukan daripada saya bila topik itu muncul lagi?”
+“Kalau kita sentuh hal ni lagi, apa yang awak perlukan daripada saya?”
 
-Dia berfikir seketika. “Saya cuma tak mahu awak rasa perlu bersaing dengan sesiapa.”
+Dia berfikir seketika. “Saya tak nak awak rasa awak kena bersaing dengan sesiapa.”
 
-“Saya tak boleh janji saya takkan rasa janggal. Tapi saya boleh janji saya takkan jadikan Nadia musuh hanya sebab dia pernah rapat dengan keluarga awak.”
+“Saya mungkin rasa janggal juga. Tapi saya takkan jadikan Nadia musuh sebab dia pernah rapat dengan keluarga awak.”
 
 Irfan mengangguk. “Itu lebih daripada yang saya minta.”
 
