@@ -52,3 +52,11 @@
 - Updated Author Voice D2.0, the M7 chapter blueprint template, M7 README and master beat-sheet planning envelope. Word counts apply to manuscript prose only; QC must record actual count and pass/fail.
 - No manuscript prose, character knowledge, POV architecture, relationship state or story canon changed. Prologue drafting remains subject to author review of the planning documents and resolution of the metadata hold.
 
+
+
+## 2026-12-02 — Dialogue voice approval and Chapter 25 canon
+
+- Recorded DEC-037: approved the Dialogue Voice Bible D0.1 operational profile (Alya F1+F3+F4; Irfan M1+M3+M5; natural BM Malaysia with light English; restrained spontaneous humour).
+- Promoted the Chapter 25 dialogue-voice implementation to the canonical Complete Manuscript file `25_CHAPTER_25.md`; removed test-only editorial notes from the manuscript prose. The separate test file remains as an audit record.
+- Applied dialogue voice refinements to Chapters 2, 3, 10, 12, 15–21, 23, 26, 30 and the Epilogue where the existing dialogue needed adjustment. Other reviewed chapters were retained where their dialogue already matched the approved profile.
+- Updated the Complete Manuscript README and canon records. All other chapter and epilogue approval statuses remain unchanged.
