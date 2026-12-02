@@ -248,7 +248,7 @@ Copy this block for each new decision:
 - **Affected files:** `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/DIALOGUE_VOICE_BIBLE_D0_1.md`; `25_CHAPTER_25.md`; `README.md`; `CANON_REGISTER.md`; `AUTHOR_DECISION_LOG.md`; remaining Complete Manuscript chapters as they receive the voice pass.
 
 
-### DEC-038 — Confirm true contract-marriage execution as the story premise
+### DEC-039 — Confirm true contract-marriage execution as the story premise
 
 - **Date:** 2026-12-02
 - **Author's exact decision:** “saya ikut recommendation awak - mengekalkan contract marriage sebenar”
