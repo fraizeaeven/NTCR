@@ -224,3 +224,13 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | FIN-002 | The proposal displays RM3,000 per month as a proposed personal allowance; Alya questions its meaning and conditions | APPROVED CANON — PROPOSAL PRESENTATION | MAN-005 / DEC-036. Amount remains proposed and unaccepted; business investment remains separate |
 
 **Approval boundary:** The author's below-800-word instruction is a Prologue-only exception. It does not alter the 1,400–2,000-word standard for Chapters 1–12 or the Epilogue. D1.0 remains preserved as an approved historical source; the D2.0 Prologue is the current approved Prologue text. No other chapter or unshown proposal term is approved by this decision.
+
+
+## 13. Approved dialogue execution and Chapter 25 — DEC-037
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| VOICE-001 | The operational dialogue direction in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/DIALOGUE_VOICE_BIBLE_D0_1.md` is approved: Alya F1+F3+F4; Irfan M1+M3+M5; contemporary Malaysian Malay with light English when natural; spontaneous, restrained humour. | APPROVED CANON — DIALOGUE EXECUTION ONLY | DEC-037, 2 December 2026. Supporting-character examples remain provisional guidance; they do not establish new biographies, motives, arcs or relationship facts. The profile does not alter Author Voice D2.0 or any story fact. |
+| MAN-005 | Chapter 25, **“Ruang Yang Ditinggalkan”**, in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/COMPLETE_MANUSCRIPT/25_CHAPTER_25.md`, is approved in its dialogue-voice implementation. | APPROVED CANON | DEC-037, 2 December 2026. Approval is limited to the current Chapter 25 text and its on-page events/dialogue. Chapters 1–24 and 26–30, and the Epilogue, remain provisional unless separately approved. |
+
+**Application boundary:** VOICE-001 is the governing dialogue profile for future revisions in the Complete Manuscript folder. Apply it as a character-sensitive default, not a rigid template. Preserve POV, timeline, knowledge state, PCSE, CEMS, plot events and all existing canon. Do not use the voice profile to promote any pre-canon supporting-character facts or alter approved story facts without separate author approval and M12 change control.
