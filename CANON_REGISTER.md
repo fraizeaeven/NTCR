@@ -30,6 +30,7 @@ Previous D0–D2 canon and approval records are preserved in ARCHIVE/STORY_D2_SU
 | D3-005 | Regional pet-care consolidation is the proposed external twist. | PROPOSED |
 | D3-006 | Nura Hani, Danish, Puan Mariam, Rania and Aqil are provisional. | PROPOSED |
 | D3-007 | Alya and Irfan reach the overseas setting through independent routes. | AUTHOR-DIRECTED |
+| D3-008 | For the first professional meeting, Irfan is a Corporate Acquisition Evaluator assessing businesses for possible acquisition or merger; no specific buyer, group or transaction is yet canon. | AUTHOR-APPROVED CHAPTER DECISION |
 
 ## Path A continuity carried forward
 Alya and Irfan remain legally married during separation, overseas period, reunion and epilogue. The private arrangement ends; the marriage does not. No divorce, dissolution, remarriage or new akad. Legal / religious implementation remains RESEARCH REQUIRED.
