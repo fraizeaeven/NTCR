@@ -22,3 +22,14 @@ Do not invent dates, ages, school terms, travel durations or legal status.
 | Reunion | Independent routes and chronology | OPEN |
 
 Per scene record elapsed time, location, who is present, props/body position, transport, messages, work/school obligations and POV knowledge.
+
+
+## D3.0 early-chapter relative sequence — provisional
+- CH01: Day 0 — initial operational evaluation at Alya's cat hotel.
+- CH02: A few days later — scheduled return visit; specific follow-up question; Irfan invites Alya to lunch after work discussion.
+- CH03: A few days after CH02 — Irfan requests and makes a short personal visit with Maya during public hours.
+- CH04: Two days after CH03 — family meal; Irfan declines the family-preferred introduction; later messages Alya without a business reason.
+- CH05: A few days after CH04 — business follow-up at the cat hotel; private conversation agreed for the following day.
+- CH06: Following day — private conversation where Irfan makes the marriage proposal. Alya does not answer immediately.
+
+These are relative intervals only. Do not convert to calendar dates, school dates or legal timelines until the story start anchor is chosen.
