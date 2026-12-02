@@ -77,7 +77,7 @@ Pukul lapan lebih sedikit, Irfan menelefon.
 
 “Maknanya awak berminat?”
 
-“Saya berminat untuk tahu lebih lanjut. Belum bersetuju.”
+“Saya nak dengar dulu. Belum setuju apa-apa.”
 
 Aku mengangguk walaupun dia tak nampak.
 
@@ -103,9 +103,9 @@ Aku pandang template yang masih terbuka di atas meja.
 
 “Saya belum tahu.”
 
-“Awak boleh beritahu saya bila awak tahu.”
+“Bila dah tahu, beritahu saya.”
 
-“Saya tak mahu awak rasa perlu tunggu saya.”
+“Saya tak nak awak rasa macam kena tunggu saya.”
 
 Aku terdiam.
 
@@ -121,7 +121,7 @@ Dia menarik nafas.
 
 “Saya cuma tak mahu buat awak terikat dengan keputusan yang belum pasti.”
 
-“Kalau macam tu, beritahu saya apa yang belum pasti. Biar saya sendiri fikir apa yang saya nak buat.”
+“Kalau belum pasti, cakap saja belum pasti. Biar saya fikir sendiri apa yang saya nak buat.”
 
 Aku dengar dia bergerak di hujung talian.
 
