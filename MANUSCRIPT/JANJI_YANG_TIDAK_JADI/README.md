@@ -22,3 +22,7 @@
 40,000–55,000 words total; 1,400–2,000 prose words per chapter; 30 chapters + epilogue baseline; first-person Alya / Irfan POV.
 
 Previous D0–D2 story data is archived. Previous approval labels apply only to archived versions, not new D3.0 prose.
+
+
+## Production workspace
+Use the [D3.0 Writing Workspace](WORKSPACE/README.md) for scene-by-scene planning, chapter packets, drafting status, evidence, continuity and author approval tracking.
