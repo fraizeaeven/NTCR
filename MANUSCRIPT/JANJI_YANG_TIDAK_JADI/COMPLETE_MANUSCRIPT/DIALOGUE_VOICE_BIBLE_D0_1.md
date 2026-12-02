@@ -1,13 +1,13 @@
 # JANJI YANG TIDAK JADI — DIALOGUE VOICE BIBLE
 
 **Version:** D0.1  
-**Status:** CANDIDATE FOR AUTHOR REVIEW — NOT CANON EXCEPT WHERE IT RESTATES EXISTING APPROVED PROFILE  
+**Status:** AUTHOR-APPROVED OPERATIONAL DIALOGUE PROFILE — 2 DECEMBER 2026  
 **Project:** Janji Yang Tidak Jadi  
 **Governing style:** AUTHOR VOICE D2.0 — Natural Intimate Romance  
 **Language:** Natural contemporary Bahasa Melayu Malaysia; light English only where character, setting and context make it natural  
-**Author-selected direction for this candidate:** Alya F1+F3+F4; Irfan M1+M3+M5; humour natural and spontaneous, not punchline-heavy.
+**Author-approved direction:** Alya F1+F3+F4; Irfan M1+M3+M5; humour natural and spontaneous, not punchline-heavy.
 
-> **Scope and protection:** This document proposes dialogue execution only. It does not alter plot, biography, relationship status, knowledge, age, legal/religious status, chapter events or any other canon. Existing approved names and the previously approved M3 dialogue-profile scope remain authoritative. All new variations, samples and side-character voice proposals in this document are candidates for author review. Do not treat a sample line as an event that occurred in the story.
+> **Scope and protection:** This document governs dialogue execution only. It does not alter plot, biography, relationship status, knowledge, age, legal/religious status, chapter events or any other canon. Existing approved names and the previously approved M3 dialogue-profile scope remain authoritative. Alya and Irfan's selected blends are approved as operational dialogue defaults. Supporting-character examples remain voice guidance only and do not establish new canon. Do not treat a sample line as an event that occurred in the story.
 
 ---
 
@@ -38,8 +38,8 @@ Dialogue should feel like people responding in real time:
 ### 2.2 Status of characters and proposals
 | Character / group | Existing status | What this document may do |
 |---|---|---|
-| Alya | Name and broad M3 voice profile approved | Refine delivery through five candidate variations; selected blend awaits author confirmation of this Bible |
-| Irfan | Name and broad M3 voice profile approved | Refine delivery through five candidate variations; selected blend awaits author confirmation of this Bible |
+| Alya | Name and broad M3 voice profile approved | Selected blend F1+F3+F4 approved for dialogue execution |
+| Irfan | Name and broad M3 voice profile approved | Selected blend M1+M3+M5 approved for dialogue execution |
 | Maya | Name, Darjah 2 and broad M3 voice profile approved; exact age remains open | Offer age-appropriate dialogue variations without changing age, history or relationship state |
 | Izzati | Name and role direction PRE-CANON; biography open | Offer provisional voice options only |
 | Nadia | Placeholder name / role direction PRE-CANON; final name and biography open | Offer provisional voice options only; do not treat any option as established personality |
@@ -621,7 +621,7 @@ Score each dimension from 0–5. Convert to 100.
 
 ## 20. Author review record
 
-| Item | Current candidate |
+| Item | Approved direction / status |
 |---|---|
 | Alya | F1 + F3 + F4 |
 | Irfan | M1 + M3 + M5 |
@@ -633,7 +633,7 @@ Score each dimension from 0–5. Convert to 100.
 | Irfan's mother | Five provisional modes; detailed personality open |
 | Unnamed ensemble | Five reusable role templates only; not new cast |
 | Manuscript impact | None; this document only |
-| Approval | PENDING AUTHOR REVIEW |
+| Approval | APPROVED BY AUTHOR — 2 DECEMBER 2026 |
 
 ---
 
