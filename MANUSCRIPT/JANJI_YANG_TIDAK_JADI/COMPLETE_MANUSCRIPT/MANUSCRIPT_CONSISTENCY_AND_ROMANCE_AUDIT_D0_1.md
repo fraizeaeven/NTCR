@@ -14,7 +14,7 @@ The manuscript has a workable 30-chapter structure and a credible emotional prog
 
 The audit also identifies several issues that should be resolved before full manuscript approval:
 
-1. **Central-premise execution gap — DIRECTION APPROVED; IMPLEMENTATION OPEN:** the author has confirmed that this must remain a true, enacted contract-marriage romance (DEC-038). The current manuscript still does not show a clear on-page acceptance / marriage / shared-life transition. The premise direction is now settled, but the chapter-level integration has not yet been drafted.
+1. **Central-premise execution gap — DIRECTION APPROVED; IMPLEMENTATION OPEN:** the author has confirmed that this must remain a true, enacted contract-marriage romance (DEC-039). The current manuscript still does not show a clear on-page acceptance / marriage / shared-life transition. The premise direction is now settled, but the chapter-level integration has not yet been drafted.
 2. **Chapter 24 POV breach:** the chapter is labelled first-person Irfan but switches to first-person Alya in its latter section without a POV label or chapter boundary.
 3. **Irfan's overseas offer is accepted twice:** Chapter 26 records his acceptance / signature, while Chapter 29 presents the formal offer and final acceptance again.
 4. **Alya's overseas transition is under-shown:** Chapter 28 leaves her future unresolved; Chapter 29 summarises her independent opportunity; Chapter 30 opens after she has moved overseas, without a clear decision / departure bridge.
@@ -82,7 +82,7 @@ During revision, do not trim these chapters aggressively without recounting. The
 **Why it matters**
 The current reader experience is closer to a marriage proposal / conditional relationship negotiation than a contract-marriage story. The central genre promise is therefore not fulfilled on-page. The reader may reasonably ask: when did they actually agree, marry, begin the shared arrangement and acquire the domestic life that later becomes difficult to leave?
 
-**Author decision — resolved by DEC-038 (2 December 2026):** retain a true, enacted contract marriage. Alya and Irfan must actually marry through the arrangement before the later separation / reunion arc. The alternative pre-marriage-only direction is rejected.
+**Author decision — resolved by DEC-039 (2 December 2026):** retain a true, enacted contract marriage. Alya and Irfan must actually marry through the arrangement before the later separation / reunion arc. The alternative pre-marriage-only direction is rejected.
 
 **Implementation recommendation — next step:** prepare a chapter-by-chapter Contract-Marriage Integration Plan before rewriting. It must identify where Alya gives informed acceptance, where the marriage occurs, how the shared-life phase begins, and how the existing two-year / no-love terms operate in the story. Keep the private no-love promise distinct from legal marriage status. Research any Malaysian legal / religious mechanism for the selected jurisdiction before stating it as fact.
 
