@@ -236,10 +236,10 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 **Application boundary:** VOICE-001 is the governing dialogue profile for future revisions in the Complete Manuscript folder. Apply it as a character-sensitive default, not a rigid template. Preserve POV, timeline, knowledge state, PCSE, CEMS, plot events and all existing canon. Do not use the voice profile to promote any pre-canon supporting-character facts or alter approved story facts without separate author approval and M12 change control.
 
 
-## 17. Contract-marriage premise direction — DEC-038
+## 17. Contract-marriage premise direction — DEC-039
 
 | ID | Approved statement | Status | Provenance / boundary |
 |---|---|---|---|
-| PREMISE-001 | *Janji Yang Tidak Jadi* is to be executed as a **true contract-marriage romance**: Alya and Irfan must actually marry through the proposed arrangement before the later romantic separation / reunion arc. The arrangement is not merely a proposal, pre-marriage negotiation or informal partnership. | APPROVED STORY-PREMISE DIRECTION | DEC-038, author confirmation on 2 December 2026. This resolves the premise-direction choice only. |
+| PREMISE-001 | *Janji Yang Tidak Jadi* is to be executed as a **true contract-marriage romance**: Alya and Irfan must actually marry through the proposed arrangement before the later romantic separation / reunion arc. The arrangement is not merely a proposal, pre-marriage negotiation or informal partnership. | APPROVED STORY-PREMISE DIRECTION | DEC-039, author confirmation on 2 December 2026. This resolves the premise-direction choice only. |
 
 **Strict boundaries:** This decision does NOT establish when Alya accepts, the wedding date, akad / registration details, the legal or religious mechanism, the exact two-year term commencement, cohabitation logistics, dissolution / divorce procedure, custody / guardianship, or any financial term. These must be designed in a continuity-safe plan and, where factual Malaysian legal / religious procedure is stated, researched for the story's chosen jurisdiction before drafting. Existing chapter approval statuses do not change. Do not retroactively treat provisional manuscript scenes as canon merely because this premise direction is approved.
