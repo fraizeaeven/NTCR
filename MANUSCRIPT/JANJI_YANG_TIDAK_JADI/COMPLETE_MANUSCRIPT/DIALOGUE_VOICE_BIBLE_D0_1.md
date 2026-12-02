@@ -611,13 +611,13 @@ Score each dimension from 0–5. Convert to 100.
 
 ## 19. Application protocol
 
-1. Keep the current manuscript source files untouched.
-2. Use this Bible first on a short dialogue-only test scene, not a full chapter rewrite.
-3. Compare the selected blend against the rejected variations in §10.
-4. Run the dialogue-only QC and a D2.0 voice check.
-5. Run PCSE and canon regression if a manuscript scene is subsequently revised.
-6. Present the result to the author as a candidate.
-7. Only after explicit author approval may the selected dialogue execution be applied as the governing operational profile. Any change to already approved character facts still requires the relevant canon / M12 process.
+1. This profile is approved for manuscript dialogue execution as of 2 December 2026.
+2. Use the selected blends as defaults, not rigid templates; preserve character-specific variation by situation and emotional state.
+3. Apply to the remaining chapters in the Complete Manuscript folder in controlled batches.
+4. Preserve plot, POV, timeline, knowledge state, PCSE, CEMS and all existing canon constraints.
+5. Run dialogue-only QC and Author Voice D2.0 checks after each chapter; run PCSE and canon regression for any scene-level changes.
+6. Do not promote pre-canon character traits, backstories or relationship arcs merely because their provisional dialogue examples appear in this Bible.
+7. The author's approval of the voice profile does not automatically approve the story canon of every provisional chapter.
 
 ## 20. Author review record
 
@@ -637,4 +637,4 @@ Score each dimension from 0–5. Convert to 100.
 
 ---
 
-**End of candidate — DIALOGUE VOICE BIBLE D0.1**
+**End — DIALOGUE VOICE BIBLE D0.1 (AUTHOR-APPROVED OPERATIONAL PROFILE, 2 DECEMBER 2026)**
