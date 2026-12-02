@@ -49,7 +49,7 @@ Aku mengambil cawan itu. “Awak dah hafal?”
 
 “Selepas setahun, kalau masih salah, itu masalah besar.”
 
-“Setahun bukan lama sangat.”
+“Setahun bukan lama pun.”
 
 “Cukup untuk saya tahu awak tak suka teh yang terlalu manis.”
 
@@ -215,23 +215,23 @@ Irfan memasukkan tangan ke dalam poket jaketnya. Wajahnya kelihatan tenang, teta
 
 Aku menunggu.
 
-“Saya tak nak hubungan kita jadi sesuatu yang hanya berjalan selagi semuanya mudah. Saya tahu kita masih ada banyak perkara untuk dibincangkan. Kerja awak. Kerja saya. Maya. Keluarga. Tempat kita akan tinggal nanti.”
+“Saya tak nak kita bersama hanya bila semuanya mudah. Banyak lagi benda kita kena bincang—kerja awak, kerja saya, Maya, keluarga, tempat tinggal.”
 
 Dia berhenti seketika.
 
-“Tapi saya tak nak jadikan semua itu alasan untuk terus tangguhkan perkara yang saya memang pasti.”
+“Tapi saya tak nak semua tu jadi alasan untuk kita asyik tangguh benda yang saya dah pasti.”
 
 Jantung aku mula berdegup lebih laju.
 
 “Irfan…”
 
-“Saya nak datang jumpa keluarga awak. Dengan cara yang betul. Saya nak minta izin untuk berkahwin dengan awak.”
+“Saya nak jumpa keluarga awak. Saya nak minta izin untuk kahwin dengan awak.”
 
 Aku tidak terus menjawab.
 
 Dia tidak mengeluarkan dokumen. Tidak ada fail. Tidak ada senarai syarat. Dia hanya berdiri di hadapan aku, menunggu.
 
-“Saya bukan nak awak berhenti kerja,” sambungnya. “Saya bukan nak awak serahkan business atau hidup awak kepada saya. Saya nak bina hidup dengan awak. Kalau ada keputusan besar, kita bincang. Kalau awak tak setuju, kita cari jalan lain.”
+“Saya tak minta awak berhenti kerja atau lepaskan business awak. Saya nak bina hidup dengan awak. Benda besar kita bincang sama-sama. Kalau tak setuju, kita cari jalan.”
 
 Aku menunduk. Ada sesuatu yang terasa hangat di belakang mata.
 
@@ -249,7 +249,7 @@ Irfan mengeluarkan sebuah kotak kecil dari poketnya. Dia membukanya, tetapi tida
 
 Cincin itu ringkas. Tidak terlalu besar. Tidak berlebihan.
 
-“Saya tak mahu jadikan cincin ni jawapan untuk semua perkara,” katanya. “Saya cuma nak tanya sama ada awak sudi kita bina masa depan yang sama.”
+“Cincin ni tak selesaikan semua benda,” katanya. “Saya cuma nak tanya, awak sudi tak bina masa depan dengan saya?”
 
 Aku memandang cincin itu, kemudian memandang wajahnya.
 
