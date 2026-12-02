@@ -69,17 +69,17 @@ Dia hampir tersenyum. “Saya memang patut ingat.”
 
 Aku menyilangkan tangan di atas meja. “Jadi, apa yang awak nak bincang?”
 
-“Pertama, projek itu. Saya belum terima apa-apa. Saya cuma akan teruskan penilaian. Kalau ada perkembangan yang memberi kesan pada arrangement kita, saya akan beritahu.”
+“Pasal projek tu dulu. Saya belum terima. Saya cuma nak teruskan penilaian. Kalau ada apa-apa yang beri kesan pada arrangement kita, saya beritahu.”
 
 “Okay.”
 
-“Kedua, saya tak mahu kita teruskan perbincangan seolah-olah masalah hari itu tak berlaku.”
+“Satu lagi, saya tak nak kita sambung macam benda hari tu tak pernah berlaku.”
 
 Aku memandangnya. “Saya pun tak mahu.”
 
 Dia membuka buku notanya, tetapi tidak terus menulis.
 
-“Saya rasa kita perlu jelas tentang apa yang kita sedang cuba buat.”
+“Kita kena jelas dulu apa sebenarnya yang kita nak buat.”
 
 Aku menghela nafas. “Kita dah bincang banyak kali.”
 
@@ -105,7 +105,7 @@ Dia diam seketika.
 
 “Dua-dua.”
 
-Aku bersandar. “Saya tak nak masuk arrangement ini kemudian awak anggap saya perlu jadi pasangan sebenar. Saya juga tak nak awak fikir saya akan jatuh cinta hanya sebab kita tinggal dalam satu rumah atau jaga Maya.”
+Aku bersandar. “Saya tak nak awak anggap bila kita tinggal serumah nanti, saya automatik jadi pasangan sebenar. Atau saya akan terus sayang Maya macam anak sendiri hanya sebab kita setuju arrangement ni.”
 
 “Saya tak pernah anggap begitu.”
 
@@ -119,7 +119,7 @@ Aku memandangnya. “Kalau salah seorang jatuh cinta?”
 
 Dia tidak menjawab dengan segera.
 
-Aku sambung, “Kalau salah seorang mula sayang lebih daripada yang kita setuju, kontrak itu terbatal.”
+Aku sambung, “Kalau salah seorang betul-betul jatuh cinta, kontrak ni tamat.”
 
 “Dan kita berpisah?”
 
@@ -129,7 +129,7 @@ Dia mengangguk perlahan.
 
 Aku tak tahu kenapa ayat itu terasa lebih berat apabila disebut dengan suara sendiri.
 
-“Tak ada yang cuba pujuk orang itu untuk teruskan kontrak,” kataku. “Tak ada yang guna Maya sebagai alasan. Tak ada yang kata kita boleh pura-pura tak ada apa-apa.”
+“Tak ada pujuk rayu supaya sambung,” kataku. “Jangan guna Maya sebagai alasan untuk tahan sesiapa. Dan jangan pura-pura tak ada apa-apa.”
 
 Irfan memandang aku lama.
 
@@ -141,11 +141,11 @@ Irfan memandang aku lama.
 
 “Ya.”
 
-Dia mengambil pen. “Saya nak pastikan satu perkara. Kita bukan menghukum sesiapa sebab jatuh cinta.”
+Dia mengambil pen. “Saya cuma nak jelas satu benda. Kita bukan hukum sesiapa sebab jatuh cinta.”
 
 Aku memandangnya.
 
-“Kita cuma mengakui arrangement ini sudah tidak lagi memenuhi tujuan asalnya,” sambungnya. “Kalau perasaan itu wujud, kita tak boleh terus berpura-pura bahawa semuanya sekadar perjanjian.”
+“Kalau perasaan tu dah ada, kita tak boleh pura-pura semuanya masih sekadar perjanjian.”
 
 Aku tidak menjangka dia akan menyebutnya begitu.
 
