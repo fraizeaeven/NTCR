@@ -32,3 +32,11 @@ Develop Nura Hani, Danish, Puan Mariam, Rania and Aqil. The proposed twist conne
 ## D3-008 — Irfan's professional mandate in CH01
 **Date:** 2 December 2026 · **Status:** AUTHOR-APPROVED CHAPTER DECISION  
 Irfan's role in the first meeting is Corporate Acquisition Evaluator: he assesses businesses that may be suitable for acquisition or merger. In CH01 he attends a pre-arranged initial operational-evaluation appointment at Alya's cat-care business. He may disclose the broad purpose but must not identify a prospective buyer, client, group or specific transaction. The meeting is professional, not a purchase offer or rescue. CH02 is his scheduled return visit. This approval establishes his role and CH01 meeting frame; it does not approve any unnamed buyer, acquisition target, group or transaction mechanics.
+
+
+## D3-009 — Romance-first 85:15 balance and voice enforcement
+**Date:** 2 December 2026 · **Status:** AUTHOR-DIRECTED ACTIVE STANDARD
+
+The novel's target reading experience is approximately 85% romance and 15% non-romance material. Non-romance scenes and information (business operations, exposition, logistics and procedural detail) must be compressed to the minimum needed for plot, stakes and continuity, using short narrative bridges and limited essential dialogue. Romance-led content should carry chemistry, emotional movement, tension, intimacy, vulnerability and relationship consequences without accelerating attraction into love prematurely.
+
+Enforce the established voices throughout dialogue, narration and internal monologue: Alya F1+F3+F4 (spontaneous, warm, playful, direct, slightly dry humour) and Irfan M1+M3+M5 (calm, observant, measured, concise, understated humour, awkwardly sincere when personal). Natural Malaysian Malay with light organic English; humour remains spontaneous, not punchline-heavy. The operational standard is recorded in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/FOUNDATION/ROMANCE_VOICE_AND_RATIO_STANDARD_D3_0.md`. The user-approved Chapter 25 dialogue test remains the voice benchmark.
