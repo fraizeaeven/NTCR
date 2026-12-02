@@ -52,7 +52,8 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 - [Chapter 25 — dialogue voice test record](25_CHAPTER_25_DIALOGUE_VOICE_TEST_D0_1.md)
 
 ## Contract-marriage integration
-- [Contract-Marriage Integration Plan D0.1 — author direction confirmed; exit-status decision still open](CONTRACT_MARRIAGE_INTEGRATION_PLAN_D0_1.md)
+- [Contract-Marriage Integration Plan D0.1 — Path A selected](CONTRACT_MARRIAGE_INTEGRATION_PLAN_D0_1.md)
+- [Marriage Timeline & Term Sheet D0.1 — proposed chronology; author review required](MARRIAGE_TIMELINE_AND_TERM_SHEET_D0_1.md)
 
 ## Emotional development review
 - [Manuscript Consistency & Romance Progression Audit D0.1 — findings only; no story text changed](MANUSCRIPT_CONSISTENCY_AND_ROMANCE_AUDIT_D0_1.md)
