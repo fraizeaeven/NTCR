@@ -335,3 +335,26 @@ Cuma aku baru sedar satu perkara. Bila Irfan datang untuk kerja, aku sentiasa be
 Aku cuma mahu mereka selesa.
 
 Dan itu mungkin lebih berbahaya daripada yang aku sangka.
+
+
+Maya memusingkan pensel di antara jari.
+
+“Kak Alya, Snowy boleh pilih kawan dia sendiri?”
+
+“Boleh. Kita boleh cuba jadi kawan, tapi Snowy yang tentukan sama ada dia selesa.”
+
+“Kalau dia tak pilih kita?”
+
+“Tak apa. Kita tak boleh paksa semua orang suka kita.”
+
+Maya memandang kucing itu lagi. “Okay.”
+
+Aku tidak tahu sama ada dia benar-benar faham atau cuma mahu menyambung lukisan. Tapi dia tidak cuba memanggil Snowy selepas itu. Dia biarkan kucing itu tidur.
+
+Irfan memandang aku sekejap. “Awak memang pandai terangkan benda susah dengan cara mudah.”
+
+Aku angkat bahu. “Sebab saya selalu kena explain dekat customer yang dewasa.”
+
+Dia ketawa perlahan. “That sounds difficult.”
+
+“Awak tak tahu lagi.”
