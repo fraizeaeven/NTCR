@@ -12,8 +12,8 @@
 9. What is Irfan's role in the regional pet-care project, and what conflict-of-interest / disclosure / recusal process is realistic?
 
 ## Priority 2 — character and plot
-8. Which experiences shaped Alya's fear of being valued only when useful? Avoid invented trauma.
-9. What family experience shaped Irfan's belief that planning equals care?
+10. Which experiences shaped Alya's fear of being valued only when useful? Avoid invented trauma.
+11. What family experience shaped Irfan's belief that planning equals care?
 10. What does Puan Mariam genuinely fear, beyond wanting to control Irfan?
 11. What is Rania's independent goal and boundary?
 12. What is Nura Hani's professional ambition?
