@@ -309,3 +309,28 @@ Aku tarik nafas dan pandang semula fail di atas meja.
 Aku masih ada banyak perkara yang perlu difikirkan. Tentang business, tentang kerja dia, tentang kenapa dia mahu bercakap dengan aku di luar semua itu.
 
 Dan tentang kenapa aku sendiri tidak terus menolak.
+
+
+Aku meneliti wajahnya. “Awak tak takut saya salah faham?”
+
+“Saya fikir awak akan tanya kalau ada yang tak jelas.”
+
+“Awak yakin sangat saya akan tanya?”
+
+“Setakat ini, ya.”
+
+Aku ketawa kecil. “Awak belum tengok saya bila betul-betul marah.”
+
+“Saya tak berharap untuk tengok.”
+
+Jawapan itu buat aku diam sekejap. Bukan kerana ia romantik sangat. Cuma dia tidak cuba jadikan ketegasan aku sebagai sesuatu yang perlu dilembutkan.
+
+“Esok kita jumpa untuk bercakap,” kataku. “Saya belum janji apa-apa.”
+
+“Saya tahu.”
+
+“Dan saya mungkin balik kalau saya tak selesa.”
+
+“Awak boleh.”
+
+Aku angguk. Itu saja yang aku perlukan untuk sekarang.
