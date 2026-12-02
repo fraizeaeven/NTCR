@@ -6,8 +6,8 @@
 | Ch | Title | POV | Stage | Status |
 |---|---|---|---|---|
 | 01 | The cat that will not cooperate | Alya | Hook | CANON APPROVED |
-| 02 | The return visit | Irfan | Inciting Incident | DRAFT D3.0 — AUTHOR REVIEW (1,448 words) |
-| 03 | Maya's first impression | Alya | Inciting Incident | DRAFT D3.0 — AUTHOR REVIEW (1,464 words) |
+| 02 | The return visit | Irfan | Inciting Incident | REVISED DRAFT D3.0 — AUTHOR REVIEW (1,469 words) |
+| 03 | Tetamu kecil | Alya | Inciting Incident | REVISED DRAFT D3.0 — AUTHOR REVIEW (1,489 words) |
 | 04 | The family expectation | Irfan | Inciting Incident | DRAFT D3.0 — AUTHOR REVIEW (1,484 words) |
 | 05 | Terms before trust | Alya | Inciting Incident | DRAFT D3.0 — AUTHOR REVIEW (1,491 words) |
 | 06 | The proposal | Irfan | Inciting Incident | PACKET IN PROGRESS |
