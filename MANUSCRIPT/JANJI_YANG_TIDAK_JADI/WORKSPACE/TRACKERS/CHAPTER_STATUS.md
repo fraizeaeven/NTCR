@@ -1,11 +1,11 @@
 # CHAPTER STATUS TRACKER
 
-| Prologue | PACKET COMPLETE | SCENE BEATS SET | DRAFT COMPLETE — REVIEW | NOT STARTED | DIRECTION APPROVED; DIALOGUE/EMOTION POLISH PENDING | 906 | Review dialogue and emotional texture |
+| Prologue | REVISED PACKET COMPLETE | REVISED SCENE BEATS SET | REVISED DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | DIRECTION APPROVED; REVISED PROSE PENDING AUTHOR REVIEW | 906 | Review revised Alya voice, emotional texture and final hook |
 
 
 | Chapter | Packet | Scene plan | Draft | QC | Author decision | Words | Blockers |
 |---|---|---|---|---|---|---:|---|
-| CH01 | COMPLETE | 3 SCENES EXECUTED | REVISED DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | PENDING AUTHOR REVIEW | 1,447 | Review archived D2.0 voice transfer and romance-forward balance; align CH02 date; specific buyer/group remains undisclosed |
+| CH01 | COMPLETE | 3 SCENES EXECUTED | COMPLETE | QC COMPLETE | CANON APPROVED — 2 DEC 2026 | 1,447 | Align CH02 return-visit date; specific buyer/group remains undisclosed |
 | CH02 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
 | CH03 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
 | CH04 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
