@@ -53,7 +53,8 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 
 ## Contract-marriage integration
 - [Contract-Marriage Integration Plan D0.1 — Path A selected](CONTRACT_MARRIAGE_INTEGRATION_PLAN_D0_1.md)
-- [Marriage Timeline & Term Sheet D0.1 — proposed chronology; author review required](MARRIAGE_TIMELINE_AND_TERM_SHEET_D0_1.md)
+- [Marriage Timeline & Term Sheet D0.2 — revised placement after Chapter 25; author review required](MARRIAGE_TIMELINE_AND_TERM_SHEET_D0_2.md)
+- [Marriage Timeline & Term Sheet D0.1 — superseded initial proposal](MARRIAGE_TIMELINE_AND_TERM_SHEET_D0_1.md)
 
 ## Emotional development review
 - [Manuscript Consistency & Romance Progression Audit D0.1 — findings only; no story text changed](MANUSCRIPT_CONSISTENCY_AND_ROMANCE_AUDIT_D0_1.md)
