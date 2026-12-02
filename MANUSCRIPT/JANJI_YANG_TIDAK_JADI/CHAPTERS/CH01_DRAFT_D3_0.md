@@ -1,7 +1,7 @@
 # CHAPTER 01 — THE CAT THAT WILL NOT COOPERATE
 
 **POV:** First person — Alya  
-**Status:** REVISED DRAFT D3.0 · AUTHOR REVIEW REQUIRED · NOT CANON  
+**Status:** CANON APPROVED · D3.0 · AUTHOR APPROVAL: 2 DECEMBER 2026  
 **Target:** 1,400–2,000 prose words  
 **Voice source:** ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_0.md  
 **Revision focus:** Restore archived Alya voice · natural Malaysian BM-English · romance-forward chemistry · compact business material
