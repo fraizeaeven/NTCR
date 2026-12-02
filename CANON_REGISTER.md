@@ -243,3 +243,12 @@ These PROP-007–PROP-011 rows preserve the earlier proposal state for audit his
 | PREMISE-001 | *Janji Yang Tidak Jadi* is to be executed as a **true contract-marriage romance**: Alya and Irfan must actually marry through the proposed arrangement before the later romantic separation / reunion arc. The arrangement is not merely a proposal, pre-marriage negotiation or informal partnership. | APPROVED STORY-PREMISE DIRECTION | DEC-039, author confirmation on 2 December 2026. This resolves the premise-direction choice only. |
 
 **Strict boundaries:** This decision does NOT establish when Alya accepts, the wedding date, akad / registration details, the legal or religious mechanism, the exact two-year term commencement, cohabitation logistics, dissolution / divorce procedure, custody / guardianship, or any financial term. These must be designed in a continuity-safe plan and, where factual Malaysian legal / religious procedure is stated, researched for the story's chosen jurisdiction before drafting. Existing chapter approval statuses do not change. Do not retroactively treat provisional manuscript scenes as canon merely because this premise direction is approved.
+
+
+## 18. Chapter 28 marital-status path — DEC-040
+
+| ID | Approved statement | Status | Provenance / boundary |
+|---|---|---|---|
+| MARRIAGE-EXIT-001 | Path A is selected: after Alya leaves in Chapter 28 and ends the private contract arrangement, Alya and Irfan remain legally married during their separation. No divorce / dissolution occurs during the overseas period. Their Chapter 30 reunion and Epilogue are a reconciliation and renewed mutual commitment within the existing marriage, not a remarriage. | APPROVED STORY DIRECTION | DEC-040, author confirmation on 2 December 2026. |
+
+**Strict boundaries:** This decision establishes the intended fictional marital-status continuity only. It does not establish any Malaysian legal / religious procedure, grounds, court process, maintenance, registration, residence, wedding date, jurisdiction, or exact timeline. Do not depict a legal divorce, remarriage, or new akad in Chapters 28–30 / Epilogue. The private no-love promise / arrangement may end, and the leads may live separately, but that does not dissolve their marriage. Research and author approval are required before any jurisdiction-specific legal or religious facts are stated. Existing chapter approval statuses remain unchanged.
