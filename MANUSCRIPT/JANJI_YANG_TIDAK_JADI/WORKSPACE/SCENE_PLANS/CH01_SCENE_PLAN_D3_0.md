@@ -1,6 +1,6 @@
 # CH01 SCENE PLAN D3.0 — THE CAT THAT WILL NOT COOPERATE
 
-**Status:** DETAILED SCENE PLAN · AUTHOR REVIEW REQUIRED · NOT CANON AS SCENE EXECUTION  
+**Status:** SCENE PLAN EXECUTED IN DRAFT · AUTHOR REVIEW REQUIRED · NOT CANON  
 **POV:** Alya · **Story stage:** Hook · **Target:** 1,500–1,700 words (working target 1,600)  
 **Chapter function:** Introduce Alya through a consequential animal-welfare decision, establish the operating pressure around her cat-care business, and create the first credible friction/interest with Irfan.
 
@@ -94,8 +94,9 @@
 2. **Business operations:** Confirm the type/scale of Alya's premises, services, staffing and customer flow. Avoid detailed claims about licensing, animal boarding standards or veterinary procedure unless researched.
 3. **Animal welfare:** Show observable stress cues and a conservative decision to pause. Do not diagnose, prescribe treatment or imply that a groomer performs veterinary care.
 4. **Financial pressure:** Show only a small, concrete pressure signal if it fits the scene. Do not dump debt history in CH01.
-5. **Timeline:** Exact day/time and relation to CH02/CH03 must be aligned in the master timeline before drafting.
-6. **Names:** Keep customer and cat unnamed in this planning pass unless a later chapter needs them as recurring characters.
+5. **Timeline:** CH01 is the first professional meeting; CH02 is Irfan's return visit on a later scheduled day. Exact calendar date remains open and must be aligned in the master timeline before CH02 drafting.
+6. **Names:** Milo and his owner are one-chapter functional characters only; do not promote them to recurring cast without a story need.
+7. **Mandate disclosure:** Irfan may identify himself as a Corporate Acquisition Evaluator and explain that he is conducting an initial assessment for possible acquisition or merger. Do not name the prospective buyer, target group, client mandate or transaction terms in CH01; those remain research- and reveal-gated.
 
 ## 6. Word allocation
 
@@ -130,3 +131,25 @@ Permitted final range: 1,400–2,000 words. Do not pad; expand only where the em
 - [ ] Confirm timeline continuity with CH02 and CH03
 
 **Canon status:** Foundation logic is canon. This chapter's detailed scene execution remains a proposal until author review.
+
+
+## 9. Author decision — Irfan's professional mandate (2026-12-02)
+
+**APPROVED:** Irfan is a **Corporate Acquisition Evaluator**. He assesses businesses that may be suitable for acquisition or merger.
+
+**CH01 execution:**
+- Irfan has a pre-arranged initial operational-evaluation appointment with Alya.
+- He observes the actual operation and asks about capacity, workflow, customer expectations, service interruptions, repeat customers, staff consistency and owner-dependence.
+- He discloses the broad purpose (possible acquisition/merger) but not the identity of a buyer, group, client or specific transaction.
+- He does not make an offer, promise a rescue, imply a deal is certain or pressure Alya to sell.
+- Alya is free to question his motives and set boundaries around staff and customer privacy.
+
+**Relationship / continuity:** The first meeting creates professional friction and cautious respect. CH02 is the return visit, where Irfan has a specific follow-up question and chooses to continue contact. This is one professional interaction, not yet one of the voluntary non-business interactions required by the Foundation's romance logic.
+
+## 10. Draft execution record
+
+- Draft: [CH01_DRAFT_D3_0.md](../../CHAPTERS/CH01_DRAFT_D3_0.md)
+- Draft status: author review required; not canon.
+- Working word count: 1,795 including headings/metadata; within the 1,400–2,000 chapter target.
+- Three-scene progression retained: animal-welfare decision → evaluator friction → permission-based return request.
+- Prose deliberately leaves exact corporate client, target group, deal structure, exact date and detailed animal-care protocols unspecified.
