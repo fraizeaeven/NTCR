@@ -1,7 +1,7 @@
 # CH01 SCENE PLAN D3.0 — THE CAT THAT WILL NOT COOPERATE
 
 **Status:** SCENE PLAN EXECUTED IN DRAFT · AUTHOR REVIEW REQUIRED · NOT CANON  
-**POV:** Alya · **Story stage:** Hook · **Target:** 1,500–1,700 words (working target 1,600)  
+**POV:** Alya · **Story stage:** Hook · **Target:** 1,400–2,000 words (working target 1,500)  
 **Chapter function:** Introduce Alya through a consequential animal-welfare decision, establish the operating pressure around her cat-care business, and create the first credible friction/interest with Irfan.
 
 ## 1. Chapter promise and dramatic engine
@@ -47,7 +47,7 @@
 - **Choice/consequence:** She gives him an honest answer, including a limitation in her current process, rather than dressing the business up for his benefit.
 - **Character evidence:** Irfan notices detail and thinks in systems; Alya is direct and will not perform competence by hiding a problem.
 - **Relationship movement:** friction gains a foundation of mutual respect. No flirtation-heavy banter and no instant emotional intimacy.
-- **Knowledge boundary:** Do not disclose or invent a corporate acquisition, investment, Aster Pet Group, or a specific client mandate here. Confirm the professional brief first.
+- **Knowledge boundary:** Disclose only the broad possibility of acquisition or merger. Do not name or invent a buyer, client, Aster Pet Group, target group or transaction mechanics.
 
 ### CH01-SC03 — A reason to come back
 **Target:** 500–600 words
@@ -120,7 +120,7 @@ Permitted final range: 1,400–2,000 words. Do not pad; expand only where the em
 | Cat-care operational details | Medium | Keep observable and conservative; research specific procedures if used |
 | Financial pressure signal | Medium | Use a light touch; exact debt facts remain unrevealed |
 
-**Confidence gate:** The mandate and initial appointment setup are author-approved and executed in the draft. Before CH02 drafting, align the exact calendar date and return-visit interval in the master timeline. Target ≥95% confidence after continuity checks.
+**Confidence gate:** The mandate and initial appointment setup are author-approved and executed in the revised draft. Before CH02 drafting, align the exact calendar date and return-visit interval in the master timeline. Target ≥95% confidence after continuity checks.
 
 ## 8. Author review checklist
 
@@ -150,6 +150,16 @@ Permitted final range: 1,400–2,000 words. Do not pad; expand only where the em
 
 - Draft: [CH01_DRAFT_D3_0.md](../../CHAPTERS/CH01_DRAFT_D3_0.md)
 - Draft status: author review required; not canon.
-- Working word count: 1,795 including headings/metadata; within the 1,400–2,000 chapter target.
+- Revised working word count: 1,440; within the 1,400–2,000 chapter target.
 - Three-scene progression retained: animal-welfare decision → evaluator friction → permission-based return request.
 - Prose deliberately leaves exact corporate client, target group, deal structure, exact date and detailed animal-care protocols unspecified.
+
+
+## 11. Revision pass — voice and romance ratio (2026-12-02)
+
+**Active standard:** [Romance Voice & 85:15 Standard](../FOUNDATION/ROMANCE_VOICE_AND_RATIO_STANDARD_D3_0.md).
+
+- Alya's F1+F3+F4 voice and Irfan's M1+M3+M5 voice are applied to spoken dialogue and Alya's first-person narration.
+- Non-romance operational detail is compressed to the information required for the scene's purpose.
+- First-meeting chemistry is foregrounded through conversational friction, mutual attention, restraint and one small physical near-contact; no love declaration or premature intimacy.
+- The revised draft is 1,440 words and remains non-canon pending author review.
