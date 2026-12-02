@@ -60,3 +60,11 @@
 - Promoted the Chapter 25 dialogue-voice implementation to the canonical Complete Manuscript file `25_CHAPTER_25.md`; removed test-only editorial notes from the manuscript prose. The separate test file remains as an audit record.
 - Applied dialogue voice refinements to Chapters 2, 3, 10, 12, 15–21, 23, 26, 30 and the Epilogue where the existing dialogue needed adjustment. Other reviewed chapters were retained where their dialogue already matched the approved profile.
 - Updated the Complete Manuscript README and canon records. All other chapter and epilogue approval statuses remain unchanged.
+
+
+## 2026-12-02 — Manuscript consistency and romance progression audit D0.1
+
+- Added a read-only audit covering the Prologue, Chapters 1–30 and Epilogue, alongside PCSE, CEMS, romance evidence, beat-preservation and dialogue-voice references.
+- Recorded manuscript length at approximately 47,057 words; all Chapters 1–30 and the Epilogue remain within the 1,400–2,000-word target after excluding metadata and embedded editorial notes. The Prologue remains the approved 467-word exception.
+- Flagged the un-enacted contract-marriage premise, Chapter 24 POV switch, duplicate overseas-offer acceptance sequence, Alya's under-shown overseas transition, Maya's practical relocation bridge, embedded editorial notes in 11 chapters, and smaller voice / prose cleanup items.
+- No chapter prose, story canon or relationship state was changed. All proposed story fixes remain subject to author approval.
