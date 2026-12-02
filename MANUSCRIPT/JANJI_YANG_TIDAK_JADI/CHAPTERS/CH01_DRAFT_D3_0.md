@@ -227,6 +227,30 @@ Dia seperti mahu berkata sesuatu, tetapi akhirnya hanya mengangguk kecil.
 
 Saya tak sempat bertanya apa maksudnya. Dia sudah mengucapkan selamat tinggal dan melangkah keluar.
 
+Sebelum pintu tertutup, dia sempat berpaling apabila loceng kecil di kaunter berbunyi. Saya sedang mencari pen yang entah ke mana, dan satu daripadanya jatuh bergolek sampai ke hujung kasutnya.
+
+Irfan tunduk mengambilnya.
+
+“Ini?”
+
+Saya hulurkan tangan. “Terima kasih.”
+
+Jari kami hampir bersentuh ketika saya mengambil pen itu. Hampir saja. Tak ada apa-apa pun sebenarnya, tetapi saya tetap menarik tangan sedikit cepat.
+
+Dia tak beri reaksi. Atau mungkin dia cukup sopan untuk tidak menunjukkannya.
+
+“Jumpa lagi, Alya.”
+
+Bukan “Puan Alya”. Bukan “Cik”. Nama saya saja.
+
+Saya mengangguk. “Kalau ada appointment.”
+
+“Of course.”
+
+Dia keluar. Saya masih memegang pen itu beberapa saat sebelum sedar saya sedang berdiri tanpa buat apa-apa.
+
+Bagus. Sekarang pen pun boleh buat saya hilang fokus.
+
 Saya pandang pintu kaca beberapa saat sebelum kembali kepada komputer.
 
 Pelik.
