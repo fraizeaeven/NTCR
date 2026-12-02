@@ -6,7 +6,8 @@ Each chapter is a separate file, numbered so the repository displays the complet
 
 ## Status
 - **Prologue:** APPROVED CANON — author approved 1 December 2026.
-- **Chapters 1–30:** PROVISIONAL / NOT CANON — author review required.
+- **Chapter 25:** APPROVED CANON — author approved dialogue voice test on 2 December 2026.
+- **Chapters 1–24 and 26–30:** PROVISIONAL / NOT CANON — author review required.
 - **Epilogue:** PROVISIONAL / NOT CANON — author review required.
 
 Do not assume the whole manuscript is canon because it is collected in this folder. Each section keeps its own approval status.
@@ -46,8 +47,9 @@ Do not assume the whole manuscript is canon because it is collected in this fold
 - [31 — Epilogue](31_EPILOGUE.md)
 
 ## Dialogue voice development
-- [Dialogue Voice Bible D0.1 — candidate for author review](DIALOGUE_VOICE_BIBLE_D0_1.md)
-- [Chapter 25 — Dialogue Voice Test D0.1 (provisional; not canon)](25_CHAPTER_25_DIALOGUE_VOICE_TEST_D0_1.md)
+- [Dialogue Voice Bible D0.1 — author-approved operational profile](DIALOGUE_VOICE_BIBLE_D0_1.md)
+- [Chapter 25 — approved dialogue voice implementation](25_CHAPTER_25.md)
+- [Chapter 25 — dialogue voice test record](25_CHAPTER_25_DIALOGUE_VOICE_TEST_D0_1.md)
 
 ## Emotional development review
 - [CEMS-01 — Character Emotional Meter System](../../../ENGINE_LAYERS/CHARACTER_EMOTIONAL_METER_SYSTEM.md)
