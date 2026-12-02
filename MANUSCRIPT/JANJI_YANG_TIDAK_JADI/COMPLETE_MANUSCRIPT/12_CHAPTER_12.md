@@ -170,7 +170,7 @@ Aku pandang semula kertas.
 
 “Tempahan yang berjaya disusun tanpa ganggu slot lain. Kalau customer datang semula, itu boleh jadi satu petunjuk. Tapi saya tak nak terus anggap ia sebab percubaan ini.”
 
-“Good distinction.”
+“Itu beza yang penting.”
 
 Aku letak pen.
 
@@ -202,7 +202,7 @@ Sebelum pulang, dia berhenti di depan papan jadual.
 
 “Kalau tak menjadi?”
 
-“Aku ubah. Bukan terus tutup business.”
+“Saya ubah. Bukan terus tutup business.”
 
 “Baik.”
 
