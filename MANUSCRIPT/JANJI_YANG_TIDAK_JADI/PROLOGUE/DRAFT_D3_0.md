@@ -117,8 +117,6 @@ Aku ambil gelas. Airnya masih sejuk.
 
 “Terima kasih.”
 
-Dia duduk bertentangan. Tak rapat sangat. Tak jauh sangat. Jarak yang mungkin dia fikir paling sesuai untuk dua orang yang baru beberapa jam menjadi suami isteri.
-
 Aku minum sedikit.
 
 “Awak tak rasa awkward?”
@@ -141,11 +139,9 @@ Aku ketawa kecil. Kali ini betul-betul sebab lucu.
 
 Dia tunduk, menyembunyikan senyum yang kali ini sempat aku nampak.
 
-Ada sesuatu tentang lelaki ini yang buat aku susah nak membaca dia. Dia boleh jadi sangat teratur sampai aku rasa mahu kacau susunan barang atas mejanya. Tapi dia juga ingat perkara kecil. Dia tahu bila aku belum makan. Dia tak pernah memaksa aku menjawab cepat. Dan setiap kali bersama Maya, suaranya berubah sedikit—lebih lembut, lebih sabar.
+Dia memang susah dibaca. Terlalu teratur, kadang-kadang. Tapi dia juga ingat perkara kecil dan tak pernah memaksa aku menjawab cepat. Dengan Maya, suaranya lebih lembut.
 
-Aku tertarik kepada semua itu.
-
-Itu yang aku tak boleh nafikan.
+Aku tertarik kepada sisi itu. Tak boleh nafikan.
 
 Tapi tertarik bukan bermaksud aku sudah percaya sepenuhnya. Dan berkahwin bukan bermaksud aku perlu menyerahkan semua keputusan kepada dia.
 
@@ -156,8 +152,6 @@ Tapi tertarik bukan bermaksud aku sudah percaya sepenuhnya. Dan berkahwin bukan 
 “Kalau saya tak selesa, saya akan cakap.”
 
 “Saya harap awak buat begitu.”
-
-Aku pandang dia beberapa saat. Jawapannya ringkas, tapi tak kedengaran seperti ayat untuk menyenangkan hati aku.
 
 Aku masukkan semula helaian ke dalam sampul.
 
