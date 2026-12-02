@@ -97,7 +97,7 @@ Aku hampir ketawa lagi.
 
 Kali ini hujung bibirnya bergerak sedikit. Dia tidak ketawa besar, tetapi sekurang-kurangnya dia sedar keadaan ini bukan perbualan biasa.
 
-“Saya boleh sediakan proposal bertulis. Semua perkara boleh dibincangkan. Termasuk tempoh arrangement, tanggungjawab masing-masing, privacy dan financial terms.”
+“Kalau awak nak, saya boleh tulis semua dalam proposal. Tempoh arrangement, tanggungjawab masing-masing, hal privacy dan duit. Senang awak semak satu-satu.”
 
 Aku terus tangkap satu perkataan.
 
@@ -169,7 +169,7 @@ Aku tarik nafas, cuba menyusun semula soalan yang bertimbun dalam kepala.
 
 “Kalau saya baca proposal itu dan saya tak setuju?”
 
-“Awak boleh reject.”
+“Awak boleh tolak.”
 
 “Kalau saya setuju dengar dulu, itu tak bermaksud saya setuju kahwin.”
 
@@ -177,13 +177,13 @@ Aku tarik nafas, cuba menyusun semula soalan yang bertimbun dalam kepala.
 
 “Kalau saya tanya banyak soalan?”
 
-“Saya jawab setakat yang saya boleh.”
+“Saya jawab mana yang saya boleh.”
 
 “Kalau jawapan awak tak memuaskan?”
 
 Dia berhenti sekejap.
 
-“Awak tak perlu teruskan.”
+“Kalau macam tu, awak tak perlu teruskan.”
 
 Aku tak tahu sama ada dia memang sudah bersedia dengan semua kemungkinan itu atau sekadar mahu menamatkan perbualan dengan baik. Aku belum cukup kenal dia untuk membezakan.
 
@@ -191,7 +191,7 @@ Aku tak tahu sama ada dia memang sudah bersedia dengan semua kemungkinan itu ata
 
 “Kalau saya tak jawab proposal itu?” aku tanya.
 
-“Saya akan anggap awak belum mahu teruskan.”
+“Saya anggap awak belum bersedia. Saya tak akan kejar jawapan.”
 
 “Dan kalau saya kata tidak?”
 
@@ -199,7 +199,7 @@ Aku tak tahu sama ada dia memang sudah bersedia dengan semua kemungkinan itu ata
 
 Aku memerhatikan dia. “Awak tak akan cuba datang semula dengan tawaran lain?”
 
-“Kalau awak sudah beri jawapan tidak, saya tak patut anggap awak cuma perlukan angka atau ayat yang berbeza.”
+“Kalau awak dah kata tidak, saya tak patut datang semula dengan angka lain atau ayat yang lebih sedap didengar.”
 
 Aku diam sekejap. Itu jawapan yang sepatutnya mudah, tetapi entah kenapa aku tetap mahu mendengarnya dengan jelas.
 
