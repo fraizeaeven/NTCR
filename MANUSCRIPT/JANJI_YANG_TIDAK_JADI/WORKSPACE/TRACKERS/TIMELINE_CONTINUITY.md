@@ -33,3 +33,14 @@ Per scene record elapsed time, location, who is present, props/body position, tr
 - CH06: Following day — private conversation where Irfan makes the marriage proposal. Alya does not answer immediately.
 
 These are relative intervals only. Do not convert to calendar dates, school dates or legal timelines until the story start anchor is chosen.
+
+
+## D3.0 early-chapter relative sequence — provisional
+- CH01: Day 0 — initial operational evaluation at Alya's cat hotel.
+- CH02: A few days later — scheduled return visit; focused follow-up question; Irfan invites Alya to lunch after work discussion.
+- CH03: A few days after CH02 — Irfan requests and makes a short personal visit with Maya during public hours.
+- CH04: Two days after CH03 — family meal; Irfan declines a family-preferred introduction; later messages Alya without a business reason.
+- CH05: A few days after CH04 — business follow-up at the cat hotel; private conversation agreed for the following day.
+- CH06: Following day — private conversation where Irfan makes the marriage proposal. Alya does not answer immediately.
+
+Relative intervals only; do not convert to calendar dates, school dates or legal timelines until the story-start anchor is chosen.
