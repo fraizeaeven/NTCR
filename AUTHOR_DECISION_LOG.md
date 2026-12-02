@@ -50,3 +50,14 @@ Use `ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_0.md` as the pr
 Alya: first-person `aku` narration; spontaneous self-talk, conversational short thoughts, practical observations, warm/direct/playful dialogue, situational dry humour and natural code-switching. Irfan: first-person `aku` narration; measured, concise and observant internal voice, practical thought process, emotional restraint, restrained dialogue and warmth shown through actions and kept promises. Their shared voice is natural Malaysian speech, with distinct rhythm and emotional defences. Apply this reference to dialogue, narration and monologue in all future D3.0 writing.
 
 CH01 has been rewritten to follow this style while preserving D3.0 plot and the 85:15 romance-forward direction. Revised draft is 1,447 words and remains subject to author review.
+
+
+## D3-011 — CH01 D3.0 prose approved as canon
+**Date:** 2 December 2026 · **Status:** AUTHOR-APPROVED CANON
+
+The author approved the revised CH01 draft, “The Cat That Will Not Cooperate,” as D3.0 canon. Preserve the current 1,447-word chapter and its established first-meeting frame: Alya's animal-welfare decision, Irfan's initial operational evaluation as Corporate Acquisition Evaluator, permission-based return request, and early chemistry. This approval applies to CH01 prose only; CH02 remains to be planned and drafted.
+
+## D3-012 — Prologue revision before CH02
+**Date:** 2 December 2026 · **Status:** AUTHOR-DIRECTED REVISION ORDER
+
+Revise the D3.0 prologue before proceeding to CH02. Use archived D2.0 Chapters 1–3 as the primary Alya voice reference (style transfer only), foreground post-akad romantic tension and emotional texture, keep non-romance agreement exposition compact, and preserve the genuine marriage / private arrangement distinction, two-year review horizon, no-love trigger and separate-room boundary. The revised prologue remains non-canon until explicitly approved.
