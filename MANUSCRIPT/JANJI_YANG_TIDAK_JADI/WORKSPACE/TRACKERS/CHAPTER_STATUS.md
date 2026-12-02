@@ -1,11 +1,11 @@
 # CHAPTER STATUS TRACKER
 
-| Prologue | PACKET COMPLETE | SCENE BEATS SET | DRAFT COMPLETE — REVIEW | NOT STARTED | NOT REVIEWED | 906 | Foundation packet pending author approval |
+| Prologue | PACKET COMPLETE | SCENE BEATS SET | DRAFT COMPLETE — REVIEW | NOT STARTED | DIRECTION APPROVED; DIALOGUE/EMOTION POLISH PENDING | 906 | Review dialogue and emotional texture |
 
 
 | Chapter | Packet | Scene plan | Draft | QC | Author decision | Words | Blockers |
 |---|---|---|---|---|---|---:|---|
-| CH01 | SCENE PLAN DRAFTED | 3 SCENES MAPPED | NOT STARTED | NOT STARTED | PENDING REVIEW | 0 | Confirm Irfan's professional mandate before prose |
+| CH01 | COMPLETE | 3 SCENES EXECUTED | DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | PENDING AUTHOR REVIEW | 1,795 | Confirm timeline details before CH02; specific buyer/group remains undisclosed |
 | CH02 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
 | CH03 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
 | CH04 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
