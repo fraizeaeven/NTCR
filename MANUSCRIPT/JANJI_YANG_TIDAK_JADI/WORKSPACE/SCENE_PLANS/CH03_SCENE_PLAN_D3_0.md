@@ -1,12 +1,12 @@
-# CH03 SCENE PLAN — Maya's First Impression
+# CH03 SCENE PLAN — Tetamu Kecil
 
-**POV:** Alya · **Actual draft:** 1,464 prose words · **Status:** DRAFT COMPLETE — AUTHOR REVIEW REQUIRED — NOT CANON
+**POV:** Alya · **Actual draft:** 1,489 prose words · **Status:** DRAFT COMPLETE — AUTHOR REVIEW REQUIRED — NOT CANON
 
 ## Chapter engine
-Irfan chooses a personal visit with Maya after asking Alya's permission. The visit is brief, public-area only and child-centred. Maya is allowed to observe rather than being pushed to touch or befriend the cats. Alya sees Irfan's care in the way he waits and helps only when asked.
+Irfan chooses a personal visit with his unnamed niece after asking Alya's permission. Alya hears the child's name only when Irfan addresses her on arrival. The visit is brief, public-area only and child-centred. The child is allowed to observe rather than being pushed to touch or befriend the cats; her name is revealed naturally at the visit. Alya sees Irfan's care in the way he waits and helps only when asked.
 
 ## Scene 1 — A request with room to refuse
-- **Goal:** Irfan asks whether Maya can visit during public hours.
+- **Goal:** Irfan asks whether his niece can visit during public hours, without naming her.
 - **Opposition:** Alya's work and animal-safety boundaries.
 - **Tactic:** Ask permission and state the visit is not an evaluation.
 - **Turn:** Alya agrees with conditions; Irfan accepts them without bargaining.
@@ -27,7 +27,8 @@ Irfan chooses a personal visit with Maya after asking Alya's permission. The vis
 - **Relationship delta:** Voluntary non-business interaction #2; no child matchmaking.
 
 ## Continuity / voice / QC
-- Maya is Darjah 2; do not invent exact age, parentage, guardianship or legal status.
+- Maya is Darjah 2; her name is first revealed to Alya on arrival in CH03. Do not let Alya use or know the name earlier.
+- Do not invent exact age, parentage, guardianship or legal status.
 - Irfan remains responsible for Maya; Alya is not made her babysitter.
 - No family secrets are revealed.
 - [x] 1,400–2,000 prose words · [x] child-centred agency · [x] 85:15 intent · [ ] author approval.
