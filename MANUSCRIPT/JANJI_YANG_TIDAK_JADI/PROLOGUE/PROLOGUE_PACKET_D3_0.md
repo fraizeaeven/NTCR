@@ -2,7 +2,7 @@
 
 **Title:** Perkara Yang Kita Janjikan  
 **POV:** Alya · **Timeline:** malam selepas akad nikah · **Target:** 700–1,000 prose words  
-**Revised draft word count:** 906 (including metadata)  
+**Revised draft word count:** 946 (including metadata)
 **Status:** REVISED DRAFT — AUTHOR REVIEW REQUIRED — NOT CANON
 
 ## Dramatic purpose
