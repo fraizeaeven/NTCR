@@ -238,9 +238,15 @@ Aku hampir menjawab kerja. Itu jawapan paling mudah.
 
 “Balik rumah. Urus beberapa perkara. Luangkan masa dengan anak saudara saya.”
 
-“Maya?”
+“Anak saudara?”
 
 Aku mengangguk.
+
+“Masih kecil?”
+
+“Sekolah rendah.”
+
+Dia memandang aku seketika, seperti ada soalan lain yang sedang dipertimbangkan. Namun dia tidak terus bertanya.
 
 “Dia suka kucing?”
 
