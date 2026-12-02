@@ -6,8 +6,8 @@
 | Chapter | Packet | Scene plan | Draft | QC | Author decision | Words | Blockers |
 |---|---|---|---|---|---|---:|---|
 | CH01 | COMPLETE | 3 SCENES EXECUTED | COMPLETE | QC COMPLETE | CANON APPROVED — 2 DEC 2026 | 1,447 | Relative interval recorded; absolute calendar anchor remains open; specific buyer/group remains undisclosed |
-| CH02 | COMPLETE | COMPLETE | DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | NOT REVIEWED — AUTHOR REVIEW REQUIRED | 1,448 | Review Irfan voice and personal-contact progression |
-| CH03 | COMPLETE | COMPLETE | DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | NOT REVIEWED — AUTHOR REVIEW REQUIRED | 1,464 | Review child-centred portrayal and Alya/Irfan chemistry |
+| CH02 | COMPLETE | COMPLETE | REVISED DRAFT — REVIEW | INITIAL QC COMPLETE | NOT REVIEWED — AUTHOR REVIEW REQUIRED | 1,469 | Alya knows only an unnamed niece; review revised curiosity and Irfan voice |
+| CH03 | COMPLETE | REVISED PLAN | REVISED DRAFT — REVIEW | INITIAL QC COMPLETE | NOT REVIEWED — AUTHOR REVIEW REQUIRED | 1,489 | Name Maya is revealed to Alya only on arrival; review child-centred portrayal and chemistry |
 | CH04 | COMPLETE | COMPLETE | DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | NOT REVIEWED — AUTHOR REVIEW REQUIRED | 1,484 | Review family pressure and Irfan's conflict avoidance |
 | CH05 | COMPLETE | COMPLETE | DRAFT COMPLETE — REVIEW | INITIAL QC COMPLETE | NOT REVIEWED — AUTHOR REVIEW REQUIRED | 1,491 | Review business/marriage separation and private invitation |
 | CH06 | PACKET IN PROGRESS | NOT STARTED | NOT STARTED | NOT STARTED | NOT REVIEWED | 0 | See packet |
