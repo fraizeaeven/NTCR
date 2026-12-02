@@ -4,7 +4,7 @@
 **Applies to:** M3, M5, M7, M8, M9, M10, M12 and PCSE-01  
 **Version:** D0.1  
 **Status:** IMPLEMENTED AS WORKING FRAMEWORK — author review required  
-**Story application:** `Janji Yang Tidak Jadi` scene audit D0.1  
+**Story application:** D3.0 rebuild planning; no D3.0 scene audit has been approved yet  
 **Authority:** Does not create story canon, character biography, relationship progress or author approval.
 
 ## 1. Purpose
@@ -170,7 +170,7 @@ For this story, use the approved voice/personality direction as a filter, not as
 - She may ask simple direct questions, return to drawing / homework, or change topic.
 - Never use her as a therapist, matchmaker, messenger or coded plot oracle.
 
-Other characters (Nadia, Izzati, Irfan's mother, family and staff) need their own evidence-based filters before assigning precise scores. Do not invent full psychologies from one scene.
+New supporting roles proposed for D3.0 (Nura Hani, Danish, Puan Mariam, Rania and Aqil) need approved profiles and scene evidence before assigning precise scores. Legacy Nadia / Izzati profiles are archived and are not active D3.0 canon.
 
 ## 8. Relationship state versus emotional meter
 
