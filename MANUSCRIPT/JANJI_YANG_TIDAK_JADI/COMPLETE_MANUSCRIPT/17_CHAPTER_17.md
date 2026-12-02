@@ -97,15 +97,15 @@ Dia mengeluarkan nota dari telefon. Aku duduk di hadapannya.
 
 “Okay.”
 
-“Saya terbiasa susun perkara berdasarkan apa yang saya nampak. Saya fikir kalau saya kosongkan masa, orang lain boleh ikut.”
+“Saya biasa susun jadual ikut apa yang saya nampak. Saya ingat kalau saya kosongkan masa, awak boleh ikut.”
 
-“Awak boleh susun jadual awak. Tapi awak tak boleh anggap jadual orang lain kosong.”
+“Jadual awak, awak susunlah. Tapi jangan anggap masa saya kosong sekali.”
 
 “Saya faham.”
 
 Aku memandangnya.
 
-“Awak faham sebab saya cakap, atau sebab awak nampak apa yang awak buat?”
+“Awak faham sebab saya tegur, atau awak sendiri nampak apa silapnya?”
 
 Dia terdiam sekejap.
 
