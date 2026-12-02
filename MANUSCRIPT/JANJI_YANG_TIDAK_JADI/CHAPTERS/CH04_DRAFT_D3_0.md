@@ -275,3 +275,34 @@ Aku masih belum tahu apa yang akan aku buat dengan perasaan yang mula muncul set
 Tapi aku tahu satu perkara.
 
 Aku sudah menolak pilihan yang orang lain susun untuk aku. Dan aku mula mahu tahu sama ada aku berani memilih sesuatu yang benar-benar aku mahu.
+
+
+Ibu tidak terus membalas. Dia menyusun sudu dan garpu yang sebenarnya sudah tersusun.
+
+“Ma bukan nak paksa,” katanya akhirnya. “Ma cuma tak mahu kamu terlalu lama hidup dengan kerja sampai tak ada masa untuk diri sendiri.”
+
+Aku bersandar pada kabinet.
+
+“Saya ada masa untuk diri sendiri.”
+
+“Bila?”
+
+Aku hampir menjawab, kemudian sedar aku sendiri tidak tahu.
+
+Ibu menghela nafas. “Kamu selalu fikir kalau kamu boleh urus semua benda, kamu tak perlukan sesiapa.”
+
+Aku tidak suka apabila dia hampir tepat.
+
+“Saya tak kata begitu.”
+
+“Tapi kamu buat macam itu.”
+
+Aku pandang pinggan di sinki. Ada jawapan yang boleh aku beri, tetapi semuanya akan membuka perbualan yang aku belum bersedia hadapi. Aku tidak mahu ibu tahu tentang Alya. Bukan kerana aku malu. Aku cuma belum tahu apa sebenarnya yang sedang aku mulakan.
+
+“Ma, saya dengar apa yang Ma cakap. Tapi saya tak boleh beri harapan kepada seseorang kalau saya sendiri tak mahu teruskan.”
+
+Ibu akhirnya mengangguk kecil. “Baik. Ma tak akan tanya malam ini.”
+
+Malam ini. Bukan bermaksud soalan itu hilang.
+
+Aku menerima batas itu seadanya.
