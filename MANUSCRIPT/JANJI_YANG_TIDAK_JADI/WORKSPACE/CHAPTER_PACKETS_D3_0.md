@@ -92,11 +92,12 @@ These are packet starters, not approved scene plans. Expand each chapter into fu
 | SC03 | 368 | — |
 | **Total** | **1,448** | **1,448** |
 
+
+**Completed execution — 1,448 prose words; DRAFT, NOT CANON.** Irfan returns with a focused question about staff authority to stop grooming when an animal is distressed. Alya frames it as an animal-welfare standard. After closing the work discussion, Irfan invites her to lunch with explicit no-work framing; she accepts for twenty minutes and insists they pay separately. This is voluntary non-business contact #1. Relationship shift: professional respect becomes personal curiosity. No buyer, client or offer is named.
+
 ### Production
-- Draft: [CH02_DRAFT_D3_0.md](../CHAPTERS/CH02_DRAFT_D3_0.md)
-- Scene plan: [CH02_SCENE_PLAN_D3_0.md](SCENE_PLANS/CH02_SCENE_PLAN_D3_0.md)
-- Author decision: NOT REVIEWED. Canon: NOT APPROVED.
-- QC: first-person Irfan voice; archived D2.0 rhythm; romance-forward 85:15; voluntary contact #1; no premature confession or buyer details.
+- Draft and scene plan complete; author review required.
+- Canon: NOT APPROVED.
 
 ## CH03 — Maya's first impression
 **POV:** Alya · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,464 prose words  
@@ -134,11 +135,12 @@ These are packet starters, not approved scene plans. Expand each chapter into fu
 | SC03 | 314 | — |
 | **Total** | **1,464** | **1,464** |
 
+
+**Completed execution — 1,464 prose words; DRAFT, NOT CANON.** Irfan asks permission to bring Maya for a short personal visit during public hours. Alya sets boundaries; he accepts and remains responsible for Maya. Maya observes Snowy, draws him and is allowed to approach at her own pace. Alya notices Irfan's non-intrusive care. A short follow-up message closes the visit. This is voluntary non-business contact #2. No guardianship, parentage or family secrets are disclosed.
+
 ### Production
-- Draft: [CH03_DRAFT_D3_0.md](../CHAPTERS/CH03_DRAFT_D3_0.md)
-- Scene plan: [CH03_SCENE_PLAN_D3_0.md](SCENE_PLANS/CH03_SCENE_PLAN_D3_0.md)
-- Author decision: NOT REVIEWED. Canon: NOT APPROVED.
-- QC: child-centred agency; no guardianship claims; no matchmaking; archived Alya voice; romance-forward 85:15.
+- Draft and scene plan complete; author review required.
+- Canon: NOT APPROVED.
 
 ## CH04 — The family expectation
 **POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,484 prose words  
@@ -176,11 +178,12 @@ These are packet starters, not approved scene plans. Expand each chapter into fu
 | SC03 | 434 | — |
 | **Total** | **1,484** | **1,484** |
 
+
+**Completed execution — 1,484 prose words; DRAFT, NOT CANON.** Irfan's mother raises a family-preferred introduction. He declines clearly without blaming the woman, but struggles with his mother's disappointment. Later he sends Alya Maya's drawing and asks how her day went. This is voluntary non-business contact #3. Mother and proposed match remain unnamed because supporting-cast proposals are not canon.
+
 ### Production
-- Draft: [CH04_DRAFT_D3_0.md](../CHAPTERS/CH04_DRAFT_D3_0.md)
-- Scene plan: [CH04_SCENE_PLAN_D3_0.md](SCENE_PLANS/CH04_SCENE_PLAN_D3_0.md)
-- Author decision: NOT REVIEWED. Canon: NOT APPROVED.
-- QC: measured Irfan voice; no named unapproved cast; family pressure not coercion; voluntary contact #3; no Maya backstory invention.
+- Draft and scene plan complete; author review required.
+- Canon: NOT APPROVED.
 
 ## CH05 — Terms before trust
 **POV:** Alya · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words · **Actual:** 1,491 prose words  
@@ -217,11 +220,12 @@ These are packet starters, not approved scene plans. Expand each chapter into fu
 | SC03 | 341 | — |
 | **Total** | **1,491** | **1,491** |
 
+
+**Completed execution — 1,491 prose words; DRAFT, NOT CANON.** Alya reviews Irfan's initial notes and limits disclosure to general business information. Irfan explains his Corporate Acquisition Evaluator role and says any independent business support must stand on its own merits, regardless of Alya's personal answer. He asks to know her outside the evaluation; Alya agrees to one public conversation at a place she chooses, retaining the right to leave. This is not consent to marriage or a proposal.
+
 ### Production
-- Draft: [CH05_DRAFT_D3_0.md](../CHAPTERS/CH05_DRAFT_D3_0.md)
-- Scene plan: [CH05_SCENE_PLAN_D3_0.md](SCENE_PLANS/CH05_SCENE_PLAN_D3_0.md)
-- Author decision: NOT REVIEWED. Canon: NOT APPROVED.
-- QC: business and marriage consent separated; no financial leverage; no buyer/group invented; Alya has right to refuse; CH06 conversation can now carry the proposal without making it abrupt.
+- Draft and scene plan complete; author review required.
+- Canon: NOT APPROVED.
 
 ## CH06 — The proposal
 **POV:** Irfan · **Stage:** Inciting Incident · **Target:** 1,400–2,000 words  
