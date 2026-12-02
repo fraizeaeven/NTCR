@@ -40,3 +40,13 @@ Irfan's role in the first meeting is Corporate Acquisition Evaluator: he assesse
 The novel's target reading experience is approximately 85% romance and 15% non-romance material. Non-romance scenes and information (business operations, exposition, logistics and procedural detail) must be compressed to the minimum needed for plot, stakes and continuity, using short narrative bridges and limited essential dialogue. Romance-led content should carry chemistry, emotional movement, tension, intimacy, vulnerability and relationship consequences without accelerating attraction into love prematurely.
 
 Enforce the established voices throughout dialogue, narration and internal monologue: Alya F1+F3+F4 (spontaneous, warm, playful, direct, slightly dry humour) and Irfan M1+M3+M5 (calm, observant, measured, concise, understated humour, awkwardly sincere when personal). Natural Malaysian Malay with light organic English; humour remains spontaneous, not punchline-heavy. The operational standard is recorded in `MANUSCRIPT/JANJI_YANG_TIDAK_JADI/FOUNDATION/ROMANCE_VOICE_AND_RATIO_STANDARD_D3_0.md`. The user-approved Chapter 25 dialogue test remains the voice benchmark.
+
+
+## D3-010 — Archived D2.0 Chapters 1–3 as primary character-voice reference
+**Date:** 2 December 2026 · **Status:** AUTHOR-DIRECTED ACTIVE STYLE REFERENCE
+
+Use `ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_0.md` as the primary style reference for Alya and Irfan. Transfer voice, prose rhythm, inner-monologue habits, dialogue texture and Malaysian BM-English code-switching only; do not import D2.0 plot, motivations, events or continuity into D3.0.
+
+Alya: first-person `aku` narration; spontaneous self-talk, conversational short thoughts, practical observations, warm/direct/playful dialogue, situational dry humour and natural code-switching. Irfan: first-person `aku` narration; measured, concise and observant internal voice, practical thought process, emotional restraint, restrained dialogue and warmth shown through actions and kept promises. Their shared voice is natural Malaysian speech, with distinct rhythm and emotional defences. Apply this reference to dialogue, narration and monologue in all future D3.0 writing.
+
+CH01 has been rewritten to follow this style while preserving D3.0 plot and the 85:15 romance-forward direction. Revised draft is 1,447 words and remains subject to author review.
