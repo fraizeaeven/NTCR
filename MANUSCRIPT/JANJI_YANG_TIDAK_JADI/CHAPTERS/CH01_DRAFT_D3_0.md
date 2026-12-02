@@ -1,91 +1,114 @@
 # CHAPTER 01 — THE CAT THAT WILL NOT COOPERATE
 
-**POV:** Alya  
+**POV:** First person — Alya  
 **Status:** REVISED DRAFT D3.0 · AUTHOR REVIEW REQUIRED · NOT CANON  
 **Target:** 1,400–2,000 prose words  
-**Revision focus:** Alya/Irfan voice alignment · romance-forward chemistry · compressed business exposition
+**Voice source:** ARCHIVE/MANUSCRIPT/JANJI_YANG_TIDAK_JADI/CHAPTER_01_CH03_D2_0.md  
+**Revision focus:** Restore archived Alya voice · natural Malaysian BM-English · romance-forward chemistry · compact business material
 
 ---
 
-Pukul sembilan dua puluh pagi, Milo sudah buat saya rasa macam pekerja paling tidak cekap dalam bangunan sendiri.
+Pukul sembilan dua puluh pagi, aku dah tengok jadual tempahan tiga kali.
+
+Bukan sebab aku lupa. Aku cuma berharap ada satu slot yang tiba-tiba kosong.
+
+Tapi jadual itu masih sama.
+
+Dua appointment grooming. Satu boarding baharu. Beberapa mesej pelanggan yang belum sempat aku jawab.
+
+Dan seekor kucing oren bernama Milo yang sekarang sedang buat aku rasa macam pekerja paling tak cekap dalam bangunan sendiri.
 
 “Sayang, boleh tak kita cooperate lima minit?”
 
-Kucing oren itu pandang saya. Kemudian dia tarik kaki ke bawah badan, rapatkan telinga dan buat muka seolah-olah saya baru minta dia bayar sewa.
+Milo pandang aku. Kemudian dia tarik kaki ke bawah badan, rapatkan telinga dan buat muka seolah-olah aku baru minta dia bayar sewa.
 
-Saya letak berus.
+Aku letak berus.
 
 “Okay. Kita break.”
 
-Di belakang saya, staf sedang menunggu arahan. Pemilik Milo pula sudah dua kali menjenguk dari ruang menunggu. Saya tahu jadual akan lari. Saya tahu pelanggan seterusnya mungkin merungut. Saya juga tahu saya boleh paksa sesi itu habis kalau saya pentingkan masa lebih daripada keadaan Milo.
+Staff aku tunggu arahan dari tepi. Owner Milo pula dah dua kali menjenguk dari ruang menunggu. Aku tahu jadual akan lari. Aku tahu customer seterusnya mungkin tak suka. Tapi kalau aku paksa juga, Milo akan makin stres.
 
-Tapi saya tak buat.
+So, no.
 
-Bila saya keluar menerangkan keadaan kepada pemiliknya, wanita itu nampak kecewa. Saya faham. Saya pun kecewa. Cuma saya tak mahu dia balik dengan kucing yang makin takut setiap kali nampak carrier.
+Aku keluar jumpa owner dia.
 
-“Kita sambung hari lain,” saya cadangkan. “Saya akan letak slot lebih panjang.”
+“Kita sambung hari lain ya. Saya boleh letak slot lebih panjang.”
 
 “Tak boleh siap hari ini?”
 
-“Saya boleh cuba. Tapi saya tak nak janji sesuatu yang saya sendiri tak yakin.”
+Aku geleng perlahan. “Saya boleh cuba. Tapi saya tak nak janji sesuatu yang saya sendiri tak yakin.”
 
-Dia menghela nafas sebelum akhirnya bersetuju. Saya minta maaf, susun semula tempahan dan kembali ke kaunter dengan senyuman yang saya harap nampak lebih ikhlas daripada keadaan akaun bank saya.
+Dia nampak kecewa. Aku faham. Aku pun kecewa. Cuma aku tak mahu dia balik dengan kucing yang makin takut setiap kali nampak carrier.
 
-“Akak okay?” staf saya bertanya.
+Selepas minta maaf dan susun semula appointment, aku kembali ke kaunter.
 
-“Okay. Cuma Milo tak setuju dengan KPI pagi ni.”
+“Akak okay?” staff aku tanya.
 
-Dia ketawa kecil. Saya pun ikut ketawa, walaupun dalam kepala sudah mula mengira berapa banyak masa dan duit yang baru sahaja hilang.
+“Okay. Milo tak setuju dengan KPI pagi ni.”
 
-“Appointment pukul sepuluh dah sampai?” saya tanya.
+Dia ketawa kecil.
 
-“Belum nampak lagi.”
+Aku pun ikut ketawa, walaupun dalam kepala dah mula kira berapa banyak masa dan duit yang baru sahaja hilang.
+
+Satu-satu, Alya. Jangan fikir semua benda serentak.
+
+Aku capai buku nota. Stok syampu, jadual staff, bil utiliti. Ada beberapa benda yang aku nak baiki dekat cat hotel ini, tapi buat masa sekarang aku cuma perlu pastikan operasi hari ini berjalan.
+
+“Appointment pukul sepuluh dah sampai?”
+
+“Belum nampak lagi, Kak Alya.”
 
 Bagus. Sekurang-kurangnya satu perkara hari ini belum buat hal.
 
 “Puan Alya?”
 
-Saya berpaling.
+Aku berpaling.
 
 Lelaki di depan kaunter itu berdiri dengan sebuah fail nipis di tangan. Kemeja gelap, lengan dilipat kemas. Wajahnya tenang. Bukan jenis tenang yang dibuat-buat untuk nampak mahal. Lebih kepada seseorang yang tak rasa perlu memenuhi ruang dengan suara sendiri.
 
 “Ya?”
 
-“Saya Irfan. Kita ada janji temu pukul sepuluh.”
+“Saya Irfan. Kita ada appointment pukul sepuluh.”
 
-Saya terus teringat e-mel semalam. Penilaian awal untuk kemungkinan pengambilalihan atau penggabungan. Saya setuju sebab mahu tahu apa sebenarnya yang pihak itu cari. Bukan sebab saya sedang menunggu penyelamat.
+Oh, evaluator.
 
-“Maaf, saya tengah selesaikan satu masalah kecil.”
+Aku terus teringat e-mel semalam. Penilaian awal untuk kemungkinan pengambilalihan atau penggabungan. Aku setuju sebab nak tahu apa sebenarnya yang pihak itu cari. Bukan sebab aku tengah tunggu orang datang selamatkan business aku.
 
-Dia memandang ke arah ruang grooming. “Milo?”
+“Sorry, saya tengah settle satu masalah kecil.”
 
-Saya terdiam. “Awak dah kenal nama dia?”
+Dia pandang ke arah ruang grooming. “Milo?”
 
-“Saya dengar staf awak panggil tadi.”
+Aku terdiam sekejap.
 
-“Oh.” Saya pandang dia semula. “Kalau dia dah sempat buat reputasi, saya minta maaf bagi pihak dia.”
+“Awak dah kenal nama dia?”
+
+“Saya dengar staff awak panggil tadi.”
+
+“Oh.” Aku pandang dia semula. “Kalau dia dah sempat buat reputasi, saya minta maaf bagi pihak dia.”
 
 “Tak perlu. Dia nampak macam ada pendirian sendiri.”
 
-Saya hampir tersenyum. Hampir.
+Aku hampir tersenyum.
 
-“Awak selalu datang tempat orang dan terus berkawan dengan kucing yang tak mahu cooperate?”
+“Awak selalu datang tempat orang dan terus berkawan dengan kucing yang tak nak cooperate?”
 
 “Tak selalu. Ini pengalaman pertama.”
 
-“Bagus. Jadi jangan letak harapan tinggi.”
+“Good. Jangan letak expectation tinggi.”
 
-Kali ini, dia tersenyum sedikit. Tak besar. Cukup untuk mengubah wajahnya yang tadi nampak terlalu serius.
+Kali ini dia senyum sedikit. Tak besar. Tapi cukup untuk buat wajah dia nampak kurang serius.
 
 “Saya akan cuba.”
 
-Saya tunjuk kerusi menunggu. “Beri saya dua minit.”
+Aku tunjuk kerusi dekat kaunter. “Give me two minutes.”
 
 “Take your time.”
 
-Saya sambung menyusun jadual. Entah kenapa, saya sedar dia tidak mengeluarkan telefon, tidak mengetuk kaki dan tidak memandang jam setiap beberapa saat. Dia cuma duduk, memerhati ruang itu dengan senyap.
+Aku sambung uruskan jadual. Bila aku pandang semula, dia tak keluarkan telefon, tak mengetuk kaki, tak tengok jam setiap beberapa saat. Dia cuma duduk dan perhatikan ruang sekeliling.
 
-Bila saya kembali, dia sudah berdiri.
+Entah kenapa, aku perasan benda itu.
+
+Bila aku kembali, dia terus bangun.
 
 “Dah selesai?”
 
@@ -93,97 +116,101 @@ Bila saya kembali, dia sudah berdiri.
 
 “Awak nampak macam orang yang biasa dipersalahkan oleh kucing.”
 
-“Awak nampak macam orang yang biasa bertanya soalan.”
+“Awak nampak macam orang yang biasa tanya soalan.”
 
 “Memang kerja saya.”
 
 “Patutlah.”
 
-Saya bawa dia ke ruang operasi. Sebelum masuk, saya berhenti.
+Aku bawa dia masuk ke ruang operasi. Sebelum masuk, aku berhenti sekejap.
 
-“Cuma satu perkara. Awak boleh tengok cara kami bekerja, tapi jangan ambil gambar pelanggan atau staf tanpa izin. Dan jangan ganggu sesi yang sedang berjalan.”
+“Cuma satu perkara. Boleh tengok cara kami bekerja, tapi jangan ambil gambar customer atau staff tanpa izin. Dan jangan ganggu sesi yang tengah berjalan.”
 
 “Baik. Saya ikut.”
 
-Jawapannya ringkas. Saya suka orang yang tak perlu saya terangkan perkara sama dua kali.
+Jawapan dia ringkas. Aku suka orang yang tak perlu aku explain benda sama dua kali.
 
-Saya tunjuk ruang grooming dan penginapan. Terangkan secara ringkas bagaimana tempahan diuruskan dan kenapa kami tak menetapkan jumlah servis yang sama untuk setiap haiwan. Dia mendengar, sesekali bertanya. Soalannya tepat, tapi ada masa saya rasa dia sedang cuba mencari lubang dalam jawapan saya.
+Aku terangkan serba sedikit tentang servis dan cara tempahan diuruskan. Tak perlu cerita panjang. Dia datang untuk tengok operasi, bukan dengar aku buat presentation.
 
-“Kalau satu hari ada lebih banyak tempahan daripada kapasiti, apa awak buat?”
+Soalan dia agak tepat. Kapasiti, jumlah tempahan, staff, dan apa jadi kalau aku tak ada. Ada masa aku rasa dia sedang cari lubang dalam jawapan aku.
 
-“Tolak atau jadualkan semula.”
+“Kalau satu hari tempahan lebih daripada kapasiti, apa awak buat?” dia tanya.
 
-“Walaupun pelanggan tak puas hati?”
+“Tolak atau reschedule.”
 
-“Terutama kalau pelanggan tak puas hati.”
+“Walaupun customer tak puas hati?”
 
-Dia pandang saya.
+“Especially kalau customer tak puas hati.”
 
-Saya angkat bahu. “Kalau saya terima semua, lepas tu buat kerja cincai, awak rasa pelanggan akan datang balik?”
+Dia pandang aku.
+
+Aku angkat bahu. “Kalau saya terima semua, lepas tu buat kerja cincai, awak rasa customer nak datang balik?”
 
 “Tak semestinya.”
 
-“Ha. Jadi kita setuju.”
+“Ha. So kita agree.”
 
-Dia mencatat sesuatu. Saya cuba tidak melihat apa yang ditulisnya.
+Dia catat sesuatu.
 
-“Awak memang jawab semua soalan macam sedang berdebat?” tanyanya.
+“Awak memang jawab semua soalan macam tengah debate?”
 
-Saya pandang dia. “Awak memang tanya soalan macam orang sedang audit?”
+Aku pandang dia. “Awak memang tanya soalan macam tengah audit?”
 
 “Fair.”
 
-Saya tak dapat tahan senyum kali ini. Dia pun nampak sedikit terhibur, walaupun wajahnya cepat kembali tenang.
+Aku terlepas senyum.
 
-Aneh. Saya ingat sesi ini akan jadi lebih tegang.
+Okay. At least dia boleh terima.
 
-“Berapa ramai staf tetap?” dia bertanya.
+Dia sambung bertanya tentang staff dan sejauh mana operasi bergantung pada aku. Aku tak sorok kelemahan yang memang ada. Ada benda staff boleh urus sendiri. Ada benda yang masih perlu aku semak.
 
-Saya jawab. Dia bertanya tentang pergantungan operasi kepada saya. Saya tak cuba menutup kelemahan itu. Sebahagian sistem memang belum cukup kemas. Ada perkara yang staf boleh uruskan sendiri, ada yang masih perlu saya semak.
-
-“Jadi kalau awak tak ada, operasi akan perlahan?” katanya.
+“Kalau awak tak ada, operasi akan perlahan?”
 
 “Boleh jadi.”
 
-“Awak dah ada rancangan untuk ubah itu?”
+“Awak dah ada plan nak ubah?”
 
-“Awak datang untuk nilai bisnes saya atau nak jadi kaunselor kerjaya?”
+Aku pandang dia lama sedikit.
 
-Dia berhenti menulis. Kemudian memandang saya dengan wajah yang hampir tidak berubah.
+“Awak datang nak evaluate business saya atau nak jadi career counsellor?”
+
+Dia berhenti menulis. Wajah dia masih tenang.
 
 “Belum pasti. Awak perlukan kedua-duanya?”
 
-Saya terlepas ketawa pendek.
+Aku ketawa pendek.
 
-“Okay. Itu agak bagus.”
+“Okay. That was quite good.”
 
-“Saya akan catat sebagai maklum balas positif.”
+“Saya catat sebagai feedback positif.”
 
 “Jangan. Nanti saya menyesal.”
 
-Dia menunduk semula pada fail. Saya sambung menerangkan perkara yang perlu sahaja. Saya tidak mahu sesi itu bertukar menjadi lawatan panjang yang membuat staf rasa sedang diperiksa. Lagipun, saya mula sedar saya lebih banyak memerhatikan cara dia mendengar daripada apa yang dia tulis.
+Dia tunduk semula pada fail. Aku sambung jawab perkara yang perlu sahaja. Pelik juga. Aku ingat sesi ini akan jadi lebih tegang.
 
-Dia tak menyampuk. Tak pura-pura faham. Bila tak jelas, dia tanya semula. Bila saya tak tahu jawapan tepat, dia tunggu tanpa mendesak.
+Tapi dia tak menyampuk. Tak pura-pura faham. Bila tak jelas, dia tanya semula. Bila aku tak tahu jawapan tepat, dia tunggu tanpa mendesak.
 
-Saya tak pasti kenapa perkara kecil itu terasa menyenangkan.
+Aku tak pasti kenapa benda kecil macam itu terasa menyenangkan.
 
-Mungkin sebab kebanyakan orang yang datang menilai perniagaan kecil sudah ada kesimpulan sendiri. Mereka nampak ruang yang tak cukup besar, staf yang tak ramai, atau pemilik yang masih buat terlalu banyak kerja. Mereka jarang bertanya kenapa saya memilih cara itu.
+Mungkin sebab kebanyakan orang yang datang tengok business kecil dah ada conclusion sendiri. Mereka nampak ruang tak cukup besar, staff tak ramai, atau owner yang masih buat terlalu banyak kerja. Mereka jarang tanya kenapa aku pilih cara itu.
 
-Irfan menutup fail selepas hampir setengah jam.
+Irfan tutup fail selepas hampir setengah jam.
 
 “Saya rasa saya perlu datang sekali lagi.”
 
-Saya bersandar pada kaunter. “Baru setengah jam, awak dah give up?”
+Aku bersandar pada kaunter. “Baru setengah jam, awak dah give up?”
 
 “Saya belum cukup maklumat untuk buat kesimpulan.”
 
-“Bagus. Sekurang-kurangnya awak sedar.”
+“Good. Sekurang-kurangnya awak sedar.”
 
-Dia mengangguk, seolah-olah menerima teguran itu tanpa perlu mempertahankan diri.
+Dia angguk, macam tak terasa langsung dengan jawapan aku.
 
 “Saya sedang menilai beberapa perniagaan dalam sektor ini untuk kemungkinan pengambilalihan atau penggabungan,” katanya. “Lawatan hari ini penilaian awal. Belum ada keputusan atau tawaran.”
 
-Saya memandangnya lebih lama. “Jadi awak datang untuk tengok sama ada tempat ini boleh dibeli?”
+Aku pandang dia lebih lama.
+
+“So, awak datang nak tengok sama ada tempat ini boleh dibeli?”
 
 “Secara asasnya, ya. Tapi saya bukan datang untuk paksa awak jual.”
 
@@ -193,82 +220,95 @@ Saya memandangnya lebih lama. “Jadi awak datang untuk tengok sama ada tempat i
 
 “Awak tahu?”
 
-“Kalau awak sudah bersedia menjual, mungkin perbualan kita tadi berbeza.”
+“Kalau awak dah bersedia menjual, mungkin perbualan kita tadi berbeza.”
 
-Saya tak tahu sama ada itu pujian atau sekadar pemerhatian. Yang pasti, dia tidak cuba memujuk saya dengan angka atau janji manis.
+Aku tak tahu nak jawab apa sekejap.
 
-“Kalau awak datang lagi, saya nak tahu siapa yang akan masuk dan apa yang mereka akan perhatikan. Saya tak mahu staf saya rasa mereka sedang diuji.”
+Dia tak cuba pujuk aku dengan angka atau janji manis. Tak juga buat muka kasihan bila aku sebut ada benda yang belum mampu aku baiki.
+
+Aku suka itu.
+
+Atau mungkin aku cuma suka dia tak menyusahkan kerja aku.
+
+“Kalau awak datang lagi, saya nak tahu siapa yang akan masuk dan apa yang mereka akan tengok. Saya tak mahu staff saya rasa mereka tengah diuji.”
 
 “Boleh. Saya akan maklumkan lebih awal. Awak tentukan masa yang sesuai.”
 
-“E-mel dulu. Saya tengok jadual.”
+“Email dulu. Saya tengok jadual.”
 
 “Baik.”
 
-Dia menghulurkan kad nama. Saya mengambilnya. Nama, nombor telefon dan jawatan tertera kemas.
+Dia hulurkan kad nama. Aku ambil.
 
 Irfan Hakimi. Corporate Acquisition Evaluator.
 
-Saya membaca jawatan itu sekali lagi sebelum menyimpan kad di tepi komputer.
+Aku baca jawatan itu sekali lagi sebelum letak kad di tepi komputer.
 
 “Terima kasih sebab luangkan masa,” katanya.
 
-“Sama-sama. Harap lawatan hari ini tak terlalu mengecewakan.”
+“Sama-sama. Harap lawatan hari ini tak mengecewakan.”
 
 “Tak.”
 
 Satu perkataan saja.
 
-Saya angkat kening. “Itu saja?”
+Aku angkat kening. “Itu saja?”
 
-Dia seperti mahu berkata sesuatu, tetapi akhirnya hanya mengangguk kecil.
+Dia macam nak cakap sesuatu, tapi akhirnya cuma mengangguk kecil.
 
 “Untuk hari pertama, cukup.”
 
-Saya tak sempat bertanya apa maksudnya. Dia sudah mengucapkan selamat tinggal dan melangkah keluar.
+Aku tak sempat tanya apa maksudnya. Dia dah ucap selamat tinggal dan melangkah keluar.
 
-Sebelum pintu tertutup, dia sempat berpaling apabila loceng kecil di kaunter berbunyi. Saya sedang mencari pen yang entah ke mana, dan satu daripadanya jatuh bergolek sampai ke hujung kasutnya.
+Sebelum pintu tertutup, loceng kecil dekat kaunter berbunyi. Aku tengah cari pen yang entah ke mana. Satu daripadanya jatuh bergolek sampai ke hujung kasut Irfan.
 
-Irfan tunduk mengambilnya.
+Dia tunduk ambil.
 
 “Ini?”
 
-Saya hulurkan tangan. “Terima kasih.”
+Aku hulurkan tangan. “Terima kasih.”
 
-Jari kami hampir bersentuh ketika saya mengambil pen itu. Hampir saja. Tak ada apa-apa pun sebenarnya, tetapi saya tetap menarik tangan sedikit cepat.
+Jari kami hampir bersentuh masa aku ambil pen itu.
 
-Dia tak beri reaksi. Atau mungkin dia cukup sopan untuk tidak menunjukkannya.
+Hampir saja.
+
+Tak ada apa-apa pun sebenarnya. Tapi tangan aku tetap bergerak sedikit cepat.
+
+Dia tak beri reaksi. Atau mungkin dia cukup sopan untuk tak tunjuk.
 
 “Jumpa lagi, Alya.”
 
-Bukan “Puan Alya”. Bukan “Cik”. Nama saya saja.
+Bukan Puan Alya. Bukan Cik.
 
-Saya mengangguk. “Kalau ada appointment.”
+Alya saja.
+
+Aku angguk. “Kalau ada appointment.”
 
 “Of course.”
 
-Dia keluar. Saya masih memegang pen itu beberapa saat sebelum sedar saya sedang berdiri tanpa buat apa-apa.
+Dia keluar.
 
-Bagus. Sekarang pen pun boleh buat saya hilang fokus.
+Aku masih pegang pen itu beberapa saat sebelum sedar aku berdiri macam orang tak ada kerja.
 
-Saya pandang pintu kaca beberapa saat sebelum kembali kepada komputer.
+Apa benda, Alya?
 
-Pelik.
+Aku letak pen atas kaunter dan pandang pintu kaca.
 
-Lelaki itu datang untuk menilai perniagaan saya. Sepatutnya saya lebih sibuk memikirkan apa yang dia tulis dalam failnya, apa yang dia akan laporkan, dan sama ada penilaian ini akan membawa masalah baru.
+Lelaki itu datang untuk evaluate business aku. Sepatutnya aku fikir apa yang dia tulis dalam fail, apa yang dia akan report, dan sama ada penilaian ini akan bawa masalah baru.
 
-Tapi yang melekat dalam kepala saya ialah senyuman kecilnya ketika saya mengusik cara dia bertanya soalan.
+Tapi yang melekat dalam kepala aku ialah senyuman kecil dia masa aku usik cara dia tanya soalan.
 
-Saya menggeleng sendiri.
+Aku geleng sendiri.
 
-Alya, please. Dia datang untuk kerja.
+Please. Dia datang untuk kerja.
 
-Telefon di atas meja bergetar. Mesej daripada pemilik Milo masuk, mengesahkan slot baru untuk minggu depan. Saya membalas, kemudian mengambil kad nama Irfan dan meletakkannya di dalam laci.
+Telefon bergetar. Mesej daripada owner Milo masuk, confirm slot baru untuk minggu depan. Aku balas, kemudian ambil kad nama Irfan dan simpan dalam laci.
 
 Jauh sikit daripada pandangan.
 
-Bukan sebab saya fikirkan dia.
+Bukan sebab aku fikirkan dia.
 
-Cuma saya tak suka benda yang mengganggu fokus.
+Aku cuma tak suka benda yang ganggu fokus.
 
-Dan entah kenapa, sejak lelaki itu keluar tadi, saya susah betul nak fokus.
+Tapi kenapa sejak lelaki itu keluar tadi, aku susah betul nak fokus?
+
