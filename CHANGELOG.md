@@ -83,3 +83,10 @@
 - Identified the Chapter 23–24 transition as the preferred marriage-activation bridge, subject to final acceptance and timeline planning.
 - Flagged the key unresolved issue: whether Alya and Irfan remain legally married while separated after Chapter 28, or divorce before their overseas period. The private no-love promise does not itself dissolve a marriage.
 - No chapter prose or chapter approval status was changed. Chapter 25 approved canon is protected; legal / religious mechanisms and all marriage dates remain open.
+
+
+## 2026-12-02 — Path A marital-status direction confirmed (DEC-040)
+
+- Author selected Path A: Alya and Irfan remain legally married after the Chapter 28 separation and during the overseas period.
+- The private arrangement / no-love promise ends; the legal marriage does not. Chapter 30 and the Epilogue are reconciliation within the existing marriage, not divorce / remarriage.
+- Updated the Contract-Marriage Integration Plan and audit. No manuscript chapter prose or approval status was changed. Timeline and jurisdiction-specific legal / religious details remain open.
