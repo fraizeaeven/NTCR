@@ -2,6 +2,11 @@
 
 **Status:** Working proposals; author review required.
 
+## Why the proposal happens — a flawed choice, not an objective necessity
+Irfan could simply refuse the family-preferred match. The story must show why he does not take that easier route: he avoids prolonged family conflict, wants to regain control over his private life, is genuinely attracted to Alya's directness, and believes a bounded arrangement with someone independent will prevent emotional demands. That belief is wrong, and the reader should see the flaw rather than be told the marriage was unavoidable.
+
+Alya can refuse the marriage and still consider any fair business offer on its own terms. She chooses the arrangement because the boundaries appear to protect her autonomy, she sees a practical path forward, and she is already curious about Irfan. Her attraction is part of the decision even if she refuses to admit it. Her consent must never be reduced to financial desperation.
+
 ## Alya — independence with an unspoken wish to be chosen
 Alya built her cat-only hotel and grooming business through incremental effort, hands-on animal care, customer communication and daily operating decisions. The business is under pressure because costs and customer flow have not stabilised; exact figures and processes require research. She is comfortable being useful and needed, less comfortable asking for reassurance. When offered help, she checks the hidden cost. Her romantic fear is being chosen for convenience rather than herself. Her growth is learning that accepting love is not surrendering agency.
 

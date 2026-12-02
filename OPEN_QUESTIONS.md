@@ -1,13 +1,15 @@
 # OPEN QUESTIONS — D3.0
 
 ## Priority 1 — block affected scenes until resolved
-1. What is the exact private two-year arrangement, and why is two years meaningful to both leads?
-2. What exact no-love trigger ends the private arrangement while the legal marriage continues under Path A?
-3. What Malaysian legal / Islamic family-law details can safely be shown about marriage and separate living? Research and qualified review required.
-4. What are Maya's actual care, guardianship, consent and overseas travel arrangements? Research required.
-5. Which overseas country / city supports credible independent routes for both leads?
-6. What is the exact business-support instrument offered to Alya? Keep it separate from marriage consent.
-7. What is Irfan's role in the regional pet-care project, and what conflict-of-interest / disclosure / recusal process is realistic?
+1. What specific event / pressure makes Irfan choose a marriage arrangement instead of simply refusing the family-preferred match? It must be emotionally credible, not falsely presented as a legal or practical necessity.
+2. Why does Alya choose marriage beyond the business situation? Define her attraction, perceived safety in the boundaries and credible right to refuse.
+3. What is the exact private two-year arrangement, and why is two years meaningful to both leads?
+4. What exact no-love trigger ends the private arrangement while the legal marriage continues under Path A?
+5. What Malaysian legal / Islamic family-law details can safely be shown about marriage and separate living? Research and qualified review required.
+6. What are Maya's actual care, guardianship, consent and overseas travel arrangements? Research required.
+7. Which overseas country / city supports credible independent routes for both leads?
+8. What is the exact business-support instrument offered to Alya? Keep it separate from marriage consent.
+9. What is Irfan's role in the regional pet-care project, and what conflict-of-interest / disclosure / recusal process is realistic?
 
 ## Priority 2 — character and plot
 8. Which experiences shaped Alya's fear of being valued only when useful? Avoid invented trauma.
