@@ -1,4 +1,4 @@
- > **Draft status:** APPROVED CANON — author approved dialogue voice implementation on 2 December 2026.
+> **Draft status:** APPROVED CANON — author approved dialogue voice implementation on 2 December 2026.
 
 # CHAPTER 25 — Ruang Yang Ditinggalkan
 
